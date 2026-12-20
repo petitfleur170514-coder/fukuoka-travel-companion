@@ -25,14 +25,31 @@
     "openingHours": {
       "open": "10:00",
       "close": "17:00",
-      "text": { "en": "10:00–17:00 (Verify brewery & museum holiday calendar)", "zh": "10:00–17:00（出發前請核對工廠與展館休館日）" }
+      "text": {
+        "en": "10:00–17:00 (Verify brewery & museum holiday calendar)",
+        "zh": "10:00–17:00（出發前請核對工廠與展館休館日）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "family-friendly"],
-    "coords": { "lat": 33.3069, "lng": 130.9469 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.3069,
+      "lng": 130.9469
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "ANNEX ¥700 / Combined w/ Main Museum ¥1,000 (Under 18 Free; card & cash accepted, bring JPY cash just in case)",
+      "zh": "門票 ¥700／雙館聯票 ¥1,000（未滿 18 歲免費；支援刷卡與現金，建議備日圓現金）"
+    }
   },
   {
     "id": "place-hita-aot-museum",
@@ -60,14 +77,32 @@
     "openingHours": {
       "open": "09:30",
       "close": "16:00",
-      "text": { "en": "09:30–16:00 weekdays / until 17:00 weekends (Verify live)", "zh": "平日 09:30–16:00／假日 09:30–17:00（請核對官網）" }
+      "text": {
+        "en": "09:30–16:00 weekdays / until 17:00 weekends (Verify live)",
+        "zh": "平日 09:30–16:00／假日 09:30–17:00（請核對官網）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "local-food", "family-friendly"],
-    "coords": { "lat": 33.2496, "lng": 130.9675 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "rainy-day",
+      "local-food",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.2496,
+      "lng": 130.9675
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Main Museum ¥500 / Combined w/ ANNEX ¥1,000 (Under 18 Free; roadside station accepts card & cash)",
+      "zh": "門票 ¥500／雙館聯票 ¥1,000（未滿 18 歲免費；道之驛可刷卡與現金）"
+    }
   },
   {
     "id": "place-hita-tree-on-hill",
@@ -95,14 +130,30 @@
     "openingHours": {
       "open": "08:00",
       "close": "17:30",
-      "text": { "en": "Daylight hours (Bring winter windproof layers in late Jan!)", "zh": "白天皆可參觀（1 月底山區風大偏冷，請留意路面結冰與保暖）" }
+      "text": {
+        "en": "Daylight hours (Bring winter windproof layers in late Jan!)",
+        "zh": "白天皆可參觀（1 月底山區風大偏冷，請留意路面結冰與保暖）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["family-friendly"],
-    "coords": { "lat": 33.2208, "lng": 130.9035 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.2208,
+      "lng": 130.9035
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free admission & parking",
+      "zh": "免費參觀與停車"
+    }
   },
   {
     "id": "place-hita-forest-adventure",
@@ -130,14 +181,31 @@
     "openingHours": {
       "open": "09:00",
       "close": "15:00",
-      "text": { "en": "⚠️ Typically WINTER CLOSED Dec–Feb (Verify fa-okuhita.foret-aventure.jp)", "zh": "⚠️ 例年 12–2 月冬季休業（請查官網 fa-okuhita.foret-aventure.jp）" }
+      "text": {
+        "en": "⚠️ Typically WINTER CLOSED Dec–Feb (Verify fa-okuhita.foret-aventure.jp)",
+        "zh": "⚠️ 例年 12–2 月冬季休業（請查官網 fa-okuhita.foret-aventure.jp）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["family-friendly"],
-    "coords": { "lat": 33.2194, "lng": 130.9022 },
-    "source": { "providerId": "official", "url": "https://fa-okuhita.foret-aventure.jp/", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.2194,
+      "lng": 130.9022
+    },
+    "source": {
+      "providerId": "official",
+      "url": "https://fa-okuhita.foret-aventure.jp/",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Online card prepayment / on-site cash (⚠️ Closed Dec–Feb winter)",
+      "zh": "線上刷卡預約或現場現金（⚠️ 12–2 月冬季休業）"
+    }
   },
   {
     "id": "place-hita-oyama-dam",
@@ -165,14 +233,30 @@
     "openingHours": {
       "open": "00:00",
       "close": "23:59",
-      "text": { "en": "Open 24h (Best in daylight; free parking)", "zh": "全天免費開放（建議白天拍攝，附免費停車場）" }
+      "text": {
+        "en": "Open 24h (Best in daylight; free parking)",
+        "zh": "全天免費開放（建議白天拍攝，附免費停車場）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["family-friendly"],
-    "coords": { "lat": 33.2435, "lng": 130.9557 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.2435,
+      "lng": 130.9557
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free open-air landmark & parking",
+      "zh": "免費開放參觀與停車"
+    }
   },
   {
     "id": "place-hita-mameda-machi",
@@ -200,14 +284,32 @@
     "openingHours": {
       "open": "09:30",
       "close": "17:00",
-      "text": { "en": "Shops ~09:30–17:00 (Senya lunch 11:00–)", "zh": "老街店家約 09:30–17:00（千屋鰻魚飯 11:00 起）" }
+      "text": {
+        "en": "Shops ~09:30–17:00 (Senya lunch 11:00–)",
+        "zh": "老街店家約 09:30–17:00（千屋鰻魚飯 11:00 起）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "coffee-dessert", "family-friendly"],
-    "coords": { "lat": 33.3292, "lng": 130.9351 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "coffee-dessert",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.3292,
+      "lng": 130.9351
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Small Edo heritage shops & ice-cream stalls mostly prefer Cash (Senya / Kuncho accept cards)",
+      "zh": "老街小吃與傳統小店多以現金為主（千屋／薰長酒造可刷卡，務必帶現金）"
+    }
   },
   {
     "id": "place-hita-sofuren",
@@ -235,14 +337,31 @@
     "openingHours": {
       "open": "11:00",
       "close": "21:00",
-      "text": { "en": "11:00–21:00 (Verify Oyama branch hours)", "zh": "11:00–21:00（大山店營業時間請先核對）" }
+      "text": {
+        "en": "11:00–21:00 (Verify Oyama branch hours)",
+        "zh": "11:00–21:00（大山店營業時間請先核對）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.3106, "lng": 130.9410 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.3106,
+      "lng": 130.941
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "CASH ONLY at Main Shop & most Hita branches — bring JPY cash!",
+      "zh": "⚠️ 總本店與多數日田分店「僅收現金」，務必備妥日圓現鈔！"
+    }
   },
   {
     "id": "place-mentaiju",
@@ -270,14 +389,31 @@
     "openingHours": {
       "open": "07:00",
       "close": "22:30",
-      "text": { "en": "07:00–22:30 (Long queue; reserve online or go early!)", "zh": "07:00–22:30（排隊名店，強烈建議線上預約或吃早餐時段）" }
+      "text": {
+        "en": "07:00–22:30 (Long queue; reserve online or go early!)",
+        "zh": "07:00–22:30（排隊名店，強烈建議線上預約或吃早餐時段）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5912, "lng": 130.4044 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5912,
+      "lng": 130.4044
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card, QR & Cash accepted",
+      "zh": "可刷信用卡、交通 IC 卡、電子支付與現金"
+    }
   },
   {
     "id": "place-uoden-seafood",
@@ -305,14 +441,31 @@
     "openingHours": {
       "open": "11:30",
       "close": "15:00",
-      "text": { "en": "Lunch 11:30–15:00 (Verify live hours & queue rules)", "zh": "午餐為主 11:30–15:00（請核對最新營業時段與抽號規則）" }
+      "text": {
+        "en": "Lunch 11:30–15:00 (Verify live hours & queue rules)",
+        "zh": "午餐為主 11:30–15:00（請核對最新營業時段與抽號規則）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5920, "lng": 130.4068 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.592,
+      "lng": 130.4068
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card & Cash accepted",
+      "zh": "可刷信用卡與現金"
+    }
   },
   {
     "id": "place-kiwamiya-hamburg",
@@ -340,14 +493,31 @@
     "openingHours": {
       "open": "11:00",
       "close": "22:00",
-      "text": { "en": "11:00–22:00 (Queue 30–60 min; go off-peak ~15:00)", "zh": "11:00–22:00（尖峰排 30–60 分，建議下午茶冷門時段吃）" }
+      "text": {
+        "en": "11:00–22:00 (Queue 30–60 min; go off-peak ~15:00)",
+        "zh": "11:00–22:00（尖峰排 30–60 分，建議下午茶冷門時段吃）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5912, "lng": 130.3988 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5912,
+      "lng": 130.3988
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Visa / Mastercard / JCB, IC Card & Cash accepted",
+      "zh": "可刷主流信用卡、IC 卡與現金"
+    }
   },
   {
     "id": "place-nikuichi-yakiniku",
@@ -375,14 +545,31 @@
     "openingHours": {
       "open": "17:00",
       "close": "24:00",
-      "text": { "en": "17:00–24:00 (Advance online reservation strongly required!)", "zh": "17:00–24:00（極熱門，強烈建議提前 2–4 週訂位！）" }
+      "text": {
+        "en": "17:00–24:00 (Advance online reservation strongly required!)",
+        "zh": "17:00–24:00（極熱門，強烈建議提前 2–4 週訂位！）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5872, "lng": 130.4220 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5872,
+      "lng": 130.422
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card & Cash accepted (Chinese tablet ordering)",
+      "zh": "可刷信用卡與現金（中文平板點餐）"
+    }
   },
   {
     "id": "place-maedaya-motsunabe",
@@ -410,14 +597,31 @@
     "openingHours": {
       "open": "11:00",
       "close": "23:00",
-      "text": { "en": "11:00–14:30 / 17:00–23:00 (Reserve online)", "zh": "11:00–14:30 / 17:00–23:00（建議線上預約）" }
+      "text": {
+        "en": "11:00–14:30 / 17:00–23:00 (Reserve online)",
+        "zh": "11:00–14:30 / 17:00–23:00（建議線上預約）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5887, "lng": 130.4264 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5887,
+      "lng": 130.4264
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Major Credit Cards & Cash accepted (some e-wallets unsupported)",
+      "zh": "可刷主流信用卡與現金（部分電子錢包不支援）"
+    }
   },
   {
     "id": "place-amam-dacotan",
@@ -445,14 +649,33 @@
     "openingHours": {
       "open": "10:00",
       "close": "18:00",
-      "text": { "en": "AMAM 10:00–18:00 (Closed Wed; sells out early) · REC 08:00–21:00", "zh": "AMAM 10:00–18:00（週三休、常提早售完）· REC 08:00–21:00" }
+      "text": {
+        "en": "AMAM 10:00–18:00 (Closed Wed; sells out early) · REC 08:00–21:00",
+        "zh": "AMAM 10:00–18:00（週三休、常提早售完）· REC 08:00–21:00"
+      }
     },
-    "closedDays": [3],
+    "closedDays": [
+      3
+    ],
     "reservationRequired": false,
-    "tags": ["coffee-dessert", "rainy-day"],
-    "coords": { "lat": 33.5784, "lng": 130.3761 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "coffee-dessert",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5784,
+      "lng": 130.3761
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "cashless-only",
+    "paymentNote": {
+      "en": "Card / Cashless strongly preferred (sister shops like I’m donut? are Cashless Only!)",
+      "zh": "可刷卡／無現金為主（姊妹店 I’m donut? 等多為「不收現金」無現金店！）"
+    }
   },
   {
     "id": "place-donki-biccamera",
@@ -480,14 +703,32 @@
     "openingHours": {
       "open": "00:00",
       "close": "23:59",
-      "text": { "en": "Donki 24 Hours · Bic Camera 10:00–21:00", "zh": "唐吉訶德 24 小時營業 · Bic Camera 10:00–21:00" }
+      "text": {
+        "en": "Donki 24 Hours · Bic Camera 10:00–21:00",
+        "zh": "唐吉訶德 24 小時營業 · Bic Camera 10:00–21:00"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "night-view"],
-    "coords": { "lat": 33.5869, "lng": 130.3996 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "night-view"
+    ],
+    "coords": {
+      "lat": 33.5869,
+      "lng": 130.3996
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC, Mobile Wallet & Cash accepted (Tax-Free)",
+      "zh": "全館可刷卡、行動支付、IC 卡與現金（可辦退稅）"
+    }
   },
   {
     "id": "place-hakata-souvenir-market",
@@ -515,14 +756,33 @@
     "openingHours": {
       "open": "08:00",
       "close": "21:00",
-      "text": { "en": "Deitos 08:00–21:00 · Hakata Hankyu 10:00–20:00", "zh": "DEITOS 08:00–21:00 · 博多阪急 10:00–20:00" }
+      "text": {
+        "en": "Deitos 08:00–21:00 · Hakata Hankyu 10:00–20:00",
+        "zh": "DEITOS 08:00–21:00 · 博多阪急 10:00–20:00"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "local-food", "luggage-friendly"],
-    "coords": { "lat": 33.5901, "lng": 130.4216 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": false
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "local-food",
+      "luggage-friendly"
+    ],
+    "coords": {
+      "lat": 33.5901,
+      "lng": 130.4216
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted across almost all stalls",
+      "zh": "幾乎全櫃位皆可刷卡、刷交通 IC 卡與現金"
+    }
   },
   {
     "id": "place-kushida-shrine",
@@ -550,14 +810,30 @@
     "openingHours": {
       "open": "04:00",
       "close": "22:00",
-      "text": { "en": "Grounds 04:00–22:00 (Daily)", "zh": "境內 04:00–22:00（全年無休）" }
+      "text": {
+        "en": "Grounds 04:00–22:00 (Daily)",
+        "zh": "境內 04:00–22:00（全年無休）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["family-friendly"],
-    "coords": { "lat": 33.5931, "lng": 130.4105 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5931,
+      "lng": 130.4105
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Free grounds; bring ¥5/¥100 coins for offerings & omikuji/charms (Cash Only)",
+      "zh": "參拜免費；賽錢、抽籤與御守僅收現金（請備零錢）"
+    }
   },
   {
     "id": "place-ohori-park",
@@ -585,14 +861,33 @@
     "openingHours": {
       "open": "09:00",
       "close": "17:00",
-      "text": { "en": "Park 24h · Japanese Garden 09:00–17:00 (Closed Mon)", "zh": "公園 24 小時 · 日本庭園 09:00–17:00（週一公休）" }
+      "text": {
+        "en": "Park 24h · Japanese Garden 09:00–17:00 (Closed Mon)",
+        "zh": "公園 24 小時 · 日本庭園 09:00–17:00（週一公休）"
+      }
     },
-    "closedDays": [1],
+    "closedDays": [
+      1
+    ],
     "reservationRequired": false,
-    "tags": ["family-friendly", "coffee-dessert"],
-    "coords": { "lat": 33.5861, "lng": 130.3764 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "family-friendly",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5861,
+      "lng": 130.3764
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Park free; Starbucks takes Card/IC; Japanese Garden admission (~¥250) Cash/IC",
+      "zh": "公園免費；湖景星巴克可刷卡；日本庭園門票備現金／IC 卡"
+    }
   },
   {
     "id": "place-fukuoka-art-museum",
@@ -620,14 +915,33 @@
     "openingHours": {
       "open": "09:30",
       "close": "17:30",
-      "text": { "en": "09:30–17:30 (Closed Mondays)", "zh": "09:30–17:30（週一公休）" }
+      "text": {
+        "en": "09:30–17:30 (Closed Mondays)",
+        "zh": "09:30–17:30（週一公休）"
+      }
     },
-    "closedDays": [1],
+    "closedDays": [
+      1
+    ],
     "reservationRequired": false,
-    "tags": ["rainy-day", "family-friendly"],
-    "coords": { "lat": 33.5841, "lng": 130.3797 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5841,
+      "lng": 130.3797
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted at ticket counter",
+      "zh": "售票處支援刷卡、IC 卡與現金"
+    }
   },
   {
     "id": "place-fukuoka-tower",
@@ -655,14 +969,32 @@
     "openingHours": {
       "open": "09:30",
       "close": "22:00",
-      "text": { "en": "09:30–22:00 (Last entry 21:30)", "zh": "09:30–22:00（最終入場 21:30）" }
+      "text": {
+        "en": "09:30–22:00 (Last entry 21:30)",
+        "zh": "09:30–22:00（最終入場 21:30）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["night-view", "rainy-day", "family-friendly"],
-    "coords": { "lat": 33.5933, "lng": 130.3515 },
-    "source": { "providerId": "klook", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "night-view",
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5933,
+      "lng": 130.3515
+    },
+    "source": {
+      "providerId": "klook",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Admission ~¥800–¥1,000; Credit Card, IC & Cash accepted (Klook/KKday QR OK)",
+      "zh": "門票可刷卡、IC 卡、現金或出示 Klook／KKday 電子票"
+    }
   },
   {
     "id": "place-nakasu-yatai",
@@ -690,14 +1022,31 @@
     "openingHours": {
       "open": "18:00",
       "close": "23:30",
-      "text": { "en": "18:00–23:30 (Varies by stall & weather; bring JPY cash)", "zh": "18:00–23:30（視天氣與各攤而異，建議備日圓現金）" }
+      "text": {
+        "en": "18:00–23:30 (Varies by stall & weather; bring JPY cash)",
+        "zh": "18:00–23:30（視天氣與各攤而異，建議備日圓現金）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "night-view"],
-    "coords": { "lat": 33.5906, "lng": 130.4061 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "night-view"
+    ],
+    "coords": {
+      "lat": 33.5906,
+      "lng": 130.4061
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "~90% of Yatai stalls are CASH ONLY — bring ¥1,000 bills & coins!",
+      "zh": "⚠️ 約 9 成屋台「僅收現金」！務必多備 ¥1,000 日圓鈔票與零錢"
+    }
   },
   {
     "id": "place-shinshin-ramen",
@@ -725,14 +1074,31 @@
     "openingHours": {
       "open": "11:00",
       "close": "23:00",
-      "text": { "en": "11:00–23:00 (Expect 15–30 min queue at peak meal times)", "zh": "11:00–23:00（用餐尖峰排隊約 15–30 分）" }
+      "text": {
+        "en": "11:00–23:00 (Expect 15–30 min queue at peak meal times)",
+        "zh": "11:00–23:00（用餐尖峰排隊約 15–30 分）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5936, "lng": 130.3970 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5936,
+      "lng": 130.397
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted (varies slightly by branch)",
+      "zh": "可刷卡、部分分店支援交通 IC 卡與現金"
+    }
   },
   {
     "id": "place-motsunabe-rakutenchi",
@@ -760,14 +1126,31 @@
     "openingHours": {
       "open": "11:00",
       "close": "22:30",
-      "text": { "en": "11:00–22:30 (Solo lunch sets available!)", "zh": "11:00–22:30（提供一人份牛腸鍋套餐！）" }
+      "text": {
+        "en": "11:00–22:30 (Solo lunch sets available!)",
+        "zh": "11:00–22:30（提供一人份牛腸鍋套餐！）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["local-food", "rainy-day"],
-    "coords": { "lat": 33.5889, "lng": 130.4193 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5889,
+      "lng": 130.4193
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted at KITTE / major branches",
+      "zh": "KITTE 與主要分店皆可刷卡、IC 卡與現金"
+    }
   },
   {
     "id": "place-fullfull-mentaiko",
@@ -795,14 +1178,33 @@
     "openingHours": {
       "open": "10:00",
       "close": "19:00",
-      "text": { "en": "10:00–19:00 (Closed Tuesdays; verify live)", "zh": "10:00–19:00（週二公休，出發前請核對）" }
+      "text": {
+        "en": "10:00–19:00 (Closed Tuesdays; verify live)",
+        "zh": "10:00–19:00（週二公休，出發前請核對）"
+      }
     },
-    "closedDays": [2],
+    "closedDays": [
+      2
+    ],
     "reservationRequired": false,
-    "tags": ["local-food", "coffee-dessert"],
-    "coords": { "lat": 33.5914, "lng": 130.4121 },
-    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5914,
+      "lng": 130.4121
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card, e-money & Cash accepted",
+      "zh": "可刷信用卡、交通 IC 卡、電子支付與現金"
+    }
   },
   {
     "id": "place-fuk-coffee",
@@ -830,14 +1232,31 @@
     "openingHours": {
       "open": "08:00",
       "close": "20:00",
-      "text": { "en": "08:00–20:00 (Daily)", "zh": "08:00–20:00（每日營業）" }
+      "text": {
+        "en": "08:00–20:00 (Daily)",
+        "zh": "08:00–20:00（每日營業）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["coffee-dessert", "rainy-day"],
-    "coords": { "lat": 33.5924, "lng": 130.4119 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "coffee-dessert",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5924,
+      "lng": 130.4119
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "cashless-only",
+    "paymentNote": {
+      "en": "100% CASHLESS ONLY — No cash accepted! Bring Credit Card or Suica/ICOCA",
+      "zh": "⚠️ 全面無現金店（不收現金）！僅接受信用卡、IC 卡或行動支付"
+    }
   },
   {
     "id": "place-hakata-amu-city",
@@ -865,14 +1284,33 @@
     "openingHours": {
       "open": "10:00",
       "close": "21:00",
-      "text": { "en": "Shops 10:00–20:00/21:00 · Restaurants until 22:00+", "zh": "商場 10:00–20:00/21:00 · 餐廳至 22:00 後" }
+      "text": {
+        "en": "Shops 10:00–20:00/21:00 · Restaurants until 22:00+",
+        "zh": "商場 10:00–20:00/21:00 · 餐廳至 22:00 後"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "luggage-friendly", "family-friendly"],
-    "coords": { "lat": 33.5900, "lng": 130.4206 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "luggage-friendly",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.59,
+      "lng": 130.4206
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted mall-wide",
+      "zh": "全館商場與餐廳支援刷卡、IC 卡與現金"
+    }
   },
   {
     "id": "place-canal-city",
@@ -900,14 +1338,33 @@
     "openingHours": {
       "open": "10:00",
       "close": "21:00",
-      "text": { "en": "Shops 10:00–21:00 · Restaurants 11:00–23:00", "zh": "商店 10:00–21:00 · 餐廳 11:00–23:00" }
+      "text": {
+        "en": "Shops 10:00–21:00 · Restaurants 11:00–23:00",
+        "zh": "商店 10:00–21:00 · 餐廳 11:00–23:00"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "family-friendly", "luggage-friendly"],
-    "coords": { "lat": 33.5898, "lng": 130.4109 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "family-friendly",
+      "luggage-friendly"
+    ],
+    "coords": {
+      "lat": 33.5898,
+      "lng": 130.4109
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted (Ramen Stadium machines take IC/Cash)",
+      "zh": "商場可刷卡；拉麵競技場部分食券機建議備 IC 卡或千元現金"
+    }
   },
   {
     "id": "place-tenjin-underground",
@@ -935,14 +1392,33 @@
     "openingHours": {
       "open": "10:00",
       "close": "20:00",
-      "text": { "en": "10:00–20:00 (Cafes open earlier)", "zh": "10:00–20:00（部分咖啡廳較早營業）" }
+      "text": {
+        "en": "10:00–20:00 (Cafes open earlier)",
+        "zh": "10:00–20:00（部分咖啡廳較早營業）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "coffee-dessert", "luggage-friendly"],
-    "coords": { "lat": 33.5905, "lng": 130.3994 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "coffee-dessert",
+      "luggage-friendly"
+    ],
+    "coords": {
+      "lat": 33.5905,
+      "lng": 130.3994
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted in shops & bakeries",
+      "zh": "地下街店家與甜點舖普遍可刷卡、IC 卡與現金"
+    }
   },
   {
     "id": "place-one-fukuoka-parco",
@@ -970,14 +1446,32 @@
     "openingHours": {
       "open": "10:00",
       "close": "20:30",
-      "text": { "en": "10:00–20:30 (Dining until 22:00)", "zh": "10:00–20:30（餐廳至 22:00）" }
+      "text": {
+        "en": "10:00–20:30 (Dining until 22:00)",
+        "zh": "10:00–20:30（餐廳至 22:00）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "local-food"],
-    "coords": { "lat": 33.5913, "lng": 130.3993 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.5913,
+      "lng": 130.3993
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, Mobile Wallet & Cash accepted",
+      "zh": "全館支援刷卡、行動支付與現金"
+    }
   },
   {
     "id": "place-lalaport-fukuoka",
@@ -1005,14 +1499,32 @@
     "openingHours": {
       "open": "10:00",
       "close": "21:00",
-      "text": { "en": "10:00–21:00 (Hourly Gundam light/motion shows)", "zh": "10:00–21:00（整點有鋼彈演出與夜間光雕）" }
+      "text": {
+        "en": "10:00–21:00 (Hourly Gundam light/motion shows)",
+        "zh": "10:00–21:00（整點有鋼彈演出與夜間光雕）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["rainy-day", "tax-free", "family-friendly"],
-    "coords": { "lat": 33.5653, "lng": 130.4398 },
-    "source": { "providerId": "klook", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "rainy-day",
+      "tax-free",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5653,
+      "lng": 130.4398
+    },
+    "source": {
+      "providerId": "klook",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card & Cash accepted mall-wide",
+      "zh": "全館商場與美食街皆可刷卡、IC 卡與現金"
+    }
   },
   {
     "id": "place-dazaifu",
@@ -1040,14 +1552,32 @@
     "openingHours": {
       "open": "06:30",
       "close": "18:30",
-      "text": { "en": "06:30–18:30 (Omotesando shops ~09:30–17:00)", "zh": "06:30–18:30（表參道店家約 09:30–17:00）" }
+      "text": {
+        "en": "06:30–18:30 (Omotesando shops ~09:30–17:00)",
+        "zh": "06:30–18:30（表參道店家約 09:30–17:00）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "family-friendly", "coffee-dessert"],
-    "coords": { "lat": 33.5215, "lng": 130.5349 },
-    "source": { "providerId": "kkday", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "family-friendly",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5215,
+      "lng": 130.5349
+    },
+    "source": {
+      "providerId": "kkday",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Shrine free; street Umegae-mochi stalls & charms mostly CASH ONLY (Starbucks takes card)",
+      "zh": "參拜免費；表參道現烤梅枝餅與御守多「僅收現金」（星巴克可刷卡）"
+    }
   },
   {
     "id": "place-yanagawa",
@@ -1075,14 +1605,31 @@
     "openingHours": {
       "open": "09:30",
       "close": "16:30",
-      "text": { "en": "Boats ~09:30–16:30 (Pair with Dazaifu via Nishitetsu!)", "zh": "遊船約 09:30–16:30（最適合與太宰府串成一日遊）" }
+      "text": {
+        "en": "Boats ~09:30–16:30 (Pair with Dazaifu via Nishitetsu!)",
+        "zh": "遊船約 09:30–16:30（最適合與太宰府串成一日遊）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["local-food", "family-friendly"],
-    "coords": { "lat": 33.1628, "lng": 130.4058 },
-    "source": { "providerId": "kkday", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.1628,
+      "lng": 130.4058
+    },
+    "source": {
+      "providerId": "kkday",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Major unagi restaurants & boat tickets accept Card/Cash (bring cash for small snacks)",
+      "zh": "大型鰻魚飯店與遊船窗口可刷卡／套票；路邊小點建議備現金"
+    }
   },
   {
     "id": "place-nanzoin",
@@ -1110,14 +1657,30 @@
     "openingHours": {
       "open": "09:00",
       "close": "16:30",
-      "text": { "en": "09:00–16:30 (Respect dress code & quiet signage)", "zh": "09:00–16:30（請留意服儀與安靜參拜規定）" }
+      "text": {
+        "en": "09:00–16:30 (Respect dress code & quiet signage)",
+        "zh": "09:00–16:30（請留意服儀與安靜參拜規定）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["family-friendly"],
-    "coords": { "lat": 33.6197, "lng": 130.5730 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.6197,
+      "lng": 130.573
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Small temple offerings / inner prayer room fee (~¥300) CASH ONLY",
+      "zh": "寺院入場／祈福與香油錢「僅收現金」，請備零錢"
+    }
   },
   {
     "id": "place-yufuin",
@@ -1145,14 +1708,32 @@
     "openingHours": {
       "open": "09:30",
       "close": "17:30",
-      "text": { "en": "Shops ~09:30–17:30 (Full day from Hakata)", "zh": "商店街約 09:30–17:30（建議留整天）" }
+      "text": {
+        "en": "Shops ~09:30–17:30 (Full day from Hakata)",
+        "zh": "商店街約 09:30–17:30（建議留整天）"
+      }
     },
     "closedDays": [],
     "reservationRequired": true,
-    "tags": ["local-food", "coffee-dessert", "family-friendly"],
-    "coords": { "lat": 33.2665, "lng": 131.3694 },
-    "source": { "providerId": "klook", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "local-food",
+      "coffee-dessert",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.2665,
+      "lng": 131.3694
+    },
+    "source": {
+      "providerId": "klook",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Many Yunotsubo street food stalls are CASH ONLY; cafes/big shops accept Card",
+      "zh": "湯之坪街道小吃攤多「僅收現金」；大型名產店與咖啡廳可刷卡"
+    }
   },
   {
     "id": "place-itoshima",
@@ -1180,14 +1761,31 @@
     "openingHours": {
       "open": "10:00",
       "close": "18:00",
-      "text": { "en": "Best 10:00–Sunset (Check West Coast Liner bus or KKday tour)", "zh": "建議 10:00 至夕陽時段（可搭西海岸巴士或一日遊）" }
+      "text": {
+        "en": "Best 10:00–Sunset (Check West Coast Liner bus or KKday tour)",
+        "zh": "建議 10:00 至夕陽時段（可搭西海岸巴士或一日遊）"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["coffee-dessert", "night-view"],
-    "coords": { "lat": 33.6407, "lng": 130.1973 },
-    "source": { "providerId": "kkday", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "coffee-dessert",
+      "night-view"
+    ],
+    "coords": {
+      "lat": 33.6407,
+      "lng": 130.1973
+    },
+    "source": {
+      "providerId": "kkday",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Most seaside cafes accept Credit Card & Cash (parking lots often cash-only)",
+      "zh": "海景咖啡廳普遍可刷卡；部分停車場僅收現金硬幣"
+    }
   },
   {
     "id": "place-hakata-lockers-pharmacy",
@@ -1215,13 +1813,31 @@
     "openingHours": {
       "open": "07:00",
       "close": "22:00",
-      "text": { "en": "Lockers 05:00–24:00 · Pharmacies ~09:00–22:00", "zh": "置物櫃 05:00–24:00 · 藥妝約 09:00–22:00" }
+      "text": {
+        "en": "Lockers 05:00–24:00 · Pharmacies ~09:00–22:00",
+        "zh": "置物櫃 05:00–24:00 · 藥妝約 09:00–22:00"
+      }
     },
     "closedDays": [],
     "reservationRequired": false,
-    "tags": ["luggage-friendly", "tax-free", "rainy-day"],
-    "coords": { "lat": 33.5904, "lng": 130.4212 },
-    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
-    "isSample": true
+    "tags": [
+      "luggage-friendly",
+      "tax-free",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5904,
+      "lng": 130.4212
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": true,
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Lockers take IC Card / ¥100 coins; drugstores accept Credit Card & Cash",
+      "zh": "置物櫃支援 IC 卡或百圓硬幣；藥妝店皆可刷卡與現金"
+    }
   }
 ]

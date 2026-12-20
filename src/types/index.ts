@@ -186,6 +186,7 @@ export interface HotelsDataset {
 // Module D: Places & Discovery Directory
 // ----------------------------------------------------------------------------
 export type PlaceCategory = 'landmark' | 'food' | 'shopping' | 'daytrip' | 'essential';
+export type PaymentAcceptance = 'card-ok' | 'cash-only' | 'cashless-only' | 'free';
 export type PlaceTag =
   | 'rainy-day'
   | 'night-view'
@@ -207,6 +208,8 @@ export interface Place {
   walkMinutes: number;
   estimatedDurationMin: number;
   priceTier: '$' | '$$' | '$$$' | 'Free';
+  paymentMethod?: PaymentAcceptance;
+  paymentNote?: LocalizedText;
   openingHours: {
     open: string; // '09:00'
     close: string; // '21:00'

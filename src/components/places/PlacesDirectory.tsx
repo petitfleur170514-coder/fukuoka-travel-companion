@@ -8,11 +8,15 @@ import {
   CarTaxiFront,
   CalendarCheck,
   Check,
+  CreditCard,
+  Banknote,
+  Smartphone,
 } from 'lucide-react';
 import type {
   AppDataset,
   LanguageMode,
   NeighborhoodId,
+  PaymentAcceptance,
   Place,
   PlaceCategory,
   PlaceTag,
@@ -47,6 +51,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   const [categoryFilter, setCategoryFilter] = useState<'all' | PlaceCategory>('all');
   const [neighborhoodFilter, setNeighborhoodFilter] = useState<'all' | NeighborhoodId>('all');
   const [sourceFilter, setSourceFilter] = useState<string>('all');
+  const [paymentFilter, setPaymentFilter] = useState<'all' | PaymentAcceptance>('all');
   const [selectedTags, setSelectedTags] = useState<PlaceTag[]>([]);
   const [targetDayId, setTargetDayId] = useState<string>(dataset.itinerary.days[0]?.id || 'day-1');
   const [justAddedId, setJustAddedId] = useState<string | null>(null);
@@ -57,6 +62,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
       if (categoryFilter !== 'all' && p.category !== categoryFilter) return false;
       if (neighborhoodFilter !== 'all' && p.neighborhood !== neighborhoodFilter) return false;
       if (sourceFilter !== 'all' && p.source.providerId !== sourceFilter) return false;
+      if (paymentFilter !== 'all' && p.paymentMethod !== paymentFilter) return false;
       if (selectedTags.length > 0 && !selectedTags.every((tg) => p.tags.includes(tg))) {
         return false;
       }
@@ -66,7 +72,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
       }
       return true;
     });
-  }, [dataset.places, query, categoryFilter, neighborhoodFilter, sourceFilter, selectedTags]);
+  }, [dataset.places, query, categoryFilter, neighborhoodFilter, sourceFilter, paymentFilter, selectedTags]);
 
   const toggleTag = (tg: PlaceTag) =>
     setSelectedTags((prev) =>
@@ -97,7 +103,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
 
       {/* Filter Bar */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm space-y-3">
-        <div className="grid gap-3 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
+        <div className="grid gap-3 md:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
           <div className="relative">
             <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
             <input
@@ -134,6 +140,18 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                 </option>
               )
             )}
+          </select>
+
+          <select
+            value={paymentFilter}
+            onChange={(e) => setPaymentFilter(e.target.value as typeof paymentFilter)}
+            className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold"
+          >
+            <option value="all">{t('All Payments', '全部付款方式', lang)}</option>
+            <option value="card-ok">💳 {t('Card OK', '可刷卡', lang)}</option>
+            <option value="cash-only">💴 {t('Cash Only!', '僅收現金！', lang)}</option>
+            <option value="cashless-only">📱 {t('Cashless Only!', '無現金(不收現)！', lang)}</option>
+            <option value="free">🆓 {t('Free', '免費參觀', lang)}</option>
           </select>
 
           <select
@@ -214,6 +232,24 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                     <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
                       {place.priceTier}
                     </span>
+                    {place.paymentMethod === 'cash-only' && (
+                      <span className="inline-flex items-center gap-1 rounded-md bg-rose-100 border border-rose-300 px-2 py-0.5 text-[10px] font-extrabold text-rose-800">
+                        <Banknote className="h-3 w-3" />
+                        {t('Cash Only', '僅收現金', lang)}
+                      </span>
+                    )}
+                    {place.paymentMethod === 'cashless-only' && (
+                      <span className="inline-flex items-center gap-1 rounded-md bg-purple-100 border border-purple-300 px-2 py-0.5 text-[10px] font-extrabold text-purple-800">
+                        <Smartphone className="h-3 w-3" />
+                        {t('Cashless Only', '無現金(不收現)', lang)}
+                      </span>
+                    )}
+                    {place.paymentMethod === 'card-ok' && (
+                      <span className="inline-flex items-center gap-1 rounded-md bg-emerald-100 border border-emerald-200 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                        <CreditCard className="h-3 w-3" />
+                        {t('Card OK', '可刷卡', lang)}
+                      </span>
+                    )}
                   </div>
                   <span
                     className="rounded-full px-2 py-0.5 text-[10px] font-extrabold text-white"
@@ -256,6 +292,24 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                       min
                     </span>
                   </div>
+                  {place.paymentNote && (
+                    <p
+                      className={`font-semibold ${
+                        place.paymentMethod === 'cash-only'
+                          ? 'text-rose-700'
+                          : place.paymentMethod === 'cashless-only'
+                            ? 'text-purple-700'
+                            : 'text-emerald-800'
+                      }`}
+                    >
+                      {place.paymentMethod === 'cash-only'
+                        ? '💴 '
+                        : place.paymentMethod === 'cashless-only'
+                          ? '📱 '
+                          : '💳 '}
+                      {getLocalized(place.paymentNote, lang)}
+                    </p>
+                  )}
                   {place.closedDays.length > 0 && (
                     <p className="font-bold text-rose-700">
                       ⚠ {t('Closed:', '公休日：', lang)}{' '}

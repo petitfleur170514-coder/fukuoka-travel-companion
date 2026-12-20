@@ -422,23 +422,23 @@
         "zh": "一天內狂搭市區公車＋地鐵＋太宰府，或無感應信用卡的同行孩童。"
       },
       "dailyCapOrCost": {
-        "en": "Subway 1-Day ¥640 · Tourist City Pass ~¥2,000–¥2,500+ (Sample — Verify Live)",
-        "zh": "地鐵一日券 ¥640 · 福岡悠遊卡約 ¥2,000–¥2,500+（範例參考 — 請查最新售價）"
+        "en": "Subway 1-Day ¥640 · Tourist City Pass: City ¥2,500 / City+Dazaifu ¥2,800 (Verified 2026; digital via 'my route' app or paper w/ passport)",
+        "zh": "地鐵一日券 ¥640 · 福岡悠遊卡：市區版 ¥2,500 ／ 含太宰府版 ¥2,800（2026 最新價；可用 my route App 數位版或憑護照現場買）"
       },
       "coverage": {
-        "en": "Tourist City Pass covers Subway + Nishitetsu city buses + JR city zone (+ Dazaifu variant).",
-        "zh": "福岡悠遊卡涵蓋地鐵、西鐵市區公車、部分 JR（另有含太宰府版）。"
+        "en": "Tourist City Pass covers Subway + Nishitetsu city buses + JR city zone + municipal ferries (+ Dazaifu variant).",
+        "zh": "福岡悠遊卡涵蓋地鐵、西鐵市區公車、JR 市區段與市營渡輪（另有含太宰府版）。"
       },
       "pros": {
-        "en": "Includes minor attraction discounts (Fukuoka Tower, museums) and covers buses to Momochi/Tower.",
-        "zh": "含福岡塔等設施折扣，且涵蓋往海濱百道／福岡塔公車。"
+        "en": "Includes minor attraction discounts (Fukuoka Tower, museums) and covers buses + ferries if doing a heavy transit mix in 1 day.",
+        "zh": "含福岡塔等折扣；若一天內同時搭大量市區公車＋渡輪＋太宰府才較有機會回本。"
       },
       "caveat": {
-        "en": "If only riding Subway, Contactless Credit Card tap already equals the ¥640 1-day pass automatically.",
-        "zh": "若當天只搭地下鐵，直接刷感應信用卡就等同 ¥640 一日券，無需特地買券。"
+        "en": "At ¥2,500–¥2,800, skip this for regular Hakata/Tenjin subway days! Contactless credit card tap already caps Subway at ¥640/day.",
+        "zh": "⚠️ 漲至 ¥2,500–¥2,800 後一般市區行程不划算！純搭地下鐵直接刷信用卡每日上限就只有 ¥640。"
       },
       "providerIds": ["klook", "kkday"],
-      "isSample": true
+      "isSample": false
     },
     {
       "id": "pay-jr-kyushu-pass",

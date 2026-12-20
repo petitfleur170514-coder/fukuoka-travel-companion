@@ -57,8 +57,8 @@
   {
     "id": "ext-jr-kyushu-pass",
     "title": {
-      "en": "JR Kyushu Rail Pass (Northern Kyushu 3-Day)",
-      "zh": "JR 九州鐵路周遊券（北九州 3 日券）"
+      "en": "JR Kyushu Rail Pass (Northern Kyushu 3-Day / 5-Day)",
+      "zh": "JR 九州鐵路周遊券（北九州 3 日 / 5 日券）"
     },
     "itemType": "pass",
     "status": "wishlist",
@@ -68,28 +68,57 @@
       "lastVerifiedAt": "2026-12-20"
     },
     "neighborhood": "hakata",
-    "linkedDayId": "day-3",
+    "linkedDayId": "day-2",
     "pricePlaceholder": {
-      "en": "~¥12,000–¥15,000 (Sample — Verify Live)",
-      "zh": "約 ¥12,000–¥15,000（範例參考 — 請查最新售價）"
+      "en": "Official Online: 3-Day ¥14,000 / 5-Day ¥16,000 (Agency/Counter: ¥15,000 / ¥17,000)",
+      "zh": "官網線上：3 日 ¥14,000 ／ 5 日 ¥16,000（平台／現場：¥15,000 ／ ¥17,000）"
     },
     "meetingPoint": {
       "en": "JR Hakata Station Midori-no-Madoguchi (Foreign Tourist Counter)",
       "zh": "JR 博多站綠色窗口（外國旅客專用櫃檯兌換）"
     },
     "notes": {
-      "en": "Only buy if adding Yufuin + Kumamoto/Beppu; reserve Yufuin no Mori seats 1 month in advance!",
-      "zh": "若有排由布院＋熊本／別府才划算；由布院之森務必提前一個月搶指定席！"
+      "en": "Max 6 free reserved seats. Worth buying ONLY if combining Hita with Yufuin / Kumamoto / Nagasaki; note Fukuoka Wide Pass (¥3,500) does NOT cover Hita!",
+      "zh": "免費指定席上限 6 次。若除日田外還排熊本／由布院／長崎才回本；注意便宜的福岡廣域券 ¥3,500 不含日田！"
     },
-    "isSample": true
+    "isSample": false
+  },
+  {
+    "id": "ext-sunq-pass",
+    "title": {
+      "en": "SUNQ Pass Northern Kyushu (Digital 2-Day / 3-Day — Covers Hita-go Bus!)",
+      "zh": "SUNQ Pass 北九州巴士周遊券（數位 2 日 / 3 日 — 含博多↔日田高速巴士！）"
+    },
+    "itemType": "pass",
+    "status": "wishlist",
+    "source": {
+      "providerId": "kkday",
+      "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=SUNQ+Pass",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "hakata",
+    "linkedDayId": "day-2",
+    "pricePlaceholder": {
+      "en": "Digital: 2-Day ¥8,000 (any 2 of 3 days) / 3-Day ¥10,000 (any 3 of 5 days) · Paper 3-Day ¥12,000",
+      "zh": "數位版：2 日 ¥8,000（3 天任選 2 天）／ 3 日 ¥10,000（5 天任選 3 天）· 紙本 ¥12,000"
+    },
+    "meetingPoint": {
+      "en": "Hakata Bus Terminal / Tenjin Highway Bus Terminal (Reserve Hita-go seat in advance!)",
+      "zh": "博多巴士總站／天神高速巴士總站（搭日田號需提前劃位！）"
+    },
+    "notes": {
+      "en": "Covers Hita-go highway bus + Fukuoka Nishitetsu city buses + Saga/Nagasaki/Kumamoto/Oita buses.",
+      "zh": "涵蓋日田號高速巴士、福岡市內西鐵公車與北九州五縣高速巴士，數位版可跳日超彈性。"
+    },
+    "isSample": false
   },
   {
     "id": "ext-dazaifu-yanagawa-tour",
     "title": {
-      "en": "Dazaifu Tenmangu + Yanagawa River Punting Day Tour / Combo Ticket",
-      "zh": "太宰府天滿宮＋柳川遊船一日套票／巴士一日遊"
+      "en": "Nishitetsu Dazaifu & Yanagawa Sightseeing Ticket (Train + River Boat + Mochi)",
+      "zh": "西鐵太宰府＋柳川觀光套票（來回電車＋柳川遊船＋梅枝餅兌換）"
     },
-    "itemType": "tour",
+    "itemType": "ticket",
     "status": "wishlist",
     "source": {
       "providerId": "kkday",
@@ -97,21 +126,51 @@
       "lastVerifiedAt": "2026-12-20"
     },
     "neighborhood": "daytrip",
-    "linkedDayId": "day-3",
+    "linkedDayId": "day-4",
     "linkedPlaceId": "place-dazaifu",
     "pricePlaceholder": {
-      "en": "~NT$950–1,800 (Sample — Verify Live)",
-      "zh": "約 NT$950–1,800（範例參考 — 請查即時價格）"
+      "en": "Adult ¥3,620 (Updated Nishitetsu digital/standard fare — Verify Live)",
+      "zh": "成人 ¥3,620（西鐵最新調整票價 — 含來回電車、遊船與梅枝餅券）"
     },
     "meetingPoint": {
-      "en": "Nishitetsu Fukuoka (Tenjin) Station or Hakata Chikushi Exit Lawson",
-      "zh": "西鐵福岡（天神）站兌換或博多筑紫口集合"
+      "en": "Nishitetsu Fukuoka (Tenjin) Station / Yakuin Station",
+      "zh": "西鐵福岡（天神）站或藥院站出發"
     },
     "notes": {
-      "en": "Compare Nishitetsu Dazaifu-Yanagawa sightseeing ticket vs guided bus tour if traveling with seniors/kids.",
-      "zh": "帶長輩可比較跟團巴士一日遊 vs. 西鐵太宰府柳川觀光套票。"
+      "en": "Updated from the older ¥2,930 price; includes Nishitetsu round-trip train, Yanagawa punting & Umegae-mochi coupon.",
+      "zh": "西鐵已調整票價至 ¥3,620，一次包辦太宰府與柳川交通＋遊船超方便。"
     },
-    "isSample": true
+    "isSample": false
+  },
+  {
+    "id": "ext-hita-aot-combo",
+    "title": {
+      "en": "Attack on Titan in HITA Combined Ticket (Main Museum + ANNEX)",
+      "zh": "進擊的巨人 in HITA 雙館聯票（本館＋ANNEX 札幌啤酒廠館）"
+    },
+    "itemType": "ticket",
+    "status": "wishlist",
+    "source": {
+      "providerId": "official",
+      "url": "https://shingeki-hita.com/",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "daytrip",
+    "linkedDayId": "day-2",
+    "linkedPlaceId": "place-hita-aot-annex",
+    "pricePlaceholder": {
+      "en": "Combined Adult ¥1,000 (ANNEX alone ¥700; Under 18 Free!)",
+      "zh": "成人聯票 ¥1,000（單買 ANNEX ¥700；未滿 18 歲免費！）"
+    },
+    "meetingPoint": {
+      "en": "Purchase at either ANNEX (Sapporo Beer Hita) or Main Museum (Oyama)",
+      "zh": "可於 ANNEX 或大山博物館任一館現場購票（建議備日圓現金）"
+    },
+    "notes": {
+      "en": "Saves money vs buying individual tickets; Oyama Dam bronze statues & Taira-baru Tree on the Hill are free.",
+      "zh": "兩館都要去直接買 ¥1,000 聯票最省！大山大壩銅像與田來原山丘上的樹皆免費參觀。"
+    },
+    "isSample": false
   },
   {
     "id": "ext-yufuin-day-tour",
