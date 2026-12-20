@@ -340,6 +340,15 @@ export interface PaymentComparisonItem {
   isSample?: boolean;
 }
 
+export interface PracticalCaution {
+  id: string;
+  icon: string;
+  severity: 'critical' | 'tip' | 'seasonal';
+  title: LocalizedText;
+  summary: LocalizedText;
+  details: LocalizedText;
+}
+
 export interface GuidesDataset {
   arrivalSteps: WorkflowStep[];
   arrivalTransferOptions: {
@@ -351,6 +360,16 @@ export interface GuidesDataset {
     steps: LocalizedText[];
     isSample?: boolean;
   }[];
+  returnTransferOptions?: {
+    id: string;
+    name: LocalizedText;
+    duration: LocalizedText;
+    farePlaceholder: LocalizedText;
+    bestFor: LocalizedText;
+    steps: LocalizedText[];
+    warning?: LocalizedText;
+  }[];
+  practicalCautions?: PracticalCaution[];
   departureTaxFreeRuleEffectiveDate: string;
   departureTaxFreeIntro: LocalizedText;
   departureSteps: WorkflowStep[];

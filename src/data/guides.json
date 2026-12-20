@@ -48,8 +48,8 @@
         "zh": "於 1F 交通大廳（Access Hall）可兌換日幣、領取網路卡／巴士票，或直接步出至巴士月台。"
       },
       "details": {
-        "en": "Look for clear bilingual overhead signage dividing Bus Berth #1 (Free Inter-Terminal Shuttle to Domestic/Subway) and Berths #2–3 (Direct Paid Bus to Hakata / Tenjin).",
-        "zh": "大廳上方有清楚多語指標：分辨「往國內線免費接駁巴士」與「往博多／天神付費直達巴士」月台。"
+        "en": "Follow overhead signs outside 1F Access Hall: Berth #5 = Free Inter-Terminal Shuttle (to Domestic/Subway), Berths #6–7 = Direct Paid Bus to Hakata Chikushi Exit / Dazaifu, Berth #8 = Tenjin, Berth #11 = Yufuin Highway Bus.",
+        "zh": "步出國際線 1F 交通大廳後看清楚最新月台號：5 號＝往國內線／地鐵免費接駁車、6–7 號＝往博多筑紫口／太宰府直達巴士、8 號＝往天神、11 號＝往由布院高速巴士。"
       }
     },
     {
@@ -73,52 +73,234 @@
     {
       "id": "transfer-direct-bus",
       "name": {
-        "en": "Option 1: Direct Paid Bus (International 1F → Hakata / Tenjin)",
-        "zh": "方案一：國際線 1F 付費直達巴士（直達博多／天神）"
+        "en": "Option 1: Nishitetsu Direct Bus (Int'l 1F Berths #6–7 → Hakata Chikushi Exit)",
+        "zh": "方案一：西鐵直達巴士（國際線 1F 6–7 號月台 → 博多站筑紫口）"
       },
       "duration": {
-        "en": "~15 min to Hakata · ~25–30 min to Tenjin (traffic dependent)",
-        "zh": "往博多約 15 分鐘 · 往天神約 25–30 分鐘（視路況）"
+        "en": "~15–20 min to Hakata Chikushi Exit · ~25–30 min to Tenjin (Berth #8)",
+        "zh": "往博多筑紫口約 15–20 分鐘 · 往天神（8 號月台）約 25–30 分鐘"
       },
       "farePlaceholder": {
-        "en": "~¥310 one-way (Sample — Verify Live; IC card / Contactless tap / Cash / Ticket machine)",
-        "zh": "單程約 ¥310（範例參考 — 請現場核對；支援 IC 卡／感應信用卡／購票機）"
+        "en": "¥380 with IC Card / Contactless Credit Card · ¥400 Cash (Last bus ~21:00!)",
+        "zh": "刷 IC 卡／感應信用卡優惠 ¥380 · 現金 ¥400（⚠️ 末班車約 21:00！）"
       },
       "bestFor": {
-        "en": "Heavy suitcases, families with strollers, zero-transfer ride straight to Hakata Station Chikushi Exit or Hakata Bus Terminal.",
-        "zh": "大件行李、帶推車親子族首選，免換車直達博多站筑紫口或博多巴士總站。"
+        "en": "Heavy suitcases & zero transfers—note last bus leaves ~21:00, so late BR102 (19:55 arrival) should watch the clock or share a taxi!",
+        "zh": "大件行李免轉乘直達筑紫口！留意機場發末班約 21:00，若 BR102 (19:55 抵) 出關較晚請改搭 5 號免費接駁車或 3 人共乘計程車。"
       },
       "steps": [
-        { "en": "Exit International 1F Access Hall to the Hakata / Tenjin bus berth.", "zh": "從國際線 1F 交通大廳前往往博多／天神巴士月台。" },
-        { "en": "Tap IC card or contactless credit card (Visa/Mastercard/JCB) when boarding & alighting, or buy a ticket in the hall.", "zh": "上下車刷 IC 卡或感應信用卡，或先於大廳自動售票機買票。" },
-        { "en": "Alight at Hakata Station (Chikushi Exit / Bus Terminal) or Tenjin Bus Center.", "zh": "於博多站（筑紫口／巴士總站）或天神高速巴士總站下車。" }
+        { "en": "Exit Int'l 1F Access Hall to Berths #6–7 (Hakata) or Berth #8 (Tenjin).", "zh": "步出國際線 1F 至 6–7 號月台（往博多）或 8 號月台（往天神）。" },
+        { "en": "Tap IC card or contactless credit card for the ¥380 cashless discount (or buy ¥400 ticket at hall machine).", "zh": "刷交通 IC 卡或感應信用卡享 ¥380 無現金優惠（現金 ¥400，建議大廳先買票）。" },
+        { "en": "Alight directly at Hakata Station Chikushi Exit (or Tenjin).", "zh": "直達博多站「筑紫口」或天神下車。" }
       ],
-      "isSample": true
+      "isSample": false
     },
     {
       "id": "transfer-shuttle-subway",
       "name": {
-        "en": "Option 2: Free Inter-Terminal Shuttle → Subway Kuko Line",
-        "zh": "方案二：免費航廈接駁巴士 → 地下鐵機場線"
+        "en": "Option 2: Free Shuttle (Berth #5) → Domestic Subway Kuko Line",
+        "zh": "方案二：5 號月台免費接駁車 → 國內線地下鐵機場線"
       },
       "duration": {
-        "en": "10–15 min shuttle (every 5–7 min) + 5 min subway to Hakata / 11 min to Tenjin",
-        "zh": "免費接駁 10–15 分鐘（每 5–7 分一班）＋地鐵 5 分到博多／11 分到天神"
+        "en": "10–15 min shuttle (last bus ~23:21) + 5 min subway to Hakata / 11 min to Tenjin",
+        "zh": "免費接駁 10–15 分（末班約 23:21）＋地鐵 5 分到博多／11 分到天神"
       },
       "farePlaceholder": {
-        "en": "Shuttle Free + Subway ¥260 (Sample — Verify Live; counts toward ¥640 daily contactless cap!)",
-        "zh": "接駁免費 ＋ 地鐵 ¥260（範例參考；刷信用卡可計入當日地下鐵 ¥640 上限！）"
+        "en": "Shuttle Free + Subway ¥260 (Counts toward ¥640 daily credit card tap cap!)",
+        "zh": "接駁免費 ＋ 地鐵 ¥260（刷信用卡可計入當日地下鐵 ¥640 上限！）"
       },
       "bestFor": {
-        "en": "Traffic-proof timing, travelers planning 3+ subway rides on Day 1 (hitting the ¥640 contactless cap), or heading straight to Tenjin/Ohori.",
-        "zh": "不想賭市區塞車、第一天會搭 3 趟以上地鐵（享信用卡 ¥640 封頂），或直奔天神／大濠的旅客。"
+        "en": "Late arrivals after 21:00, avoiding traffic jams, or heading straight to Tenjin/Ohori. (Peak daytime queues for shuttle can be long!)",
+        "zh": "21:00 後抵機場、避開市區塞車或直奔天神首選（白天尖峰接駁車排隊人潮較多）。"
       },
       "steps": [
-        { "en": "Board the Free Inter-Terminal Shuttle Bus outside International 1F (runs every 5–7 min).", "zh": "在國際線 1F 外搭「往國內線免費接駁巴士」（約每 5–7 分一班）。" },
-        { "en": "Ride ~10–15 min to the Domestic Terminal and take the elevator/escalator down to B2F Fukuoka Airport Subway Station (K13).", "zh": "搭約 10–15 分鐘抵達國內線航廈，搭電梯下樓至地下鐵「福岡空港站 (K13)」。" },
-        { "en": "Tap your contactless credit card or IC card and ride Kuko Line (Orange): 2 stops (5 min) to Hakata, 5 stops (11 min) to Tenjin.", "zh": "刷感應信用卡或 IC 卡搭橘色機場線：2 站 5 分到博多、5 站 11 分到天神。" }
+        { "en": "Board the Free Inter-Terminal Shuttle Bus at International 1F Berth #5 (every 5–7 min; last bus ~23:21).", "zh": "於國際線 1F「5 號月台」搭免費接駁巴士往國內線（每 5–7 分一班，末班約 23:21）。" },
+        { "en": "Ride ~10–15 min to Domestic Terminal and take the elevator down to B2F Fukuoka Airport Subway Station (K13).", "zh": "約 10–15 分抵國內線航廈，搭電梯下樓至 B2F 地下鐵「福岡空港站 (K13)」。" },
+        { "en": "Tap contactless credit card or IC card on Orange Kuko Line: 2 stops (5m) Hakata, 5 stops (11m) Tenjin.", "zh": "刷感應信用卡或 IC 卡搭橘色機場線：2 站 5 分博多、5 站 11 分天神。" }
       ],
-      "isSample": true
+      "isSample": false
+    }
+  ],
+  "returnTransferOptions": [
+    {
+      "id": "ret-taxi-3ppl",
+      "name": {
+        "en": "Top Pick for 3 Travelers: Taxi / Uber Straight to Int'l 3F Departure Lobby",
+        "zh": "🏆 3 人同行最推：博多站搭計程車／Uber 直達國際線 3F 出境層"
+      },
+      "duration": {
+        "en": "~15 min door-to-door (Zero lugging suitcases across stations!)",
+        "zh": "約 15 分鐘直達航廈門口（免扛戰利品擠巴士／地鐵！）"
+      },
+      "farePlaceholder": {
+        "en": "~¥1,200–¥2,000 total (~¥400–¥670 per person split 3 ways!)",
+        "zh": "整台車約 ¥1,200–¥2,000（3 人平分每人僅約 ¥400–¥670，跟搭巴士差不多！）"
+      },
+      "bestFor": {
+        "en": "3 travelers with multiple large suitcases (especially EVA Up 2×23kg souvenirs!)—drops you right outside 3F Departure Lobby.",
+        "zh": "3 人加滿手伴手禮首選（尤其回程 BR119 有 2 件 23kg！），直接開上國際線 3F 出境大廳門口。"
+      },
+      "steps": [
+        { "en": "Head to Hakata Station Chikushi Exit / Hakata Exit taxi rank or call Uber / GO app from your hotel.", "zh": "在飯店門口或博多站計程車招呼站上車，或用 Uber／GO App 叫車。" },
+        { "en": "Show the JP Airport Card: 「福岡空港 国際線 3階 出発ロビー」(International 3F Departure Lobby).", "zh": "出示日文卡「福岡空港 国際線 3階 出発ロビー」（務必強調是國際線 3 樓出境！）。" },
+        { "en": "For 3 large 28–29\" suitcases, pick a boxy JPN Taxi or order Uber XL / Minivan so all luggage fits cleanly.", "zh": "若有 3 件以上 28–29 吋大箱，記得排黑色箱型 JPN Taxi 或叫 Uber XL／大型車。" }
+      ],
+      "warning": {
+        "en": "Always specify 'Kokusaisen' (国際線 / International) so the driver does not drop you at Domestic!",
+        "zh": "上車務必確認說「国際線（Kokusaisen）」，避免司機誤開去國內線航廈！"
+      }
+    },
+    {
+      "id": "ret-chikushi-bus",
+      "name": {
+        "en": "Option 2: Nishitetsu Direct Bus from Hakata Chikushi Exit (Location Changed!)",
+        "zh": "方案二：博多站「筑紫口」直達巴士（⚠️ 已改點，非舊巴士總站！）"
+      },
+      "duration": {
+        "en": "~15–20 min direct to FUK International Terminal",
+        "zh": "約 15–20 分鐘直達福岡機場國際線"
+      },
+      "farePlaceholder": {
+        "en": "¥380 IC Card / Contactless Credit Card · ¥400 Cash",
+        "zh": "刷 IC 卡／感應信用卡 ¥380 · 現金 ¥400"
+      },
+      "bestFor": {
+        "en": "Solo/duo budget direct ride from Hakata East (Chikushi) side with no transfer.",
+        "zh": "住在博多筑紫口側、想免轉車直達國際線的小資首選。"
+      },
+      "steps": [
+        { "en": "Exit Hakata Station via Chikushi Exit (新幹線口/東側) — do NOT go to the old Hakata Bus Terminal for the airport direct bus!", "zh": "從博多站「筑紫口（新幹線側）」出站找機場直達巴士站牌（注意：已改至筑紫口發車，非博多口側舊巴士總站！）。" },
+        { "en": "Line up early during 15:00–17:30 afternoon rush; tap IC card or contactless credit card (¥380).", "zh": "下午 15:00–17:30 尖峰排隊人多請提早到，刷 IC 卡或感應信用卡享 ¥380 優惠。" },
+        { "en": "Alight at FUK International Terminal and take elevator to 3F Departure Lobby for Tax-Free verification first!", "zh": "抵國際線後搭電梯上 3F 出境大廳，先辦 2026/11 新制退稅查驗再託運！" }
+      ]
+    },
+    {
+      "id": "ret-subway-shuttle",
+      "name": {
+        "en": "Option 3: Subway Kuko Line → Domestic → Free Shuttle to International",
+        "zh": "方案三：地下鐵機場線 → 國內線 → 免費接駁車往國際線"
+      },
+      "duration": {
+        "en": "5 min subway + 10–15 min shuttle + ~10–15 min wait/walk = ~35–45 min total",
+        "zh": "地鐵 5 分 ＋ 免費接駁 10–15 分 ＋ 等車步行 ＝ 全程預估 35–45 分鐘"
+      },
+      "farePlaceholder": {
+        "en": "Subway ¥260 (or covered by ¥640 daily credit card cap) + Free Shuttle",
+        "zh": "地鐵 ¥260（若當天已刷信用卡達 ¥640 上限則免費）＋ 接駁車免費"
+      },
+      "bestFor": {
+        "en": "Rainy/heavy-traffic afternoons when highway roads jam, or departing from Tenjin/Ohori.",
+        "zh": "遇雨天或下班尖峰道路大塞車、或從天神／大濠出發最穩定的保底路線。"
+      },
+      "steps": [
+        { "en": "Ride Orange Kuko Line to Fukuoka Airport (K13, Domestic Terminal — 5m from Hakata, 11m from Tenjin).", "zh": "搭橘色機場線至終點「福岡空港站 (K13)」（博多 5 分、天神 11 分）。" },
+        { "en": "Take elevator up to 1F outside Domestic Terminal and follow 'International Terminal Shuttle Bus' signs.", "zh": "搭電梯上國內線 1F 戶外，依「国際線連絡バス」指標排隊搭免費接駁車。" },
+        { "en": "Allow +15 min buffer for shuttle boarding queues during afternoon peak (15:00–18:00).", "zh": "下午 15:00–18:00 接駁車排隊人潮多，務必多抓 15 分鐘緩衝。" }
+      ]
+    }
+  ],
+  "practicalCautions": [
+    {
+      "id": "caution-intl-no-subway",
+      "icon": "🚇",
+      "severity": "critical",
+      "title": {
+        "en": "International Terminal Has NO Direct Subway — Allow Transfer Buffer!",
+        "zh": "福岡機場「國際線沒有地鐵直達」，務必預留轉乘時間！"
+      },
+      "summary": {
+        "en": "'5 min to Hakata' is from the Domestic Terminal only; International requires Direct Bus, Free Shuttle (+15–25m), or Taxi.",
+        "zh": "常說的「5 分鐘到博多」是指國內線地鐵！國際線需搭直達巴士、5 號月台免費接駁轉地鐵，或計程車。"
+      },
+      "details": {
+        "en": "International 1F Bus Berths: #5 Free Shuttle to Domestic/Subway · #6–7 Direct Bus to Hakata Chikushi Exit / Dazaifu · #8 Tenjin · #11 Yufuin. Return bus from Hakata leaves from Chikushi Exit (not old Bus Terminal).",
+        "zh": "國際線 1F 月台必記：5 號＝往國內線免費接駁、6–7 號＝往博多筑紫口／太宰府、8 號＝往天神、11 號＝往由布院。回程從博多搭直達巴士請去「筑紫口」。"
+      }
+    },
+    {
+      "id": "caution-late-bus-day1",
+      "icon": "🕘",
+      "severity": "critical",
+      "title": {
+        "en": "Day 1 Late Arrival Watch (BR102 Lands 19:55) — Bus Cut-Offs",
+        "zh": "Day 1 晚班機留意末班車（BR102 19:55 抵福岡）"
+      },
+      "summary": {
+        "en": "Direct paid bus to Hakata ends around ~21:00; Free Shuttle to Domestic Subway runs until ~23:21.",
+        "zh": "往博多直達巴士末班約 21:00；往國內線免費接駁車末班約 23:21，逾時需改搭計程車。"
+      },
+      "details": {
+        "en": "Since KHH BR120 lands at 18:55 and TPE BR102 lands at 19:55, if immigration takes 45–60 min, sharing a 3-person taxi (~¥1,500–¥2,000 total) is fastest and avoids missing the 21:00 direct bus.",
+        "zh": "高雄 BR120 (18:55) 與台北 BR102 (19:55) 會合出關若接近 20:50，三人直接搭箱型計程車到飯店（整台約 ¥1,500–¥2,000）最快最省心！"
+      }
+    },
+    {
+      "id": "caution-winter-hita",
+      "icon": "❄️",
+      "severity": "seasonal",
+      "title": {
+        "en": "Late-Jan Hita Winter Alert: Cold Mountain Roads & Okuhita Zipline Closure",
+        "zh": "1 月底日田冬季警示：山區低溫結冰＆奧日田滑索冬季休業"
+      },
+      "summary": {
+        "en": "Hita averages 4–7°C in late Jan (mountain roads can frost/snow); Forest Adventure Okuhita is typically closed Dec–Feb!",
+        "zh": "日田 1 月均溫僅 4–7°C，奧日田山區早晚易結冰；且奧日田森林滑索例年 12–2 月冬季休業！"
+      },
+      "details": {
+        "en": "If renting a car for Day 2 (1/29), reserve Studless winter tires / 4WD. Pack windproof coat, gloves & heat packs for Taira-baru Tree on the Hill, and swap closed zipline with Oyama Dam statues & Mameda-machi!",
+        "zh": "1/29 若自駕務必預約「雪胎（Studless）」；去山丘上的樹請備防風厚外套、手套與暖暖包，並把滑索替換成大山大壩銅像＋豆田町老街。"
+      }
+    },
+    {
+      "id": "caution-cash-vs-cashless",
+      "icon": "💴",
+      "severity": "tip",
+      "title": {
+        "en": "Cash-Only vs. Cashless-Only Traps in Fukuoka & Hita",
+        "zh": "刷卡 vs. 現金避雷：帶夠千元現鈔，也要備好感應信用卡！"
+      },
+      "summary": {
+        "en": "Nakasu Yatai (~90%) & Sofuren Hita Yakisoba are CASH ONLY; FUK COFFEE is 100% CASHLESS ONLY (no cash accepted)!",
+        "zh": "中洲屋台（約 9 成）與想夫戀日田炒麵「僅收現金」；FUK COFFEE 則是「全面無現金（不收現金）」！"
+      },
+      "details": {
+        "en": "Carry both: (1) ¥10,000–¥20,000 in ¥1,000 bills & coins for yatai, shrines, Hita snacks, and Fukuoka Hotel Accommodation Tax (¥200/¥500 per person/night at check-in), AND (2) a contactless credit card + Apple Pay Suica/ICOCA.",
+        "zh": "最穩配置：身上備 ¥1–2 萬（多換千元鈔與零錢）應付屋台、神社、日田小吃與飯店現場住宿稅，同時帶好感應信用卡（地鐵 ¥640 上限＋無現金店）與 Apple Pay Suica/ICOCA。"
+      }
+    },
+    {
+      "id": "caution-reservations-taxfree",
+      "icon": "📅",
+      "severity": "critical",
+      "title": {
+        "en": "Book Hot Restaurants 2–4 Weeks Early & Arrive FUK 3 Hrs Early for Tax-Free",
+        "zh": "人氣名店提早 2–4 週訂位 ＋ 2/3 回程務必提早 3 小時抵機場退稅"
+      },
+      "summary": {
+        "en": "Nikuichi Wagyu BBQ, Maedaya Motsunabe & Mentaiju fill up weeks ahead; Post-Nov 2026 Tax-Free requires airport verification BEFORE bag check-in!",
+        "zh": "燒肉 Nikuichi、前田屋牛腸鍋、明太重現場排超久務必先預約；2026/11 新制退稅須於「託運行李前」在機場完成海關查驗！"
+      },
+      "details": {
+        "en": "On Feb 3 (BR119 at 19:55 / BR101 at 20:55), leave Hakata by 16:15–16:30 to arrive at FUK International 3F by 16:55, clear Visit Japan Web / Tax Refund Kiosk BEFORE airline bag drop, and keep consumables unopened in Japan.",
+        "zh": "2/3 回程（BR119 19:55／BR101 20:55）建議三人 16:15–16:30 從博多出發、16:55 前抵國際線 3F，先做 Visit Japan Web／退稅機台查驗再託運，消耗品切勿在日本境內拆封！"
+      }
+    },
+    {
+      "id": "caution-etiquette-lockers",
+      "icon": "🧳",
+      "severity": "tip",
+      "title": {
+        "en": "Large Coin Lockers, Garbage & Local Etiquette Tips",
+        "zh": "大型置物櫃、垃圾與在地禮儀小提醒"
+      },
+      "summary": {
+        "en": "Large 29\" suitcase lockers at Hakata fill up fast after 10:00 AM—drop bags at your hotel reception for free before check-in/after check-out!",
+        "zh": "博多站可放 29 吋大箱的置物櫃上午 10 點後常滿櫃，優先免費寄放飯店櫃檯最穩！"
+      },
+      "details": {
+        "en": "Public trash cans are rare in Japan (carry a small plastic bag for snack wrappers). At Nanzoin Temple, wear modest attire (avoid tank tops/short shorts) and follow quiet-zone photo signs.",
+        "zh": "日本街頭垃圾桶稀少，建議隨身帶小塑膠袋裝包裝垃圾；參拜南藏院請穿著得體並遵守安靜與禁拍標示；搭電扶梯依現場排隊靠左站立。"
+      }
     }
   ],
   "departureTaxFreeRuleEffectiveDate": "2026-11-01",

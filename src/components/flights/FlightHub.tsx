@@ -15,6 +15,8 @@ import {
   Check,
   Building2,
   Briefcase,
+  CarTaxiFront,
+  AlertTriangle,
 } from 'lucide-react';
 import type { AppDataset, FlightLeg, LanguageMode } from '../../types';
 import { BilingualText } from '../common/BilingualText';
@@ -519,6 +521,134 @@ export const FlightHub: React.FC<FlightHubProps> = ({
           </div>
         </section>
       </div>
+
+      {/* Return Transfer Guide: Hakata Station → FUK International Terminal */}
+      {dataset.guides.returnTransferOptions && dataset.guides.returnTransferOptions.length > 0 && (
+        <section className="rounded-2xl border-2 border-slate-900 bg-white p-5 shadow-sm space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
+            <div>
+              <span className="inline-flex items-center gap-1 rounded-md bg-orange-600 px-2.5 py-0.5 text-[11px] font-extrabold text-white">
+                <Bus className="h-3.5 w-3.5" />
+                {t('RETURN AIRPORT GUIDE · UPDATED 2026', '回程必看 · 2026 最新版', lang)}
+              </span>
+              <h3 className="text-base sm:text-lg font-extrabold text-slate-900 mt-1.5">
+                {t(
+                  'Hakata Station → Fukuoka Airport International Terminal Boarding Guide',
+                  '博多車站 → 福岡機場國際線 完整搭車指引（計程車／筑紫口巴士／地鐵轉接駁）',
+                  lang
+                )}
+              </h3>
+            </div>
+            <button
+              onClick={() =>
+                onShowJapaneseCard({
+                  title: { en: 'Fukuoka Airport International 3F Departure Lobby', zh: '福岡機場 國際線 3F 出境大廳' },
+                  jaName: '福岡空港 国際線ターミナル 3階 出発ロビー',
+                  jaAddress: '〒812-0851 福岡県福岡市博多区青木739',
+                  stationNote: 'Tell driver: Kokusaisen (国際線 / International) 3F!',
+                })
+              }
+              className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2 text-xs font-extrabold text-white hover:bg-orange-600 transition"
+            >
+              <CarTaxiFront className="h-4 w-4" />
+              {t('Show Driver: Int’l 3F Card', '出示給司機：國際線 3F 卡', lang)}
+            </button>
+          </div>
+
+          <div className="grid gap-4 lg:grid-cols-3">
+            {dataset.guides.returnTransferOptions.map((opt, idx) => (
+              <div
+                key={opt.id}
+                className={`rounded-2xl border p-4 flex flex-col justify-between gap-3 ${
+                  idx === 0
+                    ? 'border-2 border-orange-500 bg-orange-50/40'
+                    : 'border-slate-200 bg-slate-50/60'
+                }`}
+              >
+                <div className="space-y-2.5">
+                  <BilingualText
+                    text={opt.name}
+                    lang={lang}
+                    className="text-sm font-extrabold text-slate-900"
+                  />
+                  <div className="rounded-xl bg-white border border-slate-200 p-2.5 text-xs space-y-1">
+                    <p className="font-bold text-slate-900">⏱ {getLocalized(opt.duration, lang)}</p>
+                    <p className="font-extrabold text-orange-700">
+                      💴 {getLocalized(opt.farePlaceholder, lang)}
+                    </p>
+                  </div>
+                  <p className="text-xs text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1.5 font-medium">
+                    {getLocalized(opt.bestFor, lang)}
+                  </p>
+                  <ol className="list-decimal pl-5 space-y-1.5 text-xs text-slate-700">
+                    {opt.steps.map((s, sIdx) => (
+                      <li key={sIdx}>{getLocalized(s, lang)}</li>
+                    ))}
+                  </ol>
+                </div>
+                {opt.warning && (
+                  <p className="rounded-lg bg-rose-50 border border-rose-200 px-2.5 py-1.5 text-[11px] font-bold text-rose-800">
+                    ⚠ {getLocalized(opt.warning, lang)}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Essential Fukuoka & Late-Jan Hita Practical Cautions */}
+      {dataset.guides.practicalCautions && dataset.guides.practicalCautions.length > 0 && (
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
+          <div className="border-b border-slate-100 pb-3">
+            <h3 className="text-base sm:text-lg font-extrabold text-slate-900 flex items-center gap-2">
+              <AlertTriangle className="h-5 w-5 text-amber-600" />
+              {t(
+                'Essential Fukuoka & Winter Hita Travel Cautions',
+                '福岡＆1 月底日田自由行必讀注意事項總整理',
+                lang
+              )}
+            </h3>
+            <p className="text-xs text-slate-500 mt-0.5">
+              {t(
+                'Key traps & local rules to remember before boarding and on the ground.',
+                '出發前與落地後最容易踩雷的關鍵提醒（月台變動、末班車、冬季雪胎、現金／無現金、退稅順序）。',
+                lang
+              )}
+            </p>
+          </div>
+
+          <div className="grid gap-3.5 md:grid-cols-2 lg:grid-cols-3">
+            {dataset.guides.practicalCautions.map((c) => (
+              <div
+                key={c.id}
+                className={`rounded-2xl border p-4 space-y-2 text-xs ${
+                  c.severity === 'critical'
+                    ? 'border-rose-200 bg-rose-50/40'
+                    : c.severity === 'seasonal'
+                      ? 'border-sky-200 bg-sky-50/50'
+                      : 'border-slate-200 bg-slate-50/60'
+                }`}
+              >
+                <div className="flex items-start gap-2">
+                  <span className="text-lg leading-none shrink-0">{c.icon}</span>
+                  <BilingualText
+                    text={c.title}
+                    lang={lang}
+                    className="text-sm font-extrabold text-slate-900"
+                  />
+                </div>
+                <p className="font-bold text-slate-800 leading-snug">
+                  {getLocalized(c.summary, lang)}
+                </p>
+                <p className="text-[11px] text-slate-600 leading-relaxed">
+                  {getLocalized(c.details, lang)}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 };
