@@ -35,7 +35,8 @@
     "tags": [
       "rainy-day",
       "family-friendly",
-      "aot-merch"
+      "aot-merch",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.3069,
@@ -107,7 +108,8 @@
       "rainy-day",
       "local-food",
       "family-friendly",
-      "aot-merch"
+      "aot-merch",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.2496,
@@ -169,7 +171,8 @@
     "reservationRequired": false,
     "tags": [
       "family-friendly",
-      "aot-merch"
+      "aot-merch",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.2208,
@@ -230,7 +233,8 @@
     "closedDays": [],
     "reservationRequired": true,
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.2194,
@@ -293,7 +297,8 @@
     "reservationRequired": false,
     "tags": [
       "family-friendly",
-      "aot-merch"
+      "aot-merch",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.2435,
@@ -357,7 +362,8 @@
       "local-food",
       "coffee-dessert",
       "family-friendly",
-      "aot-merch"
+      "aot-merch",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.3292,
@@ -1231,7 +1237,8 @@
     "reservationRequired": false,
     "tags": [
       "local-food",
-      "rainy-day"
+      "rainy-day",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.5936,
@@ -1340,7 +1347,8 @@
     "tags": [
       "local-food",
       "coffee-dessert",
-      "viral-hit"
+      "viral-hit",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.5914,
@@ -2798,7 +2806,8 @@
     "tags": [
       "aot-merch",
       "rainy-day",
-      "luggage-friendly"
+      "luggage-friendly",
+      "group-wishlist"
     ],
     "coords": {
       "lat": 33.3168,
@@ -3676,6 +3685,829 @@
         "label": {
           "en": "FUK Airport Shops",
           "zh": "福岡機場免稅店指南"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-toriden-mizutaki",
+    "name": {
+      "en": "Hakata Mizutaki Toriden (Hakata Main Store)",
+      "zh": "博多水炊き とり田（博多本店 — 4.4★ 米其林推薦濃郁雞湯水炊鍋）",
+      "ja": "博多水炊き とり田 博多本店"
+    },
+    "description": {
+      "en": "From your Google Maps list! Acclaimed Fukuoka Mizutaki chicken hotpot using 100% Kyushu whole-chicken broth simmered 6 hours, served with homemade ponzu, yuzu kosho, and famous sesame mackerel.",
+      "zh": "你們共用清單必吃名店！慢火熬煮 6 小時的濃郁九州整雞乳白雞湯水炊鍋，搭自家製橙醋與柚子胡椒絕配，胡麻鯖魚與博多擔擔麵也非常有名。"
+    },
+    "address": {
+      "en": "10-5 Shimokawabatamachi, Hakata-ku, Fukuoka (Hakata Kojiyaban Bldg 1F)",
+      "zh": "福岡市博多區下川端町 10-5（中洲川端站 7 號出口步行 5 分）",
+      "ja": "〒812-0027 福岡県福岡市博多区下川端町10-5"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-nakasu-kawabata",
+    "recommendedExit": "Exit 7 (7號出口步行 5 分)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards (Visa/Mastercard/JCB/Amex) accepted; online reservation via TableCheck strongly recommended!",
+      "zh": "可刷主流信用卡；人氣名店建議出發前透過官網／TableCheck 提前預約！"
+    },
+    "openingHours": {
+      "open": "11:30",
+      "close": "23:00",
+      "text": {
+        "en": "Weekdays 11:30–16:00 & 17:00–23:00 · Sat/Sun 11:30–23:00 (LO 22:00)",
+        "zh": "平日 11:30–16:00、17:00–23:00；假日 11:30–23:00（L.O. 22:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5955,
+      "lng": 130.408
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://toriden.com/",
+        "label": {
+          "en": "Toriden Official",
+          "zh": "とり田官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-musashi-gyumabushi",
+    "name": {
+      "en": "Musashi — Kuroge Wagyu Hakata Gyu Mabushi",
+      "zh": "博多牛まぶし 武蔵（4.6★ 黑毛和牛牛排三吃丼・博多筑紫口 2 分）",
+      "ja": "黒毛和牛 博多牛まぶし 武蔵"
+    },
+    "description": {
+      "en": "From your Google Maps list (4.6★)! Charcoal-seared Kyushu Kuroge Wagyu steak over rice eaten 3 ways: plain, with condiments/egg yolk, and as savory ochazuke broth—just 2 min from Hakata Chikushi Exit! Closed Tuesdays.",
+      "zh": "你們共用清單 4.6 星高分和牛名店！炭烤九州黑毛和牛牛排鋪滿白飯，享受「原味 → 拌佐料／蛋黃 → 淋高湯茶泡飯」豪華三吃，離博多站筑紫口僅 2 分鐘！（⚠️ 週二公休，請避開 Day 6！）"
+    },
+    "address": {
+      "en": "1-12-3 Hakataekihigashi, Hakata-ku, Fukuoka (Sunlife Hotel 1F)",
+      "zh": "福岡市博多區博多站東 1-12-3（Sunlife Hotel 1F，筑紫口步行 2 分）",
+      "ja": "〒812-0013 福岡県福岡市博多区博多駅東1-12-3"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Chikushi Exit (筑紫口步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Bring JPY cash (confirm card availability on site; closed Tuesdays!).",
+      "zh": "建議備妥日圓現金（現場確認是否開放刷卡；⚠️ 每週二公休！）。"
+    },
+    "openingHours": {
+      "open": "11:30",
+      "close": "21:00",
+      "text": {
+        "en": "11:30–15:00 (LO 14:30) & 17:30–21:00 (LO 20:30) · Closed Tue",
+        "zh": "11:30–15:00、17:30–21:00（週二公休）"
+      }
+    },
+    "closedDays": [
+      2
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.5913,
+      "lng": 130.4227
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-attack-on-hita-cafe",
+    "name": {
+      "en": "Attack on Hita Cafe (Patria Hita 2F · Cashless Only!)",
+      "zh": "進擊的日田咖啡廳 Attack on Hita Cafe（日田站 3 分・⚠️ 完全無現金店！）",
+      "ja": "進撃の日田カフェ"
+    },
+    "description": {
+      "en": "From your Google Maps list! Official Attack on Titan themed cafe on 2F of Patria Hita (3 min from JR Hita Station) with character drinks, AoT decor & goods—perfect coffee stop after the Levi statue! Closed Mondays.",
+      "zh": "你們共用清單必去巨人咖啡！位在 JR 日田站步行 3 分鐘的 Patria Hita 2F，供應進擊的巨人聯名飲品甜點與展示，拍完兵長銅像剛好順路坐下來朝聖！（⚠️ 週一公休，完全無現金！）"
+    },
+    "address": {
+      "en": "Patria Hita 2F, 1-1-16 Chuo, Hita, Oita 877-0015",
+      "zh": "大分縣日田市中央 1-1-16（Patria Hita 2F，JR 日田站步行 3 分）",
+      "ja": "〒877-0015 大分県日田市中央1-1-16 パトリア日田2F"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "JR Hita North Exit (日田站步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "paymentMethod": "cashless-only",
+    "paymentNote": {
+      "en": "CASHLESS ONLY! Accepts credit cards & e-money—NO CASH accepted! Closed Mondays.",
+      "zh": "⚠️ 完全無現金支付！僅收信用卡與電子支付（不收現金），每週一公休。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "16:00",
+      "text": {
+        "en": "11:00–16:00 (Check Patria Hita calendar; Closed Mon)",
+        "zh": "11:00–16:00（週一公休，建議早點前往）"
+      }
+    },
+    "closedDays": [
+      1
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "aot-merch",
+      "coffee-dessert",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.3204,
+      "lng": 130.9396
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://shingeki-hita.com/",
+        "label": {
+          "en": "Attack on Titan in HITA",
+          "zh": "進擊的日田官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-mojiko-station",
+    "name": {
+      "en": "Mojiko Station (Important Cultural Property Neo-Renaissance Station)",
+      "zh": "JR 門司港車站（4.5★ 日本重要文化財・文藝復興復古木造車站）",
+      "ja": "門司港駅"
+    },
+    "description": {
+      "en": "From your Google Maps list! Japan's first railway station designated an Important Cultural Property—restored to its 1914 Taisho-era splendor with a vintage Starbucks inside and the gateway to Mojiko Retro & Kanmon Ferry.",
+      "zh": "你們共用清單門司港起點！日本首座被列為國家重要文化財的木造火車站，完美復原 1914 年大正浪漫風華，站內還有復古星巴克，出站即展開門司港懷舊漫步與搭船去唐戶市場！"
+    },
+    "address": {
+      "en": "1-5-31 Nishikaigan, Moji-ku, Kitakyushu, Fukuoka 801-0841",
+      "zh": "福岡縣北九州市門司區西海岸 1-5-31",
+      "ja": "〒801-0841 福岡県北九州市門司区西海岸1-5-31"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (門司港站出站即達)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free to admire station building; JR Hakata → Mojiko is covered by JR Northern Kyushu Pass!",
+      "zh": "車站建築免費參觀拍照；博多→門司港 JR 列車可用 JR 北九州周遊券搭乘！"
+    },
+    "openingHours": {
+      "open": "06:00",
+      "close": "23:00",
+      "text": {
+        "en": "Open daily with train hours (Starbucks 08:00–21:00)",
+        "zh": "每日開放（站內復古星巴克 08:00–21:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.9455,
+      "lng": 130.9617
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.mojiko.info/",
+        "label": {
+          "en": "Mojiko Retro Official",
+          "zh": "門司港懷舊官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-karato-market",
+    "name": {
+      "en": "Karato Market — Iki-Iki Bakangai Sushi (Fri–Sun Only!)",
+      "zh": "唐戶市場 活跳跳馬關街海鮮壽司（⚠️ 限五六日及假日！門司港搭船 5 分）",
+      "ja": "唐戸市場"
+    },
+    "description": {
+      "en": "From your Google Maps list! Just a 5-min Kanmon Ferry (¥400) from Mojiko Pier across to Shimonoseki! Feast on fugu (pufferfish) sashimi, fatty tuna nigiri & sea urchin bowls right by the harbor. CRITICAL: Sushi stalls ONLY run Fri–Sun & Holidays—arrive before 12:00!",
+      "zh": "你們共用清單超強亮點！從門司港搭關門汽船 5 分鐘（¥400）跨海即達下關！大啖河豚生魚片、大腹鮪魚握壽司與海鮮丼。⚠️ 重要：「活跳跳馬關街」壽司攤僅限週五～週日與假日，務必 12:00 前到避免賣完！"
+    },
+    "address": {
+      "en": "5-50 Karatocho, Shimonoseki, Yamaguchi 750-0005",
+      "zh": "山口縣下關市唐戶町 5-50（門司港搭關門汽船 5 分鐘至下關唐戶棧橋）",
+      "ja": "〒750-0005 山口県下関市唐戸町5-50"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "Kanmon Ferry 5m (¥400) → Karato Pier 2m walk",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "CASH ONLY at almost all sushi stalls & ¥400 ferry ticket machine! Bring ¥1,000 bills & coins!",
+      "zh": "💴 市場壽司攤與關門汽船售票機幾乎全面「僅收現金」！務必帶足日圓千元鈔與零錢！"
+    },
+    "openingHours": {
+      "open": "08:00",
+      "close": "15:00",
+      "text": {
+        "en": "Fri–Sat 10:00–15:00 · Sun/Hol 08:00–15:00 (Go before 12:00!)",
+        "zh": "五六 10:00–15:00、週日 08:00–15:00（建議 12:00 前到，賣完提早收攤！）"
+      }
+    },
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.956,
+      "lng": 130.9462
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.karatoichiba.com/",
+        "label": {
+          "en": "Karato Market Official",
+          "zh": "唐戶市場官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-akama-shrine",
+    "name": {
+      "en": "Akama Shrine (Crimson Dragon-Palace Gate by Kanmon Strait)",
+      "zh": "赤間神宮（4.3★ 下關絕美紅白龍宮水天門・唐戶市場步行 8 分）",
+      "ja": "赤間神宮"
+    },
+    "description": {
+      "en": "From your Google Maps list! Stunning vermilion-and-white Dragon Palace style Suitenmon Gate honoring Emperor Antoku overlooking the Kanmon Strait—easy 8-min coastal walk from Karato Market.",
+      "zh": "你們共用清單必訪絕美神宮！鮮豔紅白龍宮造型「水天門」俯瞰關門海峽，祭祀安德天皇，從唐戶市場沿海岸散步 8 分鐘即達，就在日清和談紀念館斜對面！"
+    },
+    "address": {
+      "en": "4-1 Amidaijicho, Shimonoseki, Yamaguchi 750-0003",
+      "zh": "山口縣下關市阿彌陀寺町 4-1（唐戶市場步行約 8 分）",
+      "ja": "〒750-0003 山口県下関市阿弥陀寺町4-1"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "Karato Pier → 8 min coastal walk",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 40,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free entry; bring coins for goshuin/omamori charms.",
+      "zh": "免費參拜；求御守或御朱印請備日圓零錢。"
+    },
+    "openingHours": {
+      "open": "06:00",
+      "close": "18:00",
+      "text": {
+        "en": "Grounds open daily (Office 09:00–17:00)",
+        "zh": "境內自由參拜（社務所 09:00–17:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.9593,
+      "lng": 130.9488
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://akamajingu.com/",
+        "label": {
+          "en": "Akama Shrine Official",
+          "zh": "赤間神宮官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-nisshin-kowa-hall",
+    "name": {
+      "en": "Nisshin Kowa Kinenkan (1895 Treaty of Shimonoseki Memorial Hall)",
+      "zh": "日清和談紀念館（春帆樓旁・1895 馬關條約簽署歷史現場・免費）",
+      "ja": "日清講和記念館"
+    },
+    "description": {
+      "en": "From your Google Maps list! Right across from Akama Shrine next to Shunpanro—the historic 1895 Treaty of Shimonoseki (Treaty of Maguan) negotiation hall faithfully preserved with original chairs, table & artifacts. Deeply meaningful for Taiwanese visitors!",
+      "zh": "你們共用清單必看歷史景點！就在赤間神宮步行 1 分鐘的春帆樓旁，完整重現 1895 年李鴻章與伊藤博文簽署《馬關條約》的談判圓桌與歷史文物，對台灣旅人極具意義，免費參觀！"
+    },
+    "address": {
+      "en": "4-3 Amidaijicho, Shimonoseki, Yamaguchi 750-0003",
+      "zh": "山口縣下關市阿彌陀寺町 4-3（赤間神宮步行 1 分）",
+      "ja": "〒750-0003 山口県下関市阿弥陀寺町4-3"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "Right next to Akama Shrine (1 min walk)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free admission! Open daily 09:00–17:00.",
+      "zh": "免費參觀！每日 09:00–17:00 開放。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily (Free)",
+        "zh": "每日 09:00–17:00（免費入館）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.959,
+      "lng": 130.9482
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-princess-phiphi-mojiko",
+    "name": {
+      "en": "Princess Phi Phi Mojiko (4.5★ Famous 'King's Baked Curry')",
+      "zh": "Princess Phi Phi 門司港（4.5★ 4,500+ 評論名物「王樣燒咖哩」）",
+      "ja": "世界にひとつだけの焼きカレー プリンセスピピ 門司港"
+    },
+    "description": {
+      "en": "From your Google Maps list (4.5★ / 4,578 reviews)! Iconic Mojiko Retro specialty serving bubbling cheese-crusted King's Baked Curry with vegetable-rich spiced sauce just 3 min from JR Mojiko Station.",
+      "zh": "你們共用清單 4.5 星人氣燒咖哩神店！門司港代表名物「王樣燒咖哩」，濃郁蔬果香料咖哩鋪滿牽絲起司與半熟蛋炙烤出爐，距門司港站僅 3 分鐘！"
+    },
+    "address": {
+      "en": "1-4-7 Nishikaigan, Moji-ku, Kitakyushu, Fukuoka 801-0841",
+      "zh": "福岡縣北九州市門司區西海岸 1-4-7（JR 門司港站步行 3 分）",
+      "ja": "〒801-0841 福岡県北九州市門司区西海岸1-4-7"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Card accepted ONLY on orders ¥5,000+ (bring JPY cash if under ¥5,000; Mon lunch only 11:00–15:00!).",
+      "zh": "⚠️ 消費須滿 ¥5,000 才可刷卡（三人合結通常會達標，未滿需付現！週一僅營業至 15:00）。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "20:30",
+      "text": {
+        "en": "Tue–Sun 11:00–20:30 (LO 19:30) · Mon 11:00–15:00",
+        "zh": "週二～週日 11:00–20:30（週一僅 11:00–15:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.9462,
+      "lng": 130.9628
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-curry-honpo-mojiko",
+    "name": {
+      "en": "Curry Honpo Mojiko Retro (Harbor-View Baked Curry)",
+      "zh": "伽哩本舖 門司港 RETRO 店（4.4★ 港景元祖燒咖哩老店）",
+      "ja": "伽哩本舗 門司港レトロ店"
+    },
+    "description": {
+      "en": "From your Google Maps list (4.4★ / 2,115 reviews)! Harbor-view 2F restaurant famous for sizzling classic Mojiko Baked Curry right by the Blue Wing drawbridge.",
+      "zh": "你們共用清單必吃燒咖哩老舖！2F 窗邊可眺望門司港海景與藍翼吊橋，熱騰騰鐵盤焗烤起司與半熟蛋拌開超療癒。"
+    },
+    "address": {
+      "en": "9-21 Minatomachi, Moji-ku, Kitakyushu, Fukuoka 801-0852 (2F)",
+      "zh": "福岡縣北九州市門司區港町 9-21 2F（JR 門司港站步行 4 分）",
+      "ja": "〒801-0852 福岡県北九州市門司区港町9-21 2F"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 4 分)",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards & PayPay accepted; popular at lunch so expect a short wait on weekends.",
+      "zh": "可刷卡／行動支付；假日午餐熱門時段建議稍早到場候位。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "20:00",
+      "text": {
+        "en": "11:00–20:00 (Check weekday afternoon break)",
+        "zh": "11:00–20:00（平日下午偶有中休，假日全日營業）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.9476,
+      "lng": 130.9636
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-moji-mitsui-club",
+    "name": {
+      "en": "Former Moji Mitsui Club (1921 Tudor Mansion — Einstein Stayed Here)",
+      "zh": "北九州市舊門司三井俱樂部（1921 半木造洋館・愛因斯坦曾下榻！）",
+      "ja": "北九州市旧門司三井倶楽部"
+    },
+    "description": {
+      "en": "From your Google Maps list! Charming 1921 European half-timbered guest house right across from Mojiko Station where Albert Einstein stayed in 1922 (2F memorial room open to visitors!).",
+      "zh": "你們共用清單懷舊洋館！就在門司港站對面步行 2 分鐘，1921 年落成的歐式木造洋館，1922 年愛因斯坦訪日時曾入住於此，2F 保存當時房間供參觀！"
+    },
+    "address": {
+      "en": "7-1 Minatomachi, Moji-ku, Kitakyushu, Fukuoka 801-0852",
+      "zh": "福岡縣北九州市門司區港町 7-1（JR 門司港站步行 2 分）",
+      "ja": "〒801-0852 福岡県北九州市門司区港町7-1"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 35,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "1F free; 2F Einstein Memorial Room ¥150 (cash).",
+      "zh": "1F 免費參觀；2F 愛因斯坦紀念室門票約 ¥150（現金）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily",
+        "zh": "每日 09:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.9467,
+      "lng": 130.9628
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-moji-customs",
+    "name": {
+      "en": "Former Moji Customs Building (Red-Brick Meiji Landmark)",
+      "zh": "北九州市舊門司稅關（明治紅磚經典建築・免費參觀）",
+      "ja": "北九州市旧門司税関"
+    },
+    "description": {
+      "en": "From your Google Maps list! Restored 1912 red-brick customs hall facing the harbor with a bright atrium, fruit cafe inside, and scenic 2F observatory overlooking Mojiko Retro.",
+      "zh": "你們共用清單懷舊地標！1912 年落成的典雅明治紅磚建築，挑高中庭免費參觀，館內有超人氣水果咖啡館與 2F 港景展望室。"
+    },
+    "address": {
+      "en": "1-24 Higashiminatomachi, Moji-ku, Kitakyushu, Fukuoka 801-0853",
+      "zh": "福岡縣北九州市門司區東港町 1-24（JR 門司港站步行 5 分）",
+      "ja": "〒801-0853 福岡県北九州市門司区東港町1-24"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 5 分)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free admission to building & 2F view lounge.",
+      "zh": "免費入館參觀。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily",
+        "zh": "每日 09:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.9491,
+      "lng": 130.9647
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-moji-osaka-shosen",
+    "name": {
+      "en": "Former Osaka Shosen Building (Orange-Tile Octagonal Tower)",
+      "zh": "北九州市舊大阪商船（1917 橘色八角塔樓・門司港地標）",
+      "ja": "北九州市旧大阪商船"
+    },
+    "description": {
+      "en": "From your Google Maps list! Iconic 1917 orange-tile & white-stripe maritime office topped with an octagonal lighthouse tower, hosting Watase Seizo art gallery & local design shops.",
+      "zh": "你們共用清單經典拍照點！1917 年建成的橘色磁磚與白色線條洋風建築、頂樓八角塔樓極具辨識度，館內有渡瀨政造畫廊與文創選物店。"
+    },
+    "address": {
+      "en": "7-18 Minatomachi, Moji-ku, Kitakyushu, Fukuoka 801-0852",
+      "zh": "福岡縣北九州市門司區港町 7-18（JR 門司港站步行 3 分）",
+      "ja": "〒801-0852 福岡県北九州市門司区港町7-18"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 25,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "1F hall free; 2F gallery small fee (~¥150 cash).",
+      "zh": "1F 免費參觀；2F 展間小額門票約 ¥150（現金）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily",
+        "zh": "每日 09:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.9472,
+      "lng": 130.9629
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-kanmon-straits-museum",
+    "name": {
+      "en": "Kanmon Straits Museum (Ship-Shaped Museum & Taisho Retro Street)",
+      "zh": "關門海峽博物館（4.1★ 豪華郵輪造型・大正懷舊老街＆海峽景觀咖啡）",
+      "ja": "関門海峡ミュージアム"
+    },
+    "description": {
+      "en": "From your Google Maps list! Sleek cruise-ship-shaped waterfront museum featuring a full-scale indoor Taisho-era Mojiko Retro street, panoramic Kanmon Strait ship-watching lounge & cafe.",
+      "zh": "你們共用清單必逛室內博物館！郵輪造型建築內重現超逼真的大正時代門司港懷舊街道，頂樓免費展望與海峽咖啡廳可近距離看大船穿梭關門海峽，下雨超好逛！"
+    },
+    "address": {
+      "en": "1-3-3 Nishikaigan, Moji-ku, Kitakyushu, Fukuoka 801-0841",
+      "zh": "福岡縣北九州市門司區西海岸 1-3-3（JR 門司港站步行 5 分）",
+      "ja": "〒801-0841 福岡県北九州市門司区西海岸1-3-3"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 5 分)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 60,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Paid exhibition ~¥500 (cards/IC OK); 1F Taisho Retro Street & 4F cafe lounge are FREE!",
+      "zh": "常設展約 ¥500（可刷卡／IC 卡）；1F 大正懷舊街道與 4F 觀景區可免費入場！"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 (Last entry 16:30)",
+        "zh": "09:00–17:00（最後入館 16:30）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.9473,
+      "lng": 130.9609
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.kanmon-kaikyo-museum.jp/",
+        "label": {
+          "en": "Museum Official",
+          "zh": "關門海峽博物館官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kyushu-railway-museum",
+    "name": {
+      "en": "Kyushu Railway History Museum (Historic Steam Trains & Simulator)",
+      "zh": "九州鐵道紀念館（4.3★ 百年紅磚總部・實車展示與列車駕駛體驗）",
+      "ja": "九州鉄道記念館"
+    },
+    "description": {
+      "en": "From your Google Maps list (4.3★ / 5,388 reviews)! Housed in the 1891 red-brick Kyushu Railway HQ just 3 min from Mojiko Station—walk inside vintage steam locomotives, sleeper cars & try the train driving simulator!",
+      "zh": "你們共用清單鐵道迷必訪！1891 年紅磚舊九州鐵道總部改建，離門司港站僅 3 分鐘，戶外停滿真實退役蒸汽火車與寢台列車可登車參觀，館內還有巨型九州鐵道模型與駕駛模擬器！"
+    },
+    "address": {
+      "en": "2-3-29 Kiyotaki, Moji-ku, Kitakyushu, Fukuoka 801-0833",
+      "zh": "福岡縣北九州市門司區清瀧 2-3-29（JR 門司港站步行 3 分）",
+      "ja": "〒801-0833 福岡県北九州市門司区清滝2-3-29"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 75,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Adult ¥300 (ticket vending machine accepts JPY cash/IC; closed 2nd Wed of month).",
+      "zh": "成人門票 ¥300（售票機收現金／IC 卡；每月第 2 個週三公休）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 (Last entry 16:30)",
+        "zh": "09:00–17:00（最後入館 16:30）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.9436,
+      "lng": 130.9635
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.k-rhm.jp/",
+        "label": {
+          "en": "Railway Museum Official",
+          "zh": "九州鐵道紀念館官網"
         }
       }
     ]

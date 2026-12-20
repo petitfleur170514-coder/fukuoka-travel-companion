@@ -186,10 +186,95 @@
       "date": "2027-01-31",
       "dayOfWeek": 0,
       "title": {
-        "en": "Open Day 4 — Ready for Your Group Plan (e.g., Dazaifu & Yanagawa)",
-        "zh": "自由規劃 Day 4（待填寫 — 可從右側加入太宰府／柳川或由布院）"
+        "en": "Mojiko Retro & Shimonoseki Karato Market Day Trip (Sunday Sushi Market!)",
+        "zh": "門司港懷舊區＋下關唐戶市場一日遊（週日限定活跳跳馬關街・共用清單精選！）"
       },
-      "items": []
+      "items": [
+        {
+          "id": "it-d4-mojiko-st",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "09:15",
+          "durationMin": 30,
+          "placeId": "place-mojiko-station",
+          "notes": {
+            "en": "Take JR Sonic from Hakata (~08:00) → Kokura → Mojiko (~09:10). Snap photos at the heritage station, then walk 3 min to Kanmon Ferry Pier!",
+            "zh": "博多搭 JR 特急 Sonic（約 08:00）→ 小倉轉車抵門司港（約 09:10），拍完復古車站步行 3 分至碼頭搭關門汽船！"
+          }
+        },
+        {
+          "id": "it-d4-karato",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "10:00",
+          "durationMin": 90,
+          "placeId": "place-karato-market",
+          "notes": {
+            "en": "5-min Kanmon Ferry (¥400 cash) across the strait! Sunday is prime time for Iki-Iki Bakangai fugu & sushi stalls—go before 12:00 and bring JPY cash!",
+            "zh": "搭關門汽船 5 分鐘（¥400 現金）跨海！週日活跳跳馬關街壽司攤全開，12:00 前大啖河豚壽司與海鮮丼（務必帶日圓現金！）。"
+          }
+        },
+        {
+          "id": "it-d4-nisshin",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "11:45",
+          "durationMin": 35,
+          "placeId": "place-nisshin-kowa-hall",
+          "notes": {
+            "en": "8-min coastal walk from Karato Market. Historic 1895 Treaty of Shimonoseki hall (Free entry).",
+            "zh": "從唐戶市場沿海岸散步 8 分鐘，免費參觀 1895 馬關條約簽署現場！"
+          }
+        },
+        {
+          "id": "it-d4-akama",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "12:25",
+          "durationMin": 40,
+          "placeId": "place-akama-shrine",
+          "notes": {
+            "en": "1-min walk right across from Nisshin Kowa Hall! Iconic red-and-white Dragon Palace Gate.",
+            "zh": "日清和談紀念館步行 1 分鐘即達，必拍絕美紅白龍宮水天門！"
+          }
+        },
+        {
+          "id": "it-d4-phiphi",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "13:30",
+          "durationMin": 60,
+          "placeId": "place-princess-phiphi-mojiko",
+          "notes": {
+            "en": "Ferry back to Mojiko (5m, ¥400) for famous Mojiko Baked Curry (Princess Phi Phi or Curry Honpo)! Note: Card OK on ¥5,000+.",
+            "zh": "搭船回門司港吃名物燒咖哩（Princess Phi Phi 或伽哩本舖，滿 ¥5,000 可刷卡）！"
+          }
+        },
+        {
+          "id": "it-d4-retro",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "14:45",
+          "durationMin": 75,
+          "placeId": "place-kanmon-straits-museum",
+          "notes": {
+            "en": "Stroll Former Moji Mitsui Club, Former Osaka Shosen, Former Moji Customs & Kanmon Straits Museum (all within 3–5 min walk!).",
+            "zh": "悠閒散步門司港懷舊群：舊門司三井俱樂部（愛因斯坦下榻）、舊大阪商船、舊門司稅關與關門海峽博物館（彼此皆步行 3 分內）！"
+          }
+        },
+        {
+          "id": "it-d4-railway",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "16:00",
+          "durationMin": 55,
+          "placeId": "place-kyushu-railway-museum",
+          "notes": {
+            "en": "Last entry 16:30 (closes 17:00)! Then catch JR back to Hakata for evening Mizutaki Toriden or Musashi Wagyu dinner!",
+            "zh": "最後入館 16:30！逛完搭 JR 回博多，晚上剛好可去吃清單裡的「博多水炊き とり田」或「博多牛まぶし 武蔵」！"
+          }
+        }
+      ]
     },
     {
       "id": "day-5",

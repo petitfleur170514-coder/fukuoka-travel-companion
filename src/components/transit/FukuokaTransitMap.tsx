@@ -40,6 +40,7 @@ function buildLinePaths(line: TransitLine, stationMap: Map<string, Station>): st
     return [
       `M ${pt('st-hakata')} L 860 280 L 895 310 L ${pt('st-kidonanzoin')}`,
       `M ${pt('st-hakata')} L 860 440 L ${pt('st-hita')} L 920 545 L ${pt('st-yufuin')}`,
+      `M 860 440 L 755 545 L ${pt('st-mojiko')}`,
     ];
   }
 
@@ -68,6 +69,7 @@ const LABEL_PLACEMENTS: Record<string, LabelPlacement> = {
   'st-kidonanzoin': 'bottom',
   'st-hita': 'left',
   'st-yufuin': 'bottom',
+  'st-mojiko': 'bottom',
 };
 
 /** Estimate crisp pill width so white background boxes frame text cleanly */

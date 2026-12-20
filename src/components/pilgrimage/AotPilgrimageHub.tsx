@@ -21,6 +21,7 @@ import {
 import type { AppDataset, LanguageMode, LocalizedText, TimeSlot } from '../../types';
 import { getLocalized, t } from '../../logic/i18n';
 import { externalSourceService } from '../../services/externalSourceService';
+import { buildPlaceGoogleMapsUrl } from '../../logic/maps';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 import { AddToItineraryPicker } from '../common/AddToItineraryPicker';
 
@@ -754,13 +755,17 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                       )}
                     </button>
                     <div className="flex-1 min-w-0 space-y-1.5">
-                      <p
-                        className={`text-sm font-extrabold ${
+                      <a
+                        href={buildPlaceGoogleMapsUrl(place)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`group inline-flex items-center gap-1.5 text-sm font-extrabold hover:text-emerald-700 transition ${
                           checked ? 'line-through text-slate-500' : 'text-slate-900'
                         }`}
                       >
-                        {getLocalized(place.name, lang)}
-                      </p>
+                        <span className="group-hover:underline">{getLocalized(place.name, lang)}</span>
+                        <MapPin className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
+                      </a>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         {getLocalized(place.description, lang)}
                       </p>
@@ -770,6 +775,16 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                         </p>
                       )}
                       <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                        <a
+                          href={buildPlaceGoogleMapsUrl(place)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-800 hover:bg-emerald-600 hover:text-white transition"
+                        >
+                          <MapPin className="h-3 w-3" />
+                          Google 地圖
+                          <ExternalLink className="h-2.5 w-2.5" />
+                        </a>
                         <button
                           onClick={() =>
                             onShowJapaneseCard({
@@ -859,17 +874,31 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                       )}
                     </button>
                     <div className="flex-1 min-w-0 space-y-1.5">
-                      <p
-                        className={`text-sm font-extrabold ${
+                      <a
+                        href={buildPlaceGoogleMapsUrl(place)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`group inline-flex items-center gap-1.5 text-sm font-extrabold hover:text-emerald-700 transition ${
                           checked ? 'line-through text-slate-500' : 'text-slate-900'
                         }`}
                       >
-                        {getLocalized(place.name, lang)}
-                      </p>
+                        <span className="group-hover:underline">{getLocalized(place.name, lang)}</span>
+                        <MapPin className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
+                      </a>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         {getLocalized(place.description, lang)}
                       </p>
                       <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                        <a
+                          href={buildPlaceGoogleMapsUrl(place)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-800 hover:bg-emerald-600 hover:text-white transition"
+                        >
+                          <MapPin className="h-3 w-3" />
+                          Google 地圖
+                          <ExternalLink className="h-2.5 w-2.5" />
+                        </a>
                         <button
                           onClick={() =>
                             onShowJapaneseCard({

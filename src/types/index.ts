@@ -197,7 +197,8 @@ export type PlaceTag =
   | 'coffee-dessert'
   | 'hidden-gem'
   | 'aot-merch'
-  | 'viral-hit';
+  | 'viral-hit'
+  | 'group-wishlist';
 
 export interface Place {
   id: string;

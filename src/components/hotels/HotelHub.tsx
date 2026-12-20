@@ -29,6 +29,7 @@ import { SampleBadge } from '../common/SampleBadge';
 import { getLocalized, PERK_LABELS, t } from '../../logic/i18n';
 import { calculateAccommodationTax } from '../../logic/taxCalculator';
 import { externalSourceService } from '../../services/externalSourceService';
+import { buildHotelGoogleMapsUrl } from '../../logic/maps';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 
 interface HotelHubProps {
@@ -188,13 +189,30 @@ export const HotelHub: React.FC<HotelHubProps> = ({
             )}
           </div>
 
-          {/* Name & Japanese Name */}
+          {/* Name & Japanese Name (Clickable to Google Maps!) */}
           <div>
-            <h3 className="text-base font-extrabold text-slate-900">
-              <BilingualText text={hotel.name} lang={lang} />
-            </h3>
+            <a
+              href={buildHotelGoogleMapsUrl(hotel)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-start gap-1.5 text-base font-extrabold text-slate-900 hover:text-emerald-700 transition"
+              title={t('Open Hotel in Google Maps', '點擊開啟飯店 Google Maps 位置', lang)}
+            >
+              <span className="group-hover:underline">
+                <BilingualText text={hotel.name} lang={lang} />
+              </span>
+              <MapPin className="h-4 w-4 text-emerald-600 shrink-0 mt-1" />
+            </a>
             <p className="text-xs font-bold text-slate-500 mt-0.5">{hotel.name.ja}</p>
-            <p className="text-[11px] text-slate-500">{hotel.address.ja}</p>
+            <a
+              href={buildHotelGoogleMapsUrl(hotel)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-[11px] text-slate-500 hover:text-emerald-700 hover:underline"
+            >
+              {hotel.address.ja}
+              <ExternalLink className="h-2.5 w-2.5 shrink-0" />
+            </a>
           </div>
 
           {/* Highlights */}

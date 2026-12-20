@@ -37,6 +37,7 @@ import {
   TAG_LABELS,
 } from '../../logic/i18n';
 import { externalSourceService } from '../../services/externalSourceService';
+import { buildPlaceGoogleMapsUrl, GROUP_GOOGLE_MAPS_LIST_URL } from '../../logic/maps';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 
 interface PlacesDirectoryProps {
@@ -131,6 +132,16 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
           </h2>
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          <a
+            href={GROUP_GOOGLE_MAPS_LIST_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-2 text-xs font-extrabold text-emerald-900 hover:bg-emerald-600 hover:text-white transition"
+          >
+            <MapPin className="h-3.5 w-3.5" />
+            {t('Our Google Maps List (24)', '我們的 Google Maps 清單 (24點)', lang)}
+            <ExternalLink className="h-3 w-3" />
+          </a>
           {dataset.guides.shoppingCoupons && dataset.guides.shoppingCoupons.length > 0 && (
             <button
               type="button"
@@ -234,7 +245,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
           <div className="flex flex-wrap items-center gap-1.5">
             {(Object.keys(TAG_LABELS) as PlaceTag[]).map((tg) => {
               const active = selectedTags.includes(tg);
-              const isSpotlight = tg === 'aot-merch' || tg === 'viral-hit';
+              const isSpotlight = tg === 'aot-merch' || tg === 'viral-hit' || tg === 'group-wishlist';
               return (
                 <button
                   key={tg}
@@ -323,11 +334,20 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                   </span>
                 </div>
 
-                {/* Title */}
+                {/* Title (Clickable to Google Maps!) */}
                 <div>
-                  <h3 className="text-base font-extrabold text-slate-900">
-                    <BilingualText text={place.name} lang={lang} />
-                  </h3>
+                  <a
+                    href={buildPlaceGoogleMapsUrl(place)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-start gap-1.5 text-base font-extrabold text-slate-900 hover:text-emerald-700 transition"
+                    title={t('Open in Google Maps', '點擊開啟 Google Maps 導航', lang)}
+                  >
+                    <span className="group-hover:underline">
+                      <BilingualText text={place.name} lang={lang} />
+                    </span>
+                    <MapPin className="h-4 w-4 text-emerald-600 shrink-0 mt-1 opacity-75 group-hover:opacity-100" />
+                  </a>
                   {place.name.ja && (
                     <p className="text-xs font-semibold text-slate-500">{place.name.ja}</p>
                   )}

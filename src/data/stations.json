@@ -1,16 +1,26 @@
 [
   {
     "id": "st-fukuoka-airport",
-    "codes": ["K13"],
+    "codes": [
+      "K13"
+    ],
     "name": {
       "en": "Fukuoka Airport",
       "zh": "福岡機場",
       "ja": "福岡空港"
     },
     "neighborhood": "airport",
-    "lineIds": ["line-kuko"],
-    "coords": { "lat": 33.5973, "lng": 130.4488 },
-    "mapPos": { "x": 1045, "y": 195 },
+    "lineIds": [
+      "line-kuko"
+    ],
+    "coords": {
+      "lat": 33.5973,
+      "lng": 130.4488
+    },
+    "mapPos": {
+      "x": 1045,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "Domestic B2F Gate → 1F Bus Stop",
@@ -46,16 +56,30 @@
   },
   {
     "id": "st-hakata",
-    "codes": ["K11", "N18", "JR"],
+    "codes": [
+      "K11",
+      "N18",
+      "JR"
+    ],
     "name": {
       "en": "Hakata Station",
       "zh": "博多站",
       "ja": "博多駅"
     },
     "neighborhood": "hakata",
-    "lineIds": ["line-kuko", "line-nanakuma", "line-jr-kyushu"],
-    "coords": { "lat": 33.5902, "lng": 130.4207 },
-    "mapPos": { "x": 860, "y": 195 },
+    "lineIds": [
+      "line-kuko",
+      "line-nanakuma",
+      "line-jr-kyushu"
+    ],
+    "coords": {
+      "lat": 33.5902,
+      "lng": 130.4207
+    },
+    "mapPos": {
+      "x": 860,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "Chikushi Exit (East) / 東4・東6",
@@ -97,16 +121,26 @@
   },
   {
     "id": "st-gion",
-    "codes": ["K10"],
+    "codes": [
+      "K10"
+    ],
     "name": {
       "en": "Gion",
       "zh": "祇園",
       "ja": "祇園"
     },
     "neighborhood": "hakata",
-    "lineIds": ["line-kuko"],
-    "coords": { "lat": 33.5941, "lng": 130.4139 },
-    "mapPos": { "x": 705, "y": 195 },
+    "lineIds": [
+      "line-kuko"
+    ],
+    "coords": {
+      "lat": 33.5941,
+      "lng": 130.4139
+    },
+    "mapPos": {
+      "x": 705,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "Exit 2",
@@ -148,16 +182,28 @@
   },
   {
     "id": "st-nakasu-kawabata",
-    "codes": ["K09", "H01"],
+    "codes": [
+      "K09",
+      "H01"
+    ],
     "name": {
       "en": "Nakasu-Kawabata",
       "zh": "中洲川端",
       "ja": "中洲川端"
     },
     "neighborhood": "nakasu",
-    "lineIds": ["line-kuko", "line-hakozaki"],
-    "coords": { "lat": 33.5949, "lng": 130.4063 },
-    "mapPos": { "x": 560, "y": 195 },
+    "lineIds": [
+      "line-kuko",
+      "line-hakozaki"
+    ],
+    "coords": {
+      "lat": 33.5949,
+      "lng": 130.4063
+    },
+    "mapPos": {
+      "x": 560,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "Exit 6 (Elevator)",
@@ -199,16 +245,26 @@
   },
   {
     "id": "st-tenjin",
-    "codes": ["K08"],
+    "codes": [
+      "K08"
+    ],
     "name": {
       "en": "Tenjin",
       "zh": "天神",
       "ja": "天神"
     },
     "neighborhood": "tenjin",
-    "lineIds": ["line-kuko"],
-    "coords": { "lat": 33.5914, "lng": 130.3990 },
-    "mapPos": { "x": 405, "y": 195 },
+    "lineIds": [
+      "line-kuko"
+    ],
+    "coords": {
+      "lat": 33.5914,
+      "lng": 130.399
+    },
+    "mapPos": {
+      "x": 405,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "East Exit / ONE FUKUOKA Direct",
@@ -250,16 +306,26 @@
   },
   {
     "id": "st-ohorikoen",
-    "codes": ["K06"],
+    "codes": [
+      "K06"
+    ],
     "name": {
       "en": "Ohorikoen (Ohori Park)",
       "zh": "大濠公園",
       "ja": "大濠公園"
     },
     "neighborhood": "ohori-momochi",
-    "lineIds": ["line-kuko"],
-    "coords": { "lat": 33.5906, "lng": 130.3797 },
-    "mapPos": { "x": 245, "y": 195 },
+    "lineIds": [
+      "line-kuko"
+    ],
+    "coords": {
+      "lat": 33.5906,
+      "lng": 130.3797
+    },
+    "mapPos": {
+      "x": 245,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "Exit 3 & Exit 6",
@@ -287,16 +353,26 @@
   },
   {
     "id": "st-tojinmachi",
-    "codes": ["K05"],
+    "codes": [
+      "K05"
+    ],
     "name": {
       "en": "Tojinmachi",
       "zh": "唐人町",
       "ja": "唐人町"
     },
     "neighborhood": "ohori-momochi",
-    "lineIds": ["line-kuko"],
-    "coords": { "lat": 33.5902, "lng": 130.3694 },
-    "mapPos": { "x": 95, "y": 195 },
+    "lineIds": [
+      "line-kuko"
+    ],
+    "coords": {
+      "lat": 33.5902,
+      "lng": 130.3694
+    },
+    "mapPos": {
+      "x": 95,
+      "y": 195
+    },
     "exits": [
       {
         "exitNumber": "Exit 3",
@@ -324,16 +400,26 @@
   },
   {
     "id": "st-kushida-shrine",
-    "codes": ["N17"],
+    "codes": [
+      "N17"
+    ],
     "name": {
       "en": "Kushida Shrine (Kushida-Jinja-Mae)",
       "zh": "櫛田神社前",
       "ja": "櫛田神社前"
     },
     "neighborhood": "nakasu",
-    "lineIds": ["line-nanakuma"],
-    "coords": { "lat": 33.5917, "lng": 130.4112 },
-    "mapPos": { "x": 655, "y": 345 },
+    "lineIds": [
+      "line-nanakuma"
+    ],
+    "coords": {
+      "lat": 33.5917,
+      "lng": 130.4112
+    },
+    "mapPos": {
+      "x": 655,
+      "y": 345
+    },
     "exits": [
       {
         "exitNumber": "Exit 1 (East/Canal City)",
@@ -375,16 +461,26 @@
   },
   {
     "id": "st-tenjin-minami",
-    "codes": ["N16"],
+    "codes": [
+      "N16"
+    ],
     "name": {
       "en": "Tenjin-Minami",
       "zh": "天神南",
       "ja": "天神南"
     },
     "neighborhood": "tenjin",
-    "lineIds": ["line-nanakuma"],
-    "coords": { "lat": 33.5889, "lng": 130.4017 },
-    "mapPos": { "x": 455, "y": 345 },
+    "lineIds": [
+      "line-nanakuma"
+    ],
+    "coords": {
+      "lat": 33.5889,
+      "lng": 130.4017
+    },
+    "mapPos": {
+      "x": 455,
+      "y": 345
+    },
     "exits": [
       {
         "exitNumber": "Exit 6 (Elevator)",
@@ -416,16 +512,28 @@
   },
   {
     "id": "st-yakuin",
-    "codes": ["N14", "T02"],
+    "codes": [
+      "N14",
+      "T02"
+    ],
     "name": {
       "en": "Yakuin",
       "zh": "藥院",
       "ja": "薬院"
     },
     "neighborhood": "tenjin",
-    "lineIds": ["line-nanakuma", "line-nishitetsu"],
-    "coords": { "lat": 33.5818, "lng": 130.4018 },
-    "mapPos": { "x": 305, "y": 420 },
+    "lineIds": [
+      "line-nanakuma",
+      "line-nishitetsu"
+    ],
+    "coords": {
+      "lat": 33.5818,
+      "lng": 130.4018
+    },
+    "mapPos": {
+      "x": 305,
+      "y": 420
+    },
     "exits": [
       {
         "exitNumber": "Exit 1 / Nishitetsu Transfer",
@@ -453,16 +561,26 @@
   },
   {
     "id": "st-gofukumachi",
-    "codes": ["H02"],
+    "codes": [
+      "H02"
+    ],
     "name": {
       "en": "Gofukumachi",
       "zh": "吳服町",
       "ja": "呉服町"
     },
     "neighborhood": "hakata",
-    "lineIds": ["line-hakozaki"],
-    "coords": { "lat": 33.5978, "lng": 130.4106 },
-    "mapPos": { "x": 635, "y": 88 },
+    "lineIds": [
+      "line-hakozaki"
+    ],
+    "coords": {
+      "lat": 33.5978,
+      "lng": 130.4106
+    },
+    "mapPos": {
+      "x": 635,
+      "y": 88
+    },
     "exits": [
       {
         "exitNumber": "Exit 1",
@@ -490,16 +608,26 @@
   },
   {
     "id": "st-hakozaki-miyamae",
-    "codes": ["H05"],
+    "codes": [
+      "H05"
+    ],
     "name": {
       "en": "Hakozaki-Miyamae",
       "zh": "箱崎宮前",
       "ja": "箱崎宮前"
     },
     "neighborhood": "hakata",
-    "lineIds": ["line-hakozaki"],
-    "coords": { "lat": 33.6147, "lng": 130.4227 },
-    "mapPos": { "x": 825, "y": 88 },
+    "lineIds": [
+      "line-hakozaki"
+    ],
+    "coords": {
+      "lat": 33.6147,
+      "lng": 130.4227
+    },
+    "mapPos": {
+      "x": 825,
+      "y": 88
+    },
     "exits": [
       {
         "exitNumber": "Exit 1",
@@ -527,16 +655,26 @@
   },
   {
     "id": "st-nishitetsu-tenjin",
-    "codes": ["T01"],
+    "codes": [
+      "T01"
+    ],
     "name": {
       "en": "Nishitetsu Fukuoka (Tenjin)",
       "zh": "西鐵福岡（天神）站",
       "ja": "西鉄福岡（天神）駅"
     },
     "neighborhood": "tenjin",
-    "lineIds": ["line-nishitetsu"],
-    "coords": { "lat": 33.5897, "lng": 130.3991 },
-    "mapPos": { "x": 305, "y": 290 },
+    "lineIds": [
+      "line-nishitetsu"
+    ],
+    "coords": {
+      "lat": 33.5897,
+      "lng": 130.3991
+    },
+    "mapPos": {
+      "x": 305,
+      "y": 290
+    },
     "exits": [
       {
         "exitNumber": "2F North / Central Gate",
@@ -568,16 +706,26 @@
   },
   {
     "id": "st-dazaifu",
-    "codes": ["D02"],
+    "codes": [
+      "D02"
+    ],
     "name": {
       "en": "Dazaifu",
       "zh": "太宰府站",
       "ja": "太宰府駅"
     },
     "neighborhood": "daytrip",
-    "lineIds": ["line-nishitetsu"],
-    "coords": { "lat": 33.5186, "lng": 130.5305 },
-    "mapPos": { "x": 465, "y": 545 },
+    "lineIds": [
+      "line-nishitetsu"
+    ],
+    "coords": {
+      "lat": 33.5186,
+      "lng": 130.5305
+    },
+    "mapPos": {
+      "x": 465,
+      "y": 545
+    },
     "exits": [
       {
         "exitNumber": "Main Exit",
@@ -605,16 +753,26 @@
   },
   {
     "id": "st-yanagawa",
-    "codes": ["T39"],
+    "codes": [
+      "T39"
+    ],
     "name": {
       "en": "Nishitetsu Yanagawa",
       "zh": "西鐵柳川站",
       "ja": "西鉄柳川駅"
     },
     "neighborhood": "daytrip",
-    "lineIds": ["line-nishitetsu"],
-    "coords": { "lat": 33.1684, "lng": 130.4150 },
-    "mapPos": { "x": 220, "y": 545 },
+    "lineIds": [
+      "line-nishitetsu"
+    ],
+    "coords": {
+      "lat": 33.1684,
+      "lng": 130.415
+    },
+    "mapPos": {
+      "x": 220,
+      "y": 545
+    },
     "exits": [
       {
         "exitNumber": "East / West Exit",
@@ -642,16 +800,26 @@
   },
   {
     "id": "st-kidonanzoin",
-    "codes": ["JC08"],
+    "codes": [
+      "JC08"
+    ],
     "name": {
       "en": "Kidonanzoin-mae",
       "zh": "城戶南藏院前站",
       "ja": "城戸南蔵院前駅"
     },
     "neighborhood": "daytrip",
-    "lineIds": ["line-jr-kyushu"],
-    "coords": { "lat": 33.6213, "lng": 130.5737 },
-    "mapPos": { "x": 1020, "y": 310 },
+    "lineIds": [
+      "line-jr-kyushu"
+    ],
+    "coords": {
+      "lat": 33.6213,
+      "lng": 130.5737
+    },
+    "mapPos": {
+      "x": 1020,
+      "y": 310
+    },
     "exits": [
       {
         "exitNumber": "Main Exit",
@@ -679,16 +847,26 @@
   },
   {
     "id": "st-hita",
-    "codes": ["JR"],
+    "codes": [
+      "JR"
+    ],
     "name": {
       "en": "Hita Station (AoT Pilgrimage Hub)",
       "zh": "日田站（進擊的巨人朝聖起點）",
       "ja": "日田駅"
     },
     "neighborhood": "daytrip",
-    "lineIds": ["line-jr-kyushu"],
-    "coords": { "lat": 33.3177, "lng": 130.9388 },
-    "mapPos": { "x": 860, "y": 525 },
+    "lineIds": [
+      "line-jr-kyushu"
+    ],
+    "coords": {
+      "lat": 33.3177,
+      "lng": 130.9388
+    },
+    "mapPos": {
+      "x": 860,
+      "y": 525
+    },
     "exits": [
       {
         "exitNumber": "South Plaza (Levi Statue!)",
@@ -724,16 +902,26 @@
   },
   {
     "id": "st-yufuin",
-    "codes": ["JR"],
+    "codes": [
+      "JR"
+    ],
     "name": {
       "en": "Yufuin (JR Limited Express)",
       "zh": "由布院站（JR 特急）",
       "ja": "由布院駅"
     },
     "neighborhood": "daytrip",
-    "lineIds": ["line-jr-kyushu"],
-    "coords": { "lat": 33.2625, "lng": 131.3550 },
-    "mapPos": { "x": 1045, "y": 545 },
+    "lineIds": [
+      "line-jr-kyushu"
+    ],
+    "coords": {
+      "lat": 33.2625,
+      "lng": 131.355
+    },
+    "mapPos": {
+      "x": 1045,
+      "y": 545
+    },
     "exits": [
       {
         "exitNumber": "Main Exit",
@@ -756,6 +944,52 @@
       "toHakataFareYen": 5190,
       "toTenjinMinutes": 145,
       "toTenjinFareYen": 5400
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-mojiko",
+    "codes": [
+      "JA31"
+    ],
+    "name": {
+      "en": "JR Mojiko Station (Mojiko Retro & Karato Ferry)",
+      "zh": "JR 門司港站（門司港懷舊區・關門汽船往唐戶市場）",
+      "ja": "門司港"
+    },
+    "neighborhood": "daytrip",
+    "lineIds": [
+      "line-jr-kyushu"
+    ],
+    "coords": {
+      "lat": 33.9455,
+      "lng": 130.9617
+    },
+    "mapPos": {
+      "x": 675,
+      "y": 545
+    },
+    "exits": [
+      {
+        "exitNumber": "Main Exit (正面口)",
+        "landmark": {
+          "en": "Mojiko Retro, Former Mitsui Club & Kanmon Ferry Pier (3 min walk)",
+          "zh": "門司港懷舊區、舊門司三井俱樂部、往唐戶市場關門汽船棧橋（步行 3 分）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toHakataMinutes": 65,
+      "toHakataFareYen": 1500
+    },
+    "transferNotes": {
+      "en": "JR Limited Express Sonic to Kokura (~45m) + Kagoshima Line to Mojiko (~13m), OR direct JR Rapid (~80m, ¥1,500; covered by JR Northern Kyushu Pass!). Ferry to Karato Market: 5m, ¥400.",
+      "zh": "博多搭 JR 特急 Sonic 至小倉（45 分）轉鹿兒島本線至門司港（13 分），或搭 JR 快速直達（約 80 分，JR 北九州周遊券可搭！）；站旁步行 3 分搭關門汽船 5 分鐘（¥400）即抵下關唐戶市場。"
     },
     "isSampleFare": true
   }

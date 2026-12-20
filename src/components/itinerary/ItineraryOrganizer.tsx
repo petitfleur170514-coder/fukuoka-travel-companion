@@ -27,6 +27,7 @@ import {
   Info,
   BookOpen,
   ExternalLink,
+  MapPin,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -46,6 +47,11 @@ import { analyzeDayDiagnostics, getContextualSuggestions } from '../../logic/dia
 import { BilingualText } from '../common/BilingualText';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 import { externalSourceService } from '../../services/externalSourceService';
+import {
+  buildHotelGoogleMapsUrl,
+  buildPlaceGoogleMapsUrl,
+  GROUP_GOOGLE_MAPS_LIST_URL,
+} from '../../logic/maps';
 
 interface ItineraryOrganizerProps {
   dataset: AppDataset;
@@ -329,6 +335,16 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          <a
+            href={GROUP_GOOGLE_MAPS_LIST_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-2 text-xs font-extrabold text-emerald-900 hover:bg-emerald-600 hover:text-white transition"
+          >
+            <MapPin className="h-3.5 w-3.5" />
+            {t('Our Maps List', '我們地圖清單', lang)}
+            <ExternalLink className="h-3 w-3" />
+          </a>
           {undoSnapshot && undoSnapshot.dayId === selectedDay.id && (
             <button
               onClick={undoOptimization}
@@ -505,14 +521,51 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                             )}
                           </div>
 
-                          <h4 className="text-sm font-extrabold text-slate-900">
-                            {label.title}
-                            {label.ja && (
-                              <span className="ml-1.5 text-xs font-medium text-slate-500">
-                                ({label.ja})
-                              </span>
-                            )}
-                          </h4>
+                          {(() => {
+                            const mapsUrl = linkedPlace
+                              ? buildPlaceGoogleMapsUrl(linkedPlace)
+                              : item.kind === 'hotel'
+                                ? (() => {
+                                    const h =
+                                      dataset.hotelsData.hotels.find((x) => x.id === item.hotelId) ??
+                                      activeHotel;
+                                    return h ? buildHotelGoogleMapsUrl(h) : null;
+                                  })()
+                                : null;
+
+                            if (mapsUrl) {
+                              return (
+                                <a
+                                  href={mapsUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="group inline-flex items-baseline gap-1.5 text-sm font-extrabold text-slate-900 hover:text-emerald-700 transition"
+                                  title={t('Open in Google Maps', '點擊開啟 Google Maps 導航', lang)}
+                                >
+                                  <span className="group-hover:underline">
+                                    {label.title}
+                                    {label.ja && (
+                                      <span className="ml-1.5 text-xs font-medium text-slate-500">
+                                        ({label.ja})
+                                      </span>
+                                    )}
+                                  </span>
+                                  <MapPin className="h-3.5 w-3.5 text-emerald-600 shrink-0 self-center" />
+                                </a>
+                              );
+                            }
+
+                            return (
+                              <h4 className="text-sm font-extrabold text-slate-900">
+                                {label.title}
+                                {label.ja && (
+                                  <span className="ml-1.5 text-xs font-medium text-slate-500">
+                                    ({label.ja})
+                                  </span>
+                                )}
+                              </h4>
+                            );
+                          })()}
                           <p className="text-xs text-slate-600">{label.subtitle}</p>
 
                           {/* Inline Payment Badge + Cross-Tab Quick Links */}
@@ -541,6 +594,17 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                                   🆓 {t('Free', '免費', lang)}
                                 </span>
                               )}
+
+                              <a
+                                href={buildPlaceGoogleMapsUrl(linkedPlace)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-0.5 rounded-md bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-800 hover:bg-emerald-600 hover:text-white transition"
+                              >
+                                <MapPin className="h-3 w-3" />
+                                Maps
+                                <ExternalLink className="h-2.5 w-2.5" />
+                              </a>
 
                               <button
                                 onClick={() =>

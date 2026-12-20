@@ -52,6 +52,7 @@ export const TAG_LABELS: Record<string, LocalizedText> = {
   'hidden-gem': { en: 'Hidden Gem', zh: '小眾特色' },
   'aot-merch': { en: '⚔️ Attack on Titan', zh: '⚔️ 進擊的巨人朝聖／周邊' },
   'viral-hit': { en: '🔥 YT / Threads Viral', zh: '🔥 YT／Threads 爆紅' },
+  'group-wishlist': { en: '⭐ Our Google Maps List', zh: '⭐ 我們清單（24點）' },
 };
 
 export const PERK_LABELS: Record<string, LocalizedText> = {
