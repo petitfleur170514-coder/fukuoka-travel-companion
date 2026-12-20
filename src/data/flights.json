@@ -1,0 +1,197 @@
+[
+  {
+    "id": "flight-outbound-khh",
+    "direction": "outbound",
+    "airline": {
+      "en": "EVA Air — Kaohsiung Departure (Economy Basic S)",
+      "zh": "長榮航空 — 高雄出發（經濟艙 基本 Basic S）",
+      "ja": "エバー航空（高雄発）"
+    },
+    "flightNumber": "BR120",
+    "departureAirport": {
+      "code": "KHH",
+      "name": {
+        "en": "Kaohsiung International Airport",
+        "zh": "高雄小港國際機場",
+        "ja": "高雄国際空港"
+      },
+      "terminal": "International Terminal (I航廈)",
+      "timezone": "TST (UTC+8)",
+      "localTime": "15:30",
+      "date": "2027-01-28"
+    },
+    "arrivalAirport": {
+      "code": "FUK",
+      "name": {
+        "en": "Fukuoka Airport (International Terminal)",
+        "zh": "福岡機場（國際線航廈）",
+        "ja": "福岡空港 国際線ターミナル"
+      },
+      "terminal": "International Terminal (I航廈)",
+      "timezone": "JST (UTC+9)",
+      "localTime": "18:55",
+      "date": "2027-01-28"
+    },
+    "durationMinutes": 145,
+    "baggageAllowance": {
+      "en": "EVA Economy Basic (S): 1×23 kg checked · 7 kg carry-on (Verify on e-ticket)",
+      "zh": "長榮經濟艙基本 Basic (S)：託運 1 件 23 公斤 · 手提 7 公斤（請依電子機票核對）"
+    },
+    "checkInWindow": {
+      "en": "Arrive KHH by 13:00 (2.5 hrs prior; counter closes 60 min before departure)",
+      "zh": "建議 13:00 前抵達高雄小港機場報到（起飛前 60 分鐘關櫃）"
+    },
+    "bookingReference": "ADD-REF-BR120",
+    "seatNote": "Lands 1 hr before TPE BR102 (19:55) — easy to meet at FUK 1F Access Hall or check in at hotel first!",
+    "alternativeCarriersNote": {
+      "en": "Group sync note: BR120 (KHH) lands at 18:55 JST; BR102 (TPE) lands at 19:55 JST. Coordinate whether to rendezvous at FUK 1F Access Hall or meet directly at your Hakata/Tenjin hotel.",
+      "zh": "旅伴會合提醒：高雄 BR120 於 18:55 抵達、台北 BR102 於 19:55 抵達，相差 1 小時，可約在國際線 1F 交通大廳會合或先赴飯店放行李。"
+    },
+    "isSample": false,
+    "lastVerifiedAt": "2026-12-20"
+  },
+  {
+    "id": "flight-outbound-tpe",
+    "direction": "outbound",
+    "airline": {
+      "en": "EVA Air — Taipei Departure",
+      "zh": "長榮航空 — 台北出發",
+      "ja": "エバー航空（台北発）"
+    },
+    "flightNumber": "BR102",
+    "departureAirport": {
+      "code": "TPE",
+      "name": {
+        "en": "Taiwan Taoyuan International Airport",
+        "zh": "台灣桃園國際機場",
+        "ja": "台湾桃園国際空港"
+      },
+      "terminal": "Terminal 2 (Verify live)",
+      "timezone": "TST (UTC+8)",
+      "localTime": "16:25",
+      "date": "2027-01-28"
+    },
+    "arrivalAirport": {
+      "code": "FUK",
+      "name": {
+        "en": "Fukuoka Airport (International Terminal)",
+        "zh": "福岡機場（國際線航廈）",
+        "ja": "福岡空港 国際線ターミナル"
+      },
+      "terminal": "International Terminal (I航廈)",
+      "timezone": "JST (UTC+9)",
+      "localTime": "19:55",
+      "date": "2027-01-28"
+    },
+    "durationMinutes": 150,
+    "baggageAllowance": {
+      "en": "EVA Economy: Verify fare tier (Basic 1×23 kg / Standard or Up 2×23 kg) · 7 kg carry-on",
+      "zh": "長榮經濟艙：請依票種核對託運額度（Basic 1×23kg / Standard・Up 2×23kg）· 手提 7kg"
+    },
+    "checkInWindow": {
+      "en": "Arrive TPE Terminal 2 by 13:30–14:00 (2.5–3 hrs prior)",
+      "zh": "建議 13:30–14:00 抵達桃園機場第二航廈報到"
+    },
+    "bookingReference": "ADD-REF-BR102",
+    "seatNote": "Arrives 19:55 JST — Direct Bus or Free Shuttle + Kuko Line runs smoothly past 23:00.",
+    "alternativeCarriersNote": {
+      "en": "Late-evening arrival (~20:30–21:00 at hotel): notify hotel reception if checking in after 21:00 using the EN+JP template in the Hotels tab.",
+      "zh": "晚間抵達飯店可能接近 21:00，建議使用「飯店訂房」分頁的英日文晚入住信範本提前通知飯店。"
+    },
+    "isSample": false,
+    "lastVerifiedAt": "2026-12-20"
+  },
+  {
+    "id": "flight-return-khh",
+    "direction": "return",
+    "airline": {
+      "en": "EVA Air — Return to Kaohsiung (Economy Up B)",
+      "zh": "長榮航空 — 返高雄（經濟艙 尊寵 Up B）",
+      "ja": "エバー航空（高雄行）"
+    },
+    "flightNumber": "BR119",
+    "departureAirport": {
+      "code": "FUK",
+      "name": {
+        "en": "Fukuoka Airport (International Terminal)",
+        "zh": "福岡機場（國際線航廈）",
+        "ja": "福岡空港 国際線ターミナル"
+      },
+      "terminal": "International Terminal (I航廈)",
+      "timezone": "JST (UTC+9)",
+      "localTime": "19:55",
+      "date": "2027-02-03"
+    },
+    "arrivalAirport": {
+      "code": "KHH",
+      "name": {
+        "en": "Kaohsiung International Airport",
+        "zh": "高雄小港國際機場",
+        "ja": "高雄国際空港"
+      },
+      "terminal": "International Terminal (I航廈)",
+      "timezone": "TST (UTC+8)",
+      "localTime": "22:00",
+      "date": "2027-02-03"
+    },
+    "durationMinutes": 185,
+    "baggageAllowance": {
+      "en": "EVA Economy Up (B): 2×23 kg checked (great for souvenirs!) · Keep tax-free items accessible before bag drop",
+      "zh": "長榮經濟艙尊寵 Up (B)：託運 2 件各 23 公斤（伴手禮超好買！）· 託運前務必保留免稅商品待查驗"
+    },
+    "checkInWindow": {
+      "en": "Arrive FUK International by 16:55 JST (3 hrs early) for Post-Nov 2026 Tax-Free verification before check-in",
+      "zh": "建議 16:55 前抵達福岡國際線大廳（起飛前 3 小時），務必於「託運前」完成 2026/11 新制退稅查驗"
+    },
+    "bookingReference": "ADD-REF-BR119",
+    "seatNote": "Departs 1 hr before BR101 (20:55) — all 3 travelers can head to FUK together around 16:30!",
+    "isSample": false,
+    "lastVerifiedAt": "2026-12-20"
+  },
+  {
+    "id": "flight-return-tpe",
+    "direction": "return",
+    "airline": {
+      "en": "EVA Air — Return to Taipei",
+      "zh": "長榮航空 — 返台北",
+      "ja": "エバー航空（台北行）"
+    },
+    "flightNumber": "BR101",
+    "departureAirport": {
+      "code": "FUK",
+      "name": {
+        "en": "Fukuoka Airport (International Terminal)",
+        "zh": "福岡機場（國際線航廈）",
+        "ja": "福岡空港 国際線ターミナル"
+      },
+      "terminal": "International Terminal (I航廈)",
+      "timezone": "JST (UTC+9)",
+      "localTime": "20:55",
+      "date": "2027-02-03"
+    },
+    "arrivalAirport": {
+      "code": "TPE",
+      "name": {
+        "en": "Taiwan Taoyuan International Airport",
+        "zh": "台灣桃園國際機場",
+        "ja": "台湾桃園国際空港"
+      },
+      "terminal": "Terminal 2 (Verify live)",
+      "timezone": "TST (UTC+8)",
+      "localTime": "22:40",
+      "date": "2027-02-03"
+    },
+    "durationMinutes": 165,
+    "baggageAllowance": {
+      "en": "Verify EVA fare tier checked allowance · Keep tax-free goods unopened until departure verification",
+      "zh": "請依長榮票種核對託運額度 · 消耗品免稅商品離境前切勿拆封"
+    },
+    "checkInWindow": {
+      "en": "Arrive FUK International by 17:30–17:55 JST (or ride with BR119 companions at 16:30)",
+      "zh": "建議 17:30–17:55 前抵達福岡國際線（也可與搭 BR119 的旅伴 16:30 一同前往機場）"
+    },
+    "bookingReference": "ADD-REF-BR101",
+    "isSample": false,
+    "lastVerifiedAt": "2026-12-20"
+  }
+]

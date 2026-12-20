@@ -1,0 +1,164 @@
+[
+  {
+    "id": "line-kuko",
+    "code": "K",
+    "operator": "subway",
+    "name": {
+      "en": "Kuko (Airport) Line",
+      "zh": "地下鐵機場線",
+      "ja": "福岡市地下鉄 空港線"
+    },
+    "color": "#EA580C",
+    "textColor": "#FFFFFF",
+    "description": {
+      "en": "Fukuoka's main east-west spine linking Fukuoka Airport (Domestic), Hakata, Nakasu-Kawabata, Tenjin, Ohori Park, and Tojinmachi.",
+      "zh": "福岡最重要的東西向主軸，直連福岡機場（國內線）、博多、中洲川端、天神、大濠公園與唐人町。",
+      "ja": "福岡空港〜博多〜天神〜姪浜を結ぶ主要路線"
+    },
+    "stationIds": [
+      "st-tojinmachi",
+      "st-ohorikoen",
+      "st-tenjin",
+      "st-nakasu-kawabata",
+      "st-gion",
+      "st-hakata",
+      "st-fukuoka-airport"
+    ],
+    "typicalFrequency": {
+      "en": "Every 4–8 min",
+      "zh": "每 4–8 分鐘一班"
+    },
+    "contactlessSupported": true,
+    "notes": {
+      "en": "Contactless credit card tap-to-ride accepted at all gates (¥640 daily cap across all 3 subway lines).",
+      "zh": "全線支援感應式信用卡刷卡進站（三條地下鐵合併每日上限 ¥640）。"
+    }
+  },
+  {
+    "id": "line-hakozaki",
+    "code": "H",
+    "operator": "subway",
+    "name": {
+      "en": "Hakozaki Line",
+      "zh": "地下鐵箱崎線",
+      "ja": "福岡市地下鉄 箱崎線"
+    },
+    "color": "#2563EB",
+    "textColor": "#FFFFFF",
+    "description": {
+      "en": "Branches north from Nakasu-Kawabata toward Gofukumachi, Hakozaki Shrine, and Kaizuka.",
+      "zh": "自中洲川端站向北延伸，通往吳服町、箱崎宮前與貝塚。",
+      "ja": "中洲川端〜貝塚を結ぶ路線"
+    },
+    "stationIds": [
+      "st-nakasu-kawabata",
+      "st-gofukumachi",
+      "st-hakozaki-miyamae"
+    ],
+    "typicalFrequency": {
+      "en": "Every 7–10 min",
+      "zh": "每 7–10 分鐘一班"
+    },
+    "contactlessSupported": true,
+    "notes": {
+      "en": "Some trains run through directly onto the Kuko Line toward Tenjin and Meinohama.",
+      "zh": "部分班次直通機場線往天神與姪濱方向。"
+    }
+  },
+  {
+    "id": "line-nanakuma",
+    "code": "N",
+    "operator": "subway",
+    "name": {
+      "en": "Nanakuma Line",
+      "zh": "地下鐵七隈線",
+      "ja": "福岡市地下鉄 七隈線"
+    },
+    "color": "#15803D",
+    "textColor": "#FFFFFF",
+    "description": {
+      "en": "Extended directly into Hakata Station! Connects Hakata, Kushida Shrine (Canal City), Tenjin-Minami, and Yakuin effortlessly.",
+      "zh": "已延伸直達博多站！串聯博多、櫛田神社前（運河城）、天神南與藥院，轉乘超順暢。",
+      "ja": "博多〜櫛田神社前〜天神南〜橋本を結ぶ路線"
+    },
+    "stationIds": [
+      "st-yakuin",
+      "st-tenjin-minami",
+      "st-kushida-shrine",
+      "st-hakata"
+    ],
+    "typicalFrequency": {
+      "en": "Every 4–8 min",
+      "zh": "每 4–8 分鐘一班"
+    },
+    "contactlessSupported": true,
+    "notes": {
+      "en": "Fastest subway stop for Canal City Hakata & Kushida Shrine is Kushida Shrine Station (N17).",
+      "zh": "前往博多運河城與櫛田神社最方便的一站是「櫛田神社前站 (N17)」。"
+    }
+  },
+  {
+    "id": "line-jr-kyushu",
+    "code": "JR",
+    "operator": "jr",
+    "name": {
+      "en": "JR Kyushu Hub (Shinkansen & Limited Express)",
+      "zh": "JR 九州鐵路（新幹線・特急列車）",
+      "ja": "JR九州（新幹線・特急）"
+    },
+    "color": "#DC2626",
+    "textColor": "#FFFFFF",
+    "description": {
+      "en": "Depart from Hakata Station for Yufuin (Yufuin no Mori), Beppu, Kumamoto (Shinkansen), Kokura, and Nanzoin (Kidonanzoin-mae).",
+      "zh": "自博多站出發，可搭由布院之森往由布院、特急往別府、新幹線往熊本，以及往南藏院（城戶南藏院前）。",
+      "ja": "博多駅発：由布院・別府・熊本・南蔵院方面"
+    },
+    "stationIds": [
+      "st-hakata",
+      "st-kidonanzoin",
+      "st-hita",
+      "st-yufuin"
+    ],
+    "typicalFrequency": {
+      "en": "Varies by limited express / local train (Reserve Yufuin no Mori early)",
+      "zh": "依特急與普通車時刻而異（由布院之森務必提早劃位）"
+    },
+    "contactlessSupported": false,
+    "notes": {
+      "en": "Does NOT share the Fukuoka Subway ¥640 cap. Use IC cards for local JR or JR Kyushu Rail Pass / reserved tickets for express.",
+      "zh": "不納入福岡地下鐵 ¥640 上限。近郊可刷 IC 卡，長途特急建議搭配 JR 九州鐵路周遊券或指定席。"
+    }
+  },
+  {
+    "id": "line-nishitetsu",
+    "code": "T",
+    "operator": "nishitetsu",
+    "name": {
+      "en": "Nishitetsu Tenjin-Omuta & Dazaifu Line",
+      "zh": "西鐵天神大牟田線・太宰府線",
+      "ja": "西鉄天神大牟田線・太宰府線"
+    },
+    "color": "#0284C7",
+    "textColor": "#FFFFFF",
+    "description": {
+      "en": "Departs from Nishitetsu Fukuoka (Tenjin) Station — the easiest rail gateway to Dazaifu Tenmangu Shrine and Yanagawa canal punting.",
+      "zh": "自西鐵福岡（天神）站出發，是前往太宰府天滿宮與柳川遊船最順路的私鐵路線。",
+      "ja": "西鉄福岡（天神）駅発：太宰府・柳川方面"
+    },
+    "stationIds": [
+      "st-nishitetsu-tenjin",
+      "st-yakuin",
+      "st-dazaifu",
+      "st-yanagawa"
+    ],
+    "typicalFrequency": {
+      "en": "Every 10–15 min (Transfer at Futsukaichi for Dazaifu; direct trains available)",
+      "zh": "每 10–15 分鐘一班（多數於二日市轉太宰府線，亦有直達車）"
+    },
+    "contactlessSupported": true,
+    "notes": {
+      "en": "Nishitetsu supports IC cards and contactless tap on select gates; separate fare from Fukuoka Subway.",
+      "zh": "支援 IC 卡與部分感應刷卡；車資與福岡市地下鐵分開計算。"
+    }
+  }
+]

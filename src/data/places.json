@@ -1,0 +1,842 @@
+[
+  {
+    "id": "place-hita-aot-annex",
+    "name": {
+      "en": "Attack on Titan in HITA Museum ANNEX (Sapporo Beer Kyushu Hita Brewery)",
+      "zh": "進擊的巨人 in HITA 博物館 ANNEX（札幌啤酒九州日田工廠）",
+      "ja": "進撃の巨人 in HITA ミュージアム ANNEX（サッポロビール九州日田工場）"
+    },
+    "description": {
+      "en": "Expanded Attack on Titan gallery inside Sapporo Beer Kyushu Hita Brewery displaying original Hajime Isayama manuscripts, story commentary, and exclusive merchandise.",
+      "zh": "位於札幌啤酒九州日田工廠內的進擊的巨人 ANNEX 館，展出大量諫山創老師原畫手稿、創作解說與限定周邊，順遊啤酒廠。"
+    },
+    "address": {
+      "en": "6979 Takase, Hita, Oita",
+      "zh": "大分縣日田市高瀨 6979（札幌啤酒九州日田工廠內）",
+      "ja": "〒877-0054 大分県日田市高瀬6979 サッポロビール九州日田工場内"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "Hita Station (~10 min drive / taxi)",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 90,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": { "en": "10:00–17:00 (Verify brewery & museum holiday calendar)", "zh": "10:00–17:00（出發前請核對工廠與展館休館日）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "family-friendly"],
+    "coords": { "lat": 33.3069, "lng": 130.9469 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-hita-aot-museum",
+    "name": {
+      "en": "Attack on Titan in HITA Museum (Michi-no-Eki Mizube-no-Sato Oyama)",
+      "zh": "進擊的巨人 in HITA 博物館（道之驛 水邊之鄉大山）",
+      "ja": "進撃の巨人 in HITA ミュージアム（道の駅 水辺の郷おおやま）"
+    },
+    "description": {
+      "en": "Original Hita museum in Hajime Isayama's hometown Oyama—showcasing his childhood sketches, desk replica, and AR photo spots. Close to Oyama Dam statues!",
+      "zh": "諫山創故鄉大山町的進擊的巨人本館，重現老師工作室與珍貴早期畫作，旁邊就是道之驛可吃午餐，也鄰近大山大壩幼年三人組銅像！"
+    },
+    "address": {
+      "en": "4106 Nishioyama, Oyamamachi, Hita, Oita",
+      "zh": "大分縣日田市大山町西大山 4106（道之驛 水邊之鄉大山）",
+      "ja": "〒877-0201 大分県日田市大山町西大山4106 道の駅 水辺の郷おおやま"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "Hita Station (~20 min drive)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 90,
+    "priceTier": "Free",
+    "openingHours": {
+      "open": "09:30",
+      "close": "16:00",
+      "text": { "en": "09:30–16:00 weekdays / until 17:00 weekends (Verify live)", "zh": "平日 09:30–16:00／假日 09:30–17:00（請核對官網）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "local-food", "family-friendly"],
+    "coords": { "lat": 33.2496, "lng": 130.9675 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-hita-tree-on-hill",
+    "name": {
+      "en": "Taira-baru Beautiful Forest Park (Tree on the Hill)",
+      "zh": "田來原美麗森林造景公園（山丘上的樹）",
+      "ja": "田来原美しい森づくり公園（丘の上の木）"
+    },
+    "description": {
+      "en": "Scenic hilltop meadow in Maetsue, Okuhita featuring the iconic lone tree evoking the beloved 'Tree on the Hill' scene from Attack on Titan.",
+      "zh": "位於奧日田前津江的靜謐山丘草原，因酷似《進擊的巨人》經典名場面「山丘上的樹」成為必訪朝聖打卡點。"
+    },
+    "address": {
+      "en": "Ono, Maetsuemachi, Hita, Oita",
+      "zh": "大分縣日田市前津江町大野",
+      "ja": "〒877-0212 大分県日田市前津江町大野 田来原美しい森づくり公園"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "Car / Charter (~30 min from Oyama)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 45,
+    "priceTier": "Free",
+    "openingHours": {
+      "open": "08:00",
+      "close": "17:30",
+      "text": { "en": "Daylight hours (Bring winter windproof layers in late Jan!)", "zh": "白天皆可參觀（1 月底山區風大偏冷，請留意路面結冰與保暖）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["family-friendly"],
+    "coords": { "lat": 33.2208, "lng": 130.9035 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-hita-forest-adventure",
+    "name": {
+      "en": "Forest Adventure Okuhita (Forest Zipline)",
+      "zh": "森林空中滑索・奧日田（Forest Adventure）",
+      "ja": "フォレストアドベンチャー・奥日田"
+    },
+    "description": {
+      "en": "Thrilling treetop zipline & canopy adventure course right beside Taira-baru Park—feel like using ODM gear in the forest! Check late-Jan winter open dates before going.",
+      "zh": "緊鄰田來原公園的森林高空滑索冒險樂園，體驗彷彿立體機動裝置穿梭樹林的快感！注意：1 月底屬冬季，務必先查官網冬季營業日與預約。"
+    },
+    "address": {
+      "en": "64-1 Ono, Maetsuemachi, Hita, Oita",
+      "zh": "大分縣日田市前津江町大野 64-1",
+      "ja": "〒877-0212 大分県日田市前津江町大野64-1"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "Car / Charter (Adjacent to Taira-baru Park)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "09:00",
+      "close": "15:00",
+      "text": { "en": "09:00–15:00 last check-in (Check winter Jan/Feb operating schedule & reserve!)", "zh": "09:00–15:00 最終報到（1–2 月冬季請務必核對開放日並提前預約！）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["family-friendly"],
+    "coords": { "lat": 33.2194, "lng": 130.9022 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-kushida-shrine",
+    "name": {
+      "en": "Kushida Shrine",
+      "zh": "櫛田神社",
+      "ja": "櫛田神社"
+    },
+    "description": {
+      "en": "Hakata's beloved guardian shrine displaying a massive ornamental Hakata Gion Yamakasa float year-round.",
+      "zh": "博多總鎮守，境內全年展示壯觀的博多祇園山笠彩飾山車，免費參拜。"
+    },
+    "address": {
+      "en": "1-41 Kamikawabata-machi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區上川端町 1-41",
+      "ja": "〒812-0026 福岡県福岡市博多区上川端町1-41"
+    },
+    "category": "landmark",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Exit 2",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 45,
+    "priceTier": "Free",
+    "openingHours": {
+      "open": "04:00",
+      "close": "22:00",
+      "text": { "en": "Grounds 04:00–22:00 (Daily)", "zh": "境內 04:00–22:00（全年無休）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["family-friendly"],
+    "coords": { "lat": 33.5931, "lng": 130.4105 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-ohori-park",
+    "name": {
+      "en": "Ohori Park & Japanese Garden",
+      "zh": "大濠公園與日本庭園",
+      "ja": "大濠公園・日本庭園"
+    },
+    "description": {
+      "en": "Scenic 2 km lakeside promenade, boat rentals, lakeside Starbucks, and tranquil Japanese Garden.",
+      "zh": "福岡最美湖濱公園，適合散步喝湖景星巴克、賞櫻並順遊優雅的日本庭園。"
+    },
+    "address": {
+      "en": "1-2 Ohorikoen, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區大濠公園 1-2",
+      "ja": "〒810-0051 福岡県福岡市中央区大濠公園1-2"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Exit 3 / Exit 6",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 90,
+    "priceTier": "Free",
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": { "en": "Park 24h · Japanese Garden 09:00–17:00 (Closed Mon)", "zh": "公園 24 小時 · 日本庭園 09:00–17:00（週一公休）" }
+    },
+    "closedDays": [1],
+    "reservationRequired": false,
+    "tags": ["family-friendly", "coffee-dessert"],
+    "coords": { "lat": 33.5861, "lng": 130.3764 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-fukuoka-art-museum",
+    "name": {
+      "en": "Fukuoka Art Museum",
+      "zh": "福岡市美術館",
+      "ja": "福岡市美術館"
+    },
+    "description": {
+      "en": "Inside Ohori Park; home to Yayoi Kusama's iconic yellow pumpkin, Dalí, Miró, and Buddhist art.",
+      "zh": "位於大濠公園南側，必看草間彌生巨型黃南瓜與豐富現代藝術館藏，超棒雨備。"
+    },
+    "address": {
+      "en": "1-6 Ohorikoen, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區大濠公園 1-6",
+      "ja": "〒810-0051 福岡県福岡市中央区大濠公園1-6"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Exit 3",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 75,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:30",
+      "text": { "en": "09:30–17:30 (Closed Mondays)", "zh": "09:30–17:30（週一公休）" }
+    },
+    "closedDays": [1],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "family-friendly"],
+    "coords": { "lat": 33.5841, "lng": 130.3797 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-fukuoka-tower",
+    "name": {
+      "en": "Fukuoka Tower & Momochi Seaside Park",
+      "zh": "福岡塔與海濱百道公園",
+      "ja": "福岡タワー・シーサイドももち海浜公園"
+    },
+    "description": {
+      "en": "234m seaside mirror tower offering panoramic 360° sunset & night views over Hakata Bay.",
+      "zh": "日本最高海濱高塔（234m），黃昏與夜景絕美，下樓即漫步海濱百道沙灘。"
+    },
+    "address": {
+      "en": "2-3-26 Momochihama, Sawara-ku, Fukuoka",
+      "zh": "福岡市早良區百道濱 2-3-26",
+      "ja": "〒814-0001 福岡県福岡市早良区百道浜2-3-26"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-tojinmachi",
+    "recommendedExit": "Exit 3 (+ Bus 306 or 20 min walk)",
+    "walkMinutes": 18,
+    "estimatedDurationMin": 90,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "09:30",
+      "close": "22:00",
+      "text": { "en": "09:30–22:00 (Last entry 21:30)", "zh": "09:30–22:00（最終入場 21:30）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["night-view", "rainy-day", "family-friendly"],
+    "coords": { "lat": 33.5933, "lng": 130.3515 },
+    "source": { "providerId": "klook", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-nakasu-yatai",
+    "name": {
+      "en": "Nakasu Riverside Yatai Stalls",
+      "zh": "中洲屋台街（那珂川河畔）",
+      "ja": "中洲屋台街"
+    },
+    "description": {
+      "en": "Iconic open-air ramen, yakitori, mentaiko omelette & oden stalls lining the Naka River at night.",
+      "zh": "福岡最具代表性的河畔露天屋台，晚上品嚐豚骨拉麵、串燒、明太子玉子燒與關東煮。"
+    },
+    "address": {
+      "en": "1-8 Nakasu, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區中洲 1-8 河畔",
+      "ja": "〒810-0801 福岡県福岡市博多区中洲1-8"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-nakasu-kawabata",
+    "recommendedExit": "Exit 1",
+    "walkMinutes": 6,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "18:00",
+      "close": "23:30",
+      "text": { "en": "18:00–23:30 (Varies by stall & weather; bring JPY cash)", "zh": "18:00–23:30（視天氣與各攤而異，建議備日圓現金）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "night-view"],
+    "coords": { "lat": 33.5906, "lng": 130.4061 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-shinshin-ramen",
+    "name": {
+      "en": "Hakata Ramen ShinShin (Tenjin / Hakata Deitos)",
+      "zh": "博多純情拉麵 ShinShin（天神本店／博多麵街道）",
+      "ja": "博多らーめん ShinShin"
+    },
+    "description": {
+      "en": "Silky, rich yet clean Hakata tonkotsu broth with ultra-thin noodles—a local & Taiwanese favorite.",
+      "zh": "濃郁滑順卻不膩口的經典博多豚骨細麵，深受在地人與台灣旅客喜愛。"
+    },
+    "address": {
+      "en": "3-2-19 Tenjin, Chuo-ku, Fukuoka (Also at Hakata Deitos 2F)",
+      "zh": "福岡市中央區天神 3-2-19（博多站 2F 麵街道亦有分店）",
+      "ja": "〒810-0001 福岡県福岡市中央区天神3-2-19"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Exit 1",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "11:00",
+      "close": "23:00",
+      "text": { "en": "11:00–23:00 (Expect 15–30 min queue at peak meal times)", "zh": "11:00–23:00（用餐尖峰排隊約 15–30 分）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5936, "lng": 130.3970 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-motsunabe-rakutenchi",
+    "name": {
+      "en": "Hakata Motsunabe (Rakutenchi / Yamanaka / Ooyama)",
+      "zh": "博多牛腸鍋（樂天地／山中／大山水炊鍋區）",
+      "ja": "博多もつ鍋（おおやま・楽天地）"
+    },
+    "description": {
+      "en": "Fukuoka's signature collagen-rich beef offal hotpot with garlic chives, cabbage, and champon noodles.",
+      "zh": "福岡靈魂美食牛腸鍋！滿滿韭菜高麗菜配味噌或醬油湯底，最後加拉麵超滿足。"
+    },
+    "address": {
+      "en": "KITTE Hakata B1F / 9F or Tenjin branches",
+      "zh": "博多站 KITTE B1F / 9F 或天神各分店",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街9-1 KITTE博多"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit (KITTE direct)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "11:00",
+      "close": "22:30",
+      "text": { "en": "11:00–22:30 (Solo lunch sets available!)", "zh": "11:00–22:30（提供一人份牛腸鍋套餐！）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5889, "lng": 130.4193 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-fullfull-mentaiko",
+    "name": {
+      "en": "The Full Full Hakata (Warm Mentaiko France Bread)",
+      "zh": "The Full Full Hakata（現烤明太子法國麵包）",
+      "ja": "ザ・フルフル博多"
+    },
+    "description": {
+      "en": "Crisp freshly baked baguette slathered in savory Hakata mentaiko butter—steps from Canal City.",
+      "zh": "超人氣現烤酥脆明太子法國麵包，就在運河城與祇園旁，必買當早餐或下午茶。"
+    },
+    "address": {
+      "en": "9-3 Gionmachi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區祇園町 9-3",
+      "ja": "〒812-0038 福岡県福岡市博多区祇園町9-3"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Exit 1",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 30,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "19:00",
+      "text": { "en": "10:00–19:00 (Closed Tuesdays; verify live)", "zh": "10:00–19:00（週二公休，出發前請核對）" }
+    },
+    "closedDays": [2],
+    "reservationRequired": false,
+    "tags": ["local-food", "coffee-dessert"],
+    "coords": { "lat": 33.5914, "lng": 130.4121 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-fuk-coffee",
+    "name": {
+      "en": "FUK COFFEE (Aviation-Themed Specialty Cafe & Pudding)",
+      "zh": "FUK COFFEE（機場主題精品咖啡與布丁）",
+      "ja": "FUK COFFEE"
+    },
+    "description": {
+      "en": "Playful Fukuoka-airport themed coffee shop famous for firm caramel pudding and latte art.",
+      "zh": "以福岡機場代碼 FUK 打造的文青咖啡廳，必點焦糖布丁加冰淇淋與拿鐵。"
+    },
+    "address": {
+      "en": "6-22 Gionmachi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區祇園町 6-22",
+      "ja": "〒812-0038 福岡県福岡市博多区祇園町6-22"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Exit 2",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 45,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "08:00",
+      "close": "20:00",
+      "text": { "en": "08:00–20:00 (Daily)", "zh": "08:00–20:00（每日營業）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["coffee-dessert", "rainy-day"],
+    "coords": { "lat": 33.5924, "lng": 130.4119 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-hakata-amu-city",
+    "name": {
+      "en": "JR Hakata City & AMU Plaza (Plus Rooftop Tsubame Shrine)",
+      "zh": "JR 博多城 AMU Plaza（含頂樓燕林廣場）",
+      "ja": "JR博多シティ・アミュプラザ博多"
+    },
+    "description": {
+      "en": "Massive station-top complex with Hankyu Dept Store, Tokyu Hands, Pokemon Center, Hakata Menkaido ramen, and rooftop garden.",
+      "zh": "博多站共構巨型商場：阪急百貨、寶可夢中心、博多麵街道、伴手禮街與免費頂樓神社花園。"
+    },
+    "address": {
+      "en": "1-1 Hakataeki Chuogai, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區博多站中央街 1-1",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit (Direct)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 120,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "21:00",
+      "text": { "en": "Shops 10:00–20:00/21:00 · Restaurants until 22:00+", "zh": "商場 10:00–20:00/21:00 · 餐廳至 22:00 後" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "luggage-friendly", "family-friendly"],
+    "coords": { "lat": 33.5900, "lng": 130.4206 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-canal-city",
+    "name": {
+      "en": "Canal City Hakata",
+      "zh": "博多運河城",
+      "ja": "キャナルシティ博多"
+    },
+    "description": {
+      "en": "Entertainment mall with musical fountain shows, Ghibli Donguri Republic, Gundam Base, Muji, and Ramen Stadium.",
+      "zh": "複合式娛樂商場：整點水舞秀、橡子共和國、鋼彈基地、無印良品與 5F 拉麵競技場。"
+    },
+    "address": {
+      "en": "1-2 Sumiyoshi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區住吉 1-2",
+      "ja": "〒812-0018 福岡県福岡市博多区住吉1-2"
+    },
+    "category": "shopping",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Exit 1",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 120,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "21:00",
+      "text": { "en": "Shops 10:00–21:00 · Restaurants 11:00–23:00", "zh": "商店 10:00–21:00 · 餐廳 11:00–23:00" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "family-friendly", "luggage-friendly"],
+    "coords": { "lat": 33.5898, "lng": 130.4109 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-tenjin-underground",
+    "name": {
+      "en": "Tenjin Underground Shopping Mall (Chikagai)",
+      "zh": "天神地下街",
+      "ja": "天神地下街"
+    },
+    "description": {
+      "en": "590m European-styled underground arcade with 150+ fashion, cosmetics, RINGO apple pie, and bakery shops.",
+      "zh": "590 公尺歐風石板地下街，集結 150+ 服飾美妝與 RINGO 蘋果派、Bake 起司塔，雨天首選。"
+    },
+    "address": {
+      "en": "2 Tenjin, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區天神 2 地下 1–3 號",
+      "ja": "〒810-0001 福岡県福岡市中央区天神2 地下1-3号"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Direct from Subway Tenjin / Tenjin-Minami",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:00",
+      "text": { "en": "10:00–20:00 (Cafes open earlier)", "zh": "10:00–20:00（部分咖啡廳較早營業）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "coffee-dessert", "luggage-friendly"],
+    "coords": { "lat": 33.5905, "lng": 130.3994 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-one-fukuoka-parco",
+    "name": {
+      "en": "ONE FUKUOKA BLDG. & Fukuoka PARCO",
+      "zh": "ONE FUKUOKA BLDG. 與福岡 PARCO",
+      "ja": "ONE FUKUOKA BLDG.・福岡パルコ"
+    },
+    "description": {
+      "en": "Tenjin's newest flagship landmark (opened 2025) paired with PARCO's trendy Japanese fashion, anime, and Kiwamiya Hamburg.",
+      "zh": "2025 全新天神地標 ONE FUKUOKA 大樓搭配相鄰的 PARCO（極味屋漢堡排、動漫與潮牌）。"
+    },
+    "address": {
+      "en": "1-11-1 & 2-11-1 Tenjin, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區天神 1-11-1 / 2-11-1",
+      "ja": "〒810-0001 福岡県福岡市中央区天神1-11-1"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Tenjin East / Exit 7 (Direct)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 120,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:30",
+      "text": { "en": "10:00–20:30 (Dining until 22:00)", "zh": "10:00–20:30（餐廳至 22:00）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "local-food"],
+    "coords": { "lat": 33.5913, "lng": 130.3993 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-lalaport-fukuoka",
+    "name": {
+      "en": "LaLaport Fukuoka (Life-Size Nu Gundam)",
+      "zh": "LaLaport 福岡（1:1 等身大 ν 鋼彈）",
+      "ja": "三井ショッピングパーク ららぽーと福岡"
+    },
+    "description": {
+      "en": "Giant shopping complex with the 24.8m moving RX-93ff ν Gundam statue, Gundam Park, and huge food court.",
+      "zh": "必拍 24.8 公尺可動等身大 ν 鋼彈、鋼彈樂園與大型美食商場（從博多搭 JR 竹下站步行或直達巴士）。"
+    },
+    "address": {
+      "en": "6-23-1 Naka, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區那珂 6-23-1",
+      "ja": "〒812-8627 福岡県福岡市博多区那珂6-23-1"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Bus Terminal #13 or JR 1 stop to Takeshita",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 150,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "21:00",
+      "text": { "en": "10:00–21:00 (Hourly Gundam light/motion shows)", "zh": "10:00–21:00（整點有鋼彈演出與夜間光雕）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "family-friendly"],
+    "coords": { "lat": 33.5653, "lng": 130.4398 },
+    "source": { "providerId": "klook", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-dazaifu",
+    "name": {
+      "en": "Dazaifu Tenmangu Shrine & Omotesando",
+      "zh": "太宰府天滿宮與表參道（梅枝餅・隈研吾星巴克）",
+      "ja": "太宰府天満宮"
+    },
+    "description": {
+      "en": "Fukuoka's #1 half-day trip: historic shrine of learning, Kengo Kuma timber Starbucks, and hot umegae-mochi.",
+      "zh": "福岡必訪半日遊！學問之神總本社、隈研吾木構星巴克與現烤熱呼呼梅枝餅。"
+    },
+    "address": {
+      "en": "4-7-1 Saifu, Dazaifu, Fukuoka",
+      "zh": "福岡縣太宰府市宰府 4-7-1",
+      "ja": "〒818-0195 福岡県太宰府市宰府4-7-1"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Dazaifu Station Main Exit",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 180,
+    "priceTier": "Free",
+    "openingHours": {
+      "open": "06:30",
+      "close": "18:30",
+      "text": { "en": "06:30–18:30 (Omotesando shops ~09:30–17:00)", "zh": "06:30–18:30（表參道店家約 09:30–17:00）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "family-friendly", "coffee-dessert"],
+    "coords": { "lat": 33.5215, "lng": 130.5349 },
+    "source": { "providerId": "kkday", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-yanagawa",
+    "name": {
+      "en": "Yanagawa Canal Punting & Steamed Eel (Unagi)",
+      "zh": "柳川遊船與蒸籠鰻魚飯",
+      "ja": "柳川川下り・うなぎせいろ蒸し"
+    },
+    "description": {
+      "en": "Drift along willow-lined Edo canals with singing boatmen, then savor Yanagawa's famous steamed unagi rice.",
+      "zh": "搭乘人力搖櫓船聽船夫唱歌穿梭水鄉運河，下船必吃百年名物蒸籠鰻魚飯。"
+    },
+    "address": {
+      "en": "Mitsuhashimachi, Yanagawa, Fukuoka",
+      "zh": "福岡縣柳川市三橋町（西鐵柳川站接駁）",
+      "ja": "〒832-0822 福岡県柳川市三橋町下百町"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yanagawa",
+    "recommendedExit": "Nishitetsu Yanagawa Shuttle",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 210,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "09:30",
+      "close": "16:30",
+      "text": { "en": "Boats ~09:30–16:30 (Pair with Dazaifu via Nishitetsu!)", "zh": "遊船約 09:30–16:30（最適合與太宰府串成一日遊）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "family-friendly"],
+    "coords": { "lat": 33.1628, "lng": 130.4058 },
+    "source": { "providerId": "kkday", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-nanzoin",
+    "name": {
+      "en": "Nanzoin Temple (41m Bronze Reclining Buddha)",
+      "zh": "南藏院（世界最大青銅臥佛）",
+      "ja": "南蔵院"
+    },
+    "description": {
+      "en": "Peaceful hillside temple just 22 min by JR from Hakata, home to a monumental 41m reclining bronze Buddha.",
+      "zh": "從博多搭 JR 僅 22 分鐘即可抵達的山林秘境寺院，必看壯觀 41 公尺青銅臥佛（請著得體服裝並遵守寺規）。"
+    },
+    "address": {
+      "en": "1035 Sasaguri, Kasuya-gun, Fukuoka",
+      "zh": "福岡縣糟屋郡篠栗町大字篠栗 1035",
+      "ja": "〒811-2405 福岡県糟屋郡篠栗町大字篠栗1035"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-kidonanzoin",
+    "recommendedExit": "Main Exit",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 120,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "09:00",
+      "close": "16:30",
+      "text": { "en": "09:00–16:30 (Respect dress code & quiet signage)", "zh": "09:00–16:30（請留意服儀與安靜參拜規定）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["family-friendly"],
+    "coords": { "lat": 33.6197, "lng": 130.5730 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-yufuin",
+    "name": {
+      "en": "Yufuin Onsen Village & Kinrin Lake (Full-Day Trip)",
+      "zh": "由布院溫泉街與金鱗湖（全日遊）",
+      "ja": "由布院・湯の坪街道・金鱗湖"
+    },
+    "description": {
+      "en": "Charming hot-spring valley ringed by Mt. Yufu—accessible via JR Yufuin no Mori (~2h15m) or Klook/KKday bus tour.",
+      "zh": "九州夢幻溫泉小鎮！逛湯之坪街道、史努比茶屋、金鱗湖晨霧，可搭由布院之森或跟一日遊。"
+    },
+    "address": {
+      "en": "Yufuincho Kawakami, Yufu, Oita",
+      "zh": "大分縣由布市湯布院町川上",
+      "ja": "〒879-5102 大分県由布市湯布院町川上"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "recommendedExit": "Yufuin Station Main Exit",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 360,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:30",
+      "text": { "en": "Shops ~09:30–17:30 (Full day from Hakata)", "zh": "商店街約 09:30–17:30（建議留整天）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["local-food", "coffee-dessert", "family-friendly"],
+    "coords": { "lat": 33.2665, "lng": 131.3694 },
+    "source": { "providerId": "klook", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-itoshima",
+    "name": {
+      "en": "Itoshima Coast (Sakurai Futamigaura White Torii & Cafes)",
+      "zh": "糸島海岸（櫻井二見浦白色鳥居・海景咖啡）",
+      "ja": "糸島・桜井二見ヶ浦（夫婦岩）"
+    },
+    "description": {
+      "en": "Breezy coastal peninsula west of Fukuoka with the white sea torii gate, oceanfront cafes, and palm swings.",
+      "zh": "福岡西郊絕美海岸線，必拍海中白色鳥居與夫婦岩、海景鬆餅咖啡與椰子樹鞦韆（天神高速巴士或包車一日遊）。"
+    },
+    "address": {
+      "en": "Shimasakurai, Itoshima, Fukuoka",
+      "zh": "福岡縣糸島市志摩櫻井",
+      "ja": "〒819-1304 福岡県糸島市志摩桜井"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-nishitetsu-tenjin",
+    "recommendedExit": "Tenjin Highway Bus / Tour Pickup",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 270,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "18:00",
+      "text": { "en": "Best 10:00–Sunset (Check West Coast Liner bus or KKday tour)", "zh": "建議 10:00 至夕陽時段（可搭西海岸巴士或一日遊）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["coffee-dessert", "night-view"],
+    "coords": { "lat": 33.6407, "lng": 130.1973 },
+    "source": { "providerId": "kkday", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  },
+  {
+    "id": "place-hakata-lockers-pharmacy",
+    "name": {
+      "en": "Hakata Station Coin Lockers, Cloakroom & Tax-Free Drugstores",
+      "zh": "博多站大型置物櫃・行李寄放處與免稅藥妝（大國／松本清）",
+      "ja": "博多駅コインロッカー・手荷物預かり・ドラッグストア"
+    },
+    "description": {
+      "en": "Essential logistics stop: IC-card large suitcase lockers (Chikushi & Hakata sides), Yamato luggage desk, and tax-free pharmacies.",
+      "zh": "實用旅遊補給站：博多站內外支援 IC 卡的大型行李置物櫃、宅急便寄放櫃檯與周邊免稅藥妝店（請記得 2026/11 後退稅採機場退款制）。"
+    },
+    "address": {
+      "en": "Hakata Station 1F / B1F & Chikushi Exit",
+      "zh": "博多站 1F / B1F 及筑紫口周邊",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1"
+    },
+    "category": "essential",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Chikushi Exit / Hakata Exit",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 30,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "07:00",
+      "close": "22:00",
+      "text": { "en": "Lockers 05:00–24:00 · Pharmacies ~09:00–22:00", "zh": "置物櫃 05:00–24:00 · 藥妝約 09:00–22:00" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["luggage-friendly", "tax-free", "rainy-day"],
+    "coords": { "lat": 33.5904, "lng": 130.4212 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": true
+  }
+]

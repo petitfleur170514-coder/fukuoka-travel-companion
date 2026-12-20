@@ -1,0 +1,164 @@
+[
+  {
+    "id": "chictrip",
+    "name": {
+      "en": "ChicTrip",
+      "zh": "去趣 ChicTrip"
+    },
+    "category": "planning",
+    "badgeColor": "#0EA5E9",
+    "hostPatterns": ["chictrip.com.tw", "chictrip"],
+    "searchUrlTemplate": "https://www.chictrip.com.tw/search?keyword={{query}}",
+    "homepageUrl": "https://www.chictrip.com.tw/",
+    "description": {
+      "en": "Popular Taiwanese trip-planning app & curated Japan spot/itinerary ideas.",
+      "zh": "台灣超人氣旅遊規劃平台，方便探索日本景點與行程靈感。"
+    },
+    "supportsHotels": false,
+    "supportsActivities": true
+  },
+  {
+    "id": "klook",
+    "name": {
+      "en": "Klook",
+      "zh": "Klook 客路"
+    },
+    "category": "activity",
+    "badgeColor": "#F97316",
+    "hostPatterns": ["klook.com", "s.klook.com"],
+    "searchUrlTemplate": "https://www.klook.com/zh-TW/search/result/?query={{query}}",
+    "homepageUrl": "https://www.klook.com/zh-TW/city/79-fukuoka-things-to-do/",
+    "description": {
+      "en": "Day tours, JR Kyushu Rail Passes, eSIMs, airport buses, and attraction tickets.",
+      "zh": "九州一日遊、JR 九州周遊券、eSIM、機場巴士與門票預訂。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": true
+  },
+  {
+    "id": "kkday",
+    "name": {
+      "en": "KKday",
+      "zh": "KKday"
+    },
+    "category": "activity",
+    "badgeColor": "#06B6D4",
+    "hostPatterns": ["kkday.com"],
+    "searchUrlTemplate": "https://www.kkday.com/zh-tw/product/productlist?keyword={{query}}",
+    "homepageUrl": "https://www.kkday.com/zh-tw/city/fukuoka",
+    "description": {
+      "en": "Taiwan-friendly Kyushu day trips (Yufuin/Dazaifu/Itoshima), passes, and SIMs.",
+      "zh": "豐富九州包車／跟團一日遊（由布院、太宰府、糸島）、交通票券與網卡。"
+    },
+    "supportsHotels": false,
+    "supportsActivities": true
+  },
+  {
+    "id": "booking",
+    "name": {
+      "en": "Booking.com",
+      "zh": "Booking.com"
+    },
+    "category": "hotel",
+    "badgeColor": "#1D4ED8",
+    "hostPatterns": ["booking.com"],
+    "searchUrlTemplate": "https://www.booking.com/searchresults.html?ss={{query}}",
+    "homepageUrl": "https://www.booking.com/city/jp/fukuoka.html",
+    "description": {
+      "en": "Strong free-cancellation inventory and clear room size (m²) listings.",
+      "zh": "免費取消房源齊全，房型坪數 (m²) 與評價標示清楚。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": false
+  },
+  {
+    "id": "agoda",
+    "name": {
+      "en": "Agoda",
+      "zh": "Agoda"
+    },
+    "category": "hotel",
+    "badgeColor": "#9333EA",
+    "hostPatterns": ["agoda.com"],
+    "searchUrlTemplate": "https://www.agoda.com/search?text={{query}}",
+    "homepageUrl": "https://www.agoda.com/city/fukuoka-jp.html",
+    "description": {
+      "en": "Frequent flash deals in Japan; always compare the final tax-inclusive checkout total.",
+      "zh": "日本飯店常有限時優惠；務必比對「最終含稅結帳總價」。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": false
+  },
+  {
+    "id": "rakuten",
+    "name": {
+      "en": "Rakuten Travel",
+      "zh": "樂天旅遊 Rakuten Travel"
+    },
+    "category": "hotel",
+    "badgeColor": "#DC2626",
+    "hostPatterns": ["travel.rakuten.com", "travel.rakuten.co.jp"],
+    "searchUrlTemplate": "https://travel.rakuten.com/search?keyword={{query}}",
+    "homepageUrl": "https://travel.rakuten.com/",
+    "description": {
+      "en": "Major Japanese OTA with local-only hotel plans, breakfast bundles, and ryokan deals.",
+      "zh": "日本大型訂房網，常有日系商旅限定早鳥與含早餐方案。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": false
+  },
+  {
+    "id": "jalan",
+    "name": {
+      "en": "Jalan.net",
+      "zh": "Jalan じゃらん"
+    },
+    "category": "hotel",
+    "badgeColor": "#EA580C",
+    "hostPatterns": ["jalan.net"],
+    "searchUrlTemplate": "https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={{query}}",
+    "homepageUrl": "https://www.jalan.net/",
+    "description": {
+      "en": "Japanese domestic travel portal great for checking local guest reviews and seasonal ryokan rates.",
+      "zh": "日本在地訂房平台，適合參考日本旅客實住評價與溫泉旅館方案。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": false
+  },
+  {
+    "id": "official",
+    "name": {
+      "en": "Official Site",
+      "zh": "官方網站"
+    },
+    "category": "official",
+    "badgeColor": "#334155",
+    "hostPatterns": [],
+    "searchUrlTemplate": "https://www.google.com/search?q={{query}}+official+site",
+    "homepageUrl": "https://gofukuoka.jp/",
+    "description": {
+      "en": "Verify official operating hours, closures, renovation notices, and member early-bird rates.",
+      "zh": "查證官方營業時間、公休日、整修公告與官網會員早鳥價。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": true
+  },
+  {
+    "id": "google-maps",
+    "name": {
+      "en": "Google Maps",
+      "zh": "Google 地圖"
+    },
+    "category": "map",
+    "badgeColor": "#16A34A",
+    "hostPatterns": ["maps.google.com", "goo.gl/maps", "maps.app.goo.gl"],
+    "searchUrlTemplate": "https://www.google.com/maps/search/?api=1&query={{query}}",
+    "homepageUrl": "https://www.google.com/maps/place/Fukuoka,+Japan",
+    "description": {
+      "en": "Check walking directions, station exits, and live crowd/hours updates.",
+      "zh": "查詢即時步行導航、出口位置與最新營業狀態。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": true
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "id": "ext-fuk-bus",
+    "title": {
+      "en": "FUK Airport Direct Bus / Nishitetsu Transfer Guide & Voucher",
+      "zh": "福岡機場國際線直達博多／天神巴士乘車券"
+    },
+    "itemType": "transfer",
+    "status": "wishlist",
+    "source": {
+      "providerId": "klook",
+      "url": "https://www.klook.com/zh-TW/search/result/?query=Fukuoka+Airport+Bus",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "hakata",
+    "linkedDayId": "day-1",
+    "pricePlaceholder": {
+      "en": "~NT$70–100 / ¥310 (Sample — Verify Live)",
+      "zh": "約 NT$70–100 / ¥310（範例參考 — 請查即時價格）"
+    },
+    "meetingPoint": {
+      "en": "FUK International Terminal 1F Access Hall Bus Berths #2–3",
+      "zh": "福岡機場國際線 1F 交通大廳 2–3 號巴士月台"
+    },
+    "notes": {
+      "en": "Can also simply tap IC card or contactless credit card directly on board.",
+      "zh": "現場直接刷 IC 卡或感應信用卡也非常方便。"
+    },
+    "isSample": true
+  },
+  {
+    "id": "ext-japan-esim",
+    "title": {
+      "en": "Japan 5G Unlimited / 10GB eSIM (SoftBank / Docomo, 5 Days)",
+      "zh": "日本 5G eSIM（SoftBank / Docomo 5 日方案）"
+    },
+    "itemType": "esim",
+    "status": "booked",
+    "source": {
+      "providerId": "kkday",
+      "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=Japan+eSIM",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "linkedDayId": "day-1",
+    "pricePlaceholder": {
+      "en": "~NT$260–420 (Sample — Verify Live)",
+      "zh": "約 NT$260–420（範例參考 — 請查即時價格）"
+    },
+    "cancellationDeadline": "2027-04-01",
+    "confirmationCode": "KK-ESIM-SAMPLE",
+    "notes": {
+      "en": "Install QR code at home in Taiwan the night before flying; turn on Data Roaming upon landing at FUK.",
+      "zh": "出發前一晚在台灣先安裝 eSIM，抵達福岡機場落地後再開啟漫遊即可。"
+    },
+    "isSample": true
+  },
+  {
+    "id": "ext-jr-kyushu-pass",
+    "title": {
+      "en": "JR Kyushu Rail Pass (Northern Kyushu 3-Day)",
+      "zh": "JR 九州鐵路周遊券（北九州 3 日券）"
+    },
+    "itemType": "pass",
+    "status": "wishlist",
+    "source": {
+      "providerId": "klook",
+      "url": "https://www.klook.com/zh-TW/search/result/?query=JR+Kyushu+Rail+Pass",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "hakata",
+    "linkedDayId": "day-3",
+    "pricePlaceholder": {
+      "en": "~¥12,000–¥15,000 (Sample — Verify Live)",
+      "zh": "約 ¥12,000–¥15,000（範例參考 — 請查最新售價）"
+    },
+    "meetingPoint": {
+      "en": "JR Hakata Station Midori-no-Madoguchi (Foreign Tourist Counter)",
+      "zh": "JR 博多站綠色窗口（外國旅客專用櫃檯兌換）"
+    },
+    "notes": {
+      "en": "Only buy if adding Yufuin + Kumamoto/Beppu; reserve Yufuin no Mori seats 1 month in advance!",
+      "zh": "若有排由布院＋熊本／別府才划算；由布院之森務必提前一個月搶指定席！"
+    },
+    "isSample": true
+  },
+  {
+    "id": "ext-dazaifu-yanagawa-tour",
+    "title": {
+      "en": "Dazaifu Tenmangu + Yanagawa River Punting Day Tour / Combo Ticket",
+      "zh": "太宰府天滿宮＋柳川遊船一日套票／巴士一日遊"
+    },
+    "itemType": "tour",
+    "status": "wishlist",
+    "source": {
+      "providerId": "kkday",
+      "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=太宰府+柳川",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "daytrip",
+    "linkedDayId": "day-3",
+    "linkedPlaceId": "place-dazaifu",
+    "pricePlaceholder": {
+      "en": "~NT$950–1,800 (Sample — Verify Live)",
+      "zh": "約 NT$950–1,800（範例參考 — 請查即時價格）"
+    },
+    "meetingPoint": {
+      "en": "Nishitetsu Fukuoka (Tenjin) Station or Hakata Chikushi Exit Lawson",
+      "zh": "西鐵福岡（天神）站兌換或博多筑紫口集合"
+    },
+    "notes": {
+      "en": "Compare Nishitetsu Dazaifu-Yanagawa sightseeing ticket vs guided bus tour if traveling with seniors/kids.",
+      "zh": "帶長輩可比較跟團巴士一日遊 vs. 西鐵太宰府柳川觀光套票。"
+    },
+    "isSample": true
+  },
+  {
+    "id": "ext-yufuin-day-tour",
+    "title": {
+      "en": "Yufuin, Kinrin Lake & Dazaifu / Beppu Guided Bus Day Trip from Hakata",
+      "zh": "博多出發：由布院金鱗湖・太宰府／別府一日遊"
+    },
+    "itemType": "tour",
+    "status": "wishlist",
+    "source": {
+      "providerId": "klook",
+      "url": "https://www.klook.com/zh-TW/search/result/?query=Yufuin+day+tour+from+Fukuoka",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "daytrip",
+    "linkedPlaceId": "place-yufuin",
+    "pricePlaceholder": {
+      "en": "~NT$1,600–2,300 (Sample — Verify Live)",
+      "zh": "約 NT$1,600–2,300（範例參考 — 請查即時價格）"
+    },
+    "meetingPoint": {
+      "en": "Hakata Station Chikushi Exit (08:00–08:30 departure typical)",
+      "zh": "博多站筑紫口集合（通常 08:00–08:30 出發）"
+    },
+    "notes": {
+      "en": "Great fallback if Yufuin no Mori train seats are sold out!",
+      "zh": "若由布院之森沒搶到座位，參加博多出發一日遊超省心！"
+    },
+    "isSample": true
+  },
+  {
+    "id": "ext-chictrip-fukuoka-food",
+    "title": {
+      "en": "ChicTrip Curated Fukuoka Food & Yatai Hopping Idea List",
+      "zh": "去趣 ChicTrip 福岡必吃屋台、拉麵與明太子口袋名單"
+    },
+    "itemType": "idea",
+    "status": "wishlist",
+    "source": {
+      "providerId": "chictrip",
+      "url": "https://www.chictrip.com.tw/search?keyword=福岡",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "neighborhood": "nakasu",
+    "linkedDayId": "day-2",
+    "notes": {
+      "en": "Use Quick Capture to paste specific ChicTrip share links into Places or Itinerary.",
+      "zh": "看到喜歡的去趣行程分享連結，可直接用右上角「快速擷取」貼上匯入！"
+    },
+    "isSample": true
+  }
+]

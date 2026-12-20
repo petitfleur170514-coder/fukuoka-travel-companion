@@ -1,0 +1,473 @@
+{
+  "arrivalSteps": [
+    {
+      "id": "arr-1",
+      "stepNumber": 1,
+      "title": {
+        "en": "Prepare Visit Japan Web QR Before Landing",
+        "zh": "降落前準備好 Visit Japan Web QR Code"
+      },
+      "summary": {
+        "en": "Screenshot your Immigration + Customs QR code offline before boarding in Taiwan.",
+        "zh": "在台灣登機前就先填妥 Visit Japan Web，並將入境審查與海關申報 QR Code 截圖存檔。"
+      },
+      "details": {
+        "en": "Enter your Fukuoka hotel's Japanese address & phone number in Visit Japan Web. Airport Wi-Fi can be congested when multiple flights land simultaneously.",
+        "zh": "記得填入福岡飯店日文地址與電話；多架航班同時抵達時機場 Wi-Fi 可能較擁擠，離線截圖最安心。"
+      },
+      "tip": {
+        "en": "Activate your Japan eSIM right after touchdown while taxiing.",
+        "zh": "飛機落地滑行時即可開啟日本 eSIM 漫遊。"
+      }
+    },
+    {
+      "id": "arr-2",
+      "stepNumber": 2,
+      "title": {
+        "en": "Immigration, Baggage Claim & Customs Gate",
+        "zh": "入境審查、領取行李與海關電子通道"
+      },
+      "summary": {
+        "en": "Follow 'Arrivals / 到着' signs, scan passport & QR at e-kiosks, collect luggage, and clear customs.",
+        "zh": "依「到着」指標完成入境審查與領行李，於海關電子申報機掃描護照與 QR Code 通關。"
+      },
+      "details": {
+        "en": "Fukuoka Airport's renovated International Terminal expands immigration booths and customs e-gates, typically taking 25–50 min depending on peak arrivals.",
+        "zh": "福岡機場翻新後的國際線航廈擴增了審查與海關通道，一般約 25–50 分鐘可完成出關。"
+      }
+    },
+    {
+      "id": "arr-3",
+      "stepNumber": 3,
+      "title": {
+        "en": "Exit into Renovated 1F Access Hall",
+        "zh": "步出管制區進入翻新後的 1F 交通大廳（Access Hall）"
+      },
+      "summary": {
+        "en": "Buy bus tickets (or tap IC/credit card), grab yen at ATMs, or head straight to the bus berths outside.",
+        "zh": "於 1F 交通大廳（Access Hall）可兌換日幣、領取網路卡／巴士票，或直接步出至巴士月台。"
+      },
+      "details": {
+        "en": "Look for clear bilingual overhead signage dividing Bus Berth #1 (Free Inter-Terminal Shuttle to Domestic/Subway) and Berths #2–3 (Direct Paid Bus to Hakata / Tenjin).",
+        "zh": "大廳上方有清楚多語指標：分辨「往國內線免費接駁巴士」與「往博多／天神付費直達巴士」月台。"
+      }
+    },
+    {
+      "id": "arr-4",
+      "stepNumber": 4,
+      "title": {
+        "en": "Choose Your City Transfer Path (Bus vs. Shuttle + Subway)",
+        "zh": "選擇進市區方式（直達巴士 vs. 免費接駁＋地鐵）"
+      },
+      "summary": {
+        "en": "Pick Direct Paid Bus for zero-transfer heavy luggage, or Free Shuttle → Kuko Subway to beat traffic.",
+        "zh": "大件行李不想搬上搬下選「直達付費巴士」；遇尖峰塞車或想刷卡享 ¥640 上限選「免費接駁＋機場線地鐵」。"
+      },
+      "details": {
+        "en": "Both paths take roughly 15–30 minutes door-to-door into Hakata or Tenjin—one of the closest major city airports in Japan!",
+        "zh": "福岡機場離市區超級近，兩種方式都在 15–30 分鐘內可抵達博多或天神！"
+      }
+    }
+  ],
+  "arrivalTransferOptions": [
+    {
+      "id": "transfer-direct-bus",
+      "name": {
+        "en": "Option 1: Direct Paid Bus (International 1F → Hakata / Tenjin)",
+        "zh": "方案一：國際線 1F 付費直達巴士（直達博多／天神）"
+      },
+      "duration": {
+        "en": "~15 min to Hakata · ~25–30 min to Tenjin (traffic dependent)",
+        "zh": "往博多約 15 分鐘 · 往天神約 25–30 分鐘（視路況）"
+      },
+      "farePlaceholder": {
+        "en": "~¥310 one-way (Sample — Verify Live; IC card / Contactless tap / Cash / Ticket machine)",
+        "zh": "單程約 ¥310（範例參考 — 請現場核對；支援 IC 卡／感應信用卡／購票機）"
+      },
+      "bestFor": {
+        "en": "Heavy suitcases, families with strollers, zero-transfer ride straight to Hakata Station Chikushi Exit or Hakata Bus Terminal.",
+        "zh": "大件行李、帶推車親子族首選，免換車直達博多站筑紫口或博多巴士總站。"
+      },
+      "steps": [
+        { "en": "Exit International 1F Access Hall to the Hakata / Tenjin bus berth.", "zh": "從國際線 1F 交通大廳前往往博多／天神巴士月台。" },
+        { "en": "Tap IC card or contactless credit card (Visa/Mastercard/JCB) when boarding & alighting, or buy a ticket in the hall.", "zh": "上下車刷 IC 卡或感應信用卡，或先於大廳自動售票機買票。" },
+        { "en": "Alight at Hakata Station (Chikushi Exit / Bus Terminal) or Tenjin Bus Center.", "zh": "於博多站（筑紫口／巴士總站）或天神高速巴士總站下車。" }
+      ],
+      "isSample": true
+    },
+    {
+      "id": "transfer-shuttle-subway",
+      "name": {
+        "en": "Option 2: Free Inter-Terminal Shuttle → Subway Kuko Line",
+        "zh": "方案二：免費航廈接駁巴士 → 地下鐵機場線"
+      },
+      "duration": {
+        "en": "10–15 min shuttle (every 5–7 min) + 5 min subway to Hakata / 11 min to Tenjin",
+        "zh": "免費接駁 10–15 分鐘（每 5–7 分一班）＋地鐵 5 分到博多／11 分到天神"
+      },
+      "farePlaceholder": {
+        "en": "Shuttle Free + Subway ¥260 (Sample — Verify Live; counts toward ¥640 daily contactless cap!)",
+        "zh": "接駁免費 ＋ 地鐵 ¥260（範例參考；刷信用卡可計入當日地下鐵 ¥640 上限！）"
+      },
+      "bestFor": {
+        "en": "Traffic-proof timing, travelers planning 3+ subway rides on Day 1 (hitting the ¥640 contactless cap), or heading straight to Tenjin/Ohori.",
+        "zh": "不想賭市區塞車、第一天會搭 3 趟以上地鐵（享信用卡 ¥640 封頂），或直奔天神／大濠的旅客。"
+      },
+      "steps": [
+        { "en": "Board the Free Inter-Terminal Shuttle Bus outside International 1F (runs every 5–7 min).", "zh": "在國際線 1F 外搭「往國內線免費接駁巴士」（約每 5–7 分一班）。" },
+        { "en": "Ride ~10–15 min to the Domestic Terminal and take the elevator/escalator down to B2F Fukuoka Airport Subway Station (K13).", "zh": "搭約 10–15 分鐘抵達國內線航廈，搭電梯下樓至地下鐵「福岡空港站 (K13)」。" },
+        { "en": "Tap your contactless credit card or IC card and ride Kuko Line (Orange): 2 stops (5 min) to Hakata, 5 stops (11 min) to Tenjin.", "zh": "刷感應信用卡或 IC 卡搭橘色機場線：2 站 5 分到博多、5 站 11 分到天神。" }
+      ],
+      "isSample": true
+    }
+  ],
+  "departureTaxFreeRuleEffectiveDate": "2026-11-01",
+  "departureTaxFreeIntro": {
+    "en": "Japan's new Refund Method took effect on November 1, 2026: shoppers now pay the full tax-inclusive price in stores (¥5,000+ excl. tax per store/day; sealed plastic bags for consumables are abolished, though consumables must still remain unopened/unused in Japan) and claim the tax refund after Customs verification at the airport before departure.",
+    "zh": "日本「先付含稅價、出境後退稅」新制已於 2026 年 11 月 1 日正式上路：在免稅店消費滿未稅 ¥5,000 需先支付含稅總額（消耗品免稅密封袋制度已取消，但消耗品離境前仍不得在日本境內拆封使用），並於出境前在機場完成海關確認後方可領取退稅。"
+  },
+  "departureSteps": [
+    {
+      "id": "dep-1",
+      "stepNumber": 1,
+      "title": {
+        "en": "Pack Tax-Free Goods Accessible Before Going to FUK",
+        "zh": "整理行李時將免稅商品集中方便查驗"
+      },
+      "summary": {
+        "en": "Keep tax-free items unopened (especially consumables) and easy to show Customs before checking bags.",
+        "zh": "勿拆封使用消耗品免稅商品；將需查驗的高價／免稅物品置於好拿取位置，切勿先託運。"
+      },
+      "details": {
+        "en": "Under the post-Nov 2026 Refund Method, stores record your purchase digitally against your passport. No sealed bags are required, but you must carry the goods out of Japan unused.",
+        "zh": "2026 年 11 月新制下免稅紀錄已全面數位化綁定護照，雖免除密封袋，但海關仍可能抽驗實物確認未在境內使用並攜帶出境。"
+      },
+      "badge": { "en": "Post-Nov 2026 Rule", "zh": "2026/11 新制必讀" }
+    },
+    {
+      "id": "dep-2",
+      "stepNumber": 2,
+      "title": {
+        "en": "Arrive 3 Hours Early at FUK International Departure Lobby",
+        "zh": "起飛前 3 小時抵達福岡國際線出境大廳"
+      },
+      "summary": {
+        "en": "Go to the Tax-Free Customs verification area BEFORE dropping your checked suitcases at the airline counter.",
+        "zh": "「務必在航空公司託運行李之前」，先完成免稅海關確認程序！"
+      },
+      "details": {
+        "en": "FUK International Terminal gets busy 13:00–16:00. Allow extra time for both Tax-Free verification and airline bag drop.",
+        "zh": "福岡機場國際線下午尖峰人潮較多，提早 3 小時抵達可避免退稅排隊趕不上關櫃。"
+      }
+    },
+    {
+      "id": "dep-3",
+      "stepNumber": 3,
+      "title": {
+        "en": "Verify via Visit Japan Web (Airport Dedicated Wi-Fi) or Tax Refund Kiosk",
+        "zh": "使用機場專用 Wi-Fi 登入 Visit Japan Web 或至退稅機台查驗"
+      },
+      "summary": {
+        "en": "Scan your passport at the Tax Refund Kiosk or connect to dedicated FUK verification Wi-Fi via Visit Japan Web.",
+        "zh": "連上機場專用查驗 Wi-Fi 透過 Visit Japan Web 辦理，或直接至大廳退稅查驗機台掃描護照。"
+      },
+      "details": {
+        "en": "Green result = customs confirmation complete (proceed straight to airline check-in & refund payout method). Red result = proceed to the Customs Inspection Desk with your passport and items before checking bags.",
+        "zh": "顯示「綠燈」代表審核通過，可直接前往報到託運並依選定方式收退款；顯示「紅燈」請攜帶護照與免稅實物前往海關查驗櫃檯核對。"
+      },
+      "tip": {
+        "en": "Register your preferred refund destination (credit card / eligible e-wallet / cash desk) in advance to speed up processing.",
+        "zh": "建議事先於系統登記退款信用卡或收款管道，離境後更省時。"
+      }
+    },
+    {
+      "id": "dep-4",
+      "stepNumber": 4,
+      "title": {
+        "en": "Check In Bags, Clear Security & Enjoy Expanded FUK Duty-Free Zone",
+        "zh": "完成託運、安檢出關並逛全新擴大免稅美食伴手禮區"
+      },
+      "summary": {
+        "en": "Once customs verification clears, check in luggage, pass security, and pick up Hakata souvenirs airside.",
+        "zh": "海關確認完成後再辦理託運與安檢，進入出境管制區採買福岡伴手禮與享用美食。"
+      },
+      "details": {
+        "en": "The renovated FUK International airside features an expanded duty-free shopping zone and food court (Hakata Torimon, Menbei, Amaou strawberry sweets, Kyushu ramen, matcha).",
+        "zh": "翻新後的國際線管制區擴大許多，可最後補貨博多通饅頭、明太子仙貝、甘王草莓甜點與拉麵。"
+      }
+    }
+  ],
+  "hotelBookingChecklist": [
+    {
+      "id": "hb-1",
+      "stepNumber": 1,
+      "title": {
+        "en": "Lock Neighborhood & Watch Peak-Rate Dates",
+        "zh": "先定區域並避開／提早搶福岡漲價高峰"
+      },
+      "summary": {
+        "en": "Choose Hakata (JR/airport), Nakasu (yatai/central), or Tenjin (shopping/Nishitetsu); book 3–6 months ahead for peak dates.",
+        "zh": "依行程重心選博多、中洲或天神；熱門檔期請提早 3–6 個月卡位。"
+      },
+      "details": {
+        "en": "Watch for steep rate spikes during Cherry Blossom (late Mar–early Apr), Autumn Foliage (Nov), New Year, Saturday nights, concerts at PayPay Dome, and Hakata Gion Yamakasa festival (July 1–15).",
+        "zh": "留意房價暴漲時段：櫻花季（3 月底–4 月初）、楓葉季（11 月）、跨年、週六晚間、巨蛋演唱會，以及博多祇園山笠祭（7 月 1–15 日）。"
+      }
+    },
+    {
+      "id": "hb-2",
+      "stepNumber": 2,
+      "title": {
+        "en": "Compare Final Tax-Inclusive Totals Across 3+ Platforms",
+        "zh": "跨 3 個以上平台比對「最終含稅結帳總價」"
+      },
+      "summary": {
+        "en": "Always click through to the final checkout screen on Booking.com, Agoda, Rakuten Travel, Jalan & the Official Site.",
+        "zh": "務必點到最後結帳頁比對 Booking、Agoda、樂天旅遊、Jalan 與官網會員早鳥價。"
+      },
+      "details": {
+        "en": "Search list prices often omit 10% consumption tax, service fees, or currency conversion spreads. Official hotel member early-bird plans (30/60 days ahead) frequently beat OTAs on weekends.",
+        "zh": "列表價常不含 10% 消費稅與服務費；日本飯店官網免費會員早鳥價（30/60 天前）週末常比訂房網更便宜。"
+      }
+    },
+    {
+      "id": "hb-3",
+      "stepNumber": 3,
+      "title": {
+        "en": "Verify Room Size (m²), Beds, Smoking Policy & Renovation Notices",
+        "zh": "核對房型坪數 (m²)、床型、禁菸與整修公告"
+      },
+      "summary": {
+        "en": "Flag 14–15m² rooms (tight for two 28\" suitcases); target 18m²+ for couples or twins.",
+        "zh": "14–15m² 雙人開兩件大行李會很擁擠，兩人同行建議鎖定 18m² 以上或雙床房。"
+      },
+      "details": {
+        "en": "Double-check bed width (Japanese semi-double is only 120–140cm!), non-smoking room confirmation, breakfast inclusion, and check the hotel's official website for any elevator/bath renovation dates.",
+        "zh": "留意日本 Semi-Double 床寬僅 120–140cm！並確認禁菸房、是否含早餐，以及官網是否有大浴場或外牆整修公告。"
+      }
+    },
+    {
+      "id": "hb-4",
+      "stepNumber": 4,
+      "title": {
+        "en": "Evaluate Cancellation Flexibility, Card FX Fees & Pay-Now vs. Pay-Later",
+        "zh": "評估免費取消期限、刷卡海外手續費與扣款匯率"
+      },
+      "summary": {
+        "en": "Use free-cancellation bookings early while monitoring rates; avoid Dynamic Currency Conversion (DCC) and pay in JPY.",
+        "zh": "初期優先選可免費取消方案以便撿便宜；刷卡一律選「日圓 JPY」結帳，避開高匯差 DCC。"
+      },
+      "details": {
+        "en": "Watch deferred-payment exchange rate markups on OTAs (sometimes +3–5%). Pair with a Taiwan overseas cashback credit card (3%+ rewards) to offset the 1.5% FX fee.",
+        "zh": "留意部分訂房網延後付款會加收 3–5% 匯率加成；搭配台灣海外高回饋信用卡（3% 以上）並以日圓計價最划算。"
+      }
+    },
+    {
+      "id": "hb-5",
+      "stepNumber": 5,
+      "title": {
+        "en": "Budget for Fukuoka Local Accommodation Tax (Paid at Check-In)",
+        "zh": "預留福岡市住宿稅（現場入住時另付）"
+      },
+      "summary": {
+        "en": "Fukuoka levies ¥200 or ¥500 per person/night separately at reception—use the calculator below.",
+        "zh": "福岡市住宿稅多數不含在線上房價內，入住時由櫃檯另收（¥200 或 ¥500／人／晚）。"
+      },
+      "details": {
+        "en": "No tax-exempt floor applies in Fukuoka City: base rates under ¥20,000 pay ¥200/person/night; ¥20,000+ pay ¥500/person/night (includes ¥50 prefectural tax). Keep small JPY cash or card handy.",
+        "zh": "福岡市無免稅門檻：未滿 ¥20,000 收 ¥200／人／晚、¥20,000 以上收 ¥500／人／晚（皆含福岡縣稅 ¥50）。"
+      }
+    },
+    {
+      "id": "hb-6",
+      "stepNumber": 6,
+      "title": {
+        "en": "Save Offline Vouchers, Japanese Address Card & Send Luggage/Late Arrival Note",
+        "zh": "存妥離線憑證、日文地址卡與寄放行李通知信"
+      },
+      "summary": {
+        "en": "Screenshot the booking voucher + Japanese Taxi Card, set a calendar reminder 48h before cancellation deadline.",
+        "zh": "存好確認單與全螢幕日文地址卡，設定免費取消前 48 小時提醒，必要時先寄信告知寄放行李或晚到。"
+      },
+      "details": {
+        "en": "Use the EN + 日本語 email templates below if you will arrive after 21:00 or want to drop suitcases at 11:00 before check-in.",
+        "zh": "若預計 21:00 後才辦理入住，或想在 15:00 前先寄放行李，可直接套用下方英日雙語信件範本。"
+      }
+    }
+  ],
+  "accommodationTaxConfig": {
+    "municipality": {
+      "en": "Fukuoka City & Fukuoka Prefecture Accommodation Tax",
+      "zh": "福岡市・福岡縣住宿稅（宿泊税）"
+    },
+    "effectiveNote": {
+      "en": "Paid per person, per night directly at hotel check-in (separate from OTA room total). Includes ¥50 Fukuoka Prefecture tax; no minimum exempt threshold.",
+      "zh": "依每人每晚計算，多數於飯店櫃檯辦理入住時另行支付（皆含福岡縣住宿稅 ¥50，無免稅門檻）。"
+    },
+    "editableNotice": {
+      "en": "Configurable in guides.json — verify official Fukuoka City notices before travel in case 2027+ municipal tax tier adjustments take effect.",
+      "zh": "此級距可於 guides.json 隨時更新 — 出發前請核對福岡市政府最新公告，以防 2027 年後稅率微調。"
+    },
+    "lastVerifiedAt": "2026-12-20",
+    "tiers": [
+      {
+        "maxNightlyRateYen": 19999,
+        "taxPerPersonPerNightYen": 200,
+        "includesPrefecturalYen": 50,
+        "label": {
+          "en": "Under ¥20,000 / person / night (room-only base)",
+          "zh": "每人每晚未滿 ¥20,000（純住宿費基準）"
+        }
+      },
+      {
+        "maxNightlyRateYen": null,
+        "taxPerPersonPerNightYen": 500,
+        "includesPrefecturalYen": 50,
+        "label": {
+          "en": "¥20,000 or more / person / night (room-only base)",
+          "zh": "每人每晚 ¥20,000 以上（純住宿費基準）"
+        }
+      }
+    ]
+  },
+  "hotelMessageTemplates": [
+    {
+      "id": "tpl-luggage-drop",
+      "title": {
+        "en": "Early Luggage Drop-Off Request (Before Check-In)",
+        "zh": "入住前提前寄放行李通知信"
+      },
+      "subjectEn": "Early Luggage Storage Inquiry — Reservation [BOOKING_REF]",
+      "subjectJa": "チェックイン前のお荷物お預かりについて（予約番号：[BOOKING_REF]）",
+      "bodyEn": "Dear Hotel Front Desk,\n\nI have a reservation under [YOUR NAME] (Confirmation #: [BOOKING_REF]) checking in on [CHECK-IN DATE].\nWould it be possible to leave our luggage ([NUMBER] suitcases) at the front desk around [TIME] before official check-in?\n\nThank you very much for your assistance.\nBest regards,\n[YOUR NAME]",
+      "bodyJa": "フロントご担当者様\n\nお世話になっております。[CHECK-IN DATE]より宿泊予定の [YOUR NAME] と申します（予約番号：[BOOKING_REF]）。\nチェックイン時刻前の [TIME] 頃にホテルへ到着予定なのですが、スーツケース [NUMBER] 個をフロントにてお預かりいただくことは可能でしょうか。\n\nお忙しいところ恐れ入りますが、よろしくお願いいたします。\n[YOUR NAME]"
+    },
+    {
+      "id": "tpl-late-checkin",
+      "title": {
+        "en": "Late Check-In Notification (After 21:00)",
+        "zh": "晚間延遲入住通知信（21:00 後抵達）"
+      },
+      "subjectEn": "Late Check-In Notice — Reservation [BOOKING_REF]",
+      "subjectJa": "チェックイン遅延のご連絡（予約番号：[BOOKING_REF]）",
+      "bodyEn": "Dear Hotel Front Desk,\n\nI have a reservation under [YOUR NAME] (Confirmation #: [BOOKING_REF]) for [CHECK-IN DATE].\nDue to our flight/itinerary schedule, we expect to arrive late at approximately [ARRIVAL TIME]. Please hold our room.\n\nThank you very much.\nBest regards,\n[YOUR NAME]",
+      "bodyJa": "フロントご担当者様\n\nお世話になっております。[CHECK-IN DATE]より宿泊予定の [YOUR NAME] と申します（予約番号：[BOOKING_REF]）。\nフライトおよび移動の都合により、ホテル到着が [ARRIVAL TIME] 頃と遅くなる予定です。大変恐れ入りますが、お部屋の確保をお願いいたします。\n\nよろしくお願いいたします。\n[YOUR NAME]"
+    }
+  ],
+  "paymentComparison": [
+    {
+      "id": "pay-contactless",
+      "name": {
+        "en": "Fukuoka Subway Contactless Credit Card (Tap-to-Ride)",
+        "zh": "福岡地下鐵感應信用卡直接刷（最推薦！）"
+      },
+      "bestFor": {
+        "en": "Most travelers riding Fukuoka City Subway 1–5+ times/day with zero pass hassle.",
+        "zh": "絕大多數旅客首選：免買一日券、免儲值，直接刷卡自動享每日封頂！"
+      },
+      "dailyCapOrCost": {
+        "en": "Automatic ¥640 Daily Cap (3:00 AM–3:00 AM) across all 36 subway stations! (Sample — Verify Live)",
+        "zh": "全線 36 站自動享每日上限 ¥640（03:00–隔日 03:00）！（請以官網最新公告為準）"
+      },
+      "coverage": {
+        "en": "All 3 Fukuoka City Subway lines (Kuko, Hakozaki, Nanakuma). Supports Visa, Mastercard, JCB, Amex, Diners, Discover, UnionPay (physical card or mobile wallet).",
+        "zh": "福岡市地下鐵全三線（機場線、箱崎線、七隈線）。支援 Visa / Mastercard / JCB / Amex / Diners / Discover / 銀聯（實體卡或手機錢包）。"
+      },
+      "pros": {
+        "en": "Never overpay if you ride fewer than 3 times; automatically caps at ¥640 when you ride 3+ times!",
+        "zh": "搭不到 3 趟照實計費不虧，搭超過 3 趟自動鎖在 ¥640，比買實體一日券更聰明。"
+      },
+      "caveat": {
+        "en": "MUST use the exact same card AND same medium (e.g., physical Visa vs Apple Pay Visa count as separate cards). Does NOT cover JR Kyushu or Nishitetsu.",
+        "zh": "同一天務必全程使用「同一張卡且同一載具」（實體卡與手機 Apple Pay 會分開計算）。不涵蓋 JR 與西鐵。"
+      },
+      "isSample": true
+    },
+    {
+      "id": "pay-ic-card",
+      "name": {
+        "en": "IC Cards (Apple Pay Suica / ICOCA / Hayakaken / PASMO)",
+        "zh": "交通 IC 卡（Apple Pay Suica / ICOCA / Hayakaken）"
+      },
+      "bestFor": {
+        "en": "Seamless riding across JR local trains, Nishitetsu, Nishitetsu buses, coin lockers & convenience stores.",
+        "zh": "通吃 JR 近郊、西鐵電車、西鐵公車、置物櫃與超商付款的最佳配角。"
+      },
+      "dailyCapOrCost": {
+        "en": "Pay-per-ride (Subway ¥210–¥380; no ¥640 daily cap on IC cards)",
+        "zh": "單程扣款（地鐵約 ¥210–¥380；IC 卡「不享有」地下鐵 ¥640 每日上限）"
+      },
+      "coverage": {
+        "en": "Fukuoka Subway, JR Kyushu local, Nishitetsu Railway & Buses, vending machines, lockers.",
+        "zh": "地下鐵、JR、西鐵電車與公車、販賣機、車站置物櫃全通用。"
+      },
+      "pros": {
+        "en": "Fastest gate tap; Apple Pay Suica/ICOCA tops up instantly from Taiwanese cards.",
+        "zh": "感應最快，iPhone 可直接線上儲值免排隊買票。"
+      },
+      "caveat": {
+        "en": "Remember: use Credit Card Tap on Fukuoka Subway (for ¥640 cap) and IC Card on JR / Nishitetsu / Buses!",
+        "zh": "黃金組合：搭福岡地鐵刷感應信用卡（享 ¥640 封頂），搭西鐵／JR／公車刷 IC 卡！"
+      },
+      "isSample": true
+    },
+    {
+      "id": "pay-tourist-pass",
+      "name": {
+        "en": "Fukuoka Tourist City Pass / 1-Day Subway Paper Pass",
+        "zh": "福岡悠遊卡（Tourist City Pass）/ 地鐵一日券"
+      },
+      "bestFor": {
+        "en": "Heavy Nishitetsu bus + subway + Dazaifu combo days (or kids/travelers without contactless cards).",
+        "zh": "一天內狂搭市區公車＋地鐵＋太宰府，或無感應信用卡的同行孩童。"
+      },
+      "dailyCapOrCost": {
+        "en": "Subway 1-Day ¥640 · Tourist City Pass ~¥2,000–¥2,500+ (Sample — Verify Live)",
+        "zh": "地鐵一日券 ¥640 · 福岡悠遊卡約 ¥2,000–¥2,500+（範例參考 — 請查最新售價）"
+      },
+      "coverage": {
+        "en": "Tourist City Pass covers Subway + Nishitetsu city buses + JR city zone (+ Dazaifu variant).",
+        "zh": "福岡悠遊卡涵蓋地鐵、西鐵市區公車、部分 JR（另有含太宰府版）。"
+      },
+      "pros": {
+        "en": "Includes minor attraction discounts (Fukuoka Tower, museums) and covers buses to Momochi/Tower.",
+        "zh": "含福岡塔等設施折扣，且涵蓋往海濱百道／福岡塔公車。"
+      },
+      "caveat": {
+        "en": "If only riding Subway, Contactless Credit Card tap already equals the ¥640 1-day pass automatically.",
+        "zh": "若當天只搭地下鐵，直接刷感應信用卡就等同 ¥640 一日券，無需特地買券。"
+      },
+      "providerIds": ["klook", "kkday"],
+      "isSample": true
+    },
+    {
+      "id": "pay-jr-kyushu-pass",
+      "name": {
+        "en": "JR Kyushu Rail Pass (Northern Kyushu 3-Day / 5-Day)",
+        "zh": "JR 九州鐵路周遊券（北九州 3 日 / 5 日券）"
+      },
+      "bestFor": {
+        "en": "Multi-city Kyushu itineraries visiting Yufuin, Beppu, Kumamoto, Nagasaki, or Saga.",
+        "zh": "跨城市玩由布院、別府、熊本、長崎或佐賀的高 CP 值神券。"
+      },
+      "dailyCapOrCost": {
+        "en": "Northern Kyushu 3-Day ~¥12,000–¥15,000 (Sample — Verify Live on JR Kyushu / Klook / KKday)",
+        "zh": "北九州 3 日券約 ¥12,000–¥15,000（範例參考 — 請查官網／Klook／KKday 最新價）"
+      },
+      "coverage": {
+        "en": "JR Kyushu Shinkansen (Hakata–Kumamoto) & Limited Express (Yufuin no Mori, Sonic, etc.).",
+        "zh": "JR 九州新幹線（博多–熊本）與特急（由布院之森、音速號等）。"
+      },
+      "pros": {
+        "en": "1 round-trip Hakata ↔ Yufuin + Kumamoto already pays off the 3-day pass; online seat reservation available.",
+        "zh": "一趟博多來回由布院加上熊本就回本，可搭配線上預約指定席。"
+      },
+      "caveat": {
+        "en": "Not worth it for Fukuoka city + Dazaifu only. Does NOT cover Hakata–Kokura Shinkansen (JR West) or Fukuoka Subway.",
+        "zh": "若只玩福岡市區＋太宰府不需要買！亦不含博多–小倉新幹線（屬 JR 西日本）與地下鐵。"
+      },
+      "providerIds": ["klook", "kkday", "official"],
+      "isSample": true
+    }
+  ]
+}

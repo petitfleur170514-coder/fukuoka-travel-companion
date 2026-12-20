@@ -1,0 +1,556 @@
+{
+  "activeHotelId": "hotel-blossom-hakata-central",
+  "neighborhoods": [
+    {
+      "id": "hakata",
+      "name": {
+        "en": "Hakata Station Area",
+        "zh": "博多站周邊",
+        "ja": "博多駅エリア"
+      },
+      "tagline": {
+        "en": "Fastest airport link & Kyushu rail day-trip hub",
+        "zh": "往返機場最快、JR 九州一日遊最強據點"
+      },
+      "bestFor": [
+        { "en": "Airport Convenience (5 min subway / 15 min direct bus)", "zh": "機場超近（地鐵 5 分 / 直達巴士 15 分）" },
+        { "en": "JR Day Trips (Yufuin, Beppu, Kumamoto, Nanzoin)", "zh": "JR 九州一日遊（由布院、別府、熊本、南藏院）" },
+        { "en": "Families & Heavy Luggage", "zh": "親子與大件行李友善" }
+      ],
+      "airportAccess": {
+        "en": "Direct Paid Bus (~15 min) or Kuko Line (5 min, 2 stops)",
+        "zh": "國際線直達巴士約 15 分，或機場線地鐵 2 站 5 分鐘"
+      },
+      "dayTripAccess": {
+        "en": "Direct Shinkansen, Yufuin no Mori, Hakata Bus Terminal",
+        "zh": "新幹線、由布院之森、博多巴士總站全在這裡"
+      },
+      "nightlifeDining": {
+        "en": "AMU Plaza, Hakata Deitos Ramen Street, KITTE, izakayas",
+        "zh": "AMU Plaza、博多拉麵街、KITTE 美食街與居酒屋群"
+      },
+      "caveat": {
+        "en": "Quieter after 22:00 compared to Nakasu/Tenjin; high demand on weekends.",
+        "zh": "晚上 10 點後比中洲／天神安靜；週末房價漲幅明顯。"
+      }
+    },
+    {
+      "id": "nakasu",
+      "name": {
+        "en": "Nakasu / Canal City",
+        "zh": "中洲・博多運河城",
+        "ja": "中洲・キャナルシティ周辺"
+      },
+      "tagline": {
+        "en": "Walkable center between Hakata & Tenjin with iconic yatai stalls",
+        "zh": "介於博多與天神正中央，步行即達中洲屋台與運河城"
+      },
+      "bestFor": [
+        { "en": "Yatai Street Food & Nightlife", "zh": "中洲屋台夜生活與宵夜" },
+        { "en": "Midpoint Between Hakata & Tenjin", "zh": "博多與天神雙邊都近" },
+        { "en": "Nanakuma Line (Kushida Shrine N17) & Kuko Line Access", "zh": "七隈線櫛田神社前與機場線雙線交會" }
+      ],
+      "airportAccess": {
+        "en": "Kuko Line to Nakasu-Kawabata (9 min) or Nanakuma transfer at Hakata",
+        "zh": "機場線直達中洲川端（9 分鐘），或博多轉七隈線 1 站至櫛田神社前"
+      },
+      "dayTripAccess": {
+        "en": "1–2 subway stops to either Hakata (JR) or Tenjin (Nishitetsu)",
+        "zh": "搭地鐵 1–2 站即可到博多 (JR) 或天神 (西鐵)"
+      },
+      "nightlifeDining": {
+        "en": "Nakasu riverside yatai, Ichiran HQ, Kawabata arcade, Canal City Ramen Stadium",
+        "zh": "中洲河畔屋台、一蘭總本店、川端通商店街、運河城拉麵競技場"
+      },
+      "caveat": {
+        "en": "South Nakasu is a lively entertainment district late at night; families prefer Canal City or Kawabata side.",
+        "zh": "中洲南側深夜較為熱鬧複雜，親子旅客建議選運河城側或川端／河畔城周邊。"
+      }
+    },
+    {
+      "id": "tenjin",
+      "name": {
+        "en": "Tenjin Downtown",
+        "zh": "天神商圈",
+        "ja": "天神エリア"
+      },
+      "tagline": {
+        "en": "Fukuoka's flagship shopping district & Nishitetsu Dazaifu gateway",
+        "zh": "福岡時尚購物核心、西鐵往太宰府／柳川最順路"
+      },
+      "bestFor": [
+        { "en": "Department Stores, ONE FUKUOKA, PARCO & Underground Mall", "zh": "百貨逛街、ONE FUKUOKA、PARCO、天神地下街" },
+        { "en": "Dazaifu & Yanagawa via Nishitetsu Railway", "zh": "搭西鐵直奔太宰府、柳川" },
+        { "en": "Cafes, Daimyo Boutiques & Rainy-Day Indoor Strolling", "zh": "大名咖啡選物店與雨天地下街漫步" }
+      ],
+      "airportAccess": {
+        "en": "Kuko Line direct to Tenjin (11 min) or Direct Bus from FUK International",
+        "zh": "機場線直達天神（11 分鐘）或國際線直達巴士"
+      },
+      "dayTripAccess": {
+        "en": "Nishitetsu Fukuoka (Tenjin) & Tenjin Highway Bus Terminal (Itoshima/Dazaifu)",
+        "zh": "西鐵福岡（天神）站與天神高速巴士總站（糸島／太宰府）"
+      },
+      "nightlifeDining": {
+        "en": "Tenjin yatai rows, Daimyo cafes, Haruyoshi izakayas, underground bakeries",
+        "zh": "天神屋台、大名潮牌咖啡、春吉居酒屋與地下街甜點"
+      },
+      "caveat": {
+        "en": "Subway Tenjin (K08) and Tenjin-Minami (N16) require a ~7 min walk via the underground mall.",
+        "zh": "機場線天神站與七隈線天神南站需經地下街步行約 7 分鐘轉乘。"
+      }
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hotel-miyako-hakata",
+      "name": {
+        "en": "Miyako Hotel Hakata",
+        "zh": "博多都飯店",
+        "ja": "都ホテル 博多"
+      },
+      "address": {
+        "en": "2-1-1 Hakataeki Higashi, Hakata-ku, Fukuoka",
+        "zh": "福岡市博多區博多站東 2-1-1",
+        "ja": "〒812-0013 福岡県福岡市博多区博多駅東2-1-1"
+      },
+      "neighborhood": "hakata",
+      "budgetTier": "splurge",
+      "priceRangePlaceholder": {
+        "en": "¥32,000–¥52,000 / night (Sample — Verify Live)",
+        "zh": "¥32,000–¥52,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["couple", "family", "mobility-friendly"],
+      "perks": ["station-connected", "public-bath", "room-18m2-plus", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-hakata",
+      "recommendedExit": "Chikushi Exit / Subway East 7 (Direct Underground)",
+      "walkMinutes": 1,
+      "typicalRoomSizeSqm": 30,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "maxGuestsNote": {
+        "en": "Spacious 30m²+ rooms; fits 2–3 guests and two 29-inch suitcases easily.",
+        "zh": "30m² 以上寬敞客房，可輕鬆攤平兩件 29 吋行李，適合 2–3 人。"
+      },
+      "highlights": {
+        "en": "Direct underground access to Hakata Station + rooftop natural hot-spring spa & heated pool.",
+        "zh": "地下直結博多站筑紫口，擁有頂樓天然溫泉大浴場與戶外溫水泳池。"
+      },
+      "pros": [
+        { "en": "Zero-rain underground link to Kuko & Nanakuma subway lines", "zh": "下雨不淋雨直通博多地鐵與新幹線" },
+        { "en": "Large 30m²+ rooms & 12:00 noon checkout", "zh": "房型寬敞且可中午 12:00 退房" }
+      ],
+      "caveats": [
+        { "en": "Premium pricing; rooftop pool swimsuit policy & seasonal hours apply", "zh": "價位偏高；頂樓溫泉泳池需著泳裝並留意開放時段" }
+      ],
+      "coords": { "lat": 33.5903, "lng": 130.4226 },
+      "platformUrls": {
+        "official": "https://www.miyakohotels.ne.jp/hakata/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-blossom-hakata-central",
+      "name": {
+        "en": "JR Kyushu Hotel Blossom Hakata Central",
+        "zh": "JR 九州博多中央 Blossom 飯店",
+        "ja": "JR九州ホテル ブラッサム博多中央"
+      },
+      "address": {
+        "en": "2-2-11 Hakata Ekimae, Hakata-ku, Fukuoka",
+        "zh": "福岡市博多區博多站前 2-2-11",
+        "ja": "〒812-0011 福岡県福岡市博多区博多駅前2-2-11"
+      },
+      "neighborhood": "hakata",
+      "budgetTier": "mid-range",
+      "priceRangePlaceholder": {
+        "en": "¥19,000–¥31,000 / night (Sample — Verify Live)",
+        "zh": "¥19,000–¥31,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["solo", "couple", "family", "mobility-friendly"],
+      "perks": ["room-18m2-plus", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-hakata",
+      "recommendedExit": "Hakata Exit / West 21 (Elevator)",
+      "walkMinutes": 2,
+      "typicalRoomSizeSqm": 21,
+      "checkInTime": "14:00",
+      "checkOutTime": "11:00",
+      "maxGuestsNote": {
+        "en": "Standard rooms 19–25m²; popular Hakata-side choice with generous 14:00 check-in.",
+        "zh": "標準房約 19–25m²，14:00 即可入住，適合雙人或小家庭。"
+      },
+      "highlights": {
+        "en": "2-minute flat walk from Hakata Exit, calm Hakata-ori textile styling, acclaimed Kyushu breakfast.",
+        "zh": "博多口平路步行 2 分鐘即達，融入博多織美學與高評價九州鄉土早餐。"
+      },
+      "pros": [
+        { "en": "Early 14:00 check-in & effortless luggage drop before JR day trips", "zh": "14:00 提早入住，搭 JR 或巴士出遊寄放行李超順路" },
+        { "en": "Close to Hakata Bus Terminal & KITTE dining", "zh": "緊鄰博多巴士總站與 KITTE 美食" }
+      ],
+      "caveats": [
+        { "en": "No large public bath; sells out early during sakura & holiday weekends", "zh": "無大浴場；櫻花季與連假極快滿房" }
+      ],
+      "coords": { "lat": 33.5892, "lng": 130.4177 },
+      "platformUrls": {
+        "official": "https://www.jrk-hotels.co.jp/Hakata_central/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-the-b-hakata",
+      "name": {
+        "en": "the b hakata",
+        "zh": "博多 the b 飯店",
+        "ja": "the b 博多"
+      },
+      "address": {
+        "en": "1-3-9 Hakataeki Minami, Hakata-ku, Fukuoka",
+        "zh": "福岡市博多區博多站南 1-3-9",
+        "ja": "〒812-0016 福岡県福岡市博多区博多駅南1-3-9"
+      },
+      "neighborhood": "hakata",
+      "budgetTier": "value",
+      "priceRangePlaceholder": {
+        "en": "¥10,000–¥17,000 / night (Sample — Verify Live)",
+        "zh": "¥10,000–¥17,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["solo", "couple"],
+      "perks": ["breakfast", "luggage-friendly"],
+      "nearestStationId": "st-hakata",
+      "recommendedExit": "Chikushi Exit",
+      "walkMinutes": 4,
+      "typicalRoomSizeSqm": 15,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "maxGuestsNote": {
+        "en": "Compact 14–16m² doubles (snug for two 28-inch suitcases); consider twin 18m²+ for two travelers.",
+        "zh": "雙人房約 14–16m²（兩件大行李會略擠），兩人建議選 18m² 以上雙床房。"
+      },
+      "highlights": {
+        "en": "Clean value base 4 min from Chikushi Exit with complimentary lobby espresso & light bites.",
+        "zh": "距筑紫口步行 4 分鐘的高 CP 值商旅，大廳提供免費現磨咖啡與小點。"
+      },
+      "pros": [
+        { "en": "Budget-friendly while keeping quick Hakata Station access", "zh": "價格親民且維持博多站步行圈優勢" },
+        { "en": "Convenience stores & late-night izakayas right nearby", "zh": "周邊超商與深夜食堂選擇多" }
+      ],
+      "caveats": [
+        { "en": "Entry rooms are 15m²—verify exact room size before booking with big luggage", "zh": "基本房型約 15m²，帶大行李下訂前務必確認坪數" }
+      ],
+      "coords": { "lat": 33.5868, "lng": 130.4227 },
+      "platformUrls": {
+        "official": "https://www.theb-hotels.com/theb/hakata"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-grand-hyatt-fukuoka",
+      "name": {
+        "en": "Grand Hyatt Fukuoka",
+        "zh": "福岡君悅酒店",
+        "ja": "グランド ハイアット 福岡"
+      },
+      "address": {
+        "en": "1-2-82 Sumiyoshi, Hakata-ku, Fukuoka",
+        "zh": "福岡市博多區住吉 1-2-82（博多運河城內）",
+        "ja": "〒812-0018 福岡県福岡市博多区住吉1-2-82"
+      },
+      "neighborhood": "nakasu",
+      "budgetTier": "splurge",
+      "priceRangePlaceholder": {
+        "en": "¥34,000–¥58,000 / night (Sample — Verify Live)",
+        "zh": "¥34,000–¥58,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["couple", "family", "mobility-friendly"],
+      "perks": ["room-18m2-plus", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-kushida-shrine",
+      "recommendedExit": "Exit 1 (Canal City)",
+      "walkMinutes": 3,
+      "typicalRoomSizeSqm": 34,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "maxGuestsNote": {
+        "en": "Generous 34m²+ international luxury rooms with full soaking tubs & space for families.",
+        "zh": "34m² 以上國際五星寬敞格局，附獨立浴缸，親子與行李空間極佳。"
+      },
+      "highlights": {
+        "en": "Integrated inside Canal City Hakata; steps from Kushida Shrine Station (N17) and Nakasu yatai.",
+        "zh": "直結博多運河城商場，步行 3 分鐘達七隈線櫛田神社前站與中洲屋台。"
+      },
+      "pros": [
+        { "en": "Unbeatable rainy-day shopping/dining right downstairs in Canal City", "zh": "下樓即逛運河城，雨天完全無壓力" },
+        { "en": "Large rooms + concierge support for restaurant reservations", "zh": "房間寬敞且禮賓部可協助預約名店" }
+      ],
+      "caveats": [
+        { "en": "Higher nightly rate; falls into ¥500/person/night Fukuoka accommodation tax tier", "zh": "房價較高，適用福岡市 ¥500／人／晚住宿稅級距" }
+      ],
+      "coords": { "lat": 33.5898, "lng": 130.4107 },
+      "platformUrls": {
+        "official": "https://www.hyatt.com/grand-hyatt/en-US/fukgh-grand-hyatt-fukuoka"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-dormy-inn-canal-city",
+      "name": {
+        "en": "Dormy Inn Premium Hakata Canal City Mae",
+        "zh": "多美迎 Premium 博多運河城前",
+        "ja": "天然温泉 袖湊の湯 ドーミーインPREMIUM博多・キャナルシティ前"
+      },
+      "address": {
+        "en": "9-1 Gionmachi, Hakata-ku, Fukuoka",
+        "zh": "福岡市博多區祇園町 9-1",
+        "ja": "〒812-0038 福岡県福岡市博多区祇園町9-1"
+      },
+      "neighborhood": "nakasu",
+      "budgetTier": "mid-range",
+      "priceRangePlaceholder": {
+        "en": "¥16,000–¥27,000 / night (Sample — Verify Live)",
+        "zh": "¥16,000–¥27,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["solo", "couple", "family"],
+      "perks": ["public-bath", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-kushida-shrine",
+      "recommendedExit": "Exit 1 (Elevator)",
+      "walkMinutes": 2,
+      "typicalRoomSizeSqm": 17,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "maxGuestsNote": {
+        "en": "Doubles ~15–17m²; Queens/Twins 18–22m². Ideal for travelers who love post-walk onsen baths.",
+        "zh": "雙人房 15–17m²、雙床房 18–22m²；熱愛泡湯旅客首選。"
+      },
+      "highlights": {
+        "en": "Natural hot-spring public bath, sauna, free nightly Yonaki Soba ramen & post-bath ice pops.",
+        "zh": "館內天然溫泉大浴場＋桑拿，宵夜免費吃夜鳴拉麵、泡完湯還有冰棒／乳酸飲。"
+      },
+      "pros": [
+        { "en": "2 min walk to Kushida Shrine Station (1 stop from Hakata)", "zh": "步行 2 分鐘到櫛田神社前站（距博多僅 1 站）" },
+        { "en": "Beloved free ramen & Japanese breakfast spread", "zh": "免費夜鳴拉麵與豐盛日式早餐口碑極高" }
+      ],
+      "caveats": [
+        { "en": "Standard double rooms are compact; upgrade to twin if bringing two large cases", "zh": "標準雙人房偏精巧，雙人帶大箱建議升級雙床房" }
+      ],
+      "coords": { "lat": 33.5912, "lng": 130.4126 },
+      "platformUrls": {
+        "official": "https://dormy-hotels.com/dormyinn/hotels/hakata/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-okura-fukuoka",
+      "name": {
+        "en": "Hotel Okura Fukuoka",
+        "zh": "福岡大倉飯店",
+        "ja": "ホテルオークラ福岡"
+      },
+      "address": {
+        "en": "3-2 Shimokawabata-machi, Hakata-ku, Fukuoka",
+        "zh": "福岡市博多區下川端町 3-2",
+        "ja": "〒812-0027 福岡県福岡市博多区下川端町3-2"
+      },
+      "neighborhood": "nakasu",
+      "budgetTier": "splurge",
+      "priceRangePlaceholder": {
+        "en": "¥24,000–¥42,000 / night (Sample — Verify Live)",
+        "zh": "¥24,000–¥42,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["couple", "family", "mobility-friendly"],
+      "perks": ["station-connected", "room-18m2-plus", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-nakasu-kawabata",
+      "recommendedExit": "Exit 6 (Direct Elevator)",
+      "walkMinutes": 1,
+      "typicalRoomSizeSqm": 28,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "maxGuestsNote": {
+        "en": "Classic spacious 26–32m² rooms; quiet side of Nakasu next to Hakata Riverain & Anpanman Museum.",
+        "zh": "26–32m² 經典寬敞房型，位於中洲安靜優雅的河畔城側，鄰近麵包超人博物館。"
+      },
+      "highlights": {
+        "en": "Directly linked to Nakasu-Kawabata Station (Exit 6) with refined Japanese hospitality & craft brewery.",
+        "zh": "直結中洲川端站 6 號出口，優雅日式款待、附館內自釀精釀啤酒餐廳。"
+      },
+      "pros": [
+        { "en": "Direct Kuko Line access (9 min to Airport, 2 min to Tenjin, 4 min to Hakata)", "zh": "機場線直達無轉乘，往機場、博多、天神都超快" },
+        { "en": "Quiet upscale block ideal for families & seniors", "zh": "環境安靜高雅，非常適合長輩與親子" }
+      ],
+      "caveats": [
+        { "en": "Classic traditional decor rather than ultra-modern minimalist", "zh": "風格偏向典雅經典，非極簡新潮設計" }
+      ],
+      "coords": { "lat": 33.5956, "lng": 130.4055 },
+      "platformUrls": {
+        "official": "https://www.fuk.hotelokura.co.jp/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-one-fukuoka",
+      "name": {
+        "en": "ONE FUKUOKA HOTEL",
+        "zh": "ONE FUKUOKA HOTEL（天神新地標）",
+        "ja": "ONE FUKUOKA HOTEL"
+      },
+      "address": {
+        "en": "1-11-1 Tenjin, Chuo-ku, Fukuoka (18–19F ONE FUKUOKA BLDG.)",
+        "zh": "福岡市中央區天神 1-11-1（ONE FUKUOKA BLDG. 18–19 樓）",
+        "ja": "〒810-0001 福岡県福岡市中央区天神1-11-1 ONE FUKUOKA BLDG. 18-19F"
+      },
+      "neighborhood": "tenjin",
+      "budgetTier": "splurge",
+      "priceRangePlaceholder": {
+        "en": "¥38,000–¥68,000 / night (Sample — Verify Live)",
+        "zh": "¥38,000–¥68,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["couple", "mobility-friendly"],
+      "perks": ["station-connected", "public-bath", "room-18m2-plus", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-tenjin",
+      "recommendedExit": "Tenjin East Gate (Direct Underground)",
+      "walkMinutes": 1,
+      "typicalRoomSizeSqm": 35,
+      "checkInTime": "15:00",
+      "checkOutTime": "12:00",
+      "maxGuestsNote": {
+        "en": "Opened 2025 atop Tenjin's flagship tower; spacious 35m²+ sky-view rooms & rooftop terrace.",
+        "zh": "2025 年全新開幕天神地標高空精品飯店，35m² 以上開闊景觀客房與露台。"
+      },
+      "highlights": {
+        "en": "Directly connected to Subway Tenjin Station; curated art, large bath/sauna, panoramic Hakata Bay views.",
+        "zh": "直結地鐵天神站，結合當代藝術、高空大浴場桑拿與博多灣全景。"
+      },
+      "pros": [
+        { "en": "Newest luxury landmark right above Tenjin Underground Mall", "zh": "天神最新旗艦地標，下樓即地下街與新商場" },
+        { "en": "11 min direct subway from Fukuoka Airport", "zh": "福岡機場搭機場線 11 分鐘直達零淋雨" }
+      ],
+      "caveats": [
+        { "en": "Boutique room count (41 keys)—book far ahead; top-tier pricing", "zh": "僅約 41 間高空客房，熱門日期需提早預訂且價位最高" }
+      ],
+      "coords": { "lat": 33.5914, "lng": 130.3997 },
+      "platformUrls": {
+        "official": "https://onefukuokahotel.jp/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-solaria-nishitetsu",
+      "name": {
+        "en": "Solaria Nishitetsu Hotel Fukuoka",
+        "zh": "福岡索拉利亞西鐵飯店",
+        "ja": "ソラリア西鉄ホテル福岡"
+      },
+      "address": {
+        "en": "2-2-43 Tenjin, Chuo-ku, Fukuoka",
+        "zh": "福岡市中央區天神 2-2-43",
+        "ja": "〒810-0001 福岡県福岡市中央区天神2-2-43"
+      },
+      "neighborhood": "tenjin",
+      "budgetTier": "mid-range",
+      "priceRangePlaceholder": {
+        "en": "¥20,000–¥34,000 / night (Sample — Verify Live)",
+        "zh": "¥20,000–¥34,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["solo", "couple", "family", "mobility-friendly"],
+      "perks": ["station-connected", "room-18m2-plus", "breakfast", "luggage-friendly"],
+      "nearestStationId": "st-nishitetsu-tenjin",
+      "recommendedExit": "Nishitetsu Tenjin Direct / Solaria Plaza",
+      "walkMinutes": 1,
+      "typicalRoomSizeSqm": 22,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "maxGuestsNote": {
+        "en": "Refreshed 20–26m² rooms overlooking Kego Park; unbeatable for Tenjin shoppers & Dazaifu day trips.",
+        "zh": "20–26m² 翻新客房面警固公園，逛街與搭西鐵去太宰府最省力。"
+      },
+      "highlights": {
+        "en": "Sits directly atop Nishitetsu Fukuoka (Tenjin) Station & Highway Bus Terminal inside Solaria Plaza.",
+        "zh": "直結西鐵福岡（天神）站、高速巴士總站與 Solaria Plaza 百貨。"
+      },
+      "pros": [
+        { "en": "Step out straight to Dazaifu/Yanagawa trains & Itoshima highway buses", "zh": "搭車去太宰府、柳川、糸島完全零日曬雨淋" },
+        { "en": "Surrounded by PARCO, Mitsukoshi, Daimaru & Tenjin Underground Mall", "zh": "百貨與地下街就在樓下，血拼放戰利品超方便" }
+      ],
+      "caveats": [
+        { "en": "5 min indoor walk from Subway Tenjin (K08) via Underground Mall", "zh": "往返地鐵機場線天神站需經地下街步行約 5 分鐘" }
+      ],
+      "coords": { "lat": 33.5892, "lng": 130.3992 },
+      "platformUrls": {
+        "official": "https://nnr-h.com/solaria/fukuoka/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "hotel-candeo-tenjin",
+      "name": {
+        "en": "Candeo Hotels Fukuoka Tenjin",
+        "zh": "福岡天神光芒飯店",
+        "ja": "カンデオホテルズ福岡天神"
+      },
+      "address": {
+        "en": "5-14-5 Watanabe-dori, Chuo-ku, Fukuoka",
+        "zh": "福岡市中央區渡邊通 5-14-5",
+        "ja": "〒810-0004 福岡県福岡市中央区渡辺通5-14-5"
+      },
+      "neighborhood": "tenjin",
+      "budgetTier": "value",
+      "priceRangePlaceholder": {
+        "en": "¥13,000–¥23,000 / night (Sample — Verify Live)",
+        "zh": "¥13,000–¥23,000 / 晚（範例參考 — 請查即時房價）"
+      },
+      "travelerProfiles": ["solo", "couple"],
+      "perks": ["public-bath", "room-18m2-plus", "breakfast"],
+      "nearestStationId": "st-tenjin-minami",
+      "recommendedExit": "Exit 6 (Elevator)",
+      "walkMinutes": 3,
+      "typicalRoomSizeSqm": 18,
+      "checkInTime": "15:00",
+      "checkOutTime": "11:00",
+      "maxGuestsNote": {
+        "en": "18m²+ rooms with signature window sofa bed; fits 2 guests comfortably.",
+        "zh": "18m² 以上含靠窗沙發床設計，雙人入住舒適不壓迫。"
+      },
+      "highlights": {
+        "en": "Open-air rooftop Sky Spa & sauna at value-to-mid prices, steps from Tenjin-Minami & Haruyoshi food.",
+        "zh": "頂樓露天 Sky Spa 大浴場與桑拿，鄰近天神南站與春吉美食區，性價比高。"
+      },
+      "pros": [
+        { "en": "Sky Spa open late (great after walking 15,000+ steps)", "zh": "頂樓天空之湯開放至深夜，走累泡湯超療癒" },
+        { "en": "Direct Nanakuma Line to Hakata (5 min) & Canal City (2 min)", "zh": "七隈線直達博多 5 分鐘、運河城 2 分鐘" }
+      ],
+      "caveats": [
+        { "en": "About 7–8 min walk to Kuko Line Tenjin Station", "zh": "步行至機場線天神站約 7–8 分鐘" }
+      ],
+      "coords": { "lat": 33.5872, "lng": 130.4024 },
+      "platformUrls": {
+        "official": "https://www.candeohotels.com/en/fukuoka-tenjin/"
+      },
+      "isSample": true,
+      "lastVerifiedAt": "2026-12-20"
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-sample-1",
+      "hotelId": "hotel-blossom-hakata-central",
+      "status": "shortlist",
+      "checkInDate": "2027-01-28",
+      "checkOutDate": "2027-02-03",
+      "nights": 6,
+      "guests": 3,
+      "roomType": "Twin + Single or Triple Room (Verify 3-person layout)",
+      "nightlyBaseYen": 32000,
+      "platformId": "booking",
+      "cancellationDeadline": "2027-01-24",
+      "confirmationCode": "PENDING-ADD-HOTEL",
+      "notes": "Update this once the 3 of you pick your hotel(s) for Jan 28 – Feb 3, 2027!",
+      "lastVerifiedAt": "2026-12-20"
+    }
+  ]
+}

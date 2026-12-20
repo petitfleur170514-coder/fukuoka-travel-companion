@@ -1,0 +1,362 @@
+import React, { useMemo, useState } from 'react';
+import {
+  MapPin,
+  Search,
+  Clock,
+  PlusCircle,
+  ExternalLink,
+  CarTaxiFront,
+  CalendarCheck,
+  Check,
+} from 'lucide-react';
+import type {
+  AppDataset,
+  LanguageMode,
+  NeighborhoodId,
+  Place,
+  PlaceCategory,
+  PlaceTag,
+} from '../../types';
+import { BilingualText } from '../common/BilingualText';
+import { SampleBadge } from '../common/SampleBadge';
+import {
+  CATEGORY_LABELS,
+  DAY_NAMES,
+  getLocalized,
+  NEIGHBORHOOD_LABELS,
+  t,
+  TAG_LABELS,
+} from '../../logic/i18n';
+import { externalSourceService } from '../../services/externalSourceService';
+import type { JapaneseCardData } from '../common/JapaneseCardModal';
+
+interface PlacesDirectoryProps {
+  dataset: AppDataset;
+  lang: LanguageMode;
+  onAddPlaceToItinerary: (placeId: string, dayId: string) => void;
+  onShowJapaneseCard: (card: JapaneseCardData) => void;
+}
+
+export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
+  dataset,
+  lang,
+  onAddPlaceToItinerary,
+  onShowJapaneseCard,
+}) => {
+  const [query, setQuery] = useState('');
+  const [categoryFilter, setCategoryFilter] = useState<'all' | PlaceCategory>('all');
+  const [neighborhoodFilter, setNeighborhoodFilter] = useState<'all' | NeighborhoodId>('all');
+  const [sourceFilter, setSourceFilter] = useState<string>('all');
+  const [selectedTags, setSelectedTags] = useState<PlaceTag[]>([]);
+  const [targetDayId, setTargetDayId] = useState<string>(dataset.itinerary.days[0]?.id || 'day-1');
+  const [justAddedId, setJustAddedId] = useState<string | null>(null);
+
+  const filteredPlaces = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return dataset.places.filter((p) => {
+      if (categoryFilter !== 'all' && p.category !== categoryFilter) return false;
+      if (neighborhoodFilter !== 'all' && p.neighborhood !== neighborhoodFilter) return false;
+      if (sourceFilter !== 'all' && p.source.providerId !== sourceFilter) return false;
+      if (selectedTags.length > 0 && !selectedTags.every((tg) => p.tags.includes(tg))) {
+        return false;
+      }
+      if (q) {
+        const hay = `${p.name.en} ${p.name.zh} ${p.name.ja ?? ''} ${p.description.en} ${p.description.zh}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }, [dataset.places, query, categoryFilter, neighborhoodFilter, sourceFilter, selectedTags]);
+
+  const toggleTag = (tg: PlaceTag) =>
+    setSelectedTags((prev) =>
+      prev.includes(tg) ? prev.filter((x) => x !== tg) : [...prev, tg]
+    );
+
+  const handleAdd = (place: Place) => {
+    onAddPlaceToItinerary(place.id, targetDayId);
+    setJustAddedId(place.id);
+    setTimeout(() => setJustAddedId(null), 1600);
+  };
+
+  return (
+    <div className="space-y-6">
+      {/* Header */}
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-blue-700 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
+            <MapPin className="h-3.5 w-3.5" />
+            MODULE D · {dataset.places.length} PLACES & ESSENTIALS
+          </span>
+          <h2 className="mt-2 text-xl sm:text-2xl font-extrabold text-slate-900">
+            {t('Fukuoka Places, Food, Shopping & Day-Trip Directory', '福岡景點、美食、購物與近郊一日遊總覽', lang)}
+          </h2>
+        </div>
+        <SampleBadge lang={lang} />
+      </div>
+
+      {/* Filter Bar */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm space-y-3">
+        <div className="grid gap-3 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
+          <div className="relative">
+            <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
+            <input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={t('Search ramen, shrine, Dazaifu, 運河城...', '搜尋拉麵、屋台、太宰府、運河城...', lang)}
+              className="w-full rounded-xl border border-slate-300 pl-9 pr-3 py-2 text-sm focus:border-orange-500 focus:outline-none"
+            />
+          </div>
+
+          <select
+            value={categoryFilter}
+            onChange={(e) => setCategoryFilter(e.target.value as typeof categoryFilter)}
+            className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold"
+          >
+            <option value="all">{t('All Categories', '全部分類', lang)}</option>
+            {(Object.keys(CATEGORY_LABELS) as PlaceCategory[]).map((cat) => (
+              <option key={cat} value={cat}>
+                {getLocalized(CATEGORY_LABELS[cat], lang)}
+              </option>
+            ))}
+          </select>
+
+          <select
+            value={neighborhoodFilter}
+            onChange={(e) => setNeighborhoodFilter(e.target.value as typeof neighborhoodFilter)}
+            className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold"
+          >
+            <option value="all">{t('All Neighborhoods', '全部區域', lang)}</option>
+            {(['hakata', 'nakasu', 'tenjin', 'ohori-momochi', 'daytrip'] as NeighborhoodId[]).map(
+              (nb) => (
+                <option key={nb} value={nb}>
+                  {getLocalized(NEIGHBORHOOD_LABELS[nb], lang)}
+                </option>
+              )
+            )}
+          </select>
+
+          <select
+            value={sourceFilter}
+            onChange={(e) => setSourceFilter(e.target.value)}
+            className="rounded-xl border border-slate-300 px-3 py-2 text-xs font-semibold"
+          >
+            <option value="all">{t('All Sources', '全部來源', lang)}</option>
+            <option value="manual">{t('Curated / My Notes', '內建／我的筆記', lang)}</option>
+            <option value="chictrip">ChicTrip 去趣</option>
+            <option value="klook">Klook 客路</option>
+            <option value="kkday">KKday</option>
+          </select>
+        </div>
+
+        {/* Tags + Target Day Selector */}
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div className="flex flex-wrap items-center gap-1.5">
+            {(Object.keys(TAG_LABELS) as PlaceTag[]).map((tg) => {
+              const active = selectedTags.includes(tg);
+              return (
+                <button
+                  key={tg}
+                  onClick={() => toggleTag(tg)}
+                  className={`rounded-full px-2.5 py-1 text-[11px] font-bold border transition ${
+                    active
+                      ? 'bg-slate-900 text-white border-slate-900'
+                      : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400'
+                  }`}
+                >
+                  {getLocalized(TAG_LABELS[tg], lang)}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex items-center gap-2 text-xs">
+            <span className="font-bold text-slate-500">
+              {t('Quick-add target:', '一鍵加入至：', lang)}
+            </span>
+            <select
+              value={targetDayId}
+              onChange={(e) => setTargetDayId(e.target.value)}
+              className="rounded-lg border border-orange-300 bg-orange-50 px-2.5 py-1 font-bold text-orange-900"
+            >
+              {dataset.itinerary.days.map((d) => (
+                <option key={d.id} value={d.id}>
+                  Day {d.dayNumber} ({d.date})
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+      </div>
+
+      {/* Places Grid */}
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        {filteredPlaces.map((place) => {
+          const station = dataset.stations.find((s) => s.id === place.nearestStationId);
+          const provider = dataset.providers.find((pr) => pr.id === place.source.providerId);
+          const added = justAddedId === place.id;
+
+          return (
+            <article
+              key={place.id}
+              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm flex flex-col justify-between gap-3.5"
+            >
+              <div className="space-y-2.5">
+                {/* Badges */}
+                <div className="flex flex-wrap items-center justify-between gap-1.5">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="rounded-md bg-slate-900 px-2 py-0.5 text-[10px] font-bold text-white">
+                      {getLocalized(CATEGORY_LABELS[place.category], lang)}
+                    </span>
+                    <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700">
+                      {getLocalized(NEIGHBORHOOD_LABELS[place.neighborhood], lang)}
+                    </span>
+                    <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                      {place.priceTier}
+                    </span>
+                  </div>
+                  <span
+                    className="rounded-full px-2 py-0.5 text-[10px] font-extrabold text-white"
+                    style={{ backgroundColor: provider?.badgeColor ?? '#475569' }}
+                  >
+                    {provider ? provider.name.en : place.source.providerId}
+                  </span>
+                </div>
+
+                {/* Title */}
+                <div>
+                  <h3 className="text-base font-extrabold text-slate-900">
+                    <BilingualText text={place.name} lang={lang} />
+                  </h3>
+                  {place.name.ja && (
+                    <p className="text-xs font-semibold text-slate-500">{place.name.ja}</p>
+                  )}
+                </div>
+
+                <p className="text-xs text-slate-700 leading-relaxed">
+                  {getLocalized(place.description, lang)}
+                </p>
+
+                {/* Logistics box */}
+                <div className="rounded-xl bg-slate-50 border border-slate-200 p-2.5 text-[11px] space-y-1 text-slate-700">
+                  <div className="flex items-center gap-1.5 font-semibold text-slate-900">
+                    <MapPin className="h-3.5 w-3.5 text-orange-600 shrink-0" />
+                    <span>
+                      {station
+                        ? `${getLocalized(station.name, lang)} (${station.codes[0]})`
+                        : place.nearestStationId}
+                      {place.recommendedExit ? ` · ${place.recommendedExit}` : ''} ·{' '}
+                      {place.walkMinutes} min
+                    </span>
+                  </div>
+                  <div className="flex items-center gap-1.5">
+                    <Clock className="h-3.5 w-3.5 text-slate-400 shrink-0" />
+                    <span>
+                      {getLocalized(place.openingHours.text, lang)} · ~{place.estimatedDurationMin}{' '}
+                      min
+                    </span>
+                  </div>
+                  {place.closedDays.length > 0 && (
+                    <p className="font-bold text-rose-700">
+                      ⚠ {t('Closed:', '公休日：', lang)}{' '}
+                      {place.closedDays.map((d) => getLocalized(DAY_NAMES[d], lang)).join(', ')}
+                    </p>
+                  )}
+                  {place.reservationRequired && (
+                    <p className="font-bold text-amber-800 flex items-center gap-1">
+                      <CalendarCheck className="h-3.5 w-3.5" />
+                      {t('Reservation Recommended / Required', '建議提前預約', lang)}
+                    </p>
+                  )}
+                </div>
+
+                {/* Tags */}
+                <div className="flex flex-wrap gap-1">
+                  {place.tags.map((tg) => (
+                    <span
+                      key={tg}
+                      className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-700"
+                    >
+                      #{getLocalized(TAG_LABELS[tg], lang)}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Action Footer */}
+              <div className="space-y-2 border-t border-slate-100 pt-3">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    onClick={() => handleAdd(place)}
+                    className={`flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-extrabold transition ${
+                      added
+                        ? 'bg-emerald-600 text-white'
+                        : 'bg-orange-600 text-white hover:bg-orange-500'
+                    }`}
+                  >
+                    {added ? (
+                      <>
+                        <Check className="h-3.5 w-3.5" />
+                        {t('Added to Day!', '已加入行程！', lang)}
+                      </>
+                    ) : (
+                      <>
+                        <PlusCircle className="h-3.5 w-3.5" />
+                        {t('Add to Itinerary', '加入行程', lang)}
+                      </>
+                    )}
+                  </button>
+                  <button
+                    onClick={() =>
+                      onShowJapaneseCard({
+                        title: place.name,
+                        jaName: place.name.ja || place.name.en,
+                        jaAddress: place.address.ja || place.address.en,
+                        stationNote: station
+                          ? `${station.name.ja ?? station.name.en} · ${place.recommendedExit ?? ''}`
+                          : undefined,
+                      })
+                    }
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800 hover:bg-slate-900 hover:text-white transition"
+                    title="Show Japanese Taxi Card"
+                  >
+                    <CarTaxiFront className="h-3.5 w-3.5" />
+                    JP
+                  </button>
+                </div>
+
+                {/* External Launchers (ChicTrip · Klook · KKday · Google Maps) */}
+                <div className="flex flex-wrap items-center gap-1 text-[10px]">
+                  <span className="font-bold text-slate-400 mr-0.5">
+                    {t('Ideas / Tickets:', '票券／靈感：', lang)}
+                  </span>
+                  {(['chictrip', 'klook', 'kkday', 'google-maps'] as const).map((pid) => {
+                    const pr = dataset.providers.find((x) => x.id === pid);
+                    if (!pr) return null;
+                    const url = externalSourceService.buildSearchUrl(
+                      dataset.providers,
+                      pid,
+                      place.name.zh || place.name.en
+                    );
+                    return (
+                      <a
+                        key={pid}
+                        href={url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-0.5 rounded bg-slate-100 px-1.5 py-0.5 font-bold text-slate-700 hover:bg-orange-100 hover:text-orange-800"
+                      >
+                        {pid === 'google-maps' ? 'Maps' : pr.name.en}
+                        <ExternalLink className="h-2.5 w-2.5" />
+                      </a>
+                    );
+                  })}
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

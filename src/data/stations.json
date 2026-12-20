@@ -1,0 +1,762 @@
+[
+  {
+    "id": "st-fukuoka-airport",
+    "codes": ["K13"],
+    "name": {
+      "en": "Fukuoka Airport",
+      "zh": "福岡機場",
+      "ja": "福岡空港"
+    },
+    "neighborhood": "airport",
+    "lineIds": ["line-kuko"],
+    "coords": { "lat": 33.5973, "lng": 130.4488 },
+    "mapPos": { "x": 815, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "Domestic B2F Gate → 1F Bus Stop",
+        "landmark": {
+          "en": "Free Shuttle Bus to International Terminal",
+          "zh": "往國際線航廈免費接駁巴士乘車處",
+          "ja": "国際線連絡バス乗り場"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true,
+        "note": {
+          "en": "Subway station is directly under the Domestic Terminal; take the free shuttle (10–15 min) between International & Domestic terminals.",
+          "zh": "地下鐵位於國內線航廈地下，往返國際線需搭免費接駁巴士（約 10–15 分鐘）。"
+        }
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 0,
+      "toFUKFareYen": 0,
+      "toHakataMinutes": 5,
+      "toHakataFareYen": 260,
+      "toTenjinMinutes": 11,
+      "toTenjinFareYen": 260
+    },
+    "transferNotes": {
+      "en": "International arrivals can skip the shuttle by taking the Direct Paid Bus from International 1F Access Hall to Hakata (~15 min).",
+      "zh": "國際線入境若帶大件行李，可直接於國際線 1F 巴士月台搭付費直達巴士到博多（約 15 分鐘），免轉乘。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-hakata",
+    "codes": ["K11", "N18", "JR"],
+    "name": {
+      "en": "Hakata Station",
+      "zh": "博多站",
+      "ja": "博多駅"
+    },
+    "neighborhood": "hakata",
+    "lineIds": ["line-kuko", "line-nanakuma", "line-jr-kyushu"],
+    "coords": { "lat": 33.5902, "lng": 130.4207 },
+    "mapPos": { "x": 655, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "Chikushi Exit (East) / 東4・東6",
+        "landmark": {
+          "en": "Shinkansen side, Miyako Hotel Hakata, bus stops & hotels",
+          "zh": "筑紫口（新幹線側）、都飯店博多、多數商旅",
+          "ja": "筑紫口（新幹線口）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      },
+      {
+        "exitNumber": "Hakata Exit (West) / 西13・西21",
+        "landmark": {
+          "en": "AMU Plaza, KITTE Hakata, Hakata Bus Terminal, Blossom Hakata",
+          "zh": "博多口、AMU Plaza、KITTE 博多、博多巴士總站",
+          "ja": "博多口・博多バスターミナル"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 5,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 0,
+      "toHakataFareYen": 0,
+      "toTenjinMinutes": 6,
+      "toTenjinFareYen": 210
+    },
+    "transferNotes": {
+      "en": "Major rail hub connecting Kuko Line, Nanakuma Line (direct underground corridor), JR Shinkansen, Limited Express, and Hakata Bus Terminal.",
+      "zh": "九州最大交通樞紐，地下連通道直結機場線、七隈線、JR 新幹線／特急與博多巴士總站。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-gion",
+    "codes": ["K10"],
+    "name": {
+      "en": "Gion",
+      "zh": "祇園",
+      "ja": "祇園"
+    },
+    "neighborhood": "hakata",
+    "lineIds": ["line-kuko"],
+    "coords": { "lat": 33.5941, "lng": 130.4139 },
+    "mapPos": { "x": 545, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "Exit 2",
+        "landmark": {
+          "en": "Kushida Shrine (north approach) & Hakata Old Town",
+          "zh": "櫛田神社（北側入口）與博多舊城區",
+          "ja": "2番出口（櫛田神社・博多旧市街）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      },
+      {
+        "exitNumber": "Exit 5",
+        "landmark": {
+          "en": "Canal City Hakata (7 min walk) & Dormy Inn",
+          "zh": "博多運河城（步行 7 分鐘）與多美迎飯店",
+          "ja": "5番出口（キャナルシティ方面）"
+        },
+        "hasElevator": false,
+        "luggageFriendly": false,
+        "note": {
+          "en": "Use Exit 3 elevator or Kushida Shrine Station (N17) if carrying large suitcases.",
+          "zh": "帶大行李建議改走 3 號出口電梯或搭七隈線至櫛田神社前站。"
+        }
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 7,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 2,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 4,
+      "toTenjinFareYen": 210
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-nakasu-kawabata",
+    "codes": ["K09", "H01"],
+    "name": {
+      "en": "Nakasu-Kawabata",
+      "zh": "中洲川端",
+      "ja": "中洲川端"
+    },
+    "neighborhood": "nakasu",
+    "lineIds": ["line-kuko", "line-hakozaki"],
+    "coords": { "lat": 33.5949, "lng": 130.4063 },
+    "mapPos": { "x": 430, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "Exit 6 (Elevator)",
+        "landmark": {
+          "en": "Hotel Okura Fukuoka, Hakata Riverain & Asian Art Museum",
+          "zh": "福岡大倉飯店、博多河畔城、亞洲美術館",
+          "ja": "6番出口（ホテルオークラ・リバレイン直結）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      },
+      {
+        "exitNumber": "Exit 1 / Exit 2",
+        "landmark": {
+          "en": "Nakasu Yatai Riverside Stalls & Ichiran Main Shop",
+          "zh": "中洲屋台河岸與一蘭拉麵總本店",
+          "ja": "1・2番出口（中洲屋台・一蘭本社総本店）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 9,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 4,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 2,
+      "toTenjinFareYen": 210
+    },
+    "transferNotes": {
+      "en": "Interchange between Kuko Line (Orange) and Hakozaki Line (Blue).",
+      "zh": "機場線（橘）與箱崎線（藍）轉乘站。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-tenjin",
+    "codes": ["K08"],
+    "name": {
+      "en": "Tenjin",
+      "zh": "天神",
+      "ja": "天神"
+    },
+    "neighborhood": "tenjin",
+    "lineIds": ["line-kuko"],
+    "coords": { "lat": 33.5914, "lng": 130.3990 },
+    "mapPos": { "x": 310, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "East Exit / ONE FUKUOKA Direct",
+        "landmark": {
+          "en": "ONE FUKUOKA BLDG. (2025), Tenjin Underground Mall",
+          "zh": "ONE FUKUOKA 大樓（直結）、天神地下街",
+          "ja": "東改札・ONE FUKUOKA BLDG.直結"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      },
+      {
+        "exitNumber": "Exit 7 / South via Chikagai",
+        "landmark": {
+          "en": "PARCO, Solaria Plaza & Nishitetsu Fukuoka (Tenjin) Station",
+          "zh": "PARCO、Solaria Plaza、西鐵福岡（天神）站",
+          "ja": "7番出口・天神地下街経由 西鉄福岡（天神）駅"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 11,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 6,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 0,
+      "toTenjinFareYen": 0
+    },
+    "transferNotes": {
+      "en": "Connected underground via Tenjin Underground Mall (Chikagai) to Nishitetsu Fukuoka (Tenjin) and Tenjin-Minami (Nanakuma Line, ~7 min walk).",
+      "zh": "經天神地下街可步行直通西鐵福岡（天神）站與七隈線天神南站（約 7 分鐘，雨天不淋雨）。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-ohorikoen",
+    "codes": ["K06"],
+    "name": {
+      "en": "Ohorikoen (Ohori Park)",
+      "zh": "大濠公園",
+      "ja": "大濠公園"
+    },
+    "neighborhood": "ohori-momochi",
+    "lineIds": ["line-kuko"],
+    "coords": { "lat": 33.5906, "lng": 130.3797 },
+    "mapPos": { "x": 185, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "Exit 3 & Exit 6",
+        "landmark": {
+          "en": "Ohori Park Pond, Japanese Garden & Fukuoka Art Museum",
+          "zh": "大濠公園湖畔、日本庭園、福岡市美術館",
+          "ja": "3・6番出口（大濠公園・福岡市美術館）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 15,
+      "toFUKFareYen": 300,
+      "toHakataMinutes": 9,
+      "toHakataFareYen": 260,
+      "toTenjinMinutes": 4,
+      "toTenjinFareYen": 210
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-tojinmachi",
+    "codes": ["K05"],
+    "name": {
+      "en": "Tojinmachi",
+      "zh": "唐人町",
+      "ja": "唐人町"
+    },
+    "neighborhood": "ohori-momochi",
+    "lineIds": ["line-kuko"],
+    "coords": { "lat": 33.5902, "lng": 130.3694 },
+    "mapPos": { "x": 75, "y": 175 },
+    "exits": [
+      {
+        "exitNumber": "Exit 3",
+        "landmark": {
+          "en": "MARK IS Fukuoka Momochi, PayPay Dome, bus/walk to Fukuoka Tower",
+          "zh": "MARK IS 福岡百道、巨蛋、轉乘公車或步行至福岡塔",
+          "ja": "3番出口（マークイズ福岡ももち・福岡タワー方面）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 17,
+      "toFUKFareYen": 300,
+      "toHakataMinutes": 11,
+      "toHakataFareYen": 260,
+      "toTenjinMinutes": 6,
+      "toTenjinFareYen": 210
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-kushida-shrine",
+    "codes": ["N17"],
+    "name": {
+      "en": "Kushida Shrine (Kushida-Jinja-Mae)",
+      "zh": "櫛田神社前",
+      "ja": "櫛田神社前"
+    },
+    "neighborhood": "nakasu",
+    "lineIds": ["line-nanakuma"],
+    "coords": { "lat": 33.5917, "lng": 130.4112 },
+    "mapPos": { "x": 510, "y": 295 },
+    "exits": [
+      {
+        "exitNumber": "Exit 1 (East/Canal City)",
+        "landmark": {
+          "en": "Canal City Hakata & Grand Hyatt Fukuoka (3 min walk)",
+          "zh": "博多運河城、福岡君悅酒店（步行 3 分鐘）",
+          "ja": "1番出口（キャナルシティ博多・グランドハイアット）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      },
+      {
+        "exitNumber": "Exit 2",
+        "landmark": {
+          "en": "Kushida Shrine South Gate & Kawabata Shopping Arcade",
+          "zh": "櫛田神社南神門、川端通商店街",
+          "ja": "2番出口（櫛田神社・川端通商店街）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 12,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 2,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 4,
+      "toTenjinFareYen": 210
+    },
+    "transferNotes": {
+      "en": "1 stop (2 min) from Hakata on the Nanakuma Line — super convenient for Canal City & Dormy Inn!",
+      "zh": "從博多搭七隈線僅 1 站（2 分鐘），去運河城與多美迎飯店超方便！"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-tenjin-minami",
+    "codes": ["N16"],
+    "name": {
+      "en": "Tenjin-Minami",
+      "zh": "天神南",
+      "ja": "天神南"
+    },
+    "neighborhood": "tenjin",
+    "lineIds": ["line-nanakuma"],
+    "coords": { "lat": 33.5889, "lng": 130.4017 },
+    "mapPos": { "x": 350, "y": 295 },
+    "exits": [
+      {
+        "exitNumber": "Exit 6 (Elevator)",
+        "landmark": {
+          "en": "Daimaru, Mitsukoshi, Candeo Hotels Tenjin, Haruyoshi dining",
+          "zh": "大丸百貨、三越、光芒飯店天神、春吉美食街",
+          "ja": "6番出口（大丸・三越・カンデオホテルズ方面）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 14,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 5,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 5,
+      "toTenjinFareYen": 0
+    },
+    "transferNotes": {
+      "en": "Walk through Tenjin Underground Mall to Tenjin (K08) or Nishitetsu Fukuoka (Tenjin).",
+      "zh": "經天神地下街可徒步轉乘機場線天神站或西鐵福岡（天神）站。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-yakuin",
+    "codes": ["N14", "T02"],
+    "name": {
+      "en": "Yakuin",
+      "zh": "藥院",
+      "ja": "薬院"
+    },
+    "neighborhood": "tenjin",
+    "lineIds": ["line-nanakuma", "line-nishitetsu"],
+    "coords": { "lat": 33.5818, "lng": 130.4018 },
+    "mapPos": { "x": 220, "y": 355 },
+    "exits": [
+      {
+        "exitNumber": "Exit 1 / Nishitetsu Transfer",
+        "landmark": {
+          "en": "Trendy specialty coffee shops & direct Nishitetsu transfer",
+          "zh": "文青咖啡館聚落、直接轉乘西鐵大牟田線",
+          "ja": "1番出口・西鉄薬院駅乗換"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 17,
+      "toFUKFareYen": 300,
+      "toHakataMinutes": 7,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 3,
+      "toTenjinFareYen": 210
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-gofukumachi",
+    "codes": ["H02"],
+    "name": {
+      "en": "Gofukumachi",
+      "zh": "吳服町",
+      "ja": "呉服町"
+    },
+    "neighborhood": "hakata",
+    "lineIds": ["line-hakozaki"],
+    "coords": { "lat": 33.5978, "lng": 130.4106 },
+    "mapPos": { "x": 495, "y": 95 },
+    "exits": [
+      {
+        "exitNumber": "Exit 1",
+        "landmark": {
+          "en": "Historic merchant district & Hakata Bay ferry access",
+          "zh": "歷史老街區與博多港碼頭公車方向",
+          "ja": "1番出口"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": false,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 13,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 8,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 6,
+      "toTenjinFareYen": 210
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-hakozaki-miyamae",
+    "codes": ["H05"],
+    "name": {
+      "en": "Hakozaki-Miyamae",
+      "zh": "箱崎宮前",
+      "ja": "箱崎宮前"
+    },
+    "neighborhood": "hakata",
+    "lineIds": ["line-hakozaki"],
+    "coords": { "lat": 33.6147, "lng": 130.4227 },
+    "mapPos": { "x": 605, "y": 55 },
+    "exits": [
+      {
+        "exitNumber": "Exit 1",
+        "landmark": {
+          "en": "Hakozakigu Shrine (3 min walk)",
+          "zh": "筥崎宮（步行 3 分鐘）",
+          "ja": "1番出口（筥崎宮）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": false,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 18,
+      "toFUKFareYen": 300,
+      "toHakataMinutes": 13,
+      "toHakataFareYen": 260,
+      "toTenjinMinutes": 10,
+      "toTenjinFareYen": 260
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-nishitetsu-tenjin",
+    "codes": ["T01"],
+    "name": {
+      "en": "Nishitetsu Fukuoka (Tenjin)",
+      "zh": "西鐵福岡（天神）站",
+      "ja": "西鉄福岡（天神）駅"
+    },
+    "neighborhood": "tenjin",
+    "lineIds": ["line-nishitetsu"],
+    "coords": { "lat": 33.5897, "lng": 130.3991 },
+    "mapPos": { "x": 270, "y": 240 },
+    "exits": [
+      {
+        "exitNumber": "2F North / Central Gate",
+        "landmark": {
+          "en": "Solaria Nishitetsu Hotel, Solaria Stage, Tenjin Bus Center",
+          "zh": "西鐵索拉利亞飯店、Solaria Stage、天神高速巴士總站",
+          "ja": "北口・中央口（ソラリアステージ・天神高速バスターミナル）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 14,
+      "toFUKFareYen": 260,
+      "toHakataMinutes": 10,
+      "toHakataFareYen": 210,
+      "toTenjinMinutes": 2,
+      "toTenjinFareYen": 0
+    },
+    "transferNotes": {
+      "en": "Gateway to Dazaifu (~30 min) and Yanagawa (~50 min). Also home to Nishitetsu Tenjin Highway Bus Terminal (for Itoshima/Dazaifu buses).",
+      "zh": "前往太宰府（約 30 分鐘）與柳川（約 50 分鐘）的起點；樓上即為西鐵天神高速巴士總站。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-dazaifu",
+    "codes": ["D02"],
+    "name": {
+      "en": "Dazaifu",
+      "zh": "太宰府站",
+      "ja": "太宰府駅"
+    },
+    "neighborhood": "daytrip",
+    "lineIds": ["line-nishitetsu"],
+    "coords": { "lat": 33.5186, "lng": 130.5305 },
+    "mapPos": { "x": 385, "y": 420 },
+    "exits": [
+      {
+        "exitNumber": "Main Exit",
+        "landmark": {
+          "en": "Dazaifu Tenmangu Omotesando (Starbucks Kengo Kuma & Umegae Mochi)",
+          "zh": "太宰府天滿宮表參道（隈研吾星巴克、梅枝餅）",
+          "ja": "正面改札（太宰府天満宮参道）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 45,
+      "toFUKFareYen": 680,
+      "toHakataMinutes": 40,
+      "toHakataFareYen": 630,
+      "toTenjinMinutes": 30,
+      "toTenjinFareYen": 420
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-yanagawa",
+    "codes": ["T39"],
+    "name": {
+      "en": "Nishitetsu Yanagawa",
+      "zh": "西鐵柳川站",
+      "ja": "西鉄柳川駅"
+    },
+    "neighborhood": "daytrip",
+    "lineIds": ["line-nishitetsu"],
+    "coords": { "lat": 33.1684, "lng": 130.4150 },
+    "mapPos": { "x": 195, "y": 430 },
+    "exits": [
+      {
+        "exitNumber": "East / West Exit",
+        "landmark": {
+          "en": "Free shuttle to Yanagawa Canal River Punting piers",
+          "zh": "柳川遊船免費接駁車乘車處",
+          "ja": "川下り乗船場シャトルバス"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 65,
+      "toFUKFareYen": 1130,
+      "toHakataMinutes": 60,
+      "toHakataFareYen": 1080,
+      "toTenjinMinutes": 50,
+      "toTenjinFareYen": 870
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-kidonanzoin",
+    "codes": ["JC08"],
+    "name": {
+      "en": "Kidonanzoin-mae",
+      "zh": "城戶南藏院前站",
+      "ja": "城戸南蔵院前駅"
+    },
+    "neighborhood": "daytrip",
+    "lineIds": ["line-jr-kyushu"],
+    "coords": { "lat": 33.6213, "lng": 130.5737 },
+    "mapPos": { "x": 760, "y": 295 },
+    "exits": [
+      {
+        "exitNumber": "Main Exit",
+        "landmark": {
+          "en": "Nanzoin Temple & Reclining Buddha (3 min walk)",
+          "zh": "南藏院與巨大青銅臥佛（步行 3 分鐘）",
+          "ja": "南蔵院方面"
+        },
+        "hasElevator": false,
+        "luggageFriendly": false
+      }
+    ],
+    "hasCoinLockers": false,
+    "hasElevator": false,
+    "luggageFriendly": false,
+    "travelEstimates": {
+      "toFUKMinutes": 35,
+      "toFUKFareYen": 640,
+      "toHakataMinutes": 22,
+      "toHakataFareYen": 380,
+      "toTenjinMinutes": 32,
+      "toTenjinFareYen": 590
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-hita",
+    "codes": ["JR"],
+    "name": {
+      "en": "Hita Station (AoT Pilgrimage Hub)",
+      "zh": "日田站（進擊的巨人朝聖起點）",
+      "ja": "日田駅"
+    },
+    "neighborhood": "daytrip",
+    "lineIds": ["line-jr-kyushu"],
+    "coords": { "lat": 33.3177, "lng": 130.9388 },
+    "mapPos": { "x": 700, "y": 385 },
+    "exits": [
+      {
+        "exitNumber": "South Plaza (Levi Statue!)",
+        "landmark": {
+          "en": "Captain Levi Bronze Statue, Hita Tourist Info & Rental Cars / Bus Terminal",
+          "zh": "里維兵長銅像廣場、日田觀光案內所、租車與公車轉運站",
+          "ja": "日田駅南広場（リヴァイ兵長銅像・日田バスセンター）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true,
+        "note": {
+          "en": "Take JR Yufuin no Mori / Yufu (~1h15m from Hakata) or Nishitetsu Hita-go Highway Bus (~1h35m). Renting a car or charter taxi at Hita is best for reaching Oyama Museum, Tree on the Hill & Okuhita Zipline!",
+          "zh": "從博多搭 JR 由布院之森／由布號約 1 小時 15 分，或博多巴士總站搭西鐵「日田號」約 1 小時 35 分。因大山博物館、山丘上的樹與奧日田滑索距離分散，強烈建議於日田或博多租車／包車！"
+        }
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 90,
+      "toFUKFareYen": 2200,
+      "toHakataMinutes": 75,
+      "toHakataFareYen": 3150,
+      "toTenjinMinutes": 95,
+      "toTenjinFareYen": 2000
+    },
+    "transferNotes": {
+      "en": "Don't miss Captain Levi's bronze statue right outside Hita Station! (Check JR Yufuin no Mori reservation or Nishitetsu Highway Bus Hita-go).",
+      "zh": "出日田站別忘了拍「里維兵長銅像」！往返博多可搭 JR 特急或西鐵高速巴士日田號。"
+    },
+    "isSampleFare": true
+  },
+  {
+    "id": "st-yufuin",
+    "codes": ["JR"],
+    "name": {
+      "en": "Yufuin (JR Limited Express)",
+      "zh": "由布院站（JR 特急）",
+      "ja": "由布院駅"
+    },
+    "neighborhood": "daytrip",
+    "lineIds": ["line-jr-kyushu"],
+    "coords": { "lat": 33.2625, "lng": 131.3550 },
+    "mapPos": { "x": 790, "y": 410 },
+    "exits": [
+      {
+        "exitNumber": "Main Exit",
+        "landmark": {
+          "en": "Yunotsubo Street, Kinrin Lake & Onsen Ryokans",
+          "zh": "湯之坪街道、金鱗湖與溫泉旅館區",
+          "ja": "由布院駅正面（湯の坪街道・金鱗湖）"
+        },
+        "hasElevator": true,
+        "luggageFriendly": true
+      }
+    ],
+    "hasCoinLockers": true,
+    "hasElevator": true,
+    "luggageFriendly": true,
+    "travelEstimates": {
+      "toFUKMinutes": 145,
+      "toFUKFareYen": 5450,
+      "toHakataMinutes": 135,
+      "toHakataFareYen": 5190,
+      "toTenjinMinutes": 145,
+      "toTenjinFareYen": 5400
+    },
+    "isSampleFare": true
+  }
+]
