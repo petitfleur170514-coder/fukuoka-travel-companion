@@ -11,8 +11,8 @@
       "date": "2027-01-28",
       "dayOfWeek": 4,
       "title": {
-        "en": "Taiwan → Fukuoka Arrivals (KHH BR120 18:55 & TPE BR102 19:55) & Hotel Check-In",
-        "zh": "高雄 BR120 (18:55) & 台北 BR102 (19:55) 抵福岡、會合與入住"
+        "en": "Evening Arrival (KHH 18:55 & TPE 19:55) → Hotel Check-In & Late-Night Supper Only",
+        "zh": "傍晚抵達會合（18:55／19:55）→ 21:10 入住 → 博多宵夜（無白天行程）"
       },
       "items": [
         {
@@ -50,8 +50,20 @@
           "locked": true,
           "hotelId": "hotel-blossom-hakata-central",
           "notes": {
-            "en": "All 3 check in together ~21:10 (send late check-in notice ahead using the EN+JP template in Hotels!). Late dinner: ShinShin, Torikawa Daijin, or Nakasu Yatai.",
-            "zh": "三人約 21:10 一同辦理入住（出發前記得用住宿頁英日文範本告知 21:00 後入住！），放完行李吃宵夜！"
+            "en": "All 3 check in together ~21:10 (send late check-in notice ahead using the EN+JP template in Hotels!). Drop bags and freshen up for late-night supper.",
+            "zh": "三人約 21:10 一同辦理入住（出發前記得用住宿頁英日文範本告知 21:00 後入住！），放好行李輕鬆出發吃宵夜。"
+          }
+        },
+        {
+          "id": "it-d1-supper",
+          "kind": "place",
+          "slot": "evening",
+          "startTime": "21:55",
+          "durationMin": 75,
+          "placeId": "place-torikawa-daijin",
+          "notes": {
+            "en": "Optional late-night supper right near Hakata Station (KITTE open until 23:30 / street shops 24:30). Or swap to ShinShin Ramen (open 23:00), Nakasu Yatai, or 24H Donki!",
+            "zh": "入住後輕鬆宵夜提案（KITTE 店開到 23:30、路面店至 24:30），亦可自由改吃博多麵街道 ShinShin 拉麵（至 23:00）、中洲屋台或順逛 24H 唐吉訶德！"
           }
         }
       ]

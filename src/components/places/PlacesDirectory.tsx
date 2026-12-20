@@ -65,7 +65,12 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   const [sourceFilter, setSourceFilter] = useState<string>('all');
   const [paymentFilter, setPaymentFilter] = useState<'all' | PaymentAcceptance>('all');
   const [selectedTags, setSelectedTags] = useState<PlaceTag[]>([]);
-  const [targetDayId, setTargetDayId] = useState<string>(dataset.itinerary.days[0]?.id || 'day-1');
+  const [targetDayId, setTargetDayId] = useState<string>(
+    dataset.itinerary.days.find((d) => d.id === 'day-4')?.id ||
+      dataset.itinerary.days[2]?.id ||
+      dataset.itinerary.days[0]?.id ||
+      'day-4'
+  );
   const [showCoupons, setShowCoupons] = useState(false);
 
   useEffect(() => {

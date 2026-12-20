@@ -160,11 +160,46 @@ export function analyzeDayDiagnostics(
     }
   }
 
-  // 4. Luggage timing conflict (arrival before hotel check-in or sightseeing after checkout before return flight)
-  const outboundItem = day.items.find((it) => {
+  // 4. Luggage timing & Late Evening Arrival conflict
+  const outboundItems = day.items.filter((it) => {
     if (it.kind !== 'flight' || !it.flightId) return false;
     return dataset.flights.find((f) => f.id === it.flightId)?.direction === 'outbound';
   });
+  const outboundItem = outboundItems[0];
+  const latestOutboundMin = outboundItems.reduce<number | null>((acc, it) => {
+    const m = parseTimeToMin(it.startTime);
+    if (m === null) return acc;
+    return acc === null ? m : Math.max(acc, m);
+  }, null);
+
+  // If outbound flights land in the evening (>= 18:00), flag any daytime or early-closing places on Day 1!
+  if (latestOutboundMin !== null && latestOutboundMin >= 18 * 60) {
+    for (const item of day.items) {
+      if (item.kind !== 'place' || !item.placeId) continue;
+      const place = dataset.places.find((p) => p.id === item.placeId);
+      if (!place) continue;
+      const closeMin = parseTimeToMin(place.openingHours.close);
+      const isDaytimeSlot = item.slot === 'morning' || item.slot === 'afternoon';
+      const closesTooEarly = closeMin !== null && closeMin < 22 * 60;
+      if (isDaytimeSlot || closesTooEarly) {
+        warnings.push({
+          id: `warn-late-arrival-${day.id}-${item.id}`,
+          severity: 'high',
+          type: 'opening-hours',
+          dayId: day.id,
+          itemIds: [item.id],
+          message: {
+            en: `${place.name.en} does not fit Day 1 evening arrival (flights land 18:55 / 19:55; hotel check-in ~21:10; closes ${place.openingHours.close}).`,
+            zh: `${place.name.zh} 不適合排在第一天！班機 18:55／19:55 才抵福岡、入住約 21:10（此店打烊 ${place.openingHours.close}）。`,
+          },
+          suggestion: {
+            en: 'Use the Day selector on this card to move it to Day 3–6, and keep Day 1 strictly for check-in & late-night supper.',
+            zh: '請用卡片右側「改天選單」移至 Day 3～6，第一天僅留入住與宵夜／24H 補貨！',
+          },
+        });
+      }
+    }
+  }
   const returnItem = day.items.find((it) => {
     if (it.kind !== 'flight' || !it.flightId) return false;
     return dataset.flights.find((f) => f.id === it.flightId)?.direction === 'return';
@@ -251,9 +286,24 @@ export function getContextualSuggestions(
   const dominantNeighborhood: NeighborhoodId =
     (sortedNb[0]?.[0] as NeighborhoodId | undefined) ?? activeHotel?.neighborhood ?? 'hakata';
 
-  const unscheduled = dataset.places.filter(
-    (p) => !scheduledPlaceIds.has(p.id) && !p.closedDays.includes(day.dayOfWeek)
-  );
+  // Check if this is an evening-only arrival day (latest outbound flight >= 18:00)
+  const isLateArrivalDay = day.items.some((it) => {
+    if (it.kind !== 'flight' || !it.flightId) return false;
+    const f = dataset.flights.find((fl) => fl.id === it.flightId);
+    if (f?.direction !== 'outbound') return false;
+    const m = parseTimeToMin(it.startTime);
+    return m !== null && m >= 18 * 60;
+  });
+
+  const unscheduled = dataset.places.filter((p) => {
+    if (scheduledPlaceIds.has(p.id) || p.closedDays.includes(day.dayOfWeek)) return false;
+    if (isLateArrivalDay) {
+      // On evening arrival day, ONLY suggest late-night supper / 24H spots open >= 22:00!
+      const closeMin = parseTimeToMin(p.openingHours.close);
+      return (closeMin !== null && closeMin >= 22 * 60) || p.tags.includes('night-view');
+    }
+    return true;
+  });
 
   const rankByNeighborhood = (list: Place[]) =>
     [...list].sort((a, b) => {
