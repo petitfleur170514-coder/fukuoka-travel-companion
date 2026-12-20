@@ -6,6 +6,11 @@ import { calculateAccommodationTax } from '../taxCalculator';
 import { externalSourceService } from '../../services/externalSourceService';
 import { parsePlacesCsv, validateDataset } from '../../services/schemaValidator';
 import { getAllRouteEndpoints, planSmartRoute } from '../smartRoutePlanner';
+import {
+  applyCompanionSyncPackage,
+  buildCompanionSyncUrl,
+  decodeCompanionSyncInput,
+} from '../../services/syncService';
 
 describe('Fukuoka Travel Companion — Core Logic & Services', () => {
   const dataset = getSeedDataset();
@@ -158,5 +163,56 @@ Ichiran Main Shop,一蘭拉麵總本店,一蘭 本社総本店,food,nakasu,st-na
     const foodPlan = planSmartRoute(hitaAnnex, sofuren, dataset, 3);
     expect(foodPlan.destinationPaymentAlert).toBeDefined();
     expect(foodPlan.destinationPaymentAlert!.zh).toContain('僅收現金');
+  });
+
+  it('encodes & decodes companion sync link and merges journal entries without erasing local notes', () => {
+    const aliceDataset = {
+      ...dataset,
+      journalEntries: [
+        ...(dataset.journalEntries ?? []),
+        {
+          id: 'j-alice-1',
+          dayId: 'day-2',
+          category: 'aot' as const,
+          author: '建亨',
+          title: '兵長銅像超帥！',
+          content: '一出日田站就看到里維兵長！',
+          rating: 5,
+          createdAt: '2027-01-29T02:00:00.000Z',
+          updatedAt: '2027-01-29T02:00:00.000Z',
+        },
+      ],
+      sharedMemo: '公費先墊 ¥10,000',
+    };
+
+    const { url } = buildCompanionSyncUrl(aliceDataset, '建亨');
+    const { pkg, error } = decodeCompanionSyncInput(url);
+    expect(error).toBeNull();
+    expect(pkg).not.toBeNull();
+    expect(pkg!.updatedBy).toBe('建亨');
+
+    const bobDataset = {
+      ...dataset,
+      journalEntries: [
+        ...(dataset.journalEntries ?? []),
+        {
+          id: 'j-bob-1',
+          dayId: 'day-4',
+          category: 'food' as const,
+          author: 'Yu Hsuan',
+          title: '唐戶市場河豚壽司超新鮮',
+          content: '週日 10 點去剛剛好！',
+          rating: 5,
+          createdAt: '2027-01-31T02:00:00.000Z',
+          updatedAt: '2027-01-31T02:00:00.000Z',
+        },
+      ],
+    };
+
+    const syncedBob = applyCompanionSyncPackage(bobDataset, pkg!);
+    const entryIds = (syncedBob.journalEntries ?? []).map((j) => j.id);
+    expect(entryIds).toContain('j-alice-1');
+    expect(entryIds).toContain('j-bob-1');
+    expect(syncedBob.sharedMemo).toBe('公費先墊 ¥10,000');
   });
 });

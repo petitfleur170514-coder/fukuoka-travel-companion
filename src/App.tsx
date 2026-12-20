@@ -11,6 +11,9 @@ import {
   Printer,
   Languages,
   Swords,
+  NotebookPen,
+  RefreshCw,
+  Check,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -22,8 +25,14 @@ import type {
   ProviderConfig,
   StayRecord,
   TimeSlot,
+  TripJournalEntry,
 } from './types';
 import { storageService } from './services/storageService';
+import {
+  applyCompanionSyncPackage,
+  decodeCompanionSyncInput,
+  type CompanionSyncPackage,
+} from './services/syncService';
 import { getLocalized, t } from './logic/i18n';
 import { FlightHub } from './components/flights/FlightHub';
 import { TransitHub } from './components/transit/TransitHub';
@@ -34,6 +43,8 @@ import { ExternalHub } from './components/external/ExternalHub';
 import { QuickCaptureDrawer } from './components/external/QuickCaptureDrawer';
 import { DataManager } from './components/data-manager/DataManager';
 import { AotPilgrimageHub } from './components/pilgrimage/AotPilgrimageHub';
+import { JournalHub } from './components/journal/JournalHub';
+import { SyncModal } from './components/common/SyncModal';
 import { JapaneseCardModal, type JapaneseCardData } from './components/common/JapaneseCardModal';
 import { PrintSnapshotView } from './components/common/PrintSnapshotView';
 
@@ -44,6 +55,7 @@ type TabId =
   | 'hotels'
   | 'places'
   | 'external'
+  | 'journal'
   | 'data'
   | 'pilgrimage';
 
@@ -53,7 +65,8 @@ const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>;
   { id: 'transit', icon: Train, en: 'Smart Transit', zh: '智能交通' },
   { id: 'hotels', icon: Building2, en: 'Hotels', zh: '飯店訂房' },
   { id: 'places', icon: MapPin, en: 'Places', zh: '景點美食' },
-  { id: 'external', icon: Globe, en: 'Platforms', zh: '外部平台' },
+  { id: 'external', icon: Globe, en: 'Platforms', zh: '平台優惠' },
+  { id: 'journal', icon: NotebookPen, en: 'Journal', zh: '紀錄心得' },
   { id: 'data', icon: Database, en: 'Data', zh: '資料管理' },
   { id: 'pilgrimage', icon: Swords, en: 'AoT Pilgrimage', zh: '巨人朝聖' },
 ];
@@ -72,8 +85,12 @@ export default function App() {
   });
   const [activeTab, setActiveTab] = useState<TabId>('itinerary');
   const [quickCaptureOpen, setQuickCaptureOpen] = useState(false);
+  const [syncModalOpen, setSyncModalOpen] = useState(false);
   const [printOpen, setPrintOpen] = useState(false);
   const [japaneseCard, setJapaneseCard] = useState<JapaneseCardData | null>(null);
+  const [lastSavedTime, setLastSavedTime] = useState<string>('');
+  const [incomingSyncPkg, setIncomingSyncPkg] = useState<CompanionSyncPackage | null>(null);
+  const [syncAppliedNotice, setSyncAppliedNotice] = useState<string | null>(null);
 
   // Cross-tab navigation intents (so Itinerary cards & Day Briefing boxes link straight into Transit/Places/Flights)
   const [transitIntent, setTransitIntent] = useState<{
@@ -115,8 +132,25 @@ export default function App() {
   };
 
   useEffect(() => {
-    storageService.save(dataset);
+    const saved = storageService.save(dataset);
+    if (saved) {
+      const now = new Date();
+      setLastSavedTime(
+        `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`
+      );
+    }
   }, [dataset]);
+
+  // Detect companion #sync=... URL hash on load
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (window.location.hash && window.location.hash.includes('sync=')) {
+      const { pkg } = decodeCompanionSyncInput(window.location.hash);
+      if (pkg) {
+        setIncomingSyncPkg(pkg);
+      }
+    }
+  }, []);
 
   useEffect(() => {
     const scale = FONT_SCALES[fontScaleIdx] ?? 100;
@@ -361,6 +395,46 @@ export default function App() {
     setDataset(storageService.reset());
   };
 
+  const handleApplySyncPackage = (pkg: CompanionSyncPackage) => {
+    setDataset((prev) => applyCompanionSyncPackage(prev, pkg));
+    setIncomingSyncPkg(null);
+    setSyncAppliedNotice(
+      `✓ 已同步「${pkg.updatedBy}」的最新行程與心得並永久儲存！`
+    );
+    setTimeout(() => setSyncAppliedNotice(null), 5000);
+    if (typeof window !== 'undefined' && window.location.hash.includes('sync=')) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  };
+
+  const handleAddJournalEntry = (entry: TripJournalEntry) => {
+    setDataset((prev) => ({
+      ...prev,
+      journalEntries: [entry, ...(prev.journalEntries ?? [])],
+    }));
+  };
+
+  const handleUpdateJournalEntry = (entry: TripJournalEntry) => {
+    setDataset((prev) => ({
+      ...prev,
+      journalEntries: (prev.journalEntries ?? []).map((e) => (e.id === entry.id ? entry : e)),
+    }));
+  };
+
+  const handleDeleteJournalEntry = (id: string) => {
+    setDataset((prev) => ({
+      ...prev,
+      journalEntries: (prev.journalEntries ?? []).filter((e) => e.id !== id),
+    }));
+  };
+
+  const handleUpdateSharedMemo = (memo: string) => {
+    setDataset((prev) => ({
+      ...prev,
+      sharedMemo: memo,
+    }));
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 pb-20 md:pb-8">
       {/* Persistent Japanese Transit Signage Top Header */}
@@ -459,6 +533,25 @@ export default function App() {
               ))}
             </div>
 
+            {lastSavedTime && (
+              <span
+                className="hidden xl:inline-flex items-center gap-1 rounded-xl bg-emerald-50 border border-emerald-200 px-2.5 py-1.5 text-[11px] font-extrabold text-emerald-800"
+                title={t('Auto-saved locally — survives refresh!', '已自動儲存於本機，重新整理不會消失', lang)}
+              >
+                <Check className="h-3.5 w-3.5" />
+                {t(`Saved ${lastSavedTime}`, `已儲存 ${lastSavedTime}`, lang)}
+              </span>
+            )}
+
+            <button
+              onClick={() => setSyncModalOpen(true)}
+              className="inline-flex items-center gap-1 rounded-xl bg-emerald-700 px-2.5 sm:px-3 py-1.5 text-xs font-extrabold text-white hover:bg-emerald-600 transition"
+              title={t('Sync edits & journal with companions', '一鍵複製同步連結給旅伴', lang)}
+            >
+              <RefreshCw className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">{t('Sync', '同步旅伴', lang)}</span>
+            </button>
+
             <button
               onClick={() => setQuickCaptureOpen(true)}
               className="inline-flex items-center gap-1 rounded-xl bg-orange-600 px-2.5 sm:px-3 py-1.5 text-xs font-extrabold text-white hover:bg-orange-500 transition"
@@ -518,6 +611,60 @@ export default function App() {
         </nav>
       </header>
 
+      {/* Incoming Companion Sync Link Banner */}
+      {incomingSyncPkg && (
+        <div className="mx-auto w-full max-w-7xl px-3 sm:px-6 pt-3 no-print">
+          <div className="rounded-2xl border-2 border-emerald-500 bg-emerald-50 p-3.5 sm:p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+            <div className="space-y-0.5 text-xs sm:text-sm">
+              <p className="font-extrabold text-emerald-950 flex items-center gap-1.5">
+                <RefreshCw className="h-4 w-4 text-emerald-700" />
+                {t(
+                  `Sync update shared by ${incomingSyncPkg.updatedBy}!`,
+                  `收到旅伴「${incomingSyncPkg.updatedBy}」分享的最新行程與心得同步！`,
+                  lang
+                )}
+              </p>
+              <p className="text-xs text-emerald-800">
+                {t(
+                  `Includes ${incomingSyncPkg.itinerary.days.reduce((s, d) => s + d.items.length, 0)} stops & ${incomingSyncPkg.journalEntries.length} journal notes (your own notes will be merged safely).`,
+                  `包含 ${incomingSyncPkg.itinerary.days.reduce((s, d) => s + d.items.length, 0)} 個行程站點與 ${incomingSyncPkg.journalEntries.length} 則紀錄心得（會智慧合併，不覆蓋你自己的筆記！）。`,
+                  lang
+                )}
+              </p>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                onClick={() => handleApplySyncPackage(incomingSyncPkg)}
+                className="rounded-xl bg-emerald-700 px-4 py-2 text-xs font-extrabold text-white hover:bg-emerald-600 transition"
+              >
+                {t('Apply & Save Sync', '一鍵套用並永久儲存', lang)}
+              </button>
+              <button
+                onClick={() => {
+                  setIncomingSyncPkg(null);
+                  window.history.replaceState(
+                    null,
+                    '',
+                    window.location.pathname + window.location.search
+                  );
+                }}
+                className="rounded-xl border border-emerald-300 bg-white px-3 py-2 text-xs font-bold text-emerald-900 hover:bg-emerald-100"
+              >
+                {t('Dismiss', '略過', lang)}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {syncAppliedNotice && (
+        <div className="mx-auto w-full max-w-7xl px-3 sm:px-6 pt-3 no-print">
+          <div className="rounded-xl border border-emerald-300 bg-emerald-600 px-4 py-2.5 text-xs font-extrabold text-white shadow-sm">
+            {syncAppliedNotice}
+          </div>
+        </div>
+      )}
+
       {/* Main Content */}
       <main className="mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 py-5 sm:py-6 no-print">
         {activeTab === 'itinerary' && (
@@ -532,6 +679,8 @@ export default function App() {
             onNavigateToTransit={navigateToTransit}
             onNavigateToPlaces={navigateToPlaces}
             onNavigateToFlights={navigateToFlights}
+            onAddJournalEntry={handleAddJournalEntry}
+            onOpenJournalTab={() => setActiveTab('journal')}
             navigationIntent={itineraryIntent}
           />
         )}
@@ -583,6 +732,17 @@ export default function App() {
             onDeleteExternalItem={handleDeleteExternal}
           />
         )}
+        {activeTab === 'journal' && (
+          <JournalHub
+            dataset={dataset}
+            lang={lang}
+            onAddEntry={handleAddJournalEntry}
+            onUpdateEntry={handleUpdateJournalEntry}
+            onDeleteEntry={handleDeleteJournalEntry}
+            onUpdateSharedMemo={handleUpdateSharedMemo}
+            onOpenSyncModal={() => setSyncModalOpen(true)}
+          />
+        )}
         {activeTab === 'data' && (
           <DataManager
             dataset={dataset}
@@ -608,9 +768,9 @@ export default function App() {
         )}
       </main>
 
-      {/* Mobile-First Bottom Navigation Bar */}
+      {/* Mobile-First Bottom Navigation Bar (Scrollable so all 9 tabs stay crisp & tappable) */}
       <nav className="fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur-md md:hidden no-print">
-        <div className="grid grid-cols-8">
+        <div className="flex overflow-x-auto">
           {NAV_ITEMS.map(({ id, icon: Icon, en, zh }) => {
             const active = activeTab === id;
             const isAot = id === 'pilgrimage';
@@ -618,7 +778,7 @@ export default function App() {
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
-                className={`flex flex-col items-center justify-center py-2 text-[9px] font-bold transition ${
+                className={`flex-1 min-w-[54px] flex flex-col items-center justify-center py-2 text-[9px] font-bold transition shrink-0 ${
                   active
                     ? isAot
                       ? 'text-emerald-700'
@@ -639,6 +799,14 @@ export default function App() {
       </nav>
 
       {/* Modals & Drawers */}
+      <SyncModal
+        open={syncModalOpen}
+        dataset={dataset}
+        lang={lang}
+        onClose={() => setSyncModalOpen(false)}
+        onApplySync={handleApplySyncPackage}
+      />
+
       <QuickCaptureDrawer
         open={quickCaptureOpen}
         dataset={dataset}

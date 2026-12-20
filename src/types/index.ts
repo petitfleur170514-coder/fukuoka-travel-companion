@@ -425,6 +425,24 @@ export interface GuidesDataset {
 }
 
 // ----------------------------------------------------------------------------
+// Module G: Travel Journal & Reflections (旅途紀錄與心得)
+// ----------------------------------------------------------------------------
+export type JournalCategory = 'general' | 'food' | 'aot' | 'shopping' | 'transit' | 'prep';
+
+export interface TripJournalEntry {
+  id: string;
+  dayId: string; // 'day-1'..'day-7' | 'prep' | 'overall'
+  category: JournalCategory;
+  author: string;
+  title: string;
+  content: string;
+  rating?: number; // 1-5
+  linkedPlaceId?: string;
+  createdAt: string; // ISO timestamp
+  updatedAt: string; // ISO timestamp
+}
+
+// ----------------------------------------------------------------------------
 // Complete App Dataset & Diagnostics
 // ----------------------------------------------------------------------------
 export interface AppDataset {
@@ -439,6 +457,8 @@ export interface AppDataset {
   providers: ProviderConfig[];
   externalItems: ExternalItem[];
   checklistState: Record<string, boolean>; // Tracks checked workflow & booking steps
+  journalEntries?: TripJournalEntry[];
+  sharedMemo?: string;
 }
 
 export interface DiagnosticWarning {

@@ -9,7 +9,7 @@ import { validateDataset } from './schemaValidator';
  */
 export interface TravelStorageRepository {
   load(): AppDataset;
-  save(dataset: AppDataset): void;
+  save(dataset: AppDataset): boolean;
   reset(): AppDataset;
   exportJson(dataset: AppDataset): string;
   importJson(
@@ -19,7 +19,22 @@ export interface TravelStorageRepository {
   ): { dataset: AppDataset; errors: string[]; warnings: string[] };
 }
 
-const STORAGE_KEY = 'fukuoka_travel_companion_v14_gmaps_wishlist';
+/**
+ * PERMANENT storage key — NEVER rename this on future content updates!
+ * Instead, load() non-destructively merges new seed catalog items (places, stations,
+ * coupons, providers) into the user's saved edits so refreshes & deployments NEVER
+ * erase user itinerary adjustments, hotel choices, checklists, or journal entries.
+ */
+const PERMANENT_STORAGE_KEY = 'fukuoka_travel_companion_persistent_v1';
+
+// Legacy keys checked once if PERMANENT_STORAGE_KEY does not exist yet
+const LEGACY_KEYS = [
+  'fukuoka_travel_companion_v14_gmaps_wishlist',
+  'fukuoka_travel_companion_v13_day1_evening_only',
+  'fukuoka_travel_companion_v12_coupons',
+  'fukuoka_travel_companion_v11_yt_threads_aot',
+  'fukuoka_travel_companion_v10_paths_to_liberty',
+];
 
 function mergeById<T extends { id: string }>(base: T[], incoming?: T[]): T[] {
   if (!Array.isArray(incoming)) return base;
@@ -33,10 +48,21 @@ function mergeById<T extends { id: string }>(base: T[], incoming?: T[]): T[] {
   return Array.from(map.values());
 }
 
+/**
+ * Keeps all user items (preserving user edits) while appending any newly added
+ * seed catalog items whose IDs don't exist in the user's saved array yet.
+ */
+function mergeNewSeedIntoUser<T extends { id: string }>(userItems: T[] | undefined, seedItems: T[]): T[] {
+  if (!Array.isArray(userItems) || userItems.length === 0) return seedItems;
+  const existingIds = new Set(userItems.map((i) => i.id));
+  const newFromSeed = seedItems.filter((s) => !existingIds.has(s.id));
+  return [...userItems, ...newFromSeed];
+}
+
 export class LocalStorageTravelRepository implements TravelStorageRepository {
   private readonly key: string;
 
-  constructor(key = STORAGE_KEY) {
+  constructor(key = PERMANENT_STORAGE_KEY) {
     this.key = key;
   }
 
@@ -46,50 +72,124 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
       return seed;
     }
     try {
-      const saved = window.localStorage.getItem(this.key);
-      if (!saved) return seed;
-      const parsed = JSON.parse(saved) as Partial<AppDataset>;
+      let raw = window.localStorage.getItem(this.key);
+      let migratedFromLegacy = false;
+
+      if (!raw) {
+        for (const legacyKey of LEGACY_KEYS) {
+          const legacyRaw = window.localStorage.getItem(legacyKey);
+          if (legacyRaw) {
+            raw = legacyRaw;
+            migratedFromLegacy = true;
+            break;
+          }
+        }
+      }
+
+      if (!raw) return seed;
+
+      const parsed = JSON.parse(raw) as Partial<AppDataset>;
       const check = validateDataset(parsed);
       if (!check.valid) {
         return seed;
       }
+
+      // Sync built-in station SVG map coordinates & append any newly added stations (e.g. st-mojiko)
       const seedStationMapPos = new Map(seed.stations.map((s) => [s.id, s.mapPos]));
-      const syncedStations = (parsed.stations ?? seed.stations).map((st) => ({
+      const mergedStations = mergeNewSeedIntoUser(parsed.stations, seed.stations).map((st) => ({
         ...st,
         mapPos: seedStationMapPos.get(st.id) ?? st.mapPos,
       }));
 
-      return {
+      // Sync built-in transit lines (keeping updated stationIds like Mojiko on JR Kyushu)
+      const seedLineMap = new Map(seed.transitLines.map((l) => [l.id, l]));
+      const mergedLines = mergeNewSeedIntoUser(parsed.transitLines, seed.transitLines).map((ln) => {
+        const sl = seedLineMap.get(ln.id);
+        return sl ? { ...ln, stationIds: sl.stationIds } : ln;
+      });
+
+      // Preserve user's flight booking references while keeping latest seed flight schedules
+      const savedFlightRefMap = new Map(
+        (parsed.flights ?? []).map((f) => [f.id, f.bookingReference])
+      );
+      const mergedFlights = mergeNewSeedIntoUser(parsed.flights, seed.flights).map((f) => ({
+        ...f,
+        bookingReference: savedFlightRefMap.get(f.id) || f.bookingReference,
+      }));
+
+      // Merge new seed places without deleting user-added or customized places
+      const seedPlaceMap = new Map(seed.places.map((p) => [p.id, p]));
+      const mergedPlaces = mergeNewSeedIntoUser(parsed.places, seed.places).map((p) => {
+        const sp = seedPlaceMap.get(p.id);
+        if (!sp) return p;
+        // Enrich missing tags/externalLinks on built-in seed places while preserving user personalNotes
+        return {
+          ...sp,
+          ...p,
+          tags: Array.from(new Set([...(p.tags ?? []), ...(sp.tags ?? [])])),
+          externalLinks:
+            p.externalLinks && p.externalLinks.length > 0 ? p.externalLinks : sp.externalLinks,
+        };
+      });
+
+      const merged: AppDataset = {
         ...seed,
         ...parsed,
-        stations: syncedStations,
+        version: seed.version,
+        flights: mergedFlights,
+        stations: mergedStations,
+        transitLines: mergedLines,
+        places: mergedPlaces,
+        providers: mergeNewSeedIntoUser(parsed.providers, seed.providers),
+        externalItems: parsed.externalItems ?? seed.externalItems,
         hotelsData: {
           ...seed.hotelsData,
           ...(parsed.hotelsData ?? {}),
+          hotels: mergeNewSeedIntoUser(parsed.hotelsData?.hotels, seed.hotelsData.hotels),
+          stays: parsed.hotelsData?.stays ?? seed.hotelsData.stays,
         },
-        itinerary: {
-          ...seed.itinerary,
-          ...(parsed.itinerary ?? {}),
-        },
+        // CRITICAL: Always keep the user's customized itinerary intact!
+        itinerary: parsed.itinerary
+          ? {
+              ...seed.itinerary,
+              ...parsed.itinerary,
+              days:
+                Array.isArray(parsed.itinerary.days) && parsed.itinerary.days.length > 0
+                  ? parsed.itinerary.days
+                  : seed.itinerary.days,
+            }
+          : seed.itinerary,
+        // Keep latest static guide additions (e.g. coupons, group coordination)
         guides: {
-          ...seed.guides,
           ...(parsed.guides ?? {}),
+          ...seed.guides,
         },
         checklistState: {
           ...(parsed.checklistState ?? {}),
         },
+        journalEntries:
+          Array.isArray(parsed.journalEntries) ? parsed.journalEntries : seed.journalEntries ?? [],
+        sharedMemo:
+          typeof parsed.sharedMemo === 'string' ? parsed.sharedMemo : seed.sharedMemo ?? '',
       };
+
+      if (migratedFromLegacy) {
+        this.save(merged);
+      }
+
+      return merged;
     } catch {
       return seed;
     }
   }
 
-  save(dataset: AppDataset): void {
-    if (typeof window === 'undefined' || !window.localStorage) return;
+  save(dataset: AppDataset): boolean {
+    if (typeof window === 'undefined' || !window.localStorage) return false;
     try {
       window.localStorage.setItem(this.key, JSON.stringify(dataset));
+      return true;
     } catch {
-      // Ignore quota errors gracefully
+      return false;
     }
   }
 
@@ -97,6 +197,9 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
     const seed = getSeedDataset();
     if (typeof window !== 'undefined' && window.localStorage) {
       window.localStorage.removeItem(this.key);
+      for (const legacyKey of LEGACY_KEYS) {
+        window.localStorage.removeItem(legacyKey);
+      }
     }
     return seed;
   }
@@ -145,6 +248,8 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
           : seed.itinerary,
         guides: incoming.guides ? { ...seed.guides, ...incoming.guides } : seed.guides,
         checklistState: incoming.checklistState ?? {},
+        journalEntries: incoming.journalEntries ?? seed.journalEntries ?? [],
+        sharedMemo: incoming.sharedMemo ?? seed.sharedMemo ?? '',
       };
       this.save(replaced);
       return { dataset: replaced, errors: [], warnings: validation.warnings };
@@ -178,6 +283,11 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         ...current.checklistState,
         ...(incoming.checklistState ?? {}),
       },
+      journalEntries: mergeById(current.journalEntries ?? [], incoming.journalEntries),
+      sharedMemo:
+        typeof incoming.sharedMemo === 'string' && incoming.sharedMemo.trim()
+          ? incoming.sharedMemo
+          : current.sharedMemo ?? '',
     };
 
     this.save(merged);

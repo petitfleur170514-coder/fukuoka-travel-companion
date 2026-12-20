@@ -28,6 +28,7 @@ import {
   BookOpen,
   ExternalLink,
   MapPin,
+  NotebookPen,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -36,6 +37,7 @@ import type {
   LanguageMode,
   RouteOptimizationDiff,
   TimeSlot,
+  TripJournalEntry,
 } from '../../types';
 import { DAY_NAMES, getLocalized, NEIGHBORHOOD_LABELS, t } from '../../logic/i18n';
 import {
@@ -68,6 +70,8 @@ interface ItineraryOrganizerProps {
   ) => void;
   onNavigateToPlaces: (query?: string) => void;
   onNavigateToFlights: () => void;
+  onAddJournalEntry?: (entry: TripJournalEntry) => void;
+  onOpenJournalTab?: () => void;
   navigationIntent?: {
     dayId?: string;
     nonce: number;
@@ -91,11 +95,14 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
   onNavigateToTransit,
   onNavigateToPlaces,
   onNavigateToFlights,
+  onAddJournalEntry,
+  onOpenJournalTab,
   navigationIntent,
 }) => {
   const [selectedDayId, setSelectedDayId] = useState<string>(
     dataset.itinerary.days[0]?.id || 'day-1'
   );
+  const [quickNoteText, setQuickNoteText] = useState('');
 
   useEffect(() => {
     if (navigationIntent?.dayId) {
@@ -808,6 +815,105 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                   </React.Fragment>
                 );
               })
+            )}
+          </div>
+
+          {/* Inline Day Journal & Reflection Quick Box */}
+          <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50/60 p-3.5 space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <h4 className="text-xs font-extrabold text-amber-950 flex items-center gap-1.5">
+                <NotebookPen className="h-3.5 w-3.5 text-amber-700" />
+                {t(
+                  `Day ${selectedDay.dayNumber} Reflections & Notes`,
+                  `Day ${selectedDay.dayNumber} 本日紀錄與心得速記`,
+                  lang
+                )}
+              </h4>
+              {onOpenJournalTab && (
+                <button
+                  onClick={onOpenJournalTab}
+                  className="text-[11px] font-extrabold text-amber-800 hover:text-orange-600 inline-flex items-center gap-0.5"
+                >
+                  {t('All Journal Notes', '開完整心得頁', lang)}
+                  <ArrowUpRight className="h-3 w-3" />
+                </button>
+              )}
+            </div>
+
+            {(dataset.journalEntries ?? [])
+              .filter((e) => e.dayId === selectedDay.id)
+              .map((entry) => (
+                <div
+                  key={entry.id}
+                  className="rounded-xl bg-white border border-amber-200/80 px-3 py-2 text-xs space-y-0.5"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-extrabold text-slate-900">{entry.title}</span>
+                    <span className="text-[10px] font-bold text-amber-800">✍️ {entry.author}</span>
+                  </div>
+                  <p className="text-slate-600 whitespace-pre-wrap">{entry.content}</p>
+                </div>
+              ))}
+
+            {onAddJournalEntry && (
+              <div className="flex gap-2">
+                <input
+                  value={quickNoteText}
+                  onChange={(e) => setQuickNoteText(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' && quickNoteText.trim()) {
+                      const now = new Date().toISOString();
+                      const author =
+                        (typeof window !== 'undefined' &&
+                          window.localStorage.getItem('fukuoka_sync_author_v1')) ||
+                        '旅伴';
+                      onAddJournalEntry({
+                        id: `journal-${Date.now()}`,
+                        dayId: selectedDay.id,
+                        category: 'general',
+                        author,
+                        title: `Day ${selectedDay.dayNumber} 隨手心得`,
+                        content: quickNoteText.trim(),
+                        createdAt: now,
+                        updatedAt: now,
+                      });
+                      setQuickNoteText('');
+                    }
+                  }}
+                  placeholder={t(
+                    `Jot down a Day ${selectedDay.dayNumber} reflection or expense (auto-saves)...`,
+                    `快速寫下 Day ${selectedDay.dayNumber} 的心得、花費或美食評價（自動儲存）...`,
+                    lang
+                  )}
+                  className="flex-1 rounded-xl border border-amber-300 bg-white px-3 py-1.5 text-xs focus:border-amber-500 focus:outline-none"
+                />
+                <button
+                  type="button"
+                  disabled={!quickNoteText.trim()}
+                  onClick={() => {
+                    if (!quickNoteText.trim()) return;
+                    const now = new Date().toISOString();
+                    const author =
+                      (typeof window !== 'undefined' &&
+                        window.localStorage.getItem('fukuoka_sync_author_v1')) ||
+                      '旅伴';
+                    onAddJournalEntry({
+                      id: `journal-${Date.now()}`,
+                      dayId: selectedDay.id,
+                      category: 'general',
+                      author,
+                      title: `Day ${selectedDay.dayNumber} 隨手心得`,
+                      content: quickNoteText.trim(),
+                      createdAt: now,
+                      updatedAt: now,
+                    });
+                    setQuickNoteText('');
+                  }}
+                  className="rounded-xl bg-amber-600 px-3 py-1.5 text-xs font-extrabold text-white hover:bg-amber-500 disabled:opacity-40 shrink-0"
+                >
+                  {t('Save Note', '儲存心得', lang)}
+                </button>
+              </div>
             )}
           </div>
         </section>
