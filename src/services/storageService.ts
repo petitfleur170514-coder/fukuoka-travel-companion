@@ -19,7 +19,7 @@ export interface TravelStorageRepository {
   ): { dataset: AppDataset; errors: string[]; warnings: string[] };
 }
 
-const STORAGE_KEY = 'fukuoka_travel_companion_v7_paths_to_liberty';
+const STORAGE_KEY = 'fukuoka_travel_companion_v8_paths_to_liberty';
 
 function mergeById<T extends { id: string }>(base: T[], incoming?: T[]): T[] {
   if (!Array.isArray(incoming)) return base;

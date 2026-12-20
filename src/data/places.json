@@ -1839,5 +1839,653 @@
       "en": "Lockers take IC Card / ¥100 coins; drugstores accept Credit Card & Cash",
       "zh": "置物櫃支援 IC 卡或百圓硬幣；藥妝店皆可刷卡與現金"
     }
+  },
+  {
+    "id": "place-tempura-hirao",
+    "name": {
+      "en": "Tempura Dokoro Hirao (Fresh Counter Tempura + Free Yuzu Squid!)",
+      "zh": "天麩羅処ひらお（福岡人靈魂現炸天婦羅＋無限吃鹽辛魷魚）",
+      "ja": "天麩羅処ひらお 天神アクロス店・大名店"
+    },
+    "description": {
+      "en": "Every Fukuoka local's #1 affordable soul food (~¥1,000): piping-hot tempura fried to order and served piece-by-piece at the counter, paired with legendary unlimited yuzu-salted squid (ika no shiokara)!",
+      "zh": "福岡在地人心中第一名庶民神店！約 ¥1,000 就能吃到師傅在眼前一塊塊現炸起鍋的天婦羅定食，搭配超下飯、免費無限續的招牌柚子「鹽辛魷魚」！"
+    },
+    "address": {
+      "en": "ACROS Fukuoka B2F, 1-1-1 Tenjin, Chuo-ku, Fukuoka (Also Daimyo Branch)",
+      "zh": "福岡市中央區天神 1-1-1 ACROS 福岡 B2F（另有大名店）",
+      "ja": "〒810-0001 福岡県福岡市中央区天神1-1-1 アクロス福岡B2F"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Exit 16 (ACROS Direct)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 55,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "CASH ONLY ticket machine — bring ¥1,000 bills & coins!",
+      "zh": "⚠️ 食券機「僅限現金」不收刷卡，務必準備千元鈔與零錢！"
+    },
+    "openingHours": {
+      "open": "10:30",
+      "close": "20:30",
+      "text": {
+        "en": "10:30–20:30 (L.O. 20:00; queue moves fast)",
+        "zh": "10:30–20:30（L.O. 20:00；翻桌快）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "rainy-day",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5916,
+      "lng": 130.4027
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-daichi-no-udon",
+    "name": {
+      "en": "Daichi no Udon (Giant Burdock Tempura Hakata Udon)",
+      "zh": "大地のうどん（博多站地下街 — 巨無霸花瓣牛蒡天婦羅烏龍麵）",
+      "ja": "大地のうどん 博多駅ちかてん"
+    },
+    "description": {
+      "en": "Fukuoka is the birthplace of Japanese udon! This Buzen Urauchikai gem serves translucent, silky-chewy noodles crowned with a jaw-dropping bowl-sized crispy burdock root (goboten) tempura.",
+      "zh": "內行才知道博多其實是日本烏龍麵發源地！豐前裏打會名店，半透明 Q 彈滑順麵條蓋上比臉還大的超酥脆巨型花瓣「牛蒡天婦羅」，冬天吃超暖胃！"
+    },
+    "address": {
+      "en": "Asahi Bldg B2F, 2-1-1 Hakata Ekimae, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區博多站前 2-1-1 朝日大樓 B2F（博多站地下連通道直達）",
+      "ja": "〒812-0011 福岡県福岡市博多区博多駅前2-1-1 朝日ビルB2F"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit Underground (Asahi Bldg)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 45,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Ticket vending machine is primarily CASH ONLY (~¥650–¥900)",
+      "zh": "⚠️ 食券機主要「僅收現金」（約 ¥650–¥900，請備千元鈔）"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "21:00",
+      "text": {
+        "en": "11:00–16:00 / 17:00–21:00 (Verify branch hours)",
+        "zh": "11:00–16:00 / 17:00–21:00（午休時段請留意）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "rainy-day",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5906,
+      "lng": 130.4184
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-hakata-gomasabaya",
+    "name": {
+      "en": "Hakata Gomasabaya (Fresh Sesame Mackerel Sashimi Set)",
+      "zh": "博多ごまさば屋（在地老饕必吃・極鮮博多胡麻鯖魚定食）",
+      "ja": "博多ごまさば屋"
+    },
+    "description": {
+      "en": "A cult local eatery dedicated to Hakata's signature Goma-Saba—pristine raw mackerel tossed in nutty toasted sesame & sweet Kyushu soy sauce, finished as hot dashi ochazuke! Closed Sundays.",
+      "zh": "只有福岡才吃得到的鮮甜生食「胡麻鯖魚」專門店！厚切新鮮鯖魚拌濃郁芝麻甜醬油，吃到一半還能免費淋高湯變茶泡飯，CP 值爆表（週日休）。"
+    },
+    "address": {
+      "en": "1-2-11 Maizuru, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區舞鶴 1-2-11（近赤坂／天神西）",
+      "ja": "〒810-0073 福岡県福岡市中央区舞鶴1-2-11"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Exit 1 / Akasaka Exit 4",
+    "walkMinutes": 7,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "CASH ONLY ticket machine!",
+      "zh": "⚠️ 店內食券機「僅收現金」！"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "22:00",
+      "text": {
+        "en": "11:00–14:30 / 17:30–22:30 (Closed Sundays)",
+        "zh": "11:00–14:30 / 17:30–22:30（週日公休）"
+      }
+    },
+    "closedDays": [
+      0
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5919,
+      "lng": 130.3917
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-gion-tetsunabe",
+    "name": {
+      "en": "Hakata Gion Tetsunabe (1967 Sizzling Cast-Iron Gyoza)",
+      "zh": "博多祇園鉄なべ（1967 創立・博多一口鐵鍋煎餃元祖）",
+      "ja": "博多祇園鉄なべ"
+    },
+    "description": {
+      "en": "Historic 1967 izakaya serving crisp, bite-sized handmade gyoza arranged in a blazing hot cast-iron skillet—pair with cold beer & spicy yuzu kosho paste! Evenings only, closed Sundays.",
+      "zh": "創立於 1967 年的博多傳奇老店！滾燙圓形鐵鍋排滿外皮焦脆的一口手工煎餃，沾柚子胡椒配生啤超絕配（僅開晚間、週日公休）。"
+    },
+    "address": {
+      "en": "2-20 Gionmachi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區祇園町 2-20",
+      "ja": "〒812-0038 福岡県福岡市博多区祇園町2-20"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-gion",
+    "recommendedExit": "Exit 5",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 60,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "CASH ONLY — no credit cards or QR payments accepted!",
+      "zh": "⚠️ 嚴格「僅收現金」，不收刷卡與行動支付！"
+    },
+    "openingHours": {
+      "open": "17:00",
+      "close": "22:30",
+      "text": {
+        "en": "17:00–22:30 (Closed Sundays)",
+        "zh": "17:00–22:30（僅晚間營業；週日公休）"
+      }
+    },
+    "closedDays": [
+      0
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "night-view",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5923,
+      "lng": 130.4143
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-torikawa-daijin",
+    "name": {
+      "en": "Hakata Torikawa Daijin (Crispy 6-Day Grilled Chicken Skin Skewers)",
+      "zh": "博多とりかわ大臣（福岡限定・反覆炭烤螺旋酥脆烤雞皮串燒）",
+      "ja": "博多とりかわ大臣 KITTE博多串房・駅前串房"
+    },
+    "description": {
+      "en": "Fukuoka izakaya specialty: neck chicken skin tightly wound onto skewers and grilled repeatedly over days until all excess fat renders out—crispy outside, chewy inside, ordered 10 skewers at a time!",
+      "zh": "福岡人宵夜必吃名物！將雞頸皮螺旋纏繞竹籤、分多天反覆炙烤逼出多餘油脂，外脆內 Q 毫無油膩感，當地人都一次 10 支起點（推薦 KITTE 博多地下街店，中午就開）！"
+    },
+    "address": {
+      "en": "KITTE Hakata B1F, 9-1 Hakataeki Chuogai, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區博多站中央街 9-1 KITTE 博多 B1F（另有博多站前／住吉路面店）",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街9-1 KITTE博多B1F"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit (KITTE B1F Direct)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 65,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "KITTE branch accepts Credit Card & IC; older street branches prefer Cash",
+      "zh": "KITTE 分店可刷卡與 IC 卡；部分路面老店建議備現金"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "23:30",
+      "text": {
+        "en": "KITTE 11:00–23:30 · Street shops 17:00–24:30",
+        "zh": "KITTE 店 11:00–23:30 · 路面店 17:00–24:30"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "night-view",
+      "rainy-day",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5889,
+      "lng": 130.4193
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-hanamidori-mizutaki",
+    "name": {
+      "en": "Hakata Hanamidori (Winter Classic: Hakata Mizutaki Chicken Hotpot)",
+      "zh": "博多華味鳥（冬季必吃・博多水炊鍋乳白濃郁雞湯火鍋）",
+      "ja": "水たき料亭 博多華味鳥 博多駅前店・KITTE博多店"
+    },
+    "description": {
+      "en": "Fukuoka's other legendary winter hotpot! Slow-simmered collagen-rich milky chicken broth made from Kyushu's prized Hanamidori chicken, dipped in citrusy ponzu—warm, refined, and lighter than motsunabe.",
+      "zh": "除了牛腸鍋，1 月寒冬到福岡絕對要吃「博多水炊鍋」！以自家養殖華味鳥熬出乳白膠原蛋白雞高湯，先喝原味鮮湯再沾橙醋吃嫩雞與雞肉丸，溫潤不膩超暖身！"
+    },
+    "address": {
+      "en": "3-23-17 Hakata Ekimae, Hakata-ku, Fukuoka (Also KITTE Hakata 9F)",
+      "zh": "福岡市博多區博多站前 3-23-17（另有 KITTE 博多 9F／天神店）",
+      "ja": "〒812-0011 福岡県福岡市博多区博多駅前3-23-17 博多華味鳥"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card, QR Pay & Cash accepted",
+      "zh": "支援主流信用卡、電子支付、QR 碼與現金"
+    },
+    "openingHours": {
+      "open": "11:30",
+      "close": "23:00",
+      "text": {
+        "en": "Lunch 11:30–15:00 · Dinner 17:00–23:00 (Sun until 22:00)",
+        "zh": "午 11:30–15:00 · 晚 17:00–23:00（週日至 22:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": [
+      "local-food",
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.588,
+      "lng": 130.4158
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-pain-stock-tenjin",
+    "name": {
+      "en": "Pain Stock Tenjin (stock × COFFEE COUNTY — Cult Mentaiko France)",
+      "zh": "パンストック 天神店（stock — 在地人狂推百名店明太子法國麵包）",
+      "ja": "パンストック 天神店（stock）"
+    },
+    "description": {
+      "en": "Tabelog Top 100 artisanal bakery nestled in Tenjin Central Park (paired with specialty roaster COFFEE COUNTY). Many Fukuoka locals rank its crusty, juicy Mentaiko France even higher than Full Full!",
+      "zh": "藏身天神中央公園旁、攜手人氣烘焙咖啡 COFFEE COUNTY 的日本百名店麵包坊！許多福岡在地人心中更勝 Full Full 的明太子法國麵包＋質感手沖咖啡早餐（週一休）。"
+    },
+    "address": {
+      "en": "6-17 Nishinakasu, Chuo-ku, Fukuoka (Hareno Garden East)",
+      "zh": "福岡市中央區西中洲 6-17（天神中央公園貴賓館旁）",
+      "ja": "〒810-0002 福岡県福岡市中央区西中洲6-17 ハレノガーデンイースト"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Exit 6",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 45,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, IC Card, PayPay & Cash accepted",
+      "zh": "可刷信用卡、電子支付、PayPay 與現金"
+    },
+    "openingHours": {
+      "open": "08:00",
+      "close": "19:00",
+      "text": {
+        "en": "08:00–19:00 (Closed Mondays; popular loaves sell out)",
+        "zh": "08:00–19:00（週一公休；熱門口味常提早售完）"
+      }
+    },
+    "closedDays": [
+      1
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "coffee-dessert",
+      "local-food",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5917,
+      "lng": 130.4041
+    },
+    "source": {
+      "providerId": "chictrip",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-cafe-brasileiro",
+    "name": {
+      "en": "Cafe Brasileiro (Fukuoka's Oldest 1934 Showa Kissaten & Mince Cutlet)",
+      "zh": "喫茶ブラジレイロ（1934 創立・福岡最古老昭和咖啡館＆限量橄欖球肉餅）",
+      "ja": "喫茶ブラジレイロ"
+    },
+    "description": {
+      "en": "Step into 1934 Showa-era Fukuoka! This charming two-story retro coffee house serves aromatic house-roasted siphon coffee and a legendary limited-quantity rugby-ball-shaped Mince Cutlet (reserve ahead!).",
+      "zh": "超迷人的小眾昭和老派浪漫！創立於 1934 年、福岡現存最古老的自家烘焙喫茶店，必嚐傳說中每天限量、造型如橄欖球的手打多汁「洋食炸肉餅（建議先預約）」配復古咖啡！"
+    },
+    "address": {
+      "en": "1-20 Tenyamachi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區店屋町 1-20（吳服町站步行 3 分）",
+      "ja": "〒812-0025 福岡県福岡市博多区店屋町1-20"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-gofukumachi",
+    "recommendedExit": "Exit 1",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 60,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "CASH ONLY — traditional Showa kissaten (no cards/e-money)",
+      "zh": "⚠️ 傳統老舖「僅收現金」，不收刷卡與電子支付！"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "19:00",
+      "text": {
+        "en": "10:00–19:00 (L.O. 18:30; Closed Sundays & Holidays)",
+        "zh": "10:00–19:00（週日與國定假日公休）"
+      }
+    },
+    "closedDays": [
+      0
+    ],
+    "reservationRequired": true,
+    "tags": [
+      "coffee-dessert",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5966,
+      "lng": 130.4092
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-yanagibashi-market",
+    "name": {
+      "en": "Yanagibashi Rengo Market (Hakata's Kitchen — Kaisendon & Fishcakes)",
+      "zh": "柳橋連合市場（小眾在地早市「博多的廚房」・現切海鮮丼＆手工魚板）",
+      "ja": "柳橋連合市場（柳橋食堂・高松の蒲鉾）"
+    },
+    "description": {
+      "en": "A nostalgic 100-meter covered local seafood arcade beloved by Fukuoka chefs—grab ultra-fresh ¥1,200–¥1,800 kaisendon sashimi bowls upstairs at Yanagibashi Shokudo and warm fried kamaboko fishcakes!",
+      "zh": "觀光客不多、充滿人情味的百年「博多的廚房」室內早市！推薦 2 樓魚舖直營「柳橋食堂」高 CP 新鮮海鮮丼，邊走邊吃現炸手工魚板、玉子燒與明太子（週日休）。"
+    },
+    "address": {
+      "en": "1-5-1 Haruyoshi, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區春吉 1-5-1（近渡邊通／藥院）",
+      "ja": "〒810-0003 福岡県福岡市中央区春吉1-5-1 柳橋連合市場"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Exit 6 (or Nanakuma Watanabe-dori 3m)",
+    "walkMinutes": 8,
+    "estimatedDurationMin": 75,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Small market stalls are mostly CASH ONLY (bring ¥1,000 bills & coins)",
+      "zh": "⚠️ 傳統市場多數魚舖與熟食攤「僅收現金」，請備好千元鈔與零錢！"
+    },
+    "openingHours": {
+      "open": "08:00",
+      "close": "16:00",
+      "text": {
+        "en": "Best 09:00–14:00 (Closed Sundays & Holidays)",
+        "zh": "建議 09:00–14:00 造訪（週日與國定假日公休）"
+      }
+    },
+    "closedDays": [
+      0
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5838,
+      "lng": 130.408
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-tsunapaha-curry",
+    "name": {
+      "en": "Tsunapaha Tenjin (Cult 1988 Fukuoka Sri Lankan Spice Curry)",
+      "zh": "不思議香菜ツナパハ（1988 傳奇・福岡獨特斯里蘭卡香料咖哩）",
+      "ja": "不思議香菜ツナパハ 天神店"
+    },
+    "description": {
+      "en": "A uniquely Fukuoka subculture staple since 1988! Rich coconut-milk Sri Lankan spice curry poured over dry-fried rice or crispy rice noodles (noodle curry)—spicy, aromatic, and deeply addictive in winter.",
+      "zh": "連日本外地人都專程朝聖的福岡小眾名店！1988 年創立，微辣椰奶香料咖哩澆在炒飯或細米粉（Noodle Curry）上，香氣層次超驚豔，怕吃膩拉麵時必試！"
+    },
+    "address": {
+      "en": "2-1-1 Daimyo, Chuo-ku, Fukuoka (West 5F)",
+      "zh": "福岡市中央區大名 2-1-1（西鐵天神站步行 4 分）",
+      "ja": "〒810-0041 福岡県福岡市中央区大名2-1-1 不思議香菜ツナパハ"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-nishitetsu-tenjin",
+    "recommendedExit": "Nishitetsu Tenjin West / Daimyo",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 60,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit Card, PayPay & Cash accepted",
+      "zh": "可刷信用卡、PayPay 與現金"
+    },
+    "openingHours": {
+      "open": "11:30",
+      "close": "21:30",
+      "text": {
+        "en": "11:30–21:30 (Great value lunch sets ~¥1,200 w/ tea & ice cream)",
+        "zh": "11:30–21:30（超值午餐含紅茶與芒果冰淇淋）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5889,
+      "lng": 130.3965
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-kasanoya-dazaifu",
+    "name": {
+      "en": "Kasanoya Tea House (Dazaifu Heritage Umegae-Mochi & Garden Cafe)",
+      "zh": "かさの家 茶房（太宰府百年老舖・現烤梅枝餅與日式庭園抹茶）",
+      "ja": "かさの家（太宰府 梅ヶ枝餅・茶房ぎゃらりー）"
+    },
+    "description": {
+      "en": "One of Dazaifu Omotesando’s most beloved century-old mochi houses—skip eating in the winter cold and step inside their hidden wooden garden tea room for crisp hot Umegae-mochi with matcha!",
+      "zh": "太宰府表參道人氣最高百年梅枝餅老舖！1 月冬天超推薦走進店後方隱藏版「古民家日式庭園茶房」，坐著喝熱抹茶配剛烤好外脆內軟的梅枝餅，避寒又療癒！"
+    },
+    "address": {
+      "en": "2-7-24 Saifu, Dazaifu, Fukuoka",
+      "zh": "福岡縣太宰府市宰府 2-7-24（太宰府表參道上）",
+      "ja": "〒818-0117 福岡県太宰府市宰府2-7-24 かさの家"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Dazaifu Station Main Exit (Omotesando)",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Takeout window (~¥150/mochi) is CASH ONLY; tea room accepts Cash/IC",
+      "zh": "外帶現烤梅枝餅（約 ¥150／顆）僅收現金，茶房建議備現金／IC 卡"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "18:00",
+      "text": {
+        "en": "09:00–18:00 (Open daily)",
+        "zh": "09:00–18:00（每日營業）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "coffee-dessert",
+      "local-food",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5197,
+      "lng": 130.5326
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
+  },
+  {
+    "id": "place-hita-takaraya",
+    "name": {
+      "en": "Takaraya Hita (100-Year-Old Hita Champon & Katsudon Gem)",
+      "zh": "日田 寶屋本店（百年老舖・在地人激推日田蔬菜雜錦麵＆豬排丼）",
+      "ja": "寶屋 本店（日田チャンポン）"
+    },
+    "description": {
+      "en": "Just 2 min from JR Hita Station! While tourists only know yakisoba, Hita locals line up at century-old Takaraya for towering vegetable-packed Hita Champon noodle soup—pure winter comfort on Jan 29!",
+      "zh": "就在 JR 日田站步行 2 分鐘！除了想夫戀炒麵，日田在地人最愛的百年老舖，招牌「日田雜錦麵」鋪滿大火快炒鮮甜蔬菜與濃醇豬骨湯頭，1 月冷天來一碗超幸福！"
+    },
+    "address": {
+      "en": "1-1-18 Motomachi, Hita, Oita",
+      "zh": "大分縣日田市元町 1-1-18（JR 日田站步行 2 分）",
+      "ja": "〒877-0015 大分県日田市元町1-1-18 寶屋本店"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "JR Hita Station South Plaza (2 min walk)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Traditional local shop — primarily CASH ONLY",
+      "zh": "⚠️ 百年在地老店，主要「僅收現金」，請備妥日圓現鈔！"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "21:00",
+      "text": {
+        "en": "11:00–21:00 (Verify irregular holidays)",
+        "zh": "11:00–21:00（偶有不定休，出發前請核對）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "local-food",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.317,
+      "lng": 130.9383
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "isSample": false
   }
 ]

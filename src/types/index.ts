@@ -194,7 +194,8 @@ export type PlaceTag =
   | 'tax-free'
   | 'luggage-friendly'
   | 'family-friendly'
-  | 'coffee-dessert';
+  | 'coffee-dessert'
+  | 'hidden-gem';
 
 export interface Place {
   id: string;

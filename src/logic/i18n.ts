@@ -49,6 +49,7 @@ export const TAG_LABELS: Record<string, LocalizedText> = {
   'luggage-friendly': { en: 'Luggage Friendly', zh: '行李友善' },
   'family-friendly': { en: 'Family Friendly', zh: '親子友善' },
   'coffee-dessert': { en: 'Coffee & Sweets', zh: '咖啡甜點' },
+  'hidden-gem': { en: 'Hidden Gem', zh: '小眾特色' },
 };
 
 export const PERK_LABELS: Record<string, LocalizedText> = {
