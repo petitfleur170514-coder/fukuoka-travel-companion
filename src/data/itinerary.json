@@ -24,8 +24,8 @@
           "locked": true,
           "flightId": "flight-outbound-khh",
           "notes": {
-            "en": "KHH → FUK arrives 18:55 JST. Clear immigration & meet TPE companions at 1F Access Hall or check in first.",
-            "zh": "高雄 BR120 於 18:55 抵達福岡國際線，通關後可於 1F 交通大廳等候台北旅伴或先赴飯店。"
+            "en": "KHH → FUK arrives 18:55 JST. Clear customs (~19:40) & wait comfortably at Tully's Coffee (1F Arrival Lobby, right by the single exit — has seats/Wi-Fi/power!).",
+            "zh": "高雄 BR120 於 18:55 抵福岡，約 19:40 出關後直接到 1F 入境大廳「Tully's Coffee」坐著喝熱飲等台北旅伴（唯一出口旁最明顯、有插座與 Wi-Fi）！"
           }
         },
         {
@@ -33,25 +33,25 @@
           "kind": "flight",
           "slot": "evening",
           "startTime": "19:55",
-          "durationMin": 45,
+          "durationMin": 50,
           "locked": true,
           "flightId": "flight-outbound-tpe",
           "notes": {
-            "en": "TPE → FUK arrives 19:55 JST. Take Direct Paid Bus (~15m) or Free Shuttle + Kuko Line to Hakata.",
-            "zh": "台北 BR102 於 19:55 抵達福岡國際線，搭直達巴士或免費接駁＋機場線地鐵進市區。"
+            "en": "TPE → FUK arrives 19:55 JST. Meet at 1F Tully's Coffee (~20:35–20:45), then all 3 share a boxy JPN Taxi to hotel (~15m, beats the 21:00 direct bus cut-off!).",
+            "zh": "台北 BR102 於 19:55 抵福岡，約 20:35–20:45 出關在 Tully's 會合！因直達巴士末班約 21:00，三人直接搭黑色箱型 JPN Taxi 共乘進飯店最快（約 15 分）。"
           }
         },
         {
           "id": "it-d1-hotel",
           "kind": "hotel",
           "slot": "evening",
-          "startTime": "21:00",
-          "durationMin": 45,
+          "startTime": "21:10",
+          "durationMin": 40,
           "locked": true,
           "hotelId": "hotel-blossom-hakata-central",
           "notes": {
-            "en": "Check in together (send late check-in notice if arriving after 21:00). Grab late-night Hakata ramen or yatai nearby!",
-            "zh": "三人會合辦理入住（若逾 21:00 請先寄晚入住通知信），晚餐／宵夜可吃博多拉麵或屋台！"
+            "en": "All 3 check in together ~21:10 (send late check-in notice ahead using the EN+JP template in Hotels!). Late dinner: ShinShin, Torikawa Daijin, or Nakasu Yatai.",
+            "zh": "三人約 21:10 一同辦理入住（出發前記得用住宿頁英日文範本告知 21:00 後入住！），放完行李吃宵夜！"
           }
         }
       ]
@@ -216,11 +216,11 @@
           "kind": "place",
           "slot": "morning",
           "startTime": "11:00",
-          "durationMin": 150,
+          "durationMin": 270,
           "placeId": "place-hakata-amu-city",
           "notes": {
-            "en": "Check out of hotel & store bags at reception or Hakata lockers; grab Hakata souvenirs & lunch before leaving for FUK at 16:15.",
-            "zh": "退房寄放行李後於博多站逛街吃午餐，建議 16:15 前出發前往福岡機場國際線。"
+            "en": "Check out & store bags at hotel reception. Enjoy lunch & souvenir shopping, then meet at hotel lobby at 15:45 and depart together at 16:15 sharp for FUK Int’l 3F!",
+            "zh": "退房寄放行李後於博多站悠閒逛街吃午餐，15:45 回飯店領行李整裝，16:15 三人準時同出出發前往福岡機場國際線 3F！"
           }
         },
         {
@@ -232,8 +232,8 @@
           "locked": true,
           "flightId": "flight-return-khh",
           "notes": {
-            "en": "Arrive FUK by 16:55 JST for Post-Nov 2026 Tax-Free Customs verification BEFORE baggage check-in!",
-            "zh": "建議 16:55 前抵福岡國際線，務必於「託運行李前」完成 2026/11 新制免稅海關查驗！"
+            "en": "Arrive FUK 3F together at ~16:40 (3h15m buffer!). Clear Post-Nov 2026 Tax-Free verification BEFORE bag drop, then dine together airside until 19:25 boarding.",
+            "zh": "16:40 一同抵國際線 3F（超充裕 3 小時 15 分緩衝！），託運前先辦 2026/11 新制退稅查驗，出關後三人吃晚餐逛免稅店至 19:25 登機。"
           }
         },
         {
@@ -245,8 +245,8 @@
           "locked": true,
           "flightId": "flight-return-tpe",
           "notes": {
-            "en": "FUK → TPE (20:55–22:40). Clear Tax-Free verification before check-in & enjoy FUK airside duty-free food court.",
-            "zh": "福岡飛台北 BR101 (20:55–22:40)，託運前辦妥免稅確認後可逛全新擴大免稅美食區。"
+            "en": "FUK → TPE (20:55–22:40). Arrive together with BR119 companions at 16:40, clear Tax-Free early, dine airside together & board comfortably at 20:25.",
+            "zh": "與高雄旅伴 16:15 一同出發、16:40 抵機場，從容辦退稅＆合體吃晚餐逛免稅區，20:25 輕鬆登機返台北！"
           }
         }
       ]

@@ -350,7 +350,27 @@ export interface PracticalCaution {
   details: LocalizedText;
 }
 
+export interface GroupTimelineSlot {
+  time: string;
+  label: LocalizedText;
+  detail: LocalizedText;
+  highlight?: boolean;
+}
+
+export interface GroupCoordinationGuide {
+  arrivalTitle: LocalizedText;
+  meetingSpotName: LocalizedText;
+  meetingSpotLocation: LocalizedText;
+  meetingSpotHoursNote: LocalizedText;
+  backupSpot: LocalizedText;
+  arrivalTimeline: GroupTimelineSlot[];
+  departureTitle: LocalizedText;
+  recommendedLeaveCityTime: LocalizedText;
+  departureTimeline: GroupTimelineSlot[];
+}
+
 export interface GuidesDataset {
+  groupCoordination?: GroupCoordinationGuide;
   arrivalSteps: WorkflowStep[];
   arrivalTransferOptions: {
     id: string;

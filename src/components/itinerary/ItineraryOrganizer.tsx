@@ -728,12 +728,12 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                 {dayBriefing.hasOutboundFlight && (
                   <div className="rounded-xl bg-white/10 border border-sky-400/40 p-3 space-y-2">
                     <p className="font-extrabold text-sky-300">
-                      🛬 {t('FUK Arrival & Late Bus Watch', '福岡機場入境＆晚班機末班車提醒', lang)}
+                      🛬 {t('Same-In Meetup (Tully’s 1F) & Late Bus Watch', '三人同進會合點（1F Tully’s）＆ 末班車提醒', lang)}
                     </p>
                     <p className="text-slate-100 leading-relaxed">
                       {t(
-                        'Direct bus to Hakata Chikushi Exit (Berths #6–7, ¥380 IC/Card) ends ~21:00. After 21:00, take Berth #5 Free Shuttle (until ~23:21) → Subway, or share a 3-person taxi (~¥1,500–¥2,000 total).',
-                        '國際線 6–7 號月台直達博多巴士（IC/刷卡 ¥380）末班約 21:00；若 BR102 出關較晚，可改搭 5 號免費接駁轉地鐵（至 23:21），或 3 人直接共乘計程車（整台約 ¥1,500–¥2,000）！',
+                        'KHH BR120 lands 18:55 → wait at Tully’s Coffee (1F Arrival Lobby, right outside the single exit; open ~21:00 w/ Wi-Fi & outlets; no 1F convenience store). Once TPE BR102 clears (~20:40), share a boxy JPN Taxi (~¥1,500–¥2,000 total) since direct bus ends ~21:00!',
+                        '高雄 BR120 (18:55) 先出關後，直接在 1F 唯一入境出口旁的「Tully’s Coffee」坐著喝熱飲等台北 BR102（有座位插座，注意 1F 無超商）；20:40 會合後因直達巴士末班約 21:00，三人共乘箱型計程車（整台約 ¥1,500–¥2,000）最快最輕鬆！',
                         lang
                       )}
                     </p>
@@ -760,12 +760,12 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                 {dayBriefing.hasReturnFlight && (
                   <div className="rounded-xl bg-white/10 border border-rose-400/40 p-3 space-y-2">
                     <p className="font-extrabold text-rose-300">
-                      🛫 {t('Return Transfer & Post-Nov 2026 Tax-Free Alert', '返程往國際線搭車＆2026/11 新制退稅必讀', lang)}
+                      🛫 {t('Same-Out Plan: Leave Hotel at 16:15 Sharp!', '三人同出黃金時間：16:15 準時從飯店出發！', lang)}
                     </p>
                     <p className="text-slate-100 leading-relaxed">
                       {t(
-                        'Leave Hakata by 16:15–16:30! 3 travelers + big bags = share a JPN Taxi (~¥1,200–¥2,000) straight to Int’l 3F, and complete Tax-Free verification BEFORE bag drop!',
-                        '建議 16:15–16:30 從博多出發！3 人拖大行李最推搭箱型計程車直達國際線 3F（或於「筑紫口」搭直達巴士 ¥380）；務必於「託運行李前」辦完 2026/11 新制退稅海關查驗！',
+                        'Meet at hotel 15:45 → depart together at 16:15 (JPN Taxi/Uber XL) → arrive FUK Int’l 3F by 16:40 (3h15m before BR119 & 4h15m before BR101!). Clear Post-Nov 2026 Tax-Free BEFORE bag drop, then dine together airside!',
+                        '15:45 飯店領行李整裝 → 16:15 三人搭箱型計程車出發 → 16:40 抵國際線 3F（距高雄班機 3h15m、台北 4h15m，避開 17:00 塞車！），託運前先辦 2026/11 新制退稅，再一起出關吃晚餐逛免稅店！',
                         lang
                       )}
                     </p>

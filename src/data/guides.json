@@ -1,4 +1,88 @@
 {
+  "groupCoordination": {
+    "arrivalTitle": {
+      "en": "1/28 (Thu) Arrival Rendezvous — Same-In Plan (KHH BR120 18:55 + TPE BR102 19:55)",
+      "zh": "1/28（四）三人同進：福岡機場國際線會合計畫（高雄 18:55 ＋ 台北 19:55）"
+    },
+    "meetingSpotName": {
+      "en": "Tully's Coffee — FUK International Terminal 1F Arrival Lobby",
+      "zh": "Tully's Coffee 福岡機場國際線 1F 入境大廳店（唯一入境出口旁）",
+      "ja": "タリーズコーヒー 福岡空港国際線ターミナル店（1階 到着ロビー）"
+    },
+    "meetingSpotLocation": {
+      "en": "1F Arrival Lobby (Landside, immediately outside the single Arrivals Exit — impossible to miss!)",
+      "zh": "國際線 1 樓入境大廳（管制區外，福岡國際線只有一個入境出口，出來一眼就看到！）"
+    },
+    "meetingSpotHoursNote": {
+      "en": "Open 07:00–21:00 (select nights 21:45) · Seating, Wi-Fi & power outlets. Note: There is NO convenience store on renovated Int'l 1F (7-Eleven is airside on 3F).",
+      "zh": "營業至 21:00（部分時段至 21:45），有座位、充電插座與 Wi-Fi。提醒：翻新後的國際線 1 樓目前「沒有便利商店」（7-11 在 3 樓出境管制區內），等待時坐 Tully's 最舒適！"
+    },
+    "backupSpot": {
+      "en": "Backup if Tully's closes at 21:00 or is full: Renovated 1F Access Hall main benches right in front of the Arrivals Exit.",
+      "zh": "備案（若 Tully's 客滿或近 21:00 關店）：1F 入境出口正前方「Access Hall 交通大廳主座位區」。"
+    },
+    "arrivalTimeline": [
+      {
+        "time": "18:55",
+        "label": { "en": "KHH BR120 Lands (1st to arrive)", "zh": "高雄 BR120 降落（先抵達）" },
+        "detail": { "en": "Clear immigration, baggage & customs (~35–45 min), activate eSIM, withdraw JPY at 1F ATM if needed.", "zh": "完成入境、領行李與海關（約 35–45 分），開啟 eSIM，需要日幣現鈔可於 1F ATM 提領。" }
+      },
+      {
+        "time": "19:40",
+        "label": { "en": "Wait at Tully's Coffee (1F Arrival Lobby)", "zh": "於 1F Tully's Coffee 喝熱飲等台北旅伴" },
+        "detail": { "en": "Grab a seat & hot drink right outside the single Arrivals Exit; share live location in LINE.", "zh": "坐著充電休息、買杯熱飲，直接看得到唯一的入境大廳出口。" },
+        "highlight": true
+      },
+      {
+        "time": "19:55",
+        "label": { "en": "TPE BR102 Lands", "zh": "台北 BR102 降落" },
+        "detail": { "en": "Clear immigration & baggage (~35–50 min); exit straight to Tully's Coffee (~20:30–20:45).", "zh": "通關領行李約 35–50 分，預計 20:30–20:45 走出入境口直接會合！" }
+      },
+      {
+        "time": "20:45",
+        "label": { "en": "All 3 Depart Together to Hotel!", "zh": "三人合體出發進市區飯店！" },
+        "detail": { "en": "⚠️ Since the Direct Bus ends ~21:00, share a boxy JPN Taxi right outside 1F (~15m, ¥1,200–¥2,000 total ≈ ¥400–¥670/pax) → check in ~21:10! (Backup: Berth #5 Free Shuttle until 23:21 + Subway).", "zh": "⚠️ 因直達巴士末班約 21:00，三人會合後最推薦直接在 1F 外搭黑色箱型 JPN Taxi（約 15 分、整台 ¥1,200–¥2,000，每人約 ¥400–¥670）21:10 舒舒服服抵飯店！（備案：5 號免費接駁至 23:21 轉地鐵）。" },
+        "highlight": true
+      }
+    ],
+    "departureTitle": {
+      "en": "2/3 (Wed) Shared Departure — Same-Out Plan (KHH BR119 19:55 + TPE BR101 20:55)",
+      "zh": "2/3（三）三人同出：充裕返程出發時間軸（高雄 19:55 ＋ 台北 20:55）"
+    },
+    "recommendedLeaveCityTime": {
+      "en": "Leave Hakata Hotel Together at 16:15 JST (Arrives FUK 3F by 16:35–16:45 = 3h10m before BR119 & 4h10m before BR101!)",
+      "zh": "建議三人 16:15 準時從博多飯店出發（16:35–16:45 抵國際線 3F ＝ 距高雄班機 3 小時 10 分、台北班機 4 小時 10 分，全程從容不趕！）"
+    },
+    "departureTimeline": [
+      {
+        "time": "15:45",
+        "label": { "en": "Meet at Hotel Lobby & Final Luggage Pack", "zh": "飯店大廳會合領寄放行李、整理免稅品" },
+        "detail": { "en": "Collect stored suitcases; keep tax-free purchases easy to access (unopened consumables) BEFORE checking bags.", "zh": "領取寄放行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。" }
+      },
+      {
+        "time": "16:15",
+        "label": { "en": "Depart Together for FUK International 3F", "zh": "三人準時出發往福岡機場國際線 3F" },
+        "detail": { "en": "Best: JPN Taxi / Uber XL (~15–20m, beats 17:00 rush hour & drops at 3F Departure doors). Alt: Chikushi Exit Direct Bus (¥380 IC/Card, allow ~25m).", "zh": "最推搭箱型計程車／Uber XL（避開 17:00 下班塞車，約 15–20 分直達 3F 出境大廳門口）；或至博多筑紫口搭直達巴士 ¥380。" },
+        "highlight": true
+      },
+      {
+        "time": "16:40",
+        "label": { "en": "Arrive FUK Int'l 3F → Tax-Free Customs Verification First!", "zh": "抵國際線 3F → 先辦 2026/11 新制退稅查驗！" },
+        "detail": { "en": "Complete Visit Japan Web (airport dedicated Wi-Fi) or Tax Refund Kiosk BEFORE dropping checked luggage.", "zh": "趁人潮還沒炸開，先用機場專用 Wi-Fi 登入 Visit Japan Web 或退稅機台完成海關確認！" },
+        "highlight": true
+      },
+      {
+        "time": "17:15",
+        "label": { "en": "EVA Air Check-In & Bag Drop", "zh": "長榮航空報到與託運行李" },
+        "detail": { "en": "BR119 counter opens 16:55 (3h prior); BR101 opens 17:55 (check if EVA accepts both together early!).", "zh": "BR119 櫃檯 16:55 開櫃；BR101 17:55 開櫃（可詢問長榮櫃檯是否可同組提早一起託運）。" }
+      },
+      {
+        "time": "18:00",
+        "label": { "en": "Clear Security Together → Airside Dinner & Duty-Free Shopping", "zh": "一起安檢出關 → 逛擴大免稅區＆吃晚餐" },
+        "detail": { "en": "Enjoy FUK's renovated airside food court (ramen, matcha, 7-Eleven) & last-minute Hakata souvenirs together until BR119 boards at 19:25!", "zh": "三人悠閒在全新國際線出境美食街吃晚餐、補買免稅伴手禮，直到 19:25 高雄 BR119 登機（台北 BR101 20:25 登機，多 1 小時在候機室輕鬆休息）。" }
+      }
+    ]
+  },
   "arrivalSteps": [
     {
       "id": "arr-1",

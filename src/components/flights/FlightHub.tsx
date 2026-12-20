@@ -17,6 +17,9 @@ import {
   Briefcase,
   CarTaxiFront,
   AlertTriangle,
+  Users,
+  Coffee,
+  Clock,
 } from 'lucide-react';
 import type { AppDataset, FlightLeg, LanguageMode } from '../../types';
 import { BilingualText } from '../common/BilingualText';
@@ -242,6 +245,136 @@ export const FlightHub: React.FC<FlightHubProps> = ({
           );
         })}
       </div>
+
+      {/* Group Coordination: Same-In Meeting Point (Tully's 1F) & Same-Out Shared Departure Timeline */}
+      {dataset.guides.groupCoordination && (
+        <section className="rounded-2xl border-2 border-slate-900 bg-white shadow-sm overflow-hidden">
+          <div className="bg-slate-900 px-5 py-3.5 text-white flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Users className="h-5 w-5 text-amber-400" />
+              <div>
+                <p className="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">
+                  {t('3-TRAVELER SYNC · SAME-IN / SAME-OUT PLAN', '三人同進同出 · 機場會合與充裕出發計畫', lang)}
+                </p>
+                <h3 className="text-sm sm:text-base font-black">
+                  {t(
+                    '1/28 FUK 1F Meetup Spot & 2/3 Stress-Free Shared Departure',
+                    '1/28 國際線 1F 會合點（Tully’s Coffee）＆ 2/3 16:15 三人同出時間軸',
+                    lang
+                  )}
+                </h3>
+              </div>
+            </div>
+            <button
+              onClick={() =>
+                onShowJapaneseCard({
+                  title: dataset.guides.groupCoordination!.meetingSpotName,
+                  jaName:
+                    dataset.guides.groupCoordination!.meetingSpotName.ja ||
+                    'タリーズコーヒー 福岡空港国際線ターミナル店',
+                  jaAddress: '福岡空港 国際線旅客ターミナルビル 1階 到着ロビー',
+                  stationNote: 'Right outside the single 1F Arrivals Exit!',
+                })
+              }
+              className="inline-flex items-center gap-1.5 rounded-xl bg-orange-600 px-3 py-1.5 text-xs font-extrabold text-white hover:bg-orange-500 transition"
+            >
+              <Coffee className="h-3.5 w-3.5" />
+              {t('Meeting Spot JP Card', '會合點日文卡', lang)}
+            </button>
+          </div>
+
+          <div className="grid gap-5 p-5 lg:grid-cols-2">
+            {/* 1/28 Arrival Meetup */}
+            <div className="space-y-3">
+              <h4 className="text-sm font-extrabold text-slate-900">
+                🛬 {getLocalized(dataset.guides.groupCoordination.arrivalTitle, lang)}
+              </h4>
+
+              <div className="rounded-xl border-2 border-amber-300 bg-amber-50/70 p-3.5 text-xs space-y-1.5">
+                <p className="font-extrabold text-amber-950 flex items-center gap-1.5">
+                  <Coffee className="h-4 w-4 text-orange-600 shrink-0" />
+                  <span>{getLocalized(dataset.guides.groupCoordination.meetingSpotName, lang)}</span>
+                </p>
+                <p className="font-semibold text-slate-800">
+                  📍 {getLocalized(dataset.guides.groupCoordination.meetingSpotLocation, lang)}
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  {getLocalized(dataset.guides.groupCoordination.meetingSpotHoursNote, lang)}
+                </p>
+                <p className="text-[11px] font-semibold text-slate-600">
+                  🔄 {getLocalized(dataset.guides.groupCoordination.backupSpot, lang)}
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                {dataset.guides.groupCoordination.arrivalTimeline.map((slot, i) => (
+                  <div
+                    key={i}
+                    className={`flex gap-3 rounded-xl border p-2.5 text-xs ${
+                      slot.highlight
+                        ? 'border-orange-300 bg-orange-50/60'
+                        : 'border-slate-200 bg-slate-50/60'
+                    }`}
+                  >
+                    <span className="font-mono font-black text-orange-700 w-12 shrink-0 pt-0.5">
+                      {slot.time}
+                    </span>
+                    <div className="space-y-0.5">
+                      <p className="font-extrabold text-slate-900">
+                        {getLocalized(slot.label, lang)}
+                      </p>
+                      <p className="text-slate-700 leading-snug">
+                        {getLocalized(slot.detail, lang)}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* 2/3 Shared Departure */}
+            <div className="space-y-3">
+              <h4 className="text-sm font-extrabold text-slate-900">
+                🛫 {getLocalized(dataset.guides.groupCoordination.departureTitle, lang)}
+              </h4>
+
+              <div className="rounded-xl border-2 border-emerald-300 bg-emerald-50/70 p-3.5 text-xs">
+                <p className="font-extrabold text-emerald-950 flex items-center gap-1.5">
+                  <Clock className="h-4 w-4 text-emerald-700 shrink-0" />
+                  <span>
+                    {getLocalized(dataset.guides.groupCoordination.recommendedLeaveCityTime, lang)}
+                  </span>
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                {dataset.guides.groupCoordination.departureTimeline.map((slot, i) => (
+                  <div
+                    key={i}
+                    className={`flex gap-3 rounded-xl border p-2.5 text-xs ${
+                      slot.highlight
+                        ? 'border-emerald-300 bg-emerald-50/50'
+                        : 'border-slate-200 bg-slate-50/60'
+                    }`}
+                  >
+                    <span className="font-mono font-black text-emerald-800 w-12 shrink-0 pt-0.5">
+                      {slot.time}
+                    </span>
+                    <div className="space-y-0.5">
+                      <p className="font-extrabold text-slate-900">
+                        {getLocalized(slot.label, lang)}
+                      </p>
+                      <p className="text-slate-700 leading-snug">
+                        {getLocalized(slot.detail, lang)}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Tailored Airport -> Active Hotel Transfer Callout */}
       {activeHotel && (
