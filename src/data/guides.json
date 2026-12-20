@@ -24,24 +24,48 @@
     "arrivalTimeline": [
       {
         "time": "18:55",
-        "label": { "en": "KHH BR120 Lands (1st to arrive)", "zh": "高雄 BR120 降落（先抵達）" },
-        "detail": { "en": "Clear immigration, baggage & customs (~35–45 min), activate eSIM, withdraw JPY at 1F ATM if needed.", "zh": "完成入境、領行李與海關（約 35–45 分），開啟 eSIM，需要日幣現鈔可於 1F ATM 提領。" }
+        "label": {
+          "en": "KHH BR120 Lands (1st to arrive)",
+          "zh": "高雄 BR120 降落（先抵達）"
+        },
+        "detail": {
+          "en": "Clear immigration, baggage & customs (~35–45 min), activate eSIM, withdraw JPY at 1F ATM if needed.",
+          "zh": "完成入境、領行李與海關（約 35–45 分），開啟 eSIM，需要日幣現鈔可於 1F ATM 提領。"
+        }
       },
       {
         "time": "19:40",
-        "label": { "en": "Wait at Tully's Coffee (1F Arrival Lobby)", "zh": "於 1F Tully's Coffee 喝熱飲等台北旅伴" },
-        "detail": { "en": "Grab a seat & hot drink right outside the single Arrivals Exit; share live location in LINE.", "zh": "坐著充電休息、買杯熱飲，直接看得到唯一的入境大廳出口。" },
+        "label": {
+          "en": "Wait at Tully's Coffee (1F Arrival Lobby)",
+          "zh": "於 1F Tully's Coffee 喝熱飲等台北旅伴"
+        },
+        "detail": {
+          "en": "Grab a seat & hot drink right outside the single Arrivals Exit; share live location in LINE.",
+          "zh": "坐著充電休息、買杯熱飲，直接看得到唯一的入境大廳出口。"
+        },
         "highlight": true
       },
       {
         "time": "19:55",
-        "label": { "en": "TPE BR102 Lands", "zh": "台北 BR102 降落" },
-        "detail": { "en": "Clear immigration & baggage (~35–50 min); exit straight to Tully's Coffee (~20:30–20:45).", "zh": "通關領行李約 35–50 分，預計 20:30–20:45 走出入境口直接會合！" }
+        "label": {
+          "en": "TPE BR102 Lands",
+          "zh": "台北 BR102 降落"
+        },
+        "detail": {
+          "en": "Clear immigration & baggage (~35–50 min); exit straight to Tully's Coffee (~20:30–20:45).",
+          "zh": "通關領行李約 35–50 分，預計 20:30–20:45 走出入境口直接會合！"
+        }
       },
       {
         "time": "20:45",
-        "label": { "en": "All 3 Depart Together to Hotel!", "zh": "三人合體出發進市區飯店！" },
-        "detail": { "en": "⚠️ Since the Direct Bus ends ~21:00, share a boxy JPN Taxi right outside 1F (~15m, ¥1,200–¥2,000 total ≈ ¥400–¥670/pax) → check in ~21:10! (Backup: Berth #5 Free Shuttle until 23:21 + Subway).", "zh": "⚠️ 因直達巴士末班約 21:00，三人會合後最推薦直接在 1F 外搭黑色箱型 JPN Taxi（約 15 分、整台 ¥1,200–¥2,000，每人約 ¥400–¥670）21:10 舒舒服服抵飯店！（備案：5 號免費接駁至 23:21 轉地鐵）。" },
+        "label": {
+          "en": "All 3 Depart Together to Hotel!",
+          "zh": "三人合體出發進市區飯店！"
+        },
+        "detail": {
+          "en": "⚠️ Since the Direct Bus ends ~21:00, share a boxy JPN Taxi right outside 1F (~15m, ¥1,200–¥2,000 total ≈ ¥400–¥670/pax) → check in ~21:10! (Backup: Berth #5 Free Shuttle until 23:21 + Subway).",
+          "zh": "⚠️ 因直達巴士末班約 21:00，三人會合後最推薦直接在 1F 外搭黑色箱型 JPN Taxi（約 15 分、整台 ¥1,200–¥2,000，每人約 ¥400–¥670）21:10 舒舒服服抵飯店！（備案：5 號免費接駁至 23:21 轉地鐵）。"
+        },
         "highlight": true
       }
     ],
@@ -56,30 +80,60 @@
     "departureTimeline": [
       {
         "time": "15:45",
-        "label": { "en": "Meet at Hotel Lobby & Final Luggage Pack", "zh": "飯店大廳會合領寄放行李、整理免稅品" },
-        "detail": { "en": "Collect stored suitcases; keep tax-free purchases easy to access (unopened consumables) BEFORE checking bags.", "zh": "領取寄放行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。" }
+        "label": {
+          "en": "Meet at Hotel Lobby & Final Luggage Pack",
+          "zh": "飯店大廳會合領寄放行李、整理免稅品"
+        },
+        "detail": {
+          "en": "Collect stored suitcases; keep tax-free purchases easy to access (unopened consumables) BEFORE checking bags.",
+          "zh": "領取寄放行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。"
+        }
       },
       {
         "time": "16:15",
-        "label": { "en": "Depart Together for FUK International 3F", "zh": "三人準時出發往福岡機場國際線 3F" },
-        "detail": { "en": "Best: JPN Taxi / Uber XL (~15–20m, beats 17:00 rush hour & drops at 3F Departure doors). Alt: Chikushi Exit Direct Bus (¥380 IC/Card, allow ~25m).", "zh": "最推搭箱型計程車／Uber XL（避開 17:00 下班塞車，約 15–20 分直達 3F 出境大廳門口）；或至博多筑紫口搭直達巴士 ¥380。" },
+        "label": {
+          "en": "Depart Together for FUK International 3F",
+          "zh": "三人準時出發往福岡機場國際線 3F"
+        },
+        "detail": {
+          "en": "Best: JPN Taxi / Uber XL (~15–20m, beats 17:00 rush hour & drops at 3F Departure doors). Alt: Chikushi Exit Direct Bus (¥380 IC/Card, allow ~25m).",
+          "zh": "最推搭箱型計程車／Uber XL（避開 17:00 下班塞車，約 15–20 分直達 3F 出境大廳門口）；或至博多筑紫口搭直達巴士 ¥380。"
+        },
         "highlight": true
       },
       {
         "time": "16:40",
-        "label": { "en": "Arrive FUK Int'l 3F → Tax-Free Customs Verification First!", "zh": "抵國際線 3F → 先辦 2026/11 新制退稅查驗！" },
-        "detail": { "en": "Complete Visit Japan Web (airport dedicated Wi-Fi) or Tax Refund Kiosk BEFORE dropping checked luggage.", "zh": "趁人潮還沒炸開，先用機場專用 Wi-Fi 登入 Visit Japan Web 或退稅機台完成海關確認！" },
+        "label": {
+          "en": "Arrive FUK Int'l 3F → Tax-Free Customs Verification First!",
+          "zh": "抵國際線 3F → 先辦 2026/11 新制退稅查驗！"
+        },
+        "detail": {
+          "en": "Complete Visit Japan Web (airport dedicated Wi-Fi) or Tax Refund Kiosk BEFORE dropping checked luggage.",
+          "zh": "趁人潮還沒炸開，先用機場專用 Wi-Fi 登入 Visit Japan Web 或退稅機台完成海關確認！"
+        },
         "highlight": true
       },
       {
         "time": "17:15",
-        "label": { "en": "EVA Air Check-In & Bag Drop", "zh": "長榮航空報到與託運行李" },
-        "detail": { "en": "BR119 counter opens 16:55 (3h prior); BR101 opens 17:55 (check if EVA accepts both together early!).", "zh": "BR119 櫃檯 16:55 開櫃；BR101 17:55 開櫃（可詢問長榮櫃檯是否可同組提早一起託運）。" }
+        "label": {
+          "en": "EVA Air Check-In & Bag Drop",
+          "zh": "長榮航空報到與託運行李"
+        },
+        "detail": {
+          "en": "BR119 counter opens 16:55 (3h prior); BR101 opens 17:55 (check if EVA accepts both together early!).",
+          "zh": "BR119 櫃檯 16:55 開櫃；BR101 17:55 開櫃（可詢問長榮櫃檯是否可同組提早一起託運）。"
+        }
       },
       {
         "time": "18:00",
-        "label": { "en": "Clear Security Together → Airside Dinner & Duty-Free Shopping", "zh": "一起安檢出關 → 逛擴大免稅區＆吃晚餐" },
-        "detail": { "en": "Enjoy FUK's renovated airside food court (ramen, matcha, 7-Eleven) & last-minute Hakata souvenirs together until BR119 boards at 19:25!", "zh": "三人悠閒在全新國際線出境美食街吃晚餐、補買免稅伴手禮，直到 19:25 高雄 BR119 登機（台北 BR101 20:25 登機，多 1 小時在候機室輕鬆休息）。" }
+        "label": {
+          "en": "Clear Security Together → Airside Dinner & Duty-Free Shopping",
+          "zh": "一起安檢出關 → 逛擴大免稅區＆吃晚餐"
+        },
+        "detail": {
+          "en": "Enjoy FUK's renovated airside food court (ramen, matcha, 7-Eleven) & last-minute Hakata souvenirs together until BR119 boards at 19:25!",
+          "zh": "三人悠閒在全新國際線出境美食街吃晚餐、補買免稅伴手禮，直到 19:25 高雄 BR119 登機（台北 BR101 20:25 登機，多 1 小時在候機室輕鬆休息）。"
+        }
       }
     ]
   },
@@ -173,9 +227,18 @@
         "zh": "大件行李免轉乘直達筑紫口！留意機場發末班約 21:00，若 BR102 (19:55 抵) 出關較晚請改搭 5 號免費接駁車或 3 人共乘計程車。"
       },
       "steps": [
-        { "en": "Exit Int'l 1F Access Hall to Berths #6–7 (Hakata) or Berth #8 (Tenjin).", "zh": "步出國際線 1F 至 6–7 號月台（往博多）或 8 號月台（往天神）。" },
-        { "en": "Tap IC card or contactless credit card for the ¥380 cashless discount (or buy ¥400 ticket at hall machine).", "zh": "刷交通 IC 卡或感應信用卡享 ¥380 無現金優惠（現金 ¥400，建議大廳先買票）。" },
-        { "en": "Alight directly at Hakata Station Chikushi Exit (or Tenjin).", "zh": "直達博多站「筑紫口」或天神下車。" }
+        {
+          "en": "Exit Int'l 1F Access Hall to Berths #6–7 (Hakata) or Berth #8 (Tenjin).",
+          "zh": "步出國際線 1F 至 6–7 號月台（往博多）或 8 號月台（往天神）。"
+        },
+        {
+          "en": "Tap IC card or contactless credit card for the ¥380 cashless discount (or buy ¥400 ticket at hall machine).",
+          "zh": "刷交通 IC 卡或感應信用卡享 ¥380 無現金優惠（現金 ¥400，建議大廳先買票）。"
+        },
+        {
+          "en": "Alight directly at Hakata Station Chikushi Exit (or Tenjin).",
+          "zh": "直達博多站「筑紫口」或天神下車。"
+        }
       ],
       "isSample": false
     },
@@ -198,9 +261,18 @@
         "zh": "21:00 後抵機場、避開市區塞車或直奔天神首選（白天尖峰接駁車排隊人潮較多）。"
       },
       "steps": [
-        { "en": "Board the Free Inter-Terminal Shuttle Bus at International 1F Berth #5 (every 5–7 min; last bus ~23:21).", "zh": "於國際線 1F「5 號月台」搭免費接駁巴士往國內線（每 5–7 分一班，末班約 23:21）。" },
-        { "en": "Ride ~10–15 min to Domestic Terminal and take the elevator down to B2F Fukuoka Airport Subway Station (K13).", "zh": "約 10–15 分抵國內線航廈，搭電梯下樓至 B2F 地下鐵「福岡空港站 (K13)」。" },
-        { "en": "Tap contactless credit card or IC card on Orange Kuko Line: 2 stops (5m) Hakata, 5 stops (11m) Tenjin.", "zh": "刷感應信用卡或 IC 卡搭橘色機場線：2 站 5 分博多、5 站 11 分天神。" }
+        {
+          "en": "Board the Free Inter-Terminal Shuttle Bus at International 1F Berth #5 (every 5–7 min; last bus ~23:21).",
+          "zh": "於國際線 1F「5 號月台」搭免費接駁巴士往國內線（每 5–7 分一班，末班約 23:21）。"
+        },
+        {
+          "en": "Ride ~10–15 min to Domestic Terminal and take the elevator down to B2F Fukuoka Airport Subway Station (K13).",
+          "zh": "約 10–15 分抵國內線航廈，搭電梯下樓至 B2F 地下鐵「福岡空港站 (K13)」。"
+        },
+        {
+          "en": "Tap contactless credit card or IC card on Orange Kuko Line: 2 stops (5m) Hakata, 5 stops (11m) Tenjin.",
+          "zh": "刷感應信用卡或 IC 卡搭橘色機場線：2 站 5 分博多、5 站 11 分天神。"
+        }
       ],
       "isSample": false
     }
@@ -225,9 +297,18 @@
         "zh": "3 人加滿手伴手禮首選（尤其回程 BR119 有 2 件 23kg！），直接開上國際線 3F 出境大廳門口。"
       },
       "steps": [
-        { "en": "Head to Hakata Station Chikushi Exit / Hakata Exit taxi rank or call Uber / GO app from your hotel.", "zh": "在飯店門口或博多站計程車招呼站上車，或用 Uber／GO App 叫車。" },
-        { "en": "Show the JP Airport Card: 「福岡空港 国際線 3階 出発ロビー」(International 3F Departure Lobby).", "zh": "出示日文卡「福岡空港 国際線 3階 出発ロビー」（務必強調是國際線 3 樓出境！）。" },
-        { "en": "For 3 large 28–29\" suitcases, pick a boxy JPN Taxi or order Uber XL / Minivan so all luggage fits cleanly.", "zh": "若有 3 件以上 28–29 吋大箱，記得排黑色箱型 JPN Taxi 或叫 Uber XL／大型車。" }
+        {
+          "en": "Head to Hakata Station Chikushi Exit / Hakata Exit taxi rank or call Uber / GO app from your hotel.",
+          "zh": "在飯店門口或博多站計程車招呼站上車，或用 Uber／GO App 叫車。"
+        },
+        {
+          "en": "Show the JP Airport Card: 「福岡空港 国際線 3階 出発ロビー」(International 3F Departure Lobby).",
+          "zh": "出示日文卡「福岡空港 国際線 3階 出発ロビー」（務必強調是國際線 3 樓出境！）。"
+        },
+        {
+          "en": "For 3 large 28–29\" suitcases, pick a boxy JPN Taxi or order Uber XL / Minivan so all luggage fits cleanly.",
+          "zh": "若有 3 件以上 28–29 吋大箱，記得排黑色箱型 JPN Taxi 或叫 Uber XL／大型車。"
+        }
       ],
       "warning": {
         "en": "Always specify 'Kokusaisen' (国際線 / International) so the driver does not drop you at Domestic!",
@@ -253,9 +334,18 @@
         "zh": "住在博多筑紫口側、想免轉車直達國際線的小資首選。"
       },
       "steps": [
-        { "en": "Exit Hakata Station via Chikushi Exit (新幹線口/東側) — do NOT go to the old Hakata Bus Terminal for the airport direct bus!", "zh": "從博多站「筑紫口（新幹線側）」出站找機場直達巴士站牌（注意：已改至筑紫口發車，非博多口側舊巴士總站！）。" },
-        { "en": "Line up early during 15:00–17:30 afternoon rush; tap IC card or contactless credit card (¥380).", "zh": "下午 15:00–17:30 尖峰排隊人多請提早到，刷 IC 卡或感應信用卡享 ¥380 優惠。" },
-        { "en": "Alight at FUK International Terminal and take elevator to 3F Departure Lobby for Tax-Free verification first!", "zh": "抵國際線後搭電梯上 3F 出境大廳，先辦 2026/11 新制退稅查驗再託運！" }
+        {
+          "en": "Exit Hakata Station via Chikushi Exit (新幹線口/東側) — do NOT go to the old Hakata Bus Terminal for the airport direct bus!",
+          "zh": "從博多站「筑紫口（新幹線側）」出站找機場直達巴士站牌（注意：已改至筑紫口發車，非博多口側舊巴士總站！）。"
+        },
+        {
+          "en": "Line up early during 15:00–17:30 afternoon rush; tap IC card or contactless credit card (¥380).",
+          "zh": "下午 15:00–17:30 尖峰排隊人多請提早到，刷 IC 卡或感應信用卡享 ¥380 優惠。"
+        },
+        {
+          "en": "Alight at FUK International Terminal and take elevator to 3F Departure Lobby for Tax-Free verification first!",
+          "zh": "抵國際線後搭電梯上 3F 出境大廳，先辦 2026/11 新制退稅查驗再託運！"
+        }
       ]
     },
     {
@@ -277,9 +367,18 @@
         "zh": "遇雨天或下班尖峰道路大塞車、或從天神／大濠出發最穩定的保底路線。"
       },
       "steps": [
-        { "en": "Ride Orange Kuko Line to Fukuoka Airport (K13, Domestic Terminal — 5m from Hakata, 11m from Tenjin).", "zh": "搭橘色機場線至終點「福岡空港站 (K13)」（博多 5 分、天神 11 分）。" },
-        { "en": "Take elevator up to 1F outside Domestic Terminal and follow 'International Terminal Shuttle Bus' signs.", "zh": "搭電梯上國內線 1F 戶外，依「国際線連絡バス」指標排隊搭免費接駁車。" },
-        { "en": "Allow +15 min buffer for shuttle boarding queues during afternoon peak (15:00–18:00).", "zh": "下午 15:00–18:00 接駁車排隊人潮多，務必多抓 15 分鐘緩衝。" }
+        {
+          "en": "Ride Orange Kuko Line to Fukuoka Airport (K13, Domestic Terminal — 5m from Hakata, 11m from Tenjin).",
+          "zh": "搭橘色機場線至終點「福岡空港站 (K13)」（博多 5 分、天神 11 分）。"
+        },
+        {
+          "en": "Take elevator up to 1F outside Domestic Terminal and follow 'International Terminal Shuttle Bus' signs.",
+          "zh": "搭電梯上國內線 1F 戶外，依「国際線連絡バス」指標排隊搭免費接駁車。"
+        },
+        {
+          "en": "Allow +15 min buffer for shuttle boarding queues during afternoon peak (15:00–18:00).",
+          "zh": "下午 15:00–18:00 接駁車排隊人潮多，務必多抓 15 分鐘緩衝。"
+        }
       ]
     }
   ],
@@ -408,7 +507,10 @@
         "en": "Under the post-Nov 2026 Refund Method, stores record your purchase digitally against your passport. No sealed bags are required, but you must carry the goods out of Japan unused.",
         "zh": "2026 年 11 月新制下免稅紀錄已全面數位化綁定護照，雖免除密封袋，但海關仍可能抽驗實物確認未在境內使用並攜帶出境。"
       },
-      "badge": { "en": "Post-Nov 2026 Rule", "zh": "2026/11 新制必讀" }
+      "badge": {
+        "en": "Post-Nov 2026 Rule",
+        "zh": "2026/11 新制必讀"
+      }
     },
     {
       "id": "dep-2",
@@ -703,7 +805,10 @@
         "en": "At ¥2,500–¥2,800, skip this for regular Hakata/Tenjin subway days! Contactless credit card tap already caps Subway at ¥640/day.",
         "zh": "⚠️ 漲至 ¥2,500–¥2,800 後一般市區行程不划算！純搭地下鐵直接刷信用卡每日上限就只有 ¥640。"
       },
-      "providerIds": ["klook", "kkday"],
+      "providerIds": [
+        "klook",
+        "kkday"
+      ],
       "isSample": false
     },
     {
@@ -732,7 +837,11 @@
         "en": "Fukuoka Wide Pass (¥3,500/2-day) does NOT reach Hita (Oita Pref)! Also excludes Hakata–Kokura Shinkansen (JR West), Fukuoka Subway & Nishitetsu.",
         "zh": "⚠️ 便宜的「福岡廣域券 ¥3,500」不包含日田（屬大分縣）！且不含博多–小倉新幹線（JR 西日本）、地下鐵與西鐵。"
       },
-      "providerIds": ["klook", "kkday", "official"],
+      "providerIds": [
+        "klook",
+        "kkday",
+        "official"
+      ],
       "isSample": false
     },
     {
@@ -761,8 +870,292 @@
         "en": "Hita-go highway bus requires advance seat reservation (online via highwaybus.com or at Hakata/Tenjin bus counter). Does NOT cover JR trains or Fukuoka Subway.",
         "zh": "搭日田號高速巴士雖免費仍需事先劃位（highwaybus.com 或巴士總站櫃檯）；不涵蓋 JR 與地下鐵。"
       },
-      "providerIds": ["klook", "kkday", "official"],
+      "providerIds": [
+        "klook",
+        "kkday",
+        "official"
+      ],
       "isSample": false
+    }
+  ],
+  "shoppingCoupons": [
+    {
+      "id": "coupon-donki",
+      "storeName": {
+        "en": "Don Quijote (Donki)",
+        "zh": "驚安殿堂 唐吉訶德（Don Quijote）"
+      },
+      "category": "drugstore",
+      "discountBadge": {
+        "en": "Tax-Free + Up to 7% OFF",
+        "zh": "免稅 10% ＋ 最高 7% OFF"
+      },
+      "tiers": {
+        "en": "¥10,000+ excl. tax (¥11,000 incl.): 5% OFF · ¥30,000+ excl. tax (¥33,000 incl.): 7% OFF",
+        "zh": "未稅滿 ¥10,000（含稅 ¥11,000）折 5%；未稅滿 ¥30,000（含稅 ¥33,000）折 7%！"
+      },
+      "howToUse": {
+        "en": "Open the live official electronic coupon webpage on your phone at checkout and let staff tap & scan the barcode.",
+        "zh": "結帳時用手機開啟即時官方電子優惠券網頁，請店員點選確認並掃描條碼。"
+      },
+      "fukuokaLocations": {
+        "en": "Tenjin Main Store (24H) · Nakasu Store (24H)",
+        "zh": "福岡天神本店（24H）、中洲店（24H）"
+      },
+      "caution": {
+        "en": "CRITICAL: Screenshots are NOT accepted! Must open the live webpage with internet connection.",
+        "zh": "⚠️ 嚴格規定「不可截圖」！結帳時必須連網開啟即時網頁條碼，且酒精、菸品、遊戲主機等不適用。"
+      },
+      "couponUrl": "https://www.google.com/search?q=%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7+%E5%84%AA%E6%83%A0%E5%88%B8+2026+2027+%E5%AE%98%E6%96%B9",
+      "couponLinkLabel": {
+        "en": "Open Live Donki Coupon",
+        "zh": "開啟唐吉訶德即時優惠券"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-biccamera",
+      "storeName": {
+        "en": "Bic Camera",
+        "zh": "Bic Camera 電器藥妝"
+      },
+      "category": "electronics",
+      "discountBadge": {
+        "en": "Tax-Free + 7% / 5% / 3% OFF",
+        "zh": "免稅 10% ＋ 家電 7%／藥妝 5% OFF"
+      },
+      "tiers": {
+        "en": "Cameras, Watches & Appliances: 7% OFF · Cosmetics, Drugs & Daily Goods: 5% OFF · Japanese Sake: 3% OFF",
+        "zh": "家電・相機・手錶 7% OFF；藥妝・零食・日用品 5% OFF；日本酒類 3% OFF（Apple/Switch 等指定品除外）。"
+      },
+      "howToUse": {
+        "en": "Show the Bic Camera tourist coupon barcode image (screenshots OK!) + passport before payment.",
+        "zh": "結帳前出示手機條碼（可先存圖片或截圖於 LINE 記事本）＋ 護照正本掃描即折！"
+      },
+      "fukuokaLocations": {
+        "en": "Tenjin Bldg 1 & Bldg 2 · Hakata Station area",
+        "zh": "天神 1 號館、天神 2 號館、博多周邊"
+      },
+      "couponUrl": "https://www.google.com/search?q=Bic+Camera+%E5%84%AA%E6%83%A0%E5%88%B8+2026+2027+7%25+OFF",
+      "couponLinkLabel": {
+        "en": "Get Bic Camera Barcode",
+        "zh": "取得 Bic Camera 優惠條碼"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-matsukiyo",
+      "storeName": {
+        "en": "Matsumoto Kiyoshi / Cocokara Fine",
+        "zh": "松本清 / Cocokara Fine 藥妝"
+      },
+      "category": "drugstore",
+      "discountBadge": {
+        "en": "Tax-Free + 3%–7% OFF",
+        "zh": "免稅 10% ＋ 最高 7% OFF"
+      },
+      "tiers": {
+        "en": "¥10,000–¥29,999 excl. tax: 3% OFF · ¥30,000–¥49,999: 5% OFF · ¥50,000+: 7% OFF",
+        "zh": "未稅滿 ¥10,000 折 3%、滿 ¥30,000 折 5%、滿 ¥50,000 折 7%（三位旅伴可湊單同結更划算！）。"
+      },
+      "howToUse": {
+        "en": "Show the official Matsumoto Kiyoshi tourist coupon barcode before cashier rings up the total.",
+        "zh": "結帳前出示松本清旅客專屬條碼給店員掃描（PARCO 新館 B1 Cocokara Fine 亦可查詢同集團券）。"
+      },
+      "fukuokaLocations": {
+        "en": "Tenjin Underground Mall · Hakata Station · PARCO New Bldg B1",
+        "zh": "天神地下街店、博多站周邊、PARCO 新館 B1"
+      },
+      "couponUrl": "https://www.google.com/search?q=%E6%9D%BE%E6%9C%AC%E6%B8%85+%E5%84%AA%E6%83%A0%E5%88%B8+2026+2027+7%25",
+      "couponLinkLabel": {
+        "en": "Get Matsukiyo Barcode",
+        "zh": "取得松本清最高 7% 券"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-daikoku",
+      "storeName": {
+        "en": "Daikoku Drug & Local Fukuoka Drugstores",
+        "zh": "大國藥妝（Daikoku Drug）＆ 福岡在地藥妝"
+      },
+      "category": "drugstore",
+      "discountBadge": {
+        "en": "Low Local Prices + Tiered OFF",
+        "zh": "平價底價 ＋ 旅客滿額再折"
+      },
+      "tiers": {
+        "en": "Already among Japan's lowest everyday prices; paired tourist coupons typically add 3%–7% OFF on ¥10,000+ / ¥30,000+ / ¥50,000+.",
+        "zh": "本身常態標價低，搭配當期合作品牌或旅遊部落格電子券，滿額可再享約 3%～7% 階梯折扣；福岡在地常見「大賀藥局／新生堂」亦常發放觀光折扣券。"
+      },
+      "howToUse": {
+        "en": "Show passport + active partner coupon screen before checkout.",
+        "zh": "結帳前出示護照與當期優惠券畫面（部分分店另有中文店員可詢問當日活動）。"
+      },
+      "fukuokaLocations": {
+        "en": "Tenjin · Nakasu · Hakata Chikushi / Hakata Exits",
+        "zh": "天神、中洲、博多口與筑紫口周邊多間分店"
+      },
+      "couponUrl": "https://www.google.com/search?q=%E5%A4%A7%E5%9C%8B%E8%97%A5%E5%A6%9D+%E5%84%AA%E6%83%A0%E5%88%B8+2026+2027",
+      "couponLinkLabel": {
+        "en": "Search Daikoku Coupons",
+        "zh": "查詢大國藥妝最新券"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-fuk-airport-dutyfree",
+      "storeName": {
+        "en": "Fukuoka Airport Int'l Duty-Free (Pre-Order & 5% OFF)",
+        "zh": "福岡機場國際線免稅店（線上預約＆再享 5% OFF）"
+      },
+      "category": "airport",
+      "discountBadge": {
+        "en": "Duty-Free + Extra 5% OFF",
+        "zh": "免稅價再折 5% OFF（含伴手禮！）"
+      },
+      "tiers": {
+        "en": "Pre-order online 30 days to 1 day (12:00) before flight to guarantee stock; show Trip.com Member Coupon or eligible E.SUN credit card coupon at airside register for extra 5% OFF!",
+        "zh": "出發前 30 天～前 1 日中午 12:00 可先上網預約取貨不怕缺貨！現場出示 Trip.com 會員專屬條碼或指定玉山信用卡（如 Unicard）優惠券，免稅價再打 95 折（福砂屋／Royce'／一蘭等伴手禮多數適用！）。"
+      },
+      "howToUse": {
+        "en": "Reserve online via Fukuoka Airport Duty Free portal, or present Trip.com / E.SUN digital coupon + boarding pass + passport after immigration.",
+        "zh": "出境審查後於管制區免稅店出示登機證＋護照＋優惠券條碼；或直接於免稅預約櫃檯快速領貨。"
+      },
+      "fukuokaLocations": {
+        "en": "FUK International Terminal 3F Airside (After Security)",
+        "zh": "福岡機場國際線 3F 出境管制區內"
+      },
+      "caution": {
+        "en": "Luxury boutiques, tobacco, alcohol & select cosmetics are excluded from the extra 5% OFF; verify live card promo before departure.",
+        "zh": "部分精品、菸酒與特定美妝不適用再 95 折；信用卡活動期間請出發前再確認。"
+      },
+      "couponUrl": "https://dutyfree.fukuoka-airport.jp/",
+      "couponLinkLabel": {
+        "en": "FUK Duty-Free Pre-Order Site",
+        "zh": "福岡機場免稅線上預約官網"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-hakata-hankyu",
+      "storeName": {
+        "en": "Hakata Hankyu Department Store",
+        "zh": "博多阪急百貨（Hakata Hankyu）"
+      },
+      "category": "department",
+      "discountBadge": {
+        "en": "5% OFF Guest Coupon",
+        "zh": "外國旅客 95 折（5% OFF）貴賓券"
+      },
+      "tiers": {
+        "en": "Foreign visitors with passport receive a 5% OFF Guest Coupon for eligible fashion, cosmetics & general goods.",
+        "zh": "外國旅客持護照至指定服務櫃台可領取 95 折貴賓券（一般專櫃服飾／美妝適用，部分精品、特價品與 B1 食品除外）。"
+      },
+      "howToUse": {
+        "en": "Visit the Information / Duty-Free Counter inside Hakata Hankyu with your passport BEFORE shopping.",
+        "zh": "開逛前先持護照至博多阪急服務台／免稅櫃台領取紙本或電子 95 折券。"
+      },
+      "fukuokaLocations": {
+        "en": "JR Hakata City Direct Connection",
+        "zh": "JR 博多車站共構直結"
+      },
+      "couponUrl": "https://www.hankyu-dept.co.jp/hakata/",
+      "couponLinkLabel": {
+        "en": "Hakata Hankyu Official",
+        "zh": "博多阪急官網"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-parco-rakuten",
+      "storeName": {
+        "en": "Fukuoka PARCO (Tenjin · Animate ANNEX Building)",
+        "zh": "福岡 PARCO（天神・animate 巨人周邊同棟）"
+      },
+      "category": "department",
+      "discountBadge": {
+        "en": "¥1,000 OFF w/ Rakuten Card",
+        "zh": "台灣樂天卡 滿 ¥11,000 折 ¥1,000"
+      },
+      "tiers": {
+        "en": "Show Taiwan Rakuten Credit Card + passport at Main Bldg 1F Info Desk to get a ¥1,000 shopping voucher (typically valid on ¥11,000+ tax-incl. spend; verify eligible shops).",
+        "zh": "持「台灣樂天信用卡」＋護照至本館 1F 詢問處可兌換 ¥1,000 折價券（通常限單筆含稅滿 ¥11,000 折抵，部分專櫃與餐飲除外）。"
+      },
+      "howToUse": {
+        "en": "Redeem voucher at PARCO Main Bldg 1F Information Counter before paying.",
+        "zh": "先到福岡 PARCO 本館 1F 詢問處出示樂天卡與護照兌換，結帳前確認店家是否適用。"
+      },
+      "fukuokaLocations": {
+        "en": "Tenjin Station Direct (Main & New Bldg)",
+        "zh": "地鐵天神站直結（本館／新館）"
+      },
+      "couponUrl": "https://fukuoka.parco.jp/",
+      "couponLinkLabel": {
+        "en": "Fukuoka PARCO Official",
+        "zh": "福岡 PARCO 官網"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-alpen-canalcity",
+      "storeName": {
+        "en": "Alpen FUKUOKA (Canal City South Bldg 1F–3F)",
+        "zh": "Alpen FUKUOKA 運動戶外旗艦店（博多運河城南館）"
+      },
+      "category": "department",
+      "discountBadge": {
+        "en": "Tax-Free + 5% OFF",
+        "zh": "免稅 10% ＋ 5% OFF"
+      },
+      "tiers": {
+        "en": "Kyushu's largest sports & outdoor megastore (Sports Depo / Alpen Outdoors / Golf 5). Present tourist coupon + passport for extra 5% OFF on eligible purchases!",
+        "zh": "九州最大運動與露營戶外旗艦店（逛完運河城 Zone8 巨人周邊順便買球鞋／戶外衣超順路！），出示樂吃購等合作旅客優惠券享免稅再 95 折！"
+      },
+      "howToUse": {
+        "en": "Show the Alpen Group tourist 5% OFF coupon barcode + passport at register.",
+        "zh": "結帳前出示手機上的 Alpen 集團 5% OFF 旅客條碼＋護照。"
+      },
+      "fukuokaLocations": {
+        "en": "Canal City Hakata South Bldg 1F–3F",
+        "zh": "博多運河城 南館 1F–3F"
+      },
+      "couponUrl": "https://www.google.com/search?q=Alpen+FUKUOKA+%E5%84%AA%E6%83%A0%E5%88%B8+5%25+OFF",
+      "couponLinkLabel": {
+        "en": "Get Alpen 5% OFF Coupon",
+        "zh": "取得 Alpen 95 折券"
+      },
+      "lastVerifiedAt": "2026-12-20"
+    },
+    {
+      "id": "coupon-lalaport-mitsui",
+      "storeName": {
+        "en": "Mitsui Shopping Park LaLaport Fukuoka (Gundam Mall)",
+        "zh": "三井 LaLaport 福岡（1:1 鋼彈商場）"
+      },
+      "category": "department",
+      "discountBadge": {
+        "en": "Mitsui Tourist Coupon Book",
+        "zh": "三井海外旅客專屬優惠券（最高折 ¥500 / 95 折）"
+      },
+      "tiers": {
+        "en": "Scan Mitsui's overseas visitor QR code or show passport at the Information Desk to unlock ¥500 shopping vouchers & up to 10% store discounts at participating shops.",
+        "zh": "掃描三井海外旅客專屬 QR Code 或持護照至館內服務台，即可領取 Mitsui Coupon Book（含指定品牌折扣與滿額折抵券）。"
+      },
+      "howToUse": {
+        "en": "Redeem digital coupon / booklet at LaLaport 1F Tourist Info before shopping.",
+        "zh": "進商場後先至服務台憑護照兌換或手機領取數位優惠券。"
+      },
+      "fukuokaLocations": {
+        "en": "LaLaport Fukuoka (9 min walk from JR Takeshita / direct bus from Hakata)",
+        "zh": "LaLaport 福岡（JR 竹下站步行 9 分／博多直達巴士）"
+      },
+      "couponUrl": "https://mitsui-shopping-park.com/lalaport/msp-info/coupon/?lang=zh-tw",
+      "couponLinkLabel": {
+        "en": "Mitsui Official Tourist Coupon",
+        "zh": "三井官方旅客優惠券頁"
+      },
+      "lastVerifiedAt": "2026-12-20"
     }
   ]
 }

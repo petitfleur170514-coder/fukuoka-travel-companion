@@ -371,8 +371,23 @@ export interface GroupCoordinationGuide {
   departureTimeline: GroupTimelineSlot[];
 }
 
+export interface ShoppingCoupon {
+  id: string;
+  storeName: LocalizedText;
+  category: 'drugstore' | 'electronics' | 'department' | 'airport' | 'card-perk';
+  discountBadge: LocalizedText;
+  tiers: LocalizedText;
+  howToUse: LocalizedText;
+  fukuokaLocations: LocalizedText;
+  caution?: LocalizedText;
+  couponUrl: string;
+  couponLinkLabel: LocalizedText;
+  lastVerifiedAt: string;
+}
+
 export interface GuidesDataset {
   groupCoordination?: GroupCoordinationGuide;
+  shoppingCoupons?: ShoppingCoupon[];
   arrivalSteps: WorkflowStep[];
   arrivalTransferOptions: {
     id: string;

@@ -10,6 +10,9 @@ import {
   Banknote,
   Smartphone,
   BookOpen,
+  Tag,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -24,6 +27,7 @@ import type {
 import { BilingualText } from '../common/BilingualText';
 import { SampleBadge } from '../common/SampleBadge';
 import { AddToItineraryPicker } from '../common/AddToItineraryPicker';
+import { ShoppingCouponsSection } from '../external/ShoppingCouponsSection';
 import {
   CATEGORY_LABELS,
   DAY_NAMES,
@@ -62,6 +66,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   const [paymentFilter, setPaymentFilter] = useState<'all' | PaymentAcceptance>('all');
   const [selectedTags, setSelectedTags] = useState<PlaceTag[]>([]);
   const [targetDayId, setTargetDayId] = useState<string>(dataset.itinerary.days[0]?.id || 'day-1');
+  const [showCoupons, setShowCoupons] = useState(false);
 
   useEffect(() => {
     if (!navigationIntent) return;
@@ -120,8 +125,38 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
             {t('Fukuoka Places, Food, Shopping & Day-Trip Directory', '福岡景點、美食、購物與近郊一日遊總覽', lang)}
           </h2>
         </div>
-        <SampleBadge lang={lang} />
+        <div className="flex flex-wrap items-center gap-2">
+          {dataset.guides.shoppingCoupons && dataset.guides.shoppingCoupons.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowCoupons((v) => !v)}
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-extrabold transition ${
+                showCoupons
+                  ? 'border-rose-600 bg-rose-600 text-white'
+                  : 'border-rose-300 bg-rose-50 text-rose-800 hover:bg-rose-600 hover:text-white'
+              }`}
+            >
+              <Tag className="h-3.5 w-3.5" />
+              {t(
+                `Shopping Coupons (${dataset.guides.shoppingCoupons.length})`,
+                `購物優惠券／折扣碼（${dataset.guides.shoppingCoupons.length} 家）`,
+                lang
+              )}
+              {showCoupons ? (
+                <ChevronUp className="h-3.5 w-3.5" />
+              ) : (
+                <ChevronDown className="h-3.5 w-3.5" />
+              )}
+            </button>
+          )}
+          <SampleBadge lang={lang} />
+        </div>
       </div>
+
+      {/* Expandable Fukuoka Shopping Coupons Drawer */}
+      {showCoupons && dataset.guides.shoppingCoupons && (
+        <ShoppingCouponsSection coupons={dataset.guides.shoppingCoupons} lang={lang} />
+      )}
 
       {/* Filter Bar */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm space-y-3">

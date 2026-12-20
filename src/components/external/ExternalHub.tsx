@@ -17,6 +17,7 @@ import type {
 import { getLocalized, t } from '../../logic/i18n';
 import { externalSourceService } from '../../services/externalSourceService';
 import { SampleBadge } from '../common/SampleBadge';
+import { ShoppingCouponsSection } from './ShoppingCouponsSection';
 
 interface ExternalHubProps {
   dataset: AppDataset;
@@ -73,6 +74,11 @@ export const ExternalHub: React.FC<ExternalHubProps> = ({
           {t('Quick Capture / Paste Link', '快速擷取／貼上連結匯入', lang)}
         </button>
       </div>
+
+      {/* Verified Fukuoka Shopping Coupons & Discount Perks */}
+      {dataset.guides.shoppingCoupons && dataset.guides.shoppingCoupons.length > 0 && (
+        <ShoppingCouponsSection coupons={dataset.guides.shoppingCoupons} lang={lang} />
+      )}
 
       {/* Contextual Platform Launchers */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
