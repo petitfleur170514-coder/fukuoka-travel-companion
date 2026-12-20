@@ -447,27 +447,56 @@
         "zh": "JR 九州鐵路周遊券（北九州 3 日 / 5 日券）"
       },
       "bestFor": {
-        "en": "Multi-city Kyushu itineraries visiting Yufuin, Beppu, Kumamoto, Nagasaki, or Saga.",
-        "zh": "跨城市玩由布院、別府、熊本、長崎或佐賀的高 CP 值神券。"
+        "en": "Multi-city Kyushu itineraries visiting Hita (AoT), Yufuin, Beppu, Kumamoto, Nagasaki, or Saga.",
+        "zh": "跨城市玩日田（進擊的巨人）、由布院、別府、熊本、長崎或佐賀的高 CP 值神券。"
       },
       "dailyCapOrCost": {
-        "en": "Northern Kyushu 3-Day ~¥12,000–¥15,000 (Sample — Verify Live on JR Kyushu / Klook / KKday)",
-        "zh": "北九州 3 日券約 ¥12,000–¥15,000（範例參考 — 請查官網／Klook／KKday 最新價）"
+        "en": "Official Online: 3-Day ¥14,000 / 5-Day ¥16,000 · Agency/Counter: ¥15,000 / ¥17,000 (Free reserved seats: up to 6 times)",
+        "zh": "官網線上：3 日 ¥14,000 ／ 5 日 ¥16,000 · 代理／櫃檯：¥15,000 ／ ¥17,000（免費劃位上限 6 次）"
       },
       "coverage": {
-        "en": "JR Kyushu Shinkansen (Hakata–Kumamoto) & Limited Express (Yufuin no Mori, Sonic, etc.).",
-        "zh": "JR 九州新幹線（博多–熊本）與特急（由布院之森、音速號等）。"
+        "en": "JR Kyushu Shinkansen (Hakata–Kumamoto) & Limited Express (Yufuin no Mori / Yufu to Hita & Yufuin, Sonic, Relay Kamome).",
+        "zh": "JR 九州新幹線（博多–熊本）與特急（由布院之森／由布號往日田與由布院、音速號往別府、海鷗接力號往長崎）。"
       },
       "pros": {
-        "en": "1 round-trip Hakata ↔ Yufuin + Kumamoto already pays off the 3-day pass; online seat reservation available.",
-        "zh": "一趟博多來回由布院加上熊本就回本，可搭配線上預約指定席。"
+        "en": "Covers Hakata ↔ Hita (~¥3,150 one-way) + Yufuin/Kumamoto/Nagasaki; online seat reservation available.",
+        "zh": "一趟博多來回由布院／日田加上熊本或長崎即回本；支援官網提早預約指定席（部分熱門觀光列車可能加收線上預訂費 ¥1,000–¥1,500）。"
       },
       "caveat": {
-        "en": "Not worth it for Fukuoka city + Dazaifu only. Does NOT cover Hakata–Kokura Shinkansen (JR West) or Fukuoka Subway.",
-        "zh": "若只玩福岡市區＋太宰府不需要買！亦不含博多–小倉新幹線（屬 JR 西日本）與地下鐵。"
+        "en": "Fukuoka Wide Pass (¥3,500/2-day) does NOT reach Hita (Oita Pref)! Also excludes Hakata–Kokura Shinkansen (JR West), Fukuoka Subway & Nishitetsu.",
+        "zh": "⚠️ 便宜的「福岡廣域券 ¥3,500」不包含日田（屬大分縣）！且不含博多–小倉新幹線（JR 西日本）、地下鐵與西鐵。"
       },
       "providerIds": ["klook", "kkday", "official"],
-      "isSample": true
+      "isSample": false
+    },
+    {
+      "id": "pay-sunq-pass",
+      "name": {
+        "en": "SUNQ Pass (Northern Kyushu Bus Pass — Covers Hita-go Highway Bus!)",
+        "zh": "SUNQ Pass 北九州巴士周遊券（含博多↔日田高速巴士！）"
+      },
+      "bestFor": {
+        "en": "Travelers taking highway buses (Fukuoka ↔ Hita / Yufuin / Kumamoto / Kurokawa) + unlimited Fukuoka city Nishitetsu buses.",
+        "zh": "搭高速巴士往返日田（日田號）、由布院、黑川溫泉、熊本，加上福岡市內西鐵公車搭到飽首選！"
+      },
+      "dailyCapOrCost": {
+        "en": "Digital: 2-Day ¥8,000 (any 2 of 3 days) / 3-Day ¥10,000 (any 3 of 5 days) · Paper 3-Day ¥12,000",
+        "zh": "數位版：2 日 ¥8,000（3 天內任選 2 天）／ 3 日 ¥10,000（5 天內任選 3 天）· 紙本 3 日 ¥12,000"
+      },
+      "coverage": {
+        "en": "Highway & local buses across Fukuoka, Saga, Nagasaki, Oita (incl. Hita-go bus!), Kumamoto & Shimonoseki.",
+        "zh": "涵蓋福岡、佐賀、長崎、大分（含博多／天神↔日田高速巴士日田號）、熊本與下關幾乎所有高速與市區公車。"
+      },
+      "pros": {
+        "en": "Digital pass lets you pick non-consecutive days and covers both Nishitetsu city buses (e.g., Fukuoka Tower) & Hita-go highway bus!",
+        "zh": "數位版可跳日使用超彈性，同時涵蓋市區公車（如福岡塔／LaLaport）與日田高速巴士！"
+      },
+      "caveat": {
+        "en": "Hita-go highway bus requires advance seat reservation (online via highwaybus.com or at Hakata/Tenjin bus counter). Does NOT cover JR trains or Fukuoka Subway.",
+        "zh": "搭日田號高速巴士雖免費仍需事先劃位（highwaybus.com 或巴士總站櫃檯）；不涵蓋 JR 與地下鐵。"
+      },
+      "providerIds": ["klook", "kkday", "official"],
+      "isSample": false
     }
   ]
 }

@@ -107,13 +107,13 @@
   {
     "id": "place-hita-forest-adventure",
     "name": {
-      "en": "Forest Adventure Okuhita (Forest Zipline)",
-      "zh": "森林空中滑索・奧日田（Forest Adventure）",
+      "en": "Forest Adventure Okuhita (WINTER CLOSED Jan–Feb!)",
+      "zh": "森林空中滑索・奧日田（⚠️ 1–2 月例年冬季休業！）",
       "ja": "フォレストアドベンチャー・奥日田"
     },
     "description": {
-      "en": "Thrilling treetop zipline & canopy adventure course right beside Taira-baru Park—feel like using ODM gear in the forest! Check late-Jan winter open dates before going.",
-      "zh": "緊鄰田來原公園的森林高空滑索冒險樂園，體驗彷彿立體機動裝置穿梭樹林的快感！注意：1 月底屬冬季，務必先查官網冬季營業日與預約。"
+      "en": "IMPORTANT FOR JAN 29: Forest Adventure Okuhita typically closes for winter from Dec through Feb due to mountain snow/ice! Confirm live status on official site or swap with Oyama Dam statues & Mameda-machi old town.",
+      "zh": "⚠️ 1/29 重大提醒：奧日田森林空中滑索例年 12 月～2 月冬季休業！出發前務必向官網確認，若休館建議改排「大山大壩艾連/米卡莎/阿爾敏銅像」與「豆田町老街」。"
     },
     "address": {
       "en": "64-1 Ono, Maetsuemachi, Hita, Oita",
@@ -130,12 +130,47 @@
     "openingHours": {
       "open": "09:00",
       "close": "15:00",
-      "text": { "en": "09:00–15:00 last check-in (Check winter Jan/Feb operating schedule & reserve!)", "zh": "09:00–15:00 最終報到（1–2 月冬季請務必核對開放日並提前預約！）" }
+      "text": { "en": "⚠️ Typically WINTER CLOSED Dec–Feb (Verify fa-okuhita.foret-aventure.jp)", "zh": "⚠️ 例年 12–2 月冬季休業（請查官網 fa-okuhita.foret-aventure.jp）" }
     },
     "closedDays": [],
     "reservationRequired": true,
     "tags": ["family-friendly"],
     "coords": { "lat": 33.2194, "lng": 130.9022 },
+    "source": { "providerId": "official", "url": "https://fa-okuhita.foret-aventure.jp/", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-hita-oyama-dam",
+    "name": {
+      "en": "Oyama Dam (Eren, Mikasa & Armin Bronze Statues)",
+      "zh": "大山大壩（進擊的巨人 艾連・米卡莎・阿爾敏幼年銅像）",
+      "ja": "大山ダム（進撃の巨人 エレン・ミカサ・アルミン少年期銅像）"
+    },
+    "description": {
+      "en": "Iconic Attack on Titan pilgrimage landmark: young Eren, Mikasa & Armin gazing up at the towering 94m dam wall just like Wall Maria in Episode 1! Only ~5 min drive from Oyama Museum.",
+      "zh": "進擊的巨人必拍聖地！艾連、米卡莎、阿爾敏仰望 94 公尺巨型水壩，完美還原第一集仰望瑪利亞之牆名場面，距大山博物館開車僅 5 分鐘。"
+    },
+    "address": {
+      "en": "2008-1 Nishioyama, Oyamamachi, Hita, Oita",
+      "zh": "大分縣日田市大山町西大山 2008-1",
+      "ja": "〒877-0201 大分県日田市大山町西大山2008-1 大山ダム"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "5 min drive from Oyama Museum / Sightseeing Taxi",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 40,
+    "priceTier": "Free",
+    "openingHours": {
+      "open": "00:00",
+      "close": "23:59",
+      "text": { "en": "Open 24h (Best in daylight; free parking)", "zh": "全天免費開放（建議白天拍攝，附免費停車場）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["family-friendly"],
+    "coords": { "lat": 33.2435, "lng": 130.9557 },
     "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
     "isSample": false
   },
