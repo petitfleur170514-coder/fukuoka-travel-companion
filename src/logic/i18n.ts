@@ -50,6 +50,8 @@ export const TAG_LABELS: Record<string, LocalizedText> = {
   'family-friendly': { en: 'Family Friendly', zh: '親子友善' },
   'coffee-dessert': { en: 'Coffee & Sweets', zh: '咖啡甜點' },
   'hidden-gem': { en: 'Hidden Gem', zh: '小眾特色' },
+  'aot-merch': { en: '⚔️ Attack on Titan', zh: '⚔️ 進擊的巨人朝聖／周邊' },
+  'viral-hit': { en: '🔥 YT / Threads Viral', zh: '🔥 YT／Threads 爆紅' },
 };
 
 export const PERK_LABELS: Record<string, LocalizedText> = {

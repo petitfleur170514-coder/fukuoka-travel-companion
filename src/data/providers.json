@@ -180,6 +180,42 @@
     "supportsActivities": true
   },
   {
+    "id": "youtube",
+    "name": {
+      "en": "YouTube Vlogs",
+      "zh": "YouTube 影片"
+    },
+    "category": "planning",
+    "badgeColor": "#DC2626",
+    "hostPatterns": ["youtube.com", "youtu.be"],
+    "searchUrlTemplate": "https://www.youtube.com/results?search_query={{query}}",
+    "homepageUrl": "https://www.youtube.com/results?search_query=%E7%A6%8F%E5%B2%A1+%E6%97%85%E9%81%8A+vlog",
+    "description": {
+      "en": "Watch real YouTube travel vlogs, food reviews, and Attack on Titan Hita pilgrimage walkthroughs.",
+      "zh": "一鍵搜尋 YouTube 福岡／九州旅遊 Vlog、開箱食評與日田巨人朝聖影片。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": true
+  },
+  {
+    "id": "threads",
+    "name": {
+      "en": "Threads Posts",
+      "zh": "Threads 分享"
+    },
+    "category": "planning",
+    "badgeColor": "#111827",
+    "hostPatterns": ["threads.net", "threads.com"],
+    "searchUrlTemplate": "https://www.threads.com/search?q={{query}}&serp_type=default",
+    "homepageUrl": "https://www.threads.com/search?q=%E7%A6%8F%E5%B2%A1%E6%97%85%E9%81%8A",
+    "description": {
+      "en": "Browse real-time Taiwanese traveler posts, queue updates, and hidden gem tips on Threads.",
+      "zh": "一鍵查看 Threads 脆友即時分享的福岡美食、排隊現況與必買清單。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": true
+  },
+  {
     "id": "google-maps",
     "name": {
       "en": "Google Maps",

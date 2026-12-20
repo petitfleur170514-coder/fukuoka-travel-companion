@@ -34,7 +34,8 @@
     "reservationRequired": false,
     "tags": [
       "rainy-day",
-      "family-friendly"
+      "family-friendly",
+      "aot-merch"
     ],
     "coords": {
       "lat": 33.3069,
@@ -105,7 +106,8 @@
     "tags": [
       "rainy-day",
       "local-food",
-      "family-friendly"
+      "family-friendly",
+      "aot-merch"
     ],
     "coords": {
       "lat": 33.2496,
@@ -166,7 +168,8 @@
     "closedDays": [],
     "reservationRequired": false,
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "aot-merch"
     ],
     "coords": {
       "lat": 33.2208,
@@ -289,7 +292,8 @@
     "closedDays": [],
     "reservationRequired": false,
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "aot-merch"
     ],
     "coords": {
       "lat": 33.2435,
@@ -352,7 +356,8 @@
     "tags": [
       "local-food",
       "coffee-dessert",
-      "family-friendly"
+      "family-friendly",
+      "aot-merch"
     ],
     "coords": {
       "lat": 33.3292,
@@ -414,7 +419,8 @@
     "reservationRequired": false,
     "tags": [
       "local-food",
-      "rainy-day"
+      "rainy-day",
+      "aot-merch"
     ],
     "coords": {
       "lat": 33.3106,
@@ -476,7 +482,8 @@
     "reservationRequired": true,
     "tags": [
       "local-food",
-      "rainy-day"
+      "rainy-day",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5912,
@@ -538,7 +545,8 @@
     "reservationRequired": true,
     "tags": [
       "local-food",
-      "rainy-day"
+      "rainy-day",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.592,
@@ -591,7 +599,8 @@
     "reservationRequired": false,
     "tags": [
       "local-food",
-      "rainy-day"
+      "rainy-day",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5912,
@@ -644,7 +653,8 @@
     "reservationRequired": true,
     "tags": [
       "local-food",
-      "rainy-day"
+      "rainy-day",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5872,
@@ -752,7 +762,8 @@
     "reservationRequired": false,
     "tags": [
       "coffee-dessert",
-      "rainy-day"
+      "rainy-day",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5784,
@@ -861,7 +872,8 @@
       "rainy-day",
       "tax-free",
       "local-food",
-      "luggage-friendly"
+      "luggage-friendly",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5901,
@@ -1327,7 +1339,8 @@
     "reservationRequired": false,
     "tags": [
       "local-food",
-      "coffee-dessert"
+      "coffee-dessert",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5914,
@@ -1380,7 +1393,8 @@
     "reservationRequired": false,
     "tags": [
       "coffee-dessert",
-      "rainy-day"
+      "rainy-day",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5924,
@@ -1973,7 +1987,8 @@
     "reservationRequired": false,
     "tags": [
       "coffee-dessert",
-      "night-view"
+      "night-view",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.6407,
@@ -2453,7 +2468,8 @@
     "tags": [
       "coffee-dessert",
       "local-food",
-      "hidden-gem"
+      "hidden-gem",
+      "viral-hit"
     ],
     "coords": {
       "lat": 33.5917,
@@ -2740,5 +2756,928 @@
     },
     "isSample": false,
     "externalLinks": []
+  },
+  {
+    "id": "place-hita-tourist-info-aot-shop",
+    "name": {
+      "en": "Hita Tourist Info Center & Levi Statue (AoT Exclusive Goods)",
+      "zh": "日田市觀光案內所＆里維兵長銅像（巨人日田限定周邊・集章起點）",
+      "ja": "日田市観光案内所・リヴァイ兵長銅像"
+    },
+    "description": {
+      "en": "First stop right outside JR Hita Station South Exit! Snap photos with the 1:1 Captain Levi bronze statue, buy the official Attack on Titan Hita Stamp Rally booklet (unlocks AoT bike rental discount), and grab Hita-only pins, stickers, and wooden souvenirs.",
+      "zh": "出 JR 日田站南口步行 1 分鐘必訪第一站！除了必拍 1:1 里維兵長銅像外，觀光案內所內販售官方「進擊的日田集章冊」（憑冊租巨人單車有優惠），還有許多離開日田買不到的限定徽章、資料夾與日田特產聯名周邊。"
+    },
+    "address": {
+      "en": "11-3 Motomachi, Hita, Oita 877-0013",
+      "zh": "大分縣日田市元町 11-3（JR 日田站南廣場旁）",
+      "ja": "〒877-0013 大分県日田市元町11-3"
+    },
+    "category": "shopping",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "JR Hita South Exit (南口出站右側)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Merchandise accepts cards/IC; keep ¥1,000 cash handy for small stamp booklets or coin lockers.",
+      "zh": "周邊商品多可刷卡／IC 卡；建議備 ¥1,000 現金買集章冊或投幣寄放行李。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily",
+        "zh": "每日 09:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "aot-merch",
+      "rainy-day",
+      "luggage-friendly"
+    ],
+    "coords": {
+      "lat": 33.3168,
+      "lng": 130.9383
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://shingeki-hita.com/",
+        "label": {
+          "en": "Attack on Titan in HITA",
+          "zh": "進擊的日田官網"
+        }
+      },
+      {
+        "providerId": "official",
+        "url": "https://oidehita.com/",
+        "label": {
+          "en": "Hita Tourism Guide",
+          "zh": "おいでひた觀光網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-hita-kusu-industry-aot",
+    "name": {
+      "en": "Hita Kusu Industry Promotion Center (AoT Merch & Local Crafts)",
+      "zh": "日田玖珠地域產業振興中心（進擊的巨人立牌＆日田杉工藝聯名店）",
+      "ja": "日田玖珠地域産業振興センター"
+    },
+    "description": {
+      "en": "Hidden gem praised by Dcard & YouTube Attack on Titan fans! Packed with AoT character standees, Hita cedar (日田杉) wooden merch, Onta-yaki pottery, local sake/ramune, and warm staff who love helping pilgrims complete their collections.",
+      "zh": "Dcard 與 YouTube 巨人迷激推的日田寶藏購物點！館內擺滿大量進擊的巨人角色立牌與限定周邊，還能一次買齊日田杉木工藝聯名商品、小鹿田燒陶器、在地清酒與彈珠汽水，店員對朝聖粉絲超熱情。"
+    },
+    "address": {
+      "en": "2-2-18 Sanbonmatsu, Hita, Oita 877-0016",
+      "zh": "大分縣日田市三本松 2-2-18",
+      "ja": "〒877-0016 大分県日田市三本松2-2-18"
+    },
+    "category": "shopping",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "JR Hita North Exit (北口步行約 7 分)",
+    "walkMinutes": 7,
+    "estimatedDurationMin": 45,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards & PayPay accepted for souvenirs; some craft stalls prefer cash.",
+      "zh": "伴手禮與周邊櫃台可刷卡／PayPay；部分小物建議備少量現金。"
+    },
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:00",
+      "text": {
+        "en": "09:30–17:00 (Check holidays)",
+        "zh": "09:30–17:00（偶有公休請先查官網）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "aot-merch",
+      "hidden-gem",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.3207,
+      "lng": 130.9355
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.hita-jibasan.jp/",
+        "label": {
+          "en": "Official Craft Center",
+          "zh": "日田地場產官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-canal-city-zone8-bandai",
+    "name": {
+      "en": "Canal City Zone8 & Bandai Namco Cross Store (AoT Replica & Anime Hub)",
+      "zh": "博多運河城 東館 Zone8 ＆ Bandai Namco Cross Store（巨人兵長複製像・一番賞・萬代扭蛋百貨）",
+      "ja": "キャナルシティ博多 Zone8・バンダイナムコ Cross Store 博多"
+    },
+    "description": {
+      "en": "Fukuoka's mega anime shopping hub! East Bldg 2F Zone8 (new 2026 attraction) hosts Attack on Titan special displays & rare merch including miniature Levi bronze statue replicas and Survey Corps cloaks; South Bldg B1F packs Bandai Namco Cross Store, Ichiban Kuji, Gashapon Dept Store, JUMP SHOP & 1F Gundam Base!",
+      "zh": "福岡動漫迷必逛大本營！東大樓 2F「Zone8」為 2026 最新動漫特區，特設櫃位曾販售除日田外極少見的「里維兵長銅像縮小複製模型」、調查兵團斗篷與簽名複製畫板；南館 B1F 還有萬代 Cross Store、一番賞官方店、超大型扭蛋百貨、JUMP SHOP 與 1F 鋼彈基地！"
+    },
+    "address": {
+      "en": "1-2 Sumiyoshi, Hakata-ku, Fukuoka (Canal City East 2F & South B1F)",
+      "zh": "福岡市博多區住吉 1-2（博多運河城 東館 2F Zone8 / 南館 B1F）",
+      "ja": "〒812-0018 福岡県福岡市博多区住吉1-2 キャナルシティ博多"
+    },
+    "category": "shopping",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Exit 2 (2號出口步行約 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 120,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards, IC & mobile pay OK across shops; bring ¥100 coins (change machines available) for Gashapon capsules.",
+      "zh": "專賣店與 Zone8 皆可刷卡／退稅；扭蛋區有兌幣機可換 ¥100 硬幣。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "21:00",
+      "text": {
+        "en": "10:00–21:00 daily",
+        "zh": "每日 10:00–21:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "aot-merch",
+      "viral-hit",
+      "rainy-day",
+      "tax-free"
+    ],
+    "coords": {
+      "lat": 33.5898,
+      "lng": 130.4108
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://bandainamco-am.co.jp/crossstore/store/hakata/",
+        "label": {
+          "en": "Bandai Cross Store",
+          "zh": "萬代 Cross Store 官網"
+        }
+      },
+      {
+        "providerId": "official",
+        "url": "https://canalcity.co.jp/",
+        "label": {
+          "en": "Canal City Official",
+          "zh": "博多運河城官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-animate-fukuoka-parco",
+    "name": {
+      "en": "Animate Fukuoka ANNEX & Tenjin Chara Park (PARCO Main 7F–8F)",
+      "zh": "animate 福岡 ANNEX ＆ 天神角色街（福岡 PARCO 本館 7F–8F・巨人最新周邊）",
+      "ja": "アニメイト福岡ANNEX（福岡パルコ本館8F）"
+    },
+    "description": {
+      "en": "Newly upgraded character-goods specialist Animate ANNEX on PARCO Main 8F—best spot in Tenjin for the latest Attack on Titan official acrylic stands, badges, and fair goods! Same floors house Chiikawa/Kiddy Land, One Piece Mugiwara Store & Kyushu's only Crayon Shin-chan official store.",
+      "zh": "福岡 PARCO 本館 8F 全新升級為角色周邊特化店「animate 福岡 ANNEX」，買最新《進擊的巨人》官方立牌、徽章、快閃應援周邊最快最齊！同層與 7F 還集結吉伊卡哇／Kiddy Land、海賊王草帽商店與九州唯一蠟筆小新專賣店。"
+    },
+    "address": {
+      "en": "Fukuoka PARCO Main Bldg 7F–8F, 2-11-1 Tenjin, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區天神 2-11-1 福岡 PARCO 本館 7F–8F",
+      "ja": "〒810-0001 福岡県福岡市中央区天神2-11-1 福岡パルコ本館8F"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "West Gate / Exit 7 (地鐵天神站直結)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards, IC & QR accepted; tax-free counter available inside PARCO.",
+      "zh": "可刷卡／行動支付，PARCO 館內提供外國旅客免稅退稅。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:30",
+      "text": {
+        "en": "10:00–20:30 daily",
+        "zh": "每日 10:00–20:30"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "aot-merch",
+      "rainy-day",
+      "tax-free",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5907,
+      "lng": 130.3988
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.animate.co.jp/shop/fukuoka/",
+        "label": {
+          "en": "Animate Fukuoka Official",
+          "zh": "animate 福岡官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-hakata-marui-surugaya-lashinbang",
+    "name": {
+      "en": "Hakata Marui Anime Floor: Surugaya 6F, Lashinbang 7F & Pokémon Center",
+      "zh": "博多丸井 KITTE 動漫挖寶樓（6F 駿河屋・7F 指南針・寶可夢中心）",
+      "ja": "博多マルイ（6F 駿河屋・7F らしんばん・ポケモンセンター）"
+    },
+    "description": {
+      "en": "Right next to Hakata Station! Surugaya (6F) and Lashinbang (7F) sort pre-owned anime goods neatly by series—goldmines for discontinued Attack on Titan figures, Levi/Eren badges, plushies, and Ichiban Kuji prizes at great value, plus Pokémon Center Fukuoka!",
+      "zh": "博多車站旁步行 2 分鐘超好逛！6F「駿河屋」與 7F「指南針 Lashinbang」依作品分類極整齊，專門挖《進擊的巨人》絕版公仔、一番賞景品、早期兵長／艾連徽章與立牌，同棟還能順逛寶可夢中心與地下美食街！"
+    },
+    "address": {
+      "en": "Hakata Marui 6F–7F, 9-1 Hakataeki Chuogai, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區博多站中央街 9-1 博多丸井（KITTE 博多旁）6F–7F",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街9-1 博多マルイ6F・7F"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit / B1 Underground (博多口出站左側步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards, IC & tax-free shopping available (check store minimum ¥5,000 excl. tax).",
+      "zh": "全面可刷卡，滿額可辦免稅（依 2026/11 退稅新制辦理）。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "21:00",
+      "text": {
+        "en": "10:00–21:00 daily",
+        "zh": "每日 10:00–21:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "aot-merch",
+      "rainy-day",
+      "tax-free",
+      "luggage-friendly"
+    ],
+    "coords": {
+      "lat": 33.5887,
+      "lng": 130.4201
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.0101.co.jp/090/",
+        "label": {
+          "en": "Hakata Marui Official",
+          "zh": "博多丸井官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-mandarake-fukuoka",
+    "name": {
+      "en": "Mandarake Fukuoka (Daimyo Vintage Anime & Rare AoT Treasures)",
+      "zh": "Mandarake まんだらけ 福岡店（大名中古動漫百貨・巨人絕版逸品聖地）",
+      "ja": "まんだらけ 福岡店"
+    },
+    "description": {
+      "en": "Legendary collector's multi-section secondhand anime store in Daimyo near Tenjin. Best spot in Kyushu to hunt rare early Attack on Titan artbooks, out-of-print Levi birthday/event acrylics, vintage figures, manga sets, and doujinshi!",
+      "zh": "隱身天神大名商圈的日本傳奇中古動漫百貨！想找《進擊的巨人》早期絕版畫冊、兵長生日／活動限定稀有立牌、高價稀有模型或絕版漫畫同人誌，這裡是全九州最容易「中大獎」的尋寶聖地。"
+    },
+    "address": {
+      "en": "2-9-5 Daimyo, Chuo-ku, Fukuoka 810-0041",
+      "zh": "福岡市中央區大名 2-9-5（地鐵赤坂／天神步行約 6 分）",
+      "ja": "〒810-0041 福岡県福岡市中央区大名2-9-5"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Exit 1 / Akasaka Exit 5 (天神西口步行約 6 分)",
+    "walkMinutes": 6,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Major credit cards accepted; tax-free shopping available with passport.",
+      "zh": "可刷主流信用卡，攜帶護照可享免稅結帳。"
+    },
+    "openingHours": {
+      "open": "12:00",
+      "close": "20:00",
+      "text": {
+        "en": "12:00–20:00 daily (opens at noon)",
+        "zh": "每日 12:00–20:00（中午 12 點才開門）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "aot-merch",
+      "hidden-gem",
+      "rainy-day",
+      "tax-free"
+    ],
+    "coords": {
+      "lat": 33.5896,
+      "lng": 130.3917
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.mandarake.co.jp/dir/fko/",
+        "label": {
+          "en": "Mandarake Fukuoka",
+          "zh": "Mandarake 福岡官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-nintendo-fukuoka-amu",
+    "name": {
+      "en": "Nintendo FUKUOKA Flagship Store (AMU Plaza Hakata 8F)",
+      "zh": "Nintendo FUKUOKA 任天堂九州直營旗艦店（JR 博多城 AMU Plaza 8F）",
+      "ja": "Nintendo FUKUOKA（アミュプラザ博多 8F）"
+    },
+    "description": {
+      "en": "Nintendo's official Kyushu flagship right inside Hakata Station (AMU Plaza 8F)! Trending across YouTube & Threads for Fukuoka-exclusive Super Mario, Zelda, Splatoon, Pikmin, and Animal Crossing merchandise.",
+      "zh": "JR 博多城 AMU Plaza 8F 開幕的任天堂官方直營旗艦店！YouTube 與 Threads 旅人必逛，集結瑪利歐、薩爾達、斯普拉遁、皮克敏與動森限定周邊（假日熱門時段建議先確認現場是否發放整理券）。"
+    },
+    "address": {
+      "en": "AMU Plaza Hakata 8F, 1-1 Hakataeki Chuogai, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區博多站中央街 1-1 AMU Plaza 博多 8F",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1 アミュプラザ博多8F"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Station Direct (博多站直結 8F)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards, IC & mobile pay accepted; tax-free eligible via AMU Plaza counter.",
+      "zh": "可刷卡／IC 卡／行動支付，滿額可至 AMU 退稅櫃台辦理。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:00",
+      "text": {
+        "en": "10:00–20:00 daily",
+        "zh": "每日 10:00–20:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "rainy-day",
+      "tax-free",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5901,
+      "lng": 130.4206
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.nintendo.com/jp/officialstore/index.html",
+        "label": {
+          "en": "Nintendo Official Stores",
+          "zh": "任天堂直營店官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-im-donut-hakata",
+    "name": {
+      "en": "I'm donut ? Fukuoka (Viral Nama-Donut — Pistachio & Yame Matcha)",
+      "zh": "I'm donut ? 福岡店（Threads／YouTube 洗版生甜甜圈・開心果＆博多限定抹茶）",
+      "ja": "I'm donut ? 福岡店"
+    },
+    "description": {
+      "en": "Japan's #1 viral brioche 'nama-donut' sensation from Nakameguro! Ultra-thin crisp shell with melt-in-mouth mochi-soft crumb. Threads & YouTube favorites: Pistachio Cream and Fukuoka-exclusive Yame Matcha flower donut. Don't miss the silver '?' mirror wall outside!",
+      "zh": "Threads 與 YouTube 瘋狂洗版的神級生甜甜圈天花板！外皮薄酥、內裡如麻糬般入口即化，必買「開心果奶油」與「博多限定八女抹茶花形甜甜圈」，買完別忘了在店外銀色問號鏡面牆打卡！"
+    },
+    "address": {
+      "en": "5-24-30 Watanabe-dori, Chuo-ku, Fukuoka 810-0004",
+      "zh": "福岡市中央區渡邊通 5-24-30（天神南站 1 號出口步行 2 分）",
+      "ja": "〒810-0004 福岡県福岡市中央区渡辺通5-24-30"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Exit 1 (七隈線天神南站 1 號出口 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 35,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards, IC cards & cash accepted; takeout only (expect 15–30 min queue on weekends).",
+      "zh": "可刷卡／IC 卡／現金；僅供外帶，週末常見 15–30 分鐘排隊人潮。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:00",
+      "text": {
+        "en": "10:00–20:00 (or until sold out)",
+        "zh": "10:00–20:00（售完為止）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5883,
+      "lng": 130.4021
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-dacomecca-hakata",
+    "name": {
+      "en": "DACOMECCA Hakata (Viral Bakery — Charcoal Sausage & Mentai France)",
+      "zh": "DACOMECCA ダコメッカ（博多站步行 3 分・Threads 爆紅炭火香腸＆明太子法棍）",
+      "ja": "DACOMECCA（ダコメッカ）"
+    },
+    "description": {
+      "en": "Sister bakery of AMAM DACOTAN just 3 min from Hakata Station! Huge YouTube & Threads breakfast hit—famous for smoky charcoal-grilled sausage baguettes, Italian-style creamy Mentai France, and jewel-like pastry displays. Arrive before 08:30 to avoid long lines!",
+      "zh": "超人氣 AMAM DACOTAN 主廚在博多車站旁打造的姊妹神店！清晨 7 點開門就飄出炭烤香腸香氣，必買義式濃郁白醬明太子法棍與視覺系爆餡麵包；Threads 旅人強烈建議 08:30 前去排隊！"
+    },
+    "address": {
+      "en": "4-14-1 Hakata Ekimae, Hakata-ku, Fukuoka 812-0011",
+      "zh": "福岡市博多區博多站前 4-14-1（博多口步行 3 分）",
+      "ja": "〒812-0011 福岡県福岡市博多区博多駅前4-14-1"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit West 21 (博多口步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards, IC & QR payments accepted; limited dine-in counter + takeout.",
+      "zh": "可刷卡／IC 卡／行動支付；店內座位少，多數旅人買回飯店或車上當早餐。"
+    },
+    "openingHours": {
+      "open": "07:00",
+      "close": "20:00",
+      "text": {
+        "en": "07:00–20:00 (Best before 08:30)",
+        "zh": "07:00–20:00（建議 08:30 前前往避開排隊）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "local-food",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5877,
+      "lng": 130.4178
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-fuglen-fukuoka",
+    "name": {
+      "en": "FUGLEN FUKUOKA (Oslo Specialty Coffee & Brown Cheese Toast)",
+      "zh": "FUGLEN FUKUOKA（博多筑紫口・挪威傳奇北歐復古咖啡＆焦糖起司吐司）",
+      "ja": "FUGLEN FUKUOKA（フグレン福岡）"
+    },
+    "description": {
+      "en": "Kyushu flagship of the Oslo coffee roaster hailed by the NYT as 'worth a flight'! A massive Threads & YouTube favorite for its warm Norwegian mid-century timber interior, silky iced latte, brown-cheese waffles/toast, and evening craft cocktails.",
+      "zh": "獲紐約時報盛讚的挪威奧斯陸傳奇咖啡九州旗艦店！Threads 上以極具質感的北歐木質空間、滑順冰拿鐵與招牌挪威焦糖起司（Brown Cheese）吐司／鬆餅爆紅，晚上還會變身復古雞尾酒吧。"
+    },
+    "address": {
+      "en": "1-18-33 Hakataekihigashi, Hakata-ku, Fukuoka 812-0013",
+      "zh": "福岡市博多區博多站東 1-18-33（博多站筑紫口步行 4 分）",
+      "ja": "〒812-0013 福岡県福岡市博多区博多駅東1-18-33"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Chikushi Exit East 5 (筑紫口步行 4 分)",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 50,
+    "priceTier": "$$",
+    "paymentMethod": "cashless-only",
+    "paymentNote": {
+      "en": "CASHLESS ONLY! Accepts credit cards, IC cards & QR pay—no cash accepted.",
+      "zh": "⚠️ 完全無現金店家！僅接受信用卡、IC 卡與行動支付（不收現金）。"
+    },
+    "openingHours": {
+      "open": "07:00",
+      "close": "20:00",
+      "text": {
+        "en": "07:00–20:00 (Fri–Sat late cocktail hours)",
+        "zh": "07:00–20:00（週五六晚間營業至較晚）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "coffee-dessert",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5919,
+      "lng": 130.4253
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://fuglencoffee.jp/",
+        "label": {
+          "en": "Fuglen Japan Official",
+          "zh": "Fuglen 日本官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-coffee-to-pan-futatsu",
+    "name": {
+      "en": "Coffee to Pan Futatsu (Yakuin Showa Machiya Bakery Cafe)",
+      "zh": "珈琲とパン ふたつ（藥院・2026 Threads 爆紅昭和木造古民家麵包咖啡）",
+      "ja": "珈琲とパン ふたつ"
+    },
+    "description": {
+      "en": "2026's hottest new Threads cafe in Shirokane/Yakuin, co-created by FUK COFFEE and an artisan bakery inside a restored early-Showa wooden inn! Pick fresh-baked pastries on 1F and enjoy hand-drip coffee upstairs on the tranquil wooden 2F.",
+      "zh": "2026 年 Threads 討論度飆升的質感新店！由人氣 FUK COFFEE 與職人麵包坊跨界打造，保留昭和初期木造旅店建築風情，一樓買剛出爐麵包、二樓配手沖咖啡，晨型人與文青必排私房角落。"
+    },
+    "address": {
+      "en": "Shirokane / Yakuin area, Chuo-ku, Fukuoka (5 min from Yakuin Station)",
+      "zh": "福岡市中央區白金／藥院區（七隈線藥院站步行約 5 分）",
+      "ja": "福岡県福岡市中央区白金・薬院エリア（珈琲とパン ふたつ）"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-yakuin",
+    "recommendedExit": "Yakuin Exit 2 (藥院站 2 號出口步行 5 分)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 60,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards, IC & QR accepted; check Google Maps / Instagram for latest weekly rest days.",
+      "zh": "可刷卡／IC 卡／行動支付；出發前建議上 Google 地圖確認當週公休日。"
+    },
+    "openingHours": {
+      "open": "08:00",
+      "close": "17:00",
+      "text": {
+        "en": "08:00–17:00 (Morning visit recommended)",
+        "zh": "08:00–17:00（建議上午前往麵包最齊全）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "hidden-gem",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5802,
+      "lng": 130.4055
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-yakiniku-kyuchu-nakasu",
+    "name": {
+      "en": "Yakiniku Kyuchu Nakasu (All-Private-Room Kyushu Trio Wagyu)",
+      "zh": "焼肉 宮中（中洲全個室頂級和牛燒肉・尾崎牛／伊萬里牛／熊本赤牛）",
+      "ja": "焼肉 宮中（中洲）"
+    },
+    "description": {
+      "en": "Buzzing on YouTube & Threads as Fukuoka's dream splurge dinner! 100% private rooms serving Kyushu's elite wagyu trio: Miyazaki Ozaki Beef, Saga Imari Beef, and Kumamoto Akaushi—ideal for a relaxed celebratory feast for 3 friends.",
+      "zh": "近期在社群與 YouTube 討論度極高的中洲頂級燒肉！全店採完全私人個室設計，一次品嚐宮崎「尾崎牛」、佐賀「伊萬里牛」與熊本「赤牛」三大九州名牌和牛，超適合三位旅伴安排一晚慶功大餐！"
+    },
+    "address": {
+      "en": "Nakasu, Hakata-ku, Fukuoka (3 min walk from Nakasu-Kawabata Station)",
+      "zh": "福岡市博多區中洲（中洲川端站步行約 3 分）",
+      "ja": "福岡県福岡市博多区中洲（焼肉 宮中）"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-nakasu-kawabata",
+    "recommendedExit": "Exit 1 or 2 (中洲川端站 1／2 號出口)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 100,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards accepted; book 2–4 weeks ahead online via Tabelog/official site!",
+      "zh": "可刷信用卡；社群熱度高一位難求，務必提前 2–4 週透過 Tabelog 或官網預約！"
+    },
+    "openingHours": {
+      "open": "17:00",
+      "close": "23:00",
+      "text": {
+        "en": "17:00–23:00 (Dinner reservation strongly advised)",
+        "zh": "17:00–23:00（強烈建議提前訂位）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": [
+      "viral-hit",
+      "local-food",
+      "night-view"
+    ],
+    "coords": {
+      "lat": 33.5924,
+      "lng": 130.4059
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": []
+  },
+  {
+    "id": "place-yakuin-select-shops",
+    "name": {
+      "en": "Yakuin & Shirokane Select-Shop Stroll (B·B·B POTTERS & HIGHTIDE)",
+      "zh": "藥院・白金文青選物散步區（B·B·B POTTERS・HIGHTIDE 文具・DIG INN）",
+      "ja": "薬院・白金セレクトショップ散策（B・B・B POTTERS / HIGHTIDE STORE）"
+    },
+    "description": {
+      "en": "YouTube City Walk darling just 1 subway stop from Tenjin! Wander independent design gems: B·B·B POTTERS (2F Japanese artisan ceramics & kitchenware), HIGHTIDE STORE (iconic Fukuoka stationery), DIG INN bagels, and COFFEE COUNTY specialty roaster.",
+      "zh": "YouTube 福岡質感 City Walk 必排街區，距天神僅一站地鐵！聚集 30 年經典生活器物名店「B·B·B POTTERS」、文具控必衝「HIGHTIDE STORE」、排隊貝果「DIG INN」與淺焙名店「COFFEE COUNTY」。"
+    },
+    "address": {
+      "en": "1-8-8 Yakuin & Shirokane, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區藥院 1-8-8 ～ 白金一帶",
+      "ja": "〒810-0022 福岡県福岡市中央区薬院1-8-8 周辺"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-yakuin",
+    "recommendedExit": "Exit 1 (七隈線藥院站步行 5 分)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 120,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "B·B·B POTTERS & HIGHTIDE accept credit cards & IC; keep small cash for indie cafes.",
+      "zh": "主要選物店（B·B·B POTTERS／HIGHTIDE）皆可刷卡；獨立小咖啡館建議備現金。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "19:00",
+      "text": {
+        "en": "11:00–19:00 (Some indie shops closed Tue/Wed)",
+        "zh": "11:00–19:00（部分獨立小店週二或週三公休）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "hidden-gem",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5823,
+      "lng": 130.3976
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.bbbpotters.com/",
+        "label": {
+          "en": "B·B·B POTTERS",
+          "zh": "B·B·B POTTERS 官網"
+        }
+      },
+      {
+        "providerId": "official",
+        "url": "https://hightide.co.jp/shop/",
+        "label": {
+          "en": "HIGHTIDE STORE",
+          "zh": "HIGHTIDE 文具官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-moma-design-store-one-fukuoka",
+    "name": {
+      "en": "MoMA Design Store Fukuoka (ONE FUKUOKA BLDG. Exclusive Gifts)",
+      "zh": "MoMA Design Store 福岡（ONE FUKUOKA 新地標・限定聯名曲奇罐＆設計選物）",
+      "ja": "MoMA Design Store 福岡（ONE FUKUOKA BLDG.）"
+    },
+    "description": {
+      "en": "Hot 2025–2026 Threads shopping highlight inside the brand-new ONE FUKUOKA BLDG. (direct from Tenjin Subway)! Curated Museum of Modern Art design objects plus Fukuoka-exclusive collaboration cookie tins (with Sakurazaka AZUL) that make ultra-stylish souvenirs.",
+      "zh": "2025–2026 進駐天神全新地標 ONE FUKUOKA BLDG. 的話題選物店！Threads 網友狂推這裡的福岡限定聯名設計曲奇罐（與櫻坂 AZUL 合作）與現代藝術館選物，送禮自用都超有品味。"
+    },
+    "address": {
+      "en": "ONE FUKUOKA BLDG., 1-11-1 Tenjin, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區天神 1-11-1 ONE FUKUOKA BLDG.（天神站直結）",
+      "ja": "〒810-0001 福岡県福岡市中央区天神1-11-1 ONE FUKUOKA BLDG."
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Tenjin East Gate (地鐵天神站地下直結)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 45,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards, IC & QR accepted; tax-free shopping available.",
+      "zh": "可刷卡／行動支付，滿額可享免稅優惠。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:00",
+      "text": {
+        "en": "10:00–20:00 daily",
+        "zh": "每日 10:00–20:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "rainy-day",
+      "tax-free"
+    ],
+    "coords": {
+      "lat": 33.5914,
+      "lng": 130.4005
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.momastore.jp/",
+        "label": {
+          "en": "MoMA Store Japan",
+          "zh": "MoMA Store 官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-fuk-airport-dutyfree-souvenirs",
+    "name": {
+      "en": "FUK Int'l Duty-Free Haul (Yamaya Frozen Mentai Bread, Menbei & Ball & Chain)",
+      "zh": "福岡機場國際線免稅掃貨區（Yamaya 冷凍明太子法棍・MENBEI・甘王草莓餅・Ball & Chain）",
+      "ja": "福岡空港 国際線免税店・お土産エリア（出国審査後）"
+    },
+    "description": {
+      "en": "Threads' #1 smart shopping hack: skip downtown tax-refund lines and sweep airside duty-free for Yamaya frozen Mentai France (oven-toast back in Taiwan!), Menbei (airport-only Kyushu Sweet Soy!), Sugar Butter Tree Amaou Strawberry, Hakata Torimon, Tsukushi Mochi, and Ball & Chain bags!",
+      "zh": "Threads 與 YouTube 達人一致認證的最強收尾掃貨點！直接過海關後在國際線免稅店免排退稅一次買齊：Yamaya 冷凍明太子法國麵包（回台烤熱神還原）、機場限定九州甜醬油 MENBEI、甘王草莓夾心餅、博多通饅頭、筑紫麻糬與 Ball & Chain 刺繡包！"
+    },
+    "address": {
+      "en": "Fukuoka Airport International Terminal 3F Airside (After Security & Immigration)",
+      "zh": "福岡機場國際線航廈 3F 出境管制區內（過海關後）",
+      "ja": "〒812-0851 福岡県福岡市博多区青木739 福岡空港国際線3F出国エリア"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-fukuoka-airport",
+    "recommendedExit": "Int'l Terminal 3F Airside (出境審查後)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Already 100% Duty-Free (no Post-Nov 2026 refund hassle!); cards, Apple Pay & cash accepted.",
+      "zh": "出境管制區內直接免稅結帳（免辦 2026/11 退稅手續！），可刷卡與行動支付。"
+    },
+    "openingHours": {
+      "open": "07:00",
+      "close": "21:00",
+      "text": {
+        "en": "Matches Int'l departures (07:00–21:00+)",
+        "zh": "配合國際線航班（約 07:00–21:00+）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "viral-hit",
+      "tax-free",
+      "rainy-day",
+      "luggage-friendly"
+    ],
+    "coords": {
+      "lat": 33.5973,
+      "lng": 130.4439
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-20"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.fukuoka-airport.jp/en/shops/",
+        "label": {
+          "en": "FUK Airport Shops",
+          "zh": "福岡機場免稅店指南"
+        }
+      }
+    ]
   }
 ]

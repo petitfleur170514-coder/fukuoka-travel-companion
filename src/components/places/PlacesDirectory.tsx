@@ -101,6 +101,12 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
     setTimeout(() => setJustAddedId(null), 1600);
   };
 
+  const buildSocialQuery = (place: Place) => {
+    const clean = (place.name.zh || place.name.en).split('（')[0].trim();
+    const hasRegion = /福岡|博多|天神|日田|太宰府|柳川|由布院|糸島|中洲|藥院|九州/.test(clean);
+    return hasRegion ? clean : `福岡 ${clean}`;
+  };
+
   return (
     <div className="space-y-6">
       {/* Header */}
@@ -188,6 +194,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
           <div className="flex flex-wrap items-center gap-1.5">
             {(Object.keys(TAG_LABELS) as PlaceTag[]).map((tg) => {
               const active = selectedTags.includes(tg);
+              const isSpotlight = tg === 'aot-merch' || tg === 'viral-hit';
               return (
                 <button
                   key={tg}
@@ -195,7 +202,9 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                   className={`rounded-full px-2.5 py-1 text-[11px] font-bold border transition ${
                     active
                       ? 'bg-slate-900 text-white border-slate-900'
-                      : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400'
+                      : isSpotlight
+                        ? 'bg-orange-50 text-orange-900 border-orange-300 hover:border-orange-500'
+                        : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400'
                   }`}
                 >
                   {getLocalized(TAG_LABELS[tg], lang)}
@@ -395,11 +404,11 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                   </button>
                 </div>
 
-                {/* Curated Official Guides, Articles & Traveler Reviews */}
+                {/* Curated Official Guides, Articles, YouTube Vlogs & Threads Posts */}
                 <div className="flex flex-wrap items-center gap-1 text-[10px]">
                   <span className="inline-flex items-center gap-0.5 font-bold text-indigo-600 mr-0.5">
                     <BookOpen className="h-3 w-3" />
-                    {t('Guides & Reviews:', '攻略／分享文章：', lang)}
+                    {t('Guides & Social:', '攻略／社群分享：', lang)}
                   </span>
                   {(place.externalLinks ?? [])
                     .filter((lnk) => lnk.url)
@@ -415,6 +424,32 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                         <ExternalLink className="h-2.5 w-2.5" />
                       </a>
                     ))}
+                  <a
+                    href={externalSourceService.buildSearchUrl(
+                      dataset.providers,
+                      'youtube',
+                      buildSocialQuery(place)
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-0.5 rounded bg-red-50 border border-red-200 px-1.5 py-0.5 font-bold text-red-700 hover:bg-red-600 hover:text-white transition"
+                  >
+                    ▶ YouTube
+                    <ExternalLink className="h-2.5 w-2.5" />
+                  </a>
+                  <a
+                    href={externalSourceService.buildSearchUrl(
+                      dataset.providers,
+                      'threads',
+                      buildSocialQuery(place)
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-0.5 rounded bg-slate-900 border border-slate-900 px-1.5 py-0.5 font-bold text-white hover:bg-slate-700 transition"
+                  >
+                    @ Threads
+                    <ExternalLink className="h-2.5 w-2.5" />
+                  </a>
                   <a
                     href={externalSourceService.buildSearchUrl(
                       dataset.providers,

@@ -589,6 +589,40 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                               <a
                                 href={externalSourceService.buildSearchUrl(
                                   dataset.providers,
+                                  'youtube',
+                                  (() => {
+                                    const c = (linkedPlace.name.zh || linkedPlace.name.en).split('（')[0].trim();
+                                    return /福岡|博多|天神|日田|太宰府|柳川|由布院|糸島|中洲|藥院|九州/.test(c) ? c : `福岡 ${c}`;
+                                  })()
+                                )}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-0.5 rounded-md bg-red-50 border border-red-200 px-2 py-0.5 text-[10px] font-bold text-red-700 hover:bg-red-600 hover:text-white transition"
+                              >
+                                ▶ YT
+                                <ExternalLink className="h-2.5 w-2.5" />
+                              </a>
+
+                              <a
+                                href={externalSourceService.buildSearchUrl(
+                                  dataset.providers,
+                                  'threads',
+                                  (() => {
+                                    const c = (linkedPlace.name.zh || linkedPlace.name.en).split('（')[0].trim();
+                                    return /福岡|博多|天神|日田|太宰府|柳川|由布院|糸島|中洲|藥院|九州/.test(c) ? c : `福岡 ${c}`;
+                                  })()
+                                )}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-0.5 rounded-md bg-slate-900 border border-slate-900 px-2 py-0.5 text-[10px] font-bold text-white hover:bg-slate-700 transition"
+                              >
+                                @ Threads
+                                <ExternalLink className="h-2.5 w-2.5" />
+                              </a>
+
+                              <a
+                                href={externalSourceService.buildSearchUrl(
+                                  dataset.providers,
                                   'blog-reviews',
                                   (linkedPlace.name.zh || linkedPlace.name.en).split('（')[0].trim()
                                 )}
