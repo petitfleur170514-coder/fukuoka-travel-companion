@@ -19,7 +19,7 @@ export interface TravelStorageRepository {
   ): { dataset: AppDataset; errors: string[]; warnings: string[] };
 }
 
-const STORAGE_KEY = 'fukuoka_travel_companion_v4_paths_to_liberty';
+const STORAGE_KEY = 'fukuoka_travel_companion_v5_paths_to_liberty';
 
 function mergeById<T extends { id: string }>(base: T[], incoming?: T[]): T[] {
   if (!Array.isArray(incoming)) return base;
@@ -53,9 +53,16 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
       if (!check.valid) {
         return seed;
       }
+      const seedStationMapPos = new Map(seed.stations.map((s) => [s.id, s.mapPos]));
+      const syncedStations = (parsed.stations ?? seed.stations).map((st) => ({
+        ...st,
+        mapPos: seedStationMapPos.get(st.id) ?? st.mapPos,
+      }));
+
       return {
         ...seed,
         ...parsed,
+        stations: syncedStations,
         hotelsData: {
           ...seed.hotelsData,
           ...(parsed.hotelsData ?? {}),

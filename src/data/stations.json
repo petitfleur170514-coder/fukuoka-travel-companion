@@ -10,7 +10,7 @@
     "neighborhood": "airport",
     "lineIds": ["line-kuko"],
     "coords": { "lat": 33.5973, "lng": 130.4488 },
-    "mapPos": { "x": 910, "y": 150 },
+    "mapPos": { "x": 1045, "y": 195 },
     "exits": [
       {
         "exitNumber": "Domestic B2F Gate → 1F Bus Stop",
@@ -55,7 +55,7 @@
     "neighborhood": "hakata",
     "lineIds": ["line-kuko", "line-nanakuma", "line-jr-kyushu"],
     "coords": { "lat": 33.5902, "lng": 130.4207 },
-    "mapPos": { "x": 740, "y": 150 },
+    "mapPos": { "x": 860, "y": 195 },
     "exits": [
       {
         "exitNumber": "Chikushi Exit (East) / 東4・東6",
@@ -106,7 +106,7 @@
     "neighborhood": "hakata",
     "lineIds": ["line-kuko"],
     "coords": { "lat": 33.5941, "lng": 130.4139 },
-    "mapPos": { "x": 605, "y": 150 },
+    "mapPos": { "x": 705, "y": 195 },
     "exits": [
       {
         "exitNumber": "Exit 2",
@@ -157,7 +157,7 @@
     "neighborhood": "nakasu",
     "lineIds": ["line-kuko", "line-hakozaki"],
     "coords": { "lat": 33.5949, "lng": 130.4063 },
-    "mapPos": { "x": 470, "y": 150 },
+    "mapPos": { "x": 560, "y": 195 },
     "exits": [
       {
         "exitNumber": "Exit 6 (Elevator)",
@@ -208,7 +208,7 @@
     "neighborhood": "tenjin",
     "lineIds": ["line-kuko"],
     "coords": { "lat": 33.5914, "lng": 130.3990 },
-    "mapPos": { "x": 335, "y": 150 },
+    "mapPos": { "x": 405, "y": 195 },
     "exits": [
       {
         "exitNumber": "East Exit / ONE FUKUOKA Direct",
@@ -259,7 +259,7 @@
     "neighborhood": "ohori-momochi",
     "lineIds": ["line-kuko"],
     "coords": { "lat": 33.5906, "lng": 130.3797 },
-    "mapPos": { "x": 200, "y": 150 },
+    "mapPos": { "x": 245, "y": 195 },
     "exits": [
       {
         "exitNumber": "Exit 3 & Exit 6",
@@ -296,7 +296,7 @@
     "neighborhood": "ohori-momochi",
     "lineIds": ["line-kuko"],
     "coords": { "lat": 33.5902, "lng": 130.3694 },
-    "mapPos": { "x": 80, "y": 150 },
+    "mapPos": { "x": 95, "y": 195 },
     "exits": [
       {
         "exitNumber": "Exit 3",
@@ -333,7 +333,7 @@
     "neighborhood": "nakasu",
     "lineIds": ["line-nanakuma"],
     "coords": { "lat": 33.5917, "lng": 130.4112 },
-    "mapPos": { "x": 570, "y": 295 },
+    "mapPos": { "x": 655, "y": 345 },
     "exits": [
       {
         "exitNumber": "Exit 1 (East/Canal City)",
@@ -384,7 +384,7 @@
     "neighborhood": "tenjin",
     "lineIds": ["line-nanakuma"],
     "coords": { "lat": 33.5889, "lng": 130.4017 },
-    "mapPos": { "x": 395, "y": 295 },
+    "mapPos": { "x": 455, "y": 345 },
     "exits": [
       {
         "exitNumber": "Exit 6 (Elevator)",
@@ -425,7 +425,7 @@
     "neighborhood": "tenjin",
     "lineIds": ["line-nanakuma", "line-nishitetsu"],
     "coords": { "lat": 33.5818, "lng": 130.4018 },
-    "mapPos": { "x": 240, "y": 365 },
+    "mapPos": { "x": 305, "y": 420 },
     "exits": [
       {
         "exitNumber": "Exit 1 / Nishitetsu Transfer",
@@ -462,7 +462,7 @@
     "neighborhood": "hakata",
     "lineIds": ["line-hakozaki"],
     "coords": { "lat": 33.5978, "lng": 130.4106 },
-    "mapPos": { "x": 540, "y": 65 },
+    "mapPos": { "x": 635, "y": 88 },
     "exits": [
       {
         "exitNumber": "Exit 1",
@@ -499,7 +499,7 @@
     "neighborhood": "hakata",
     "lineIds": ["line-hakozaki"],
     "coords": { "lat": 33.6147, "lng": 130.4227 },
-    "mapPos": { "x": 680, "y": 65 },
+    "mapPos": { "x": 825, "y": 88 },
     "exits": [
       {
         "exitNumber": "Exit 1",
@@ -536,7 +536,7 @@
     "neighborhood": "tenjin",
     "lineIds": ["line-nishitetsu"],
     "coords": { "lat": 33.5897, "lng": 130.3991 },
-    "mapPos": { "x": 240, "y": 240 },
+    "mapPos": { "x": 305, "y": 290 },
     "exits": [
       {
         "exitNumber": "2F North / Central Gate",
@@ -577,7 +577,7 @@
     "neighborhood": "daytrip",
     "lineIds": ["line-nishitetsu"],
     "coords": { "lat": 33.5186, "lng": 130.5305 },
-    "mapPos": { "x": 410, "y": 465 },
+    "mapPos": { "x": 465, "y": 545 },
     "exits": [
       {
         "exitNumber": "Main Exit",
@@ -614,7 +614,7 @@
     "neighborhood": "daytrip",
     "lineIds": ["line-nishitetsu"],
     "coords": { "lat": 33.1684, "lng": 130.4150 },
-    "mapPos": { "x": 200, "y": 465 },
+    "mapPos": { "x": 220, "y": 545 },
     "exits": [
       {
         "exitNumber": "East / West Exit",
@@ -651,7 +651,7 @@
     "neighborhood": "daytrip",
     "lineIds": ["line-jr-kyushu"],
     "coords": { "lat": 33.6213, "lng": 130.5737 },
-    "mapPos": { "x": 850, "y": 270 },
+    "mapPos": { "x": 1020, "y": 310 },
     "exits": [
       {
         "exitNumber": "Main Exit",
@@ -688,7 +688,7 @@
     "neighborhood": "daytrip",
     "lineIds": ["line-jr-kyushu"],
     "coords": { "lat": 33.3177, "lng": 130.9388 },
-    "mapPos": { "x": 740, "y": 425 },
+    "mapPos": { "x": 860, "y": 525 },
     "exits": [
       {
         "exitNumber": "South Plaza (Levi Statue!)",
@@ -733,7 +733,7 @@
     "neighborhood": "daytrip",
     "lineIds": ["line-jr-kyushu"],
     "coords": { "lat": 33.2625, "lng": 131.3550 },
-    "mapPos": { "x": 890, "y": 465 },
+    "mapPos": { "x": 1045, "y": 545 },
     "exits": [
       {
         "exitNumber": "Main Exit",

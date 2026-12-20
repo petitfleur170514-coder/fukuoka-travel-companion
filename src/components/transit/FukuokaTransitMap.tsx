@@ -15,9 +15,8 @@ interface FukuokaTransitMapProps {
 }
 
 /**
- * Custom metro-grade SVG paths per line so branches (e.g. Nishitetsu -> Dazaifu & Yanagawa,
- * JR -> Kidonanzoin & Hita -> Yufuin) render like an authentic Japanese transit schematic
- * with crisp orthogonal/45-degree geometry and zero messy diagonal crossings.
+ * Orthogonal/45-degree Japanese metro paths engineered for viewBox 0 0 1160 620
+ * so zero lines intersect any station label card or district banner.
  */
 function buildLinePaths(line: TransitLine, stationMap: Map<string, Station>): string[] {
   const pt = (id: string) => {
@@ -25,38 +24,30 @@ function buildLinePaths(line: TransitLine, stationMap: Map<string, Station>): st
     return s ? `${s.mapPos.x} ${s.mapPos.y}` : '';
   };
 
-  if (line.id === 'line-nanakuma') {
-    // Yakuin -> Tenjin-Minami -> Kushida Shrine -> elbow -> Hakata
-    return [`M ${pt('st-yakuin')} L 325 295 L ${pt('st-tenjin-minami')} L ${pt('st-kushida-shrine')} L 660 295 L ${pt('st-hakata')}`];
-  }
   if (line.id === 'line-hakozaki') {
-    return [`M ${pt('st-nakasu-kawabata')} L 470 90 L ${pt('st-gofukumachi')} L ${pt('st-hakozaki-miyamae')}`];
+    return [`M ${pt('st-nakasu-kawabata')} L 560 118 L 590 88 L ${pt('st-gofukumachi')} L ${pt('st-hakozaki-miyamae')}`];
+  }
+  if (line.id === 'line-nanakuma') {
+    return [`M ${pt('st-yakuin')} L 380 345 L ${pt('st-tenjin-minami')} L ${pt('st-kushida-shrine')} L 775 345 L ${pt('st-hakata')}`];
   }
   if (line.id === 'line-nishitetsu') {
-    // Trunk: Nishitetsu Tenjin -> Yakuin -> split cleanly to Dazaifu (east) & Yanagawa (south)
     return [
-      `M ${pt('st-nishitetsu-tenjin')} L ${pt('st-yakuin')} L 240 420 L ${pt('st-yanagawa')}`,
-      `M 240 415 L 330 465 L ${pt('st-dazaifu')}`,
+      `M ${pt('st-nishitetsu-tenjin')} L ${pt('st-yakuin')} L 305 490 L ${pt('st-yanagawa')}`,
+      `M 305 485 L 385 545 L ${pt('st-dazaifu')}`,
     ];
   }
   if (line.id === 'line-jr-kyushu') {
-    // Branch 1: Hakata -> Kidonanzoin (drops straight down first so it stays clear of Airport);
-    // Branch 2: Hakata -> Hita (AoT) -> Yufuin
     return [
-      `M ${pt('st-hakata')} L 740 240 L 790 270 L ${pt('st-kidonanzoin')}`,
-      `M ${pt('st-hakata')} L 740 365 L ${pt('st-hita')} L 800 465 L ${pt('st-yufuin')}`,
+      `M ${pt('st-hakata')} L 860 280 L 895 310 L ${pt('st-kidonanzoin')}`,
+      `M ${pt('st-hakata')} L 860 440 L ${pt('st-hita')} L 920 545 L ${pt('st-yufuin')}`,
     ];
   }
 
-  // Default sequential polyline (e.g. Kuko Line straight spine)
-  const pts = line.stationIds
-    .map((id) => pt(id))
-    .filter(Boolean);
+  const pts = line.stationIds.map((id) => pt(id)).filter(Boolean);
   if (pts.length < 2) return [];
   return [`M ${pts.join(' L ')}`];
 }
 
-// Explicit per-station label placement to guarantee ZERO overlapping text
 type LabelPlacement = 'top' | 'bottom' | 'left' | 'right';
 const LABEL_PLACEMENTS: Record<string, LabelPlacement> = {
   'st-tojinmachi': 'bottom',
@@ -65,19 +56,31 @@ const LABEL_PLACEMENTS: Record<string, LabelPlacement> = {
   'st-nakasu-kawabata': 'bottom',
   'st-gion': 'top',
   'st-hakata': 'top',
-  'st-fukuoka-airport': 'top',
-  'st-gofukumachi': 'top',
-  'st-hakozaki-miyamae': 'top',
+  'st-fukuoka-airport': 'bottom',
+  'st-gofukumachi': 'bottom',
+  'st-hakozaki-miyamae': 'right',
   'st-nishitetsu-tenjin': 'left',
   'st-tenjin-minami': 'bottom',
   'st-kushida-shrine': 'bottom',
   'st-yakuin': 'left',
   'st-yanagawa': 'bottom',
   'st-dazaifu': 'bottom',
-  'st-kidonanzoin': 'right',
+  'st-kidonanzoin': 'bottom',
   'st-hita': 'left',
-  'st-yufuin': 'top',
+  'st-yufuin': 'bottom',
 };
+
+/** Estimate crisp pill width so white background boxes frame text cleanly */
+function estimatePillWidth(primary: string, secondary: string): number {
+  const measure = (str: string) => {
+    let w = 0;
+    for (const ch of str) {
+      w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 13 : 7.5;
+    }
+    return w;
+  };
+  return Math.max(86, Math.min(185, Math.ceil(Math.max(measure(primary), measure(secondary) * 0.88) + 22)));
+}
 
 export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
   lines,
@@ -102,10 +105,9 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
 
   return (
     <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">
-      {/* Top Bar: Line Filter Chips + Map/List Mode Toggle */}
+      {/* Top Bar: Map/List Toggle + Zoom + Line Filter Pills */}
       <div className="border-b border-slate-200 bg-slate-900 px-3.5 py-3 text-white space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          {/* Map vs List Toggle (Huge UX win on phones!) */}
           <div className="inline-flex rounded-xl bg-white/10 p-0.5 text-xs font-bold">
             <button
               onClick={() => setViewMode('map')}
@@ -138,7 +140,7 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
               </button>
               <span className="text-xs font-mono w-10 text-center">{Math.round(zoom * 100)}%</span>
               <button
-                onClick={() => setZoom((z) => Math.min(1.5, Number((z + 0.15).toFixed(2))))}
+                onClick={() => setZoom((z) => Math.min(1.6, Number((z + 0.15).toFixed(2))))}
                 className="rounded-lg bg-white/10 p-1.5 hover:bg-white/20"
                 title="Zoom in"
               >
@@ -185,7 +187,11 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
                 }}
               >
                 <span className="font-mono text-[10px] bg-black/25 rounded px-1">{line.code}</span>
-                <span>{lang === 'en' ? line.name.en.split(' (')[0] : line.name.zh.replace('地下鐵', '').split('（')[0]}</span>
+                <span>
+                  {lang === 'en'
+                    ? line.name.en.split(' (')[0]
+                    : line.name.zh.replace('地下鐵', '').split('（')[0]}
+                </span>
               </button>
             );
           })}
@@ -194,7 +200,7 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
 
       {/* VIEW 1: Mobile-Friendly Station List */}
       {viewMode === 'list' ? (
-        <div className="divide-y divide-slate-100 max-h-[460px] overflow-y-auto">
+        <div className="divide-y divide-slate-100 max-h-[480px] overflow-y-auto">
           {visibleStationsForList.map((st) => {
             const isSelected = selectedStationId === st.id;
             const isHotelHub = activeHotelStationId === st.id;
@@ -226,12 +232,12 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
                       )}
                     </div>
                     <p className="text-xs text-slate-500 truncate">
-                      {st.name.ja} ·{' '}
+                      {st.name.ja}
                       {st.travelEstimates.toHakataMinutes !== undefined
-                        ? `博多 ${st.travelEstimates.toHakataMinutes}m`
-                        : ''}{' '}
+                        ? ` · 博多 ${st.travelEstimates.toHakataMinutes}m`
+                        : ''}
                       {st.travelEstimates.toFUKMinutes !== undefined
-                        ? `· 機場 ${st.travelEstimates.toFUKMinutes}m`
+                        ? ` · 機場 ${st.travelEstimates.toFUKMinutes}m`
                         : ''}
                     </p>
                   </div>
@@ -246,71 +252,70 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
           })}
         </div>
       ) : (
-        /* VIEW 2: Redesigned Zero-Overlap SVG Metro Schematic */
+        /* VIEW 2: Zero-Overlap 1160x620 Metro Schematic with Crisp Label Cards */
         <div className="overflow-x-auto bg-slate-50 p-2 sm:p-4">
           <div
             style={{
               width: `${zoom * 100}%`,
-              minWidth: '760px',
+              minWidth: '720px',
               transition: 'width 180ms ease',
             }}
           >
             <svg
-              viewBox="0 0 1000 540"
+              viewBox="0 0 1160 625"
               className="w-full h-auto select-none"
               role="img"
               aria-label="Fukuoka Interactive Subway and Rail Schematic Map"
             >
-              <rect width="1000" height="540" rx="16" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1.5" />
+              {/* Clean Canvas */}
+              <rect width="1160" height="625" rx="18" fill="#ffffff" stroke="#e2e8f0" strokeWidth="1.5" />
 
-              {/* Soft Region Shading */}
-              <rect x="25" y="95" width="230" height="110" rx="14" fill="#f0f9ff" />
-              <text x="38" y="114" fontSize="10.5" fontWeight="800" fill="#0369a1">
+              {/* Soft Vertical District Columns (Headers pinned cleanly in top ribbon y=14..38!) */}
+              <rect x="20" y="14" width="285" height="250" rx="14" fill="#f0f9ff" fillOpacity="0.65" />
+              <rect x="315" y="14" width="195" height="430" rx="14" fill="#fffbeb" fillOpacity="0.7" />
+              <rect x="520" y="14" width="245" height="430" rx="14" fill="#fdf2f8" fillOpacity="0.65" />
+              <rect x="775" y="14" width="175" height="250" rx="14" fill="#f0fdf4" fillOpacity="0.75" />
+              <rect x="960" y="14" width="180" height="250" rx="14" fill="#fff7ed" fillOpacity="0.8" />
+
+              {/* Top District Header Ribbon (y=28 — 100% separated from all stations & lines!) */}
+              <text x="162" y="33" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#0369a1">
                 OHORI / MOMOCHI 大濠・百道
               </text>
-
-              <rect x="275" y="95" width="160" height="255" rx="14" fill="#fffbeb" />
-              <text x="288" y="114" fontSize="10.5" fontWeight="800" fill="#b45309">
-                TENJIN 天神
+              <text x="412" y="33" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#b45309">
+                TENJIN 天神商圈
               </text>
-
-              <rect x="445" y="115" width="205" height="235" rx="14" fill="#fdf2f8" />
-              <text x="500" y="134" fontSize="10.5" fontWeight="800" fill="#9d174d">
+              <text x="642" y="33" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#9d174d">
                 NAKASU / CANAL 中洲・運河城
               </text>
-
-              <rect x="680" y="95" width="120" height="110" rx="14" fill="#f0fdf4" />
-              <text x="694" y="114" fontSize="10.5" fontWeight="800" fill="#15803d">
-                HAKATA 博多
+              <text x="862" y="33" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#15803d">
+                HAKATA 博多樞紐
+              </text>
+              <text x="1050" y="33" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#c2410c">
+                AIRPORT 福岡機場
               </text>
 
-              <rect x="835" y="95" width="145" height="110" rx="14" fill="#fff7ed" />
-              <text x="850" y="114" fontSize="10.5" fontWeight="800" fill="#c2410c">
-                AIRPORT 機場
+              {/* Day Trips Zone Divider */}
+              <line x1="25" y1="468" x2="1135" y2="468" stroke="#cbd5e1" strokeWidth="1.5" strokeDasharray="6 6" />
+              <rect x="495" y="456" width="240" height="24" rx="10" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.2" />
+              <text x="615" y="472" textAnchor="middle" fontSize="11" fontWeight="800" fill="#475569">
+                DAY TRIPS 近郊一日遊（西鐵 ／ JR）
               </text>
 
-              {/* Day Trip Zone Separator */}
-              <line x1="30" y1="395" x2="970" y2="395" stroke="#cbd5e1" strokeWidth="1.5" strokeDasharray="6 6" />
-              <rect x="405" y="384" width="295" height="20" rx="8" fill="#ffffff" stroke="#cbd5e1" />
-              <text x="552" y="398" textAnchor="middle" fontSize="10" fontWeight="800" fill="#475569">
-                DAY TRIPS 近郊一日遊（西鐵：太宰府・柳川 ／ JR：日田・由布院）
-              </text>
-
-              {/* Underground Walking Link inside Tenjin */}
+              {/* Underground Walking Link at Tenjin */}
               <path
-                d="M 335 150 L 240 240 L 395 295"
+                d="M 405 195 L 305 290 L 455 345"
                 fill="none"
                 stroke="#94a3b8"
-                strokeWidth="3"
-                strokeDasharray="4 4"
+                strokeWidth="3.5"
+                strokeDasharray="5 5"
                 opacity={selectedLineId ? 0.2 : 0.85}
               />
-              <rect x="295" y="216" width="84" height="18" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
-              <text x="337" y="228" textAnchor="middle" fontSize="9" fontWeight="700" fill="#475569">
+              <rect x="342" y="256" width="96" height="22" rx="8" fill="#ffffff" stroke="#94a3b8" strokeWidth="1.2" />
+              <text x="390" y="271" textAnchor="middle" fontSize="10" fontWeight="800" fill="#334155">
                 地下街 5–7m
               </text>
 
-              {/* Transit Lines */}
+              {/* Layer 1: Transit Lines */}
               {lines.map((line) => {
                 const isSelected = selectedLineId === line.id;
                 const isDimmed = selectedLineId !== null && !isSelected;
@@ -329,10 +334,10 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
                         d={d}
                         fill="none"
                         stroke={line.color}
-                        strokeWidth={isSelected ? 10 : isRail ? 6 : 8}
+                        strokeWidth={isSelected ? 11 : isRail ? 6.5 : 8.5}
                         strokeLinecap="round"
                         strokeLinejoin="round"
-                        strokeDasharray={isRail ? '10 6' : undefined}
+                        strokeDasharray={isRail ? '11 7' : undefined}
                         opacity={isDimmed ? 0.14 : 0.92}
                       />
                     ))}
@@ -340,55 +345,25 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
                 );
               })}
 
-              {/* Stations */}
+              {/* Layer 2: Station Dots */}
               {stations.map((st) => {
                 const isSelected = selectedStationId === st.id;
                 const isHotelHub = activeHotelStationId === st.id;
-                const isHita = st.id === 'st-hita';
                 const onSelectedLine = !selectedLineId || st.lineIds.includes(selectedLineId);
                 const isTransfer = st.lineIds.length > 1;
                 const primaryLine = lines.find((l) => l.id === st.lineIds[0]);
-                const placement = LABEL_PLACEMENTS[st.id] ?? 'bottom';
-
-                const primaryLabel =
-                  lang === 'en' ? st.name.en.split(' (')[0] : st.name.zh.split('（')[0];
-                const subLabel =
-                  lang === 'zh' ? st.name.ja ?? '' : st.name.ja ?? st.name.en.split(' (')[0];
-
-                // Compute clean non-overlapping anchor offsets
-                let tx = 0;
-                let ty = 28;
-                let anchor: 'middle' | 'start' | 'end' = 'middle';
-                if (placement === 'top') {
-                  tx = 0;
-                  ty = -30;
-                  anchor = 'middle';
-                } else if (placement === 'bottom') {
-                  tx = 0;
-                  ty = 28;
-                  anchor = 'middle';
-                } else if (placement === 'left') {
-                  tx = -18;
-                  ty = -2;
-                  anchor = 'end';
-                } else if (placement === 'right') {
-                  tx = 18;
-                  ty = -2;
-                  anchor = 'start';
-                }
 
                 return (
                   <g
-                    key={st.id}
+                    key={`node-${st.id}`}
                     transform={`translate(${st.mapPos.x}, ${st.mapPos.y})`}
                     onClick={() => onSelectStation(st.id)}
                     className="cursor-pointer"
                     opacity={onSelectedLine ? 1 : 0.22}
                   >
-                    {/* Active Hotel Ring */}
                     {isHotelHub && (
                       <circle
-                        r={20}
+                        r={21}
                         fill="#f97316"
                         fillOpacity="0.18"
                         stroke="#ea580c"
@@ -396,41 +371,93 @@ export const FukuokaTransitMap: React.FC<FukuokaTransitMapProps> = ({
                         strokeDasharray="4 3"
                       />
                     )}
-
-                    {/* Selected Halo */}
-                    {isSelected && <circle r={17} fill="#0f172a" fillOpacity="0.16" />}
-
-                    {/* Station Circle */}
+                    {isSelected && <circle r={18} fill="#0f172a" fillOpacity="0.16" />}
                     <circle
-                      r={isTransfer ? 11 : 9}
+                      r={isTransfer ? 11.5 : 9.5}
                       fill="#ffffff"
                       stroke={isSelected ? '#0f172a' : primaryLine?.color ?? '#334155'}
                       strokeWidth={isSelected ? 4.5 : 3.5}
                     />
                     {isTransfer && <circle r={4} fill="#0f172a" />}
+                  </g>
+                );
+              })}
 
-                    {/* Code badge + Station name */}
-                    <g transform={`translate(${tx}, ${ty})`}>
-                      <text
-                        textAnchor={anchor}
-                        y={0}
-                        fontSize="12"
-                        fontWeight="800"
-                        fill={isSelected ? '#ea580c' : '#0f172a'}
-                      >
-                        {primaryLabel}
-                        {isHita ? ' ⚔️' : ''}
-                      </text>
-                      <text
-                        textAnchor={anchor}
-                        y={13}
-                        fontSize="9.5"
-                        fontWeight="700"
-                        fill="#64748b"
-                      >
-                        [{st.codes[0]}] {subLabel}
-                      </text>
-                    </g>
+              {/* Layer 3 (Always on top!): Crisp White Pill Station Label Cards */}
+              {stations.map((st) => {
+                const isSelected = selectedStationId === st.id;
+                const isHita = st.id === 'st-hita';
+                const onSelectedLine = !selectedLineId || st.lineIds.includes(selectedLineId);
+                const primaryLine = lines.find((l) => l.id === st.lineIds[0]);
+                const placement = LABEL_PLACEMENTS[st.id] ?? 'bottom';
+
+                const primaryLabel =
+                  (lang === 'en' ? st.name.en.split(' (')[0] : st.name.zh.split('（')[0]) +
+                  (isHita ? ' ⚔️' : '');
+                const secondaryLabel = `[${st.codes[0]}] ${
+                  lang === 'zh' ? st.name.ja ?? '' : st.name.ja ?? st.name.en.split(' (')[0]
+                }`;
+
+                const pillW = estimatePillWidth(primaryLabel, secondaryLabel);
+                const pillH = 36;
+
+                let rectX = -pillW / 2;
+                let rectY = 18;
+                if (placement === 'top') {
+                  rectX = -pillW / 2;
+                  rectY = -(pillH + 17);
+                } else if (placement === 'bottom') {
+                  rectX = -pillW / 2;
+                  rectY = 18;
+                } else if (placement === 'left') {
+                  rectX = -(pillW + 18);
+                  rectY = -pillH / 2;
+                } else if (placement === 'right') {
+                  rectX = 18;
+                  rectY = -pillH / 2;
+                }
+
+                const textCenterX = rectX + pillW / 2;
+
+                return (
+                  <g
+                    key={`label-${st.id}`}
+                    transform={`translate(${st.mapPos.x}, ${st.mapPos.y})`}
+                    onClick={() => onSelectStation(st.id)}
+                    className="cursor-pointer"
+                    opacity={onSelectedLine ? 1 : 0.25}
+                  >
+                    <rect
+                      x={rectX}
+                      y={rectY}
+                      width={pillW}
+                      height={pillH}
+                      rx={8}
+                      fill={isSelected ? '#0f172a' : '#ffffff'}
+                      fillOpacity={0.96}
+                      stroke={isSelected ? '#ea580c' : primaryLine?.color ?? '#cbd5e1'}
+                      strokeWidth={isSelected ? 2.2 : 1.2}
+                    />
+                    <text
+                      x={textCenterX}
+                      y={rectY + 15.5}
+                      textAnchor="middle"
+                      fontSize="12.5"
+                      fontWeight="800"
+                      fill={isSelected ? '#ffffff' : '#0f172a'}
+                    >
+                      {primaryLabel}
+                    </text>
+                    <text
+                      x={textCenterX}
+                      y={rectY + 29}
+                      textAnchor="middle"
+                      fontSize="10"
+                      fontWeight="700"
+                      fill={isSelected ? '#fdba74' : '#64748b'}
+                    >
+                      {secondaryLabel}
+                    </text>
                   </g>
                 );
               })}
