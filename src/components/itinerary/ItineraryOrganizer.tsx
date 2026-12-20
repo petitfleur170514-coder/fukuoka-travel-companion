@@ -19,6 +19,12 @@ import {
   Plus,
   Check,
   X,
+  CreditCard,
+  Banknote,
+  Smartphone,
+  CarTaxiFront,
+  ArrowUpRight,
+  Info,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -36,6 +42,7 @@ import {
 } from '../../logic/routeOptimizer';
 import { analyzeDayDiagnostics, getContextualSuggestions } from '../../logic/diagnostics';
 import { BilingualText } from '../common/BilingualText';
+import type { JapaneseCardData } from '../common/JapaneseCardModal';
 
 interface ItineraryOrganizerProps {
   dataset: AppDataset;
@@ -44,6 +51,14 @@ interface ItineraryOrganizerProps {
   onMoveItemToDay: (fromDayId: string, itemId: string, toDayId: string) => void;
   onAddPlaceToDay: (placeId: string, dayId: string, slot?: TimeSlot) => void;
   onAddExternalToDay: (externalId: string, dayId: string) => void;
+  onShowJapaneseCard: (card: JapaneseCardData) => void;
+  onNavigateToTransit: (
+    subTab: 'route' | 'map' | 'passes',
+    fromStationId?: string,
+    toStationId?: string
+  ) => void;
+  onNavigateToPlaces: (query?: string) => void;
+  onNavigateToFlights: () => void;
 }
 
 const SLOT_LABELS: Record<TimeSlot, { en: string; zh: string; badge: string }> = {
@@ -59,6 +74,10 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
   onMoveItemToDay,
   onAddPlaceToDay,
   onAddExternalToDay,
+  onShowJapaneseCard,
+  onNavigateToTransit,
+  onNavigateToPlaces,
+  onNavigateToFlights,
 }) => {
   const [selectedDayId, setSelectedDayId] = useState<string>(
     dataset.itinerary.days[0]?.id || 'day-1'
@@ -89,6 +108,47 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
     () => getContextualSuggestions(selectedDay, dataset, activeHotel),
     [selectedDay, dataset, activeHotel]
   );
+
+  // Dynamic Day-Specific Briefing (Hita AoT / Arrival / Departure / Cash-Only / Cashless / Reservations)
+  const dayBriefing = useMemo(() => {
+    const dayPlaces = selectedDay.items
+      .filter((it) => it.kind === 'place' && it.placeId)
+      .map((it) => dataset.places.find((p) => p.id === it.placeId))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+    const hasHita =
+      dayPlaces.some((p) => p.nearestStationId === 'st-hita' || p.id.includes('hita')) ||
+      selectedDay.title.zh.includes('日田');
+    const hasOutboundFlight = selectedDay.items.some(
+      (it) =>
+        it.kind === 'flight' &&
+        dataset.flights.find((f) => f.id === it.flightId)?.direction === 'outbound'
+    );
+    const hasReturnFlight = selectedDay.items.some(
+      (it) =>
+        it.kind === 'flight' &&
+        dataset.flights.find((f) => f.id === it.flightId)?.direction === 'return'
+    );
+    const cashOnlyPlaces = dayPlaces.filter((p) => p.paymentMethod === 'cash-only');
+    const cashlessPlaces = dayPlaces.filter((p) => p.paymentMethod === 'cashless-only');
+    const reservationPlaces = dayPlaces.filter((p) => p.reservationRequired);
+
+    return {
+      hasHita,
+      hasOutboundFlight,
+      hasReturnFlight,
+      cashOnlyPlaces,
+      cashlessPlaces,
+      reservationPlaces,
+      hasAny:
+        hasHita ||
+        hasOutboundFlight ||
+        hasReturnFlight ||
+        cashOnlyPlaces.length > 0 ||
+        cashlessPlaces.length > 0 ||
+        reservationPlaces.length > 0,
+    };
+  }, [selectedDay, dataset]);
 
   const getItemLabel = (item: ItineraryItem): { title: string; subtitle: string; ja?: string } => {
     if (item.kind === 'place' && item.placeId) {
@@ -360,6 +420,10 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
             ) : (
               selectedDay.items.map((item, idx) => {
                 const label = getItemLabel(item);
+                const linkedPlace =
+                  item.kind === 'place' && item.placeId
+                    ? dataset.places.find((p) => p.id === item.placeId)
+                    : undefined;
                 const prevStationId =
                   idx === 0
                     ? activeHotel?.nearestStationId ?? null
@@ -436,6 +500,82 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                             )}
                           </h4>
                           <p className="text-xs text-slate-600">{label.subtitle}</p>
+
+                          {/* Inline Payment Badge + Cross-Tab Quick Links */}
+                          {linkedPlace && (
+                            <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                              {linkedPlace.paymentMethod === 'cash-only' && (
+                                <span className="inline-flex items-center gap-1 rounded-md bg-rose-100 border border-rose-300 px-2 py-0.5 text-[10px] font-extrabold text-rose-800">
+                                  <Banknote className="h-3 w-3" />
+                                  {t('Cash Only', '僅收現金', lang)}
+                                </span>
+                              )}
+                              {linkedPlace.paymentMethod === 'cashless-only' && (
+                                <span className="inline-flex items-center gap-1 rounded-md bg-purple-100 border border-purple-300 px-2 py-0.5 text-[10px] font-extrabold text-purple-800">
+                                  <Smartphone className="h-3 w-3" />
+                                  {t('Cashless Only', '無現金(不收現)', lang)}
+                                </span>
+                              )}
+                              {linkedPlace.paymentMethod === 'card-ok' && (
+                                <span className="inline-flex items-center gap-1 rounded-md bg-emerald-100 border border-emerald-200 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                                  <CreditCard className="h-3 w-3" />
+                                  {t('Card OK', '可刷卡', lang)}
+                                </span>
+                              )}
+                              {linkedPlace.paymentMethod === 'free' && (
+                                <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700">
+                                  🆓 {t('Free', '免費', lang)}
+                                </span>
+                              )}
+
+                              <button
+                                onClick={() =>
+                                  onNavigateToTransit(
+                                    'route',
+                                    activeHotel?.nearestStationId || 'st-hakata',
+                                    linkedPlace.nearestStationId
+                                  )
+                                }
+                                className="inline-flex items-center gap-0.5 rounded-md bg-blue-50 border border-blue-200 px-2 py-0.5 text-[10px] font-bold text-blue-800 hover:bg-blue-600 hover:text-white transition"
+                              >
+                                <Train className="h-3 w-3" />
+                                {t('Route', '查交通', lang)}
+                                <ArrowUpRight className="h-2.5 w-2.5" />
+                              </button>
+
+                              <button
+                                onClick={() =>
+                                  onNavigateToPlaces(linkedPlace.name.zh.split('（')[0])
+                                }
+                                className="inline-flex items-center gap-0.5 rounded-md bg-slate-100 border border-slate-200 px-2 py-0.5 text-[10px] font-bold text-slate-700 hover:bg-slate-900 hover:text-white transition"
+                              >
+                                {t('Details & Pay', '付款／詳情', lang)}
+                                <ArrowUpRight className="h-2.5 w-2.5" />
+                              </button>
+
+                              <button
+                                onClick={() =>
+                                  onShowJapaneseCard({
+                                    title: linkedPlace.name,
+                                    jaName: linkedPlace.name.ja || linkedPlace.name.en,
+                                    jaAddress: linkedPlace.address.ja || linkedPlace.address.en,
+                                    stationNote: linkedPlace.recommendedExit,
+                                  })
+                                }
+                                className="inline-flex items-center gap-0.5 rounded-md bg-orange-50 border border-orange-200 px-2 py-0.5 text-[10px] font-bold text-orange-800 hover:bg-orange-600 hover:text-white transition"
+                              >
+                                <CarTaxiFront className="h-3 w-3" />
+                                JP
+                              </button>
+                            </div>
+                          )}
+
+                          {linkedPlace?.paymentNote && (
+                            <p className="text-[11px] font-medium text-slate-600">
+                              💡 {getLocalized(linkedPlace.paymentNote, lang)}
+                            </p>
+                          )}
+
                           {item.notes && (
                             <p className="text-[11px] text-slate-600 bg-white/80 rounded-lg px-2 py-1 border border-slate-200/70">
                               📝 {getLocalized(item.notes, lang)}
@@ -512,8 +652,183 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
           </div>
         </section>
 
-        {/* Right: Smart Warnings + Contextual Suggestions */}
+        {/* Right: Day Briefing Box + Smart Warnings + Contextual Suggestions */}
         <div className="space-y-5">
+          {/* Dynamic Day-Specific Briefing & Cross-Tab Links Box */}
+          {dayBriefing.hasAny && (
+            <section className="rounded-2xl border-2 border-slate-900 bg-gradient-to-br from-slate-900 to-slate-800 p-4 text-white shadow-sm space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="text-sm font-extrabold flex items-center gap-2 text-amber-300">
+                  <Info className="h-4 w-4 shrink-0" />
+                  {t(
+                    `Day ${selectedDay.dayNumber} Key Briefing & Quick Links`,
+                    `Day ${selectedDay.dayNumber} 本日注意事項與跨頁捷徑`,
+                    lang
+                  )}
+                </h3>
+              </div>
+
+              <div className="space-y-2.5 text-xs">
+                {/* Hita Attack on Titan Day Briefing */}
+                {dayBriefing.hasHita && (
+                  <div className="rounded-xl bg-white/10 border border-amber-400/40 p-3 space-y-2">
+                    <p className="font-extrabold text-amber-300">
+                      ⚔️ {t('Hita Attack on Titan Day Essentials', '日田進擊的巨人朝聖必讀重點', lang)}
+                    </p>
+                    <ul className="list-disc pl-4 space-y-1 text-slate-100 leading-relaxed">
+                      <li>
+                        {t(
+                          'Ticket Tip: Buy the ¥1,000 Combined Ticket (Main + ANNEX, saves ¥200) at ANNEX by credit card first—no cash worries at Main Museum!',
+                          '雙館省錢買法：第一站先在 ANNEX「刷卡」買 ¥1,000 雙館聯票（省 ¥200），下午去大山博物館本館直接入場，不用擔心本館機台收不收卡！',
+                          lang
+                        )}
+                      </li>
+                      <li>
+                        {t(
+                          'Cash Needed: Sofuren Hita Yakisoba & Mameda-machi street snacks are CASH ONLY. Bring ¥1,000 bills!',
+                          '現金提醒：想夫戀日田炒麵與豆田町小吃多為「僅收現金」，務必帶妥日圓現鈔！',
+                          lang
+                        )}
+                      </li>
+                      <li>
+                        {t(
+                          'Winter & Transport Alert: Forest Adventure Okuhita is typically closed Dec–Feb! Reserve a rental car w/ Studless snow tires or hire a sightseeing taxi at Hita Station.',
+                          '冬季＆交通提醒：奧日田滑索例年 12–2 月冬季休業（建議改排大山大壩銅像＋豆田町）；自駕必加選「雪胎」，不開車建議日田站包觀光計程車！',
+                          lang
+                        )}
+                      </li>
+                    </ul>
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      <button
+                        onClick={() => onNavigateToTransit('route', 'st-hakata', 'st-hita')}
+                        className="inline-flex items-center gap-1 rounded-lg bg-orange-600 px-2.5 py-1.5 text-[11px] font-extrabold text-white hover:bg-orange-500"
+                      >
+                        🚆 {t('Hakata → Hita Route', '查博多→日田路線', lang)}
+                        <ArrowUpRight className="h-3 w-3" />
+                      </button>
+                      <button
+                        onClick={() => onNavigateToTransit('passes')}
+                        className="inline-flex items-center gap-1 rounded-lg bg-white/15 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-white/25"
+                      >
+                        💳 {t('JR Pass vs. SUNQ Pass', 'JR券 vs. SUNQ巴士券', lang)}
+                        <ArrowUpRight className="h-3 w-3" />
+                      </button>
+                      <button
+                        onClick={() => onNavigateToPlaces('日田')}
+                        className="inline-flex items-center gap-1 rounded-lg bg-white/15 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-white/25"
+                      >
+                        🍜 {t('All Hita Spots & Payment', '日田全部景點與刷卡查詢', lang)}
+                        <ArrowUpRight className="h-3 w-3" />
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {/* Arrival Day Briefing */}
+                {dayBriefing.hasOutboundFlight && (
+                  <div className="rounded-xl bg-white/10 border border-sky-400/40 p-3 space-y-2">
+                    <p className="font-extrabold text-sky-300">
+                      🛬 {t('FUK Arrival & Late Bus Watch', '福岡機場入境＆晚班機末班車提醒', lang)}
+                    </p>
+                    <p className="text-slate-100 leading-relaxed">
+                      {t(
+                        'Direct bus to Hakata Chikushi Exit (Berths #6–7, ¥380 IC/Card) ends ~21:00. After 21:00, take Berth #5 Free Shuttle (until ~23:21) → Subway, or share a 3-person taxi (~¥1,500–¥2,000 total).',
+                        '國際線 6–7 號月台直達博多巴士（IC/刷卡 ¥380）末班約 21:00；若 BR102 出關較晚，可改搭 5 號免費接駁轉地鐵（至 23:21），或 3 人直接共乘計程車（整台約 ¥1,500–¥2,000）！',
+                        lang
+                      )}
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      <button
+                        onClick={onNavigateToFlights}
+                        className="inline-flex items-center gap-1 rounded-lg bg-sky-600 px-2.5 py-1.5 text-[11px] font-extrabold text-white hover:bg-sky-500"
+                      >
+                        ✈️ {t('Open Arrival Steps & Cautions', '看完整入境月台與注意事項', lang)}
+                        <ArrowUpRight className="h-3 w-3" />
+                      </button>
+                      <button
+                        onClick={() => onNavigateToTransit('passes')}
+                        className="inline-flex items-center gap-1 rounded-lg bg-white/15 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-white/25"
+                      >
+                        💳 {t('Subway ¥640 Cap Guide', '地鐵 ¥640 刷卡攻略', lang)}
+                        <ArrowUpRight className="h-3 w-3" />
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {/* Return Departure Day Briefing */}
+                {dayBriefing.hasReturnFlight && (
+                  <div className="rounded-xl bg-white/10 border border-rose-400/40 p-3 space-y-2">
+                    <p className="font-extrabold text-rose-300">
+                      🛫 {t('Return Transfer & Post-Nov 2026 Tax-Free Alert', '返程往國際線搭車＆2026/11 新制退稅必讀', lang)}
+                    </p>
+                    <p className="text-slate-100 leading-relaxed">
+                      {t(
+                        'Leave Hakata by 16:15–16:30! 3 travelers + big bags = share a JPN Taxi (~¥1,200–¥2,000) straight to Int’l 3F, and complete Tax-Free verification BEFORE bag drop!',
+                        '建議 16:15–16:30 從博多出發！3 人拖大行李最推搭箱型計程車直達國際線 3F（或於「筑紫口」搭直達巴士 ¥380）；務必於「託運行李前」辦完 2026/11 新制退稅海關查驗！',
+                        lang
+                      )}
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      <button
+                        onClick={onNavigateToFlights}
+                        className="inline-flex items-center gap-1 rounded-lg bg-rose-600 px-2.5 py-1.5 text-[11px] font-extrabold text-white hover:bg-rose-500"
+                      >
+                        🚌 {t('Hakata → FUK Boarding & Tax-Free Guide', '看博多→機場搭車與退稅指引', lang)}
+                        <ArrowUpRight className="h-3 w-3" />
+                      </button>
+                      <button
+                        onClick={() =>
+                          onShowJapaneseCard({
+                            title: { en: 'Fukuoka Airport Int’l 3F Departure Lobby', zh: '福岡機場 國際線 3F 出境大廳' },
+                            jaName: '福岡空港 国際線ターミナル 3階 出発ロビー',
+                            jaAddress: '〒812-0851 福岡県福岡市博多区青木739',
+                            stationNote: 'Tell driver: Kokusaisen (国際線) 3F!',
+                          })
+                        }
+                        className="inline-flex items-center gap-1 rounded-lg bg-white/15 px-2.5 py-1.5 text-[11px] font-bold text-white hover:bg-white/25"
+                      >
+                        🚕 {t('Int’l 3F JP Card', '國際線 3F 日文卡', lang)}
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {/* Automatic Payment & Reservation Reminders for ANY Day */}
+                {(dayBriefing.cashOnlyPlaces.length > 0 ||
+                  dayBriefing.cashlessPlaces.length > 0 ||
+                  dayBriefing.reservationPlaces.length > 0) && (
+                  <div className="rounded-xl bg-white/10 border border-white/15 p-3 space-y-1.5 text-[11px]">
+                    {dayBriefing.cashOnlyPlaces.length > 0 && (
+                      <p className="text-rose-200 font-semibold">
+                        💴 {t('Cash Only today:', '本日「僅收現金」提醒：', lang)}{' '}
+                        {dayBriefing.cashOnlyPlaces
+                          .map((p) => (lang === 'en' ? p.name.en : p.name.zh.split('（')[0]))
+                          .join('、')}
+                      </p>
+                    )}
+                    {dayBriefing.cashlessPlaces.length > 0 && (
+                      <p className="text-purple-200 font-semibold">
+                        📱 {t('Cashless Only today (bring card/IC):', '本日「不收現金」店家：', lang)}{' '}
+                        {dayBriefing.cashlessPlaces
+                          .map((p) => (lang === 'en' ? p.name.en : p.name.zh.split('（')[0]))
+                          .join('、')}
+                      </p>
+                    )}
+                    {dayBriefing.reservationPlaces.length > 0 && (
+                      <p className="text-amber-200 font-semibold">
+                        📅 {t('Advance booking recommended:', '本日建議提前預約：', lang)}{' '}
+                        {dayBriefing.reservationPlaces
+                          .map((p) => (lang === 'en' ? p.name.en : p.name.zh.split('（')[0]))
+                          .join('、')}
+                      </p>
+                    )}
+                  </div>
+                )}
+              </div>
+            </section>
+          )}
+
           {/* Smart Conflict Diagnostics */}
           <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm space-y-3">
             <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">

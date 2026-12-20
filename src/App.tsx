@@ -55,6 +55,36 @@ export default function App() {
   const [printOpen, setPrintOpen] = useState(false);
   const [japaneseCard, setJapaneseCard] = useState<JapaneseCardData | null>(null);
 
+  // Cross-tab navigation intents (so Itinerary cards & Day Briefing boxes link straight into Transit/Places/Flights)
+  const [transitIntent, setTransitIntent] = useState<{
+    subTab: 'route' | 'map' | 'passes';
+    fromStationId?: string;
+    toStationId?: string;
+    nonce: number;
+  } | null>(null);
+  const [placesIntent, setPlacesIntent] = useState<{
+    query?: string;
+    nonce: number;
+  } | null>(null);
+
+  const navigateToTransit = (
+    subTab: 'route' | 'map' | 'passes',
+    fromStationId?: string,
+    toStationId?: string
+  ) => {
+    setTransitIntent({ subTab, fromStationId, toStationId, nonce: Date.now() });
+    setActiveTab('transit');
+  };
+
+  const navigateToPlaces = (query?: string) => {
+    setPlacesIntent({ query, nonce: Date.now() });
+    setActiveTab('places');
+  };
+
+  const navigateToFlights = () => {
+    setActiveTab('flights');
+  };
+
   useEffect(() => {
     storageService.save(dataset);
   }, [dataset]);
@@ -413,6 +443,10 @@ export default function App() {
             onMoveItemToDay={handleMoveItemToDay}
             onAddPlaceToDay={handleAddPlaceToDay}
             onAddExternalToDay={handleAddExternalToDay}
+            onShowJapaneseCard={setJapaneseCard}
+            onNavigateToTransit={navigateToTransit}
+            onNavigateToPlaces={navigateToPlaces}
+            onNavigateToFlights={navigateToFlights}
           />
         )}
         {activeTab === 'flights' && (
@@ -429,6 +463,7 @@ export default function App() {
             dataset={dataset}
             lang={lang}
             onShowJapaneseCard={setJapaneseCard}
+            navigationIntent={transitIntent}
           />
         )}
         {activeTab === 'hotels' && (
@@ -449,6 +484,7 @@ export default function App() {
             lang={lang}
             onAddPlaceToItinerary={handleAddPlaceToDay}
             onShowJapaneseCard={setJapaneseCard}
+            navigationIntent={placesIntent}
           />
         )}
         {activeTab === 'external' && (

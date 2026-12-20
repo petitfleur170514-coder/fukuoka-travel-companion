@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Train,
   ArrowUpDown,
@@ -29,6 +29,12 @@ interface TransitHubProps {
   dataset: AppDataset;
   lang: LanguageMode;
   onShowJapaneseCard: (card: JapaneseCardData) => void;
+  navigationIntent?: {
+    subTab: 'route' | 'map' | 'passes';
+    fromStationId?: string;
+    toStationId?: string;
+    nonce: number;
+  } | null;
 }
 
 type TransitSubTab = 'route' | 'map' | 'passes';
@@ -37,6 +43,7 @@ export const TransitHub: React.FC<TransitHubProps> = ({
   dataset,
   lang,
   onShowJapaneseCard,
+  navigationIntent,
 }) => {
   const activeHotel = dataset.hotelsData.hotels.find(
     (h) => h.id === dataset.hotelsData.activeHotelId
@@ -58,6 +65,13 @@ export const TransitHub: React.FC<TransitHubProps> = ({
     lockers: false,
     luggage: false,
   });
+
+  useEffect(() => {
+    if (!navigationIntent) return;
+    setSubTab(navigationIntent.subTab);
+    if (navigationIntent.fromStationId) setFromStationId(navigationIntent.fromStationId);
+    if (navigationIntent.toStationId) setToStationId(navigationIntent.toStationId);
+  }, [navigationIntent]);
 
   const selectedStation =
     dataset.stations.find((s) => s.id === selectedStationId) ?? dataset.stations[0];

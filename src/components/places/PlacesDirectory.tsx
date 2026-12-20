@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   MapPin,
   Search,
@@ -39,6 +39,10 @@ interface PlacesDirectoryProps {
   lang: LanguageMode;
   onAddPlaceToItinerary: (placeId: string, dayId: string) => void;
   onShowJapaneseCard: (card: JapaneseCardData) => void;
+  navigationIntent?: {
+    query?: string;
+    nonce: number;
+  } | null;
 }
 
 export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
@@ -46,6 +50,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   lang,
   onAddPlaceToItinerary,
   onShowJapaneseCard,
+  navigationIntent,
 }) => {
   const [query, setQuery] = useState('');
   const [categoryFilter, setCategoryFilter] = useState<'all' | PlaceCategory>('all');
@@ -55,6 +60,16 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   const [selectedTags, setSelectedTags] = useState<PlaceTag[]>([]);
   const [targetDayId, setTargetDayId] = useState<string>(dataset.itinerary.days[0]?.id || 'day-1');
   const [justAddedId, setJustAddedId] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!navigationIntent) return;
+    setQuery(navigationIntent.query ?? '');
+    setCategoryFilter('all');
+    setNeighborhoodFilter('all');
+    setSourceFilter('all');
+    setPaymentFilter('all');
+    setSelectedTags([]);
+  }, [navigationIntent]);
 
   const filteredPlaces = useMemo(() => {
     const q = query.trim().toLowerCase();
