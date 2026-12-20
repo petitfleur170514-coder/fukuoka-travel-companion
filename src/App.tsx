@@ -47,9 +47,18 @@ const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>;
   { id: 'data', icon: Database, en: 'Data', zh: '資料管理' },
 ];
 
+const FONT_SCALES = [87.5, 100, 112.5, 125] as const;
+const FONT_SCALE_STORAGE_KEY = 'fukuoka_font_scale_v1';
+
 export default function App() {
   const [dataset, setDataset] = useState<AppDataset>(() => storageService.load());
   const [lang, setLang] = useState<LanguageMode>('bilingual');
+  const [fontScaleIdx, setFontScaleIdx] = useState<number>(() => {
+    if (typeof window === 'undefined') return 1;
+    const saved = Number(window.localStorage.getItem(FONT_SCALE_STORAGE_KEY));
+    const idx = FONT_SCALES.indexOf(saved as (typeof FONT_SCALES)[number]);
+    return idx === -1 ? 1 : idx;
+  });
   const [activeTab, setActiveTab] = useState<TabId>('itinerary');
   const [quickCaptureOpen, setQuickCaptureOpen] = useState(false);
   const [printOpen, setPrintOpen] = useState(false);
@@ -88,6 +97,16 @@ export default function App() {
   useEffect(() => {
     storageService.save(dataset);
   }, [dataset]);
+
+  useEffect(() => {
+    const scale = FONT_SCALES[fontScaleIdx] ?? 100;
+    document.documentElement.style.fontSize = `${scale}%`;
+    try {
+      window.localStorage.setItem(FONT_SCALE_STORAGE_KEY, String(scale));
+    } catch {
+      // ignore storage errors
+    }
+  }, [fontScaleIdx]);
 
   const activeHotel = dataset.hotelsData.hotels.find(
     (h) => h.id === dataset.hotelsData.activeHotelId
@@ -359,8 +378,39 @@ export default function App() {
             </div>
           </div>
 
-          {/* Right Controls: Language Mode Switcher + Quick Capture + Offline Snapshot */}
+          {/* Right Controls: Font Size + Language Mode Switcher + Quick Capture + Offline Snapshot */}
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+            {/* Global Font Size Zoom Controls (A- / 100% / A+) */}
+            <div
+              className="inline-flex items-center rounded-xl border border-slate-300 bg-slate-100 p-0.5 text-[11px] font-extrabold"
+              role="group"
+              aria-label={t('Font Size', '字體大小調整', lang)}
+            >
+              <button
+                onClick={() => setFontScaleIdx((i) => Math.max(0, i - 1))}
+                disabled={fontScaleIdx === 0}
+                className="rounded-lg px-2 py-1 text-slate-700 hover:bg-white hover:text-slate-950 disabled:opacity-35 transition"
+                title={t('Decrease font size', '縮小字體', lang)}
+              >
+                A-
+              </button>
+              <button
+                onClick={() => setFontScaleIdx(1)}
+                className="rounded-lg px-1.5 py-1 font-mono text-[10px] text-slate-600 hover:bg-white hover:text-slate-950 transition"
+                title={t('Reset font size to 100%', '重設為標準字體 (100%)', lang)}
+              >
+                {Math.round(FONT_SCALES[fontScaleIdx])}%
+              </button>
+              <button
+                onClick={() => setFontScaleIdx((i) => Math.min(FONT_SCALES.length - 1, i + 1))}
+                disabled={fontScaleIdx === FONT_SCALES.length - 1}
+                className="rounded-lg px-2 py-1 text-slate-700 hover:bg-white hover:text-slate-950 disabled:opacity-35 transition"
+                title={t('Increase font size', '放大字體', lang)}
+              >
+                A+
+              </button>
+            </div>
+
             {/* Persistent 3-Mode Bilingual Switcher */}
             <div
               className="inline-flex items-center rounded-xl border border-slate-300 bg-slate-100 p-0.5 text-[11px] font-extrabold"
