@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Train,
-  ArrowUpDown,
   CreditCard,
   Accessibility,
   Briefcase,
@@ -9,7 +8,6 @@ import {
   ExternalLink,
   MapPin,
   Building2,
-  Compass,
   Map as MapIcon,
   CarTaxiFront,
   CheckCircle2,
@@ -18,10 +16,10 @@ import {
 } from 'lucide-react';
 import type { AppDataset, LanguageMode } from '../../types';
 import { FukuokaTransitMap } from './FukuokaTransitMap';
+import { SmartRoutePlanner } from './SmartRoutePlanner';
 import { BilingualText } from '../common/BilingualText';
 import { SampleBadge } from '../common/SampleBadge';
 import { getLocalized, t } from '../../logic/i18n';
-import { findPointToPointRoute } from '../../logic/routeOptimizer';
 import { externalSourceService } from '../../services/externalSourceService';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 
@@ -55,16 +53,11 @@ export const TransitHub: React.FC<TransitHubProps> = ({
     activeHotel?.nearestStationId || 'st-hakata'
   );
 
-  // Route Finder state
+  // Route preset handoff from Map or Itinerary
   const [fromStationId, setFromStationId] = useState<string>('st-fukuoka-airport');
   const [toStationId, setToStationId] = useState<string>(
     activeHotel?.nearestStationId || 'st-hakata'
   );
-  const [practicalFilters, setPracticalFilters] = useState({
-    elevator: false,
-    lockers: false,
-    luggage: false,
-  });
 
   useEffect(() => {
     if (!navigationIntent) return;
@@ -86,60 +79,7 @@ export const TransitHub: React.FC<TransitHubProps> = ({
     [dataset.hotelsData.hotels, selectedStation]
   );
 
-  const activeRoute = useMemo(
-    () =>
-      findPointToPointRoute(
-        fromStationId,
-        toStationId,
-        dataset.transitLines,
-        dataset.stations
-      ),
-    [fromStationId, toStationId, dataset.transitLines, dataset.stations]
-  );
-
-  const quickRoutePresets = [
-    {
-      emoji: '✈️',
-      label: { en: 'Airport → Hotel', zh: '福岡機場 → 主飯店' },
-      from: 'st-fukuoka-airport',
-      to: activeHotel?.nearestStationId || 'st-hakata',
-    },
-    {
-      emoji: '⚔️',
-      label: { en: 'Hakata → Hita (AoT!)', zh: '博多 → 日田（巨人朝聖）' },
-      from: 'st-hakata',
-      to: 'st-hita',
-    },
-    {
-      emoji: '🛍️',
-      label: { en: 'Hakata → Canal City', zh: '博多 → 運河城／櫛田' },
-      from: 'st-hakata',
-      to: 'st-kushida-shrine',
-    },
-    {
-      emoji: '⛩️',
-      label: { en: 'Hakata → Dazaifu', zh: '博多 → 太宰府' },
-      from: 'st-hakata',
-      to: 'st-dazaifu',
-    },
-    {
-      emoji: '🗼',
-      label: { en: 'Tenjin → Fukuoka Tower', zh: '天神 → 福岡塔' },
-      from: 'st-tenjin',
-      to: 'st-tojinmachi',
-    },
-  ];
-
-  const swapStations = () => {
-    setFromStationId(toStationId);
-    setToStationId(fromStationId);
-  };
-
-  const filteredExits = (selectedStation?.exits ?? []).filter((ex) => {
-    if (practicalFilters.elevator && !ex.hasElevator) return false;
-    if (practicalFilters.luggage && !ex.luggageFriendly) return false;
-    return true;
-  });
+  const filteredExits = selectedStation?.exits ?? [];
 
   return (
     <div className="space-y-5">
@@ -151,7 +91,7 @@ export const TransitHub: React.FC<TransitHubProps> = ({
             MODULE B · FUKUOKA TRANSIT
           </span>
           <h2 className="mt-1.5 text-xl sm:text-2xl font-extrabold text-slate-900">
-            {t('Subway, Rail & Route Guide', '福岡地鐵・鐵路乘車指南', lang)}
+            {t('Smart Route Planner, Subway Map & Passes', '智能路線規劃・福岡地鐵地圖與票券指南', lang)}
           </h2>
         </div>
 
@@ -162,7 +102,7 @@ export const TransitHub: React.FC<TransitHubProps> = ({
         >
           {(
             [
-              ['route', Compass, t('Route Finder', '怎麼搭車', lang)],
+              ['route', Sparkles, t('Smart Planner', '智能規劃路線', lang)],
               ['map', MapIcon, t('Map & Stations', '路線圖／車站', lang)],
               ['passes', CreditCard, t('Tap & Passes', '刷卡／票券', lang)],
             ] as const
@@ -189,336 +129,17 @@ export const TransitHub: React.FC<TransitHubProps> = ({
       </div>
 
       {/* ================================================================= */}
-      {/* SUB-TAB 1: ROUTE FINDER (Mobile-First Vertical Transit Signage)   */}
+      {/* SUB-TAB 1: SMART MULTI-MODAL ROUTE PLANNER (ANY 2 PLACES!)        */}
       {/* ================================================================= */}
       {subTab === 'route' && (
         <div className="space-y-5">
-          {/* Quick Trip Route Chips */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 shadow-sm space-y-4">
-            <div>
-              <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">
-                {t('One-Tap Common Routes', '常用路線一鍵查詢', lang)}
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {quickRoutePresets.map((preset, idx) => {
-                  const isCurrent =
-                    fromStationId === preset.from && toStationId === preset.to;
-                  return (
-                    <button
-                      key={idx}
-                      onClick={() => {
-                        setFromStationId(preset.from);
-                        setToStationId(preset.to);
-                      }}
-                      className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-extrabold transition ${
-                        isCurrent
-                          ? 'border-orange-600 bg-orange-600 text-white shadow-xs'
-                          : 'border-slate-200 bg-slate-50 text-slate-800 hover:border-orange-400 hover:bg-orange-50'
-                      }`}
-                    >
-                      <span>{preset.emoji}</span>
-                      <span>{getLocalized(preset.label, lang)}</span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            {/* Clean Start / Swap / Destination Picker */}
-            <div className="grid sm:grid-cols-[1fr_auto_1fr] items-end gap-2.5">
-              <div>
-                <label className="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">
-                  {t('From (Departure Station)', '起點車站', lang)}
-                </label>
-                <select
-                  value={fromStationId}
-                  onChange={(e) => setFromStationId(e.target.value)}
-                  className="w-full rounded-xl border-2 border-slate-200 bg-slate-50 px-3 py-2.5 text-sm font-bold text-slate-900 focus:border-orange-500 focus:bg-white focus:outline-none"
-                >
-                  {dataset.stations.map((st) => (
-                    <option key={st.id} value={st.id}>
-                      [{st.codes[0]}] {st.name.zh} · {st.name.en} ({st.name.ja})
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <button
-                onClick={swapStations}
-                className="mx-auto flex h-10 w-10 items-center justify-center rounded-xl border border-slate-300 bg-white text-slate-700 hover:border-slate-900 hover:bg-slate-900 hover:text-white transition"
-                title={t('Swap start and destination', '起訖站互換', lang)}
-              >
-                <ArrowUpDown className="h-4 w-4" />
-              </button>
-
-              <div>
-                <label className="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">
-                  {t('To (Destination Station)', '終點車站', lang)}
-                </label>
-                <select
-                  value={toStationId}
-                  onChange={(e) => setToStationId(e.target.value)}
-                  className="w-full rounded-xl border-2 border-slate-200 bg-slate-50 px-3 py-2.5 text-sm font-bold text-slate-900 focus:border-orange-500 focus:bg-white focus:outline-none"
-                >
-                  {dataset.stations.map((st) => (
-                    <option key={st.id} value={st.id}>
-                      [{st.codes[0]}] {st.name.zh} · {st.name.en} ({st.name.ja})
-                    </option>
-                  ))}
-                </select>
-              </div>
-            </div>
-
-            {/* Toggleable Practical Tags */}
-            <div className="flex flex-wrap items-center gap-2 pt-1">
-              <span className="text-[11px] font-bold text-slate-500">
-                {t('Show hints:', '實用提醒：', lang)}
-              </span>
-              {(
-                [
-                  ['elevator', Accessibility, t('Elevator / Stroller', '電梯／推車', lang)],
-                  ['lockers', Lock, t('Coin Lockers', '置物櫃', lang)],
-                  ['luggage', Briefcase, t('Luggage Friendly', '大行李友善', lang)],
-                ] as const
-              ).map(([key, Icon, label]) => (
-                <button
-                  key={key}
-                  onClick={() =>
-                    setPracticalFilters((prev) => ({ ...prev, [key]: !prev[key] }))
-                  }
-                  className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold border transition ${
-                    practicalFilters[key]
-                      ? 'bg-slate-900 text-white border-slate-900'
-                      : 'bg-white text-slate-700 border-slate-200 hover:border-slate-400'
-                  }`}
-                >
-                  <Icon className="h-3.5 w-3.5" />
-                  {label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* Visual Vertical Step-by-Step Signage Card */}
-          {activeRoute && (
-            <div className="rounded-2xl border-2 border-slate-900 bg-white shadow-sm overflow-hidden">
-              {/* Summary Banner */}
-              <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-900 px-5 py-4 text-white">
-                <div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-orange-300">
-                    {activeRoute.isSameStation
-                      ? t('Walkable Same Station Area', '同站周邊步行可達', lang)
-                      : activeRoute.legs.length <= 1
-                        ? t('Direct Ride — No Transfers', '直達免轉乘', lang)
-                        : t('1 Easy Transfer', '轉乘 1 次', lang)}
-                  </p>
-                  <h3 className="text-lg sm:text-xl font-black mt-0.5">
-                    {getLocalized(activeRoute.fromStation.name, lang)} →{' '}
-                    {getLocalized(activeRoute.toStation.name, lang)}
-                  </h3>
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="rounded-xl bg-white/10 px-3.5 py-2 text-center">
-                    <p className="text-[10px] uppercase text-slate-300">
-                      {t('Total', '預估總時間', lang)}
-                    </p>
-                    <p className="text-lg font-black text-amber-400 signage-pill">
-                      ~{activeRoute.totalMinutes} min
-                    </p>
-                  </div>
-                  <button
-                    onClick={() =>
-                      onShowJapaneseCard({
-                        title: activeRoute.toStation.name,
-                        jaName: activeRoute.toStation.name.ja || activeRoute.toStation.name.en,
-                        stationNote: `${activeRoute.toStation.codes.join('/')} · ${
-                          activeRoute.recommendedExit || ''
-                        }`,
-                      })
-                    }
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-orange-600 px-3.5 py-2.5 text-xs font-extrabold text-white hover:bg-orange-500"
-                  >
-                    <CarTaxiFront className="h-4 w-4" />
-                    {t('JP Card', '日文站名卡', lang)}
-                  </button>
-                </div>
-              </div>
-
-              {/* Vertical Rail Timeline */}
-              <div className="p-5 space-y-4">
-                {activeRoute.isSameStation ? (
-                  <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-4 text-sm font-bold text-emerald-900">
-                    ✓{' '}
-                    {t(
-                      'Start and destination are at the same station hub — simply walk!',
-                      '起訖點為同一車站生活圈，直接步行即可抵達！',
-                      lang
-                    )}
-                  </div>
-                ) : (
-                  <div className="space-y-3">
-                    {activeRoute.legs.map((leg, i) => (
-                      <div key={i} className="space-y-3">
-                        {/* Transfer divider between leg 1 and leg 2 */}
-                        {i > 0 && (
-                          <div className="ml-4 flex items-center gap-2 rounded-xl border border-dashed border-amber-400 bg-amber-50 px-3.5 py-2 text-xs font-bold text-amber-900">
-                            <span>🔄</span>
-                            <span>
-                              {t(
-                                `Transfer at ${leg.fromStation.name.en} (Follow ${leg.line.name.en} signs, ~5 min walk)`,
-                                `於「${leg.fromStation.name.zh}」轉乘（跟隨 ${leg.line.name.zh} 指標，步行約 5 分鐘）`,
-                                lang
-                              )}
-                            </span>
-                          </div>
-                        )}
-
-                        <div className="flex gap-4">
-                          {/* Colored Vertical Transit Rail */}
-                          <div className="flex flex-col items-center pt-1">
-                            <span
-                              className="flex h-6 w-6 items-center justify-center rounded-full border-4 bg-white text-[10px] font-black"
-                              style={{ borderColor: leg.line.color }}
-                            />
-                            <div
-                              className="w-2 flex-1 rounded-full my-1 min-h-[68px]"
-                              style={{ backgroundColor: leg.line.color }}
-                            />
-                            <span
-                              className="flex h-6 w-6 items-center justify-center rounded-full text-white text-[10px] font-black"
-                              style={{ backgroundColor: leg.line.color }}
-                            >
-                              ✓
-                            </span>
-                          </div>
-
-                          {/* Leg Content */}
-                          <div className="flex-1 space-y-2 pb-1">
-                            {/* Boarding Station */}
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                              <div>
-                                <span className="font-mono text-xs font-extrabold rounded bg-slate-100 px-1.5 py-0.5 text-slate-700 mr-1.5">
-                                  {leg.fromStation.codes[0]}
-                                </span>
-                                <span className="text-sm sm:text-base font-extrabold text-slate-900">
-                                  {getLocalized(leg.fromStation.name, lang)}
-                                </span>
-                                <span className="ml-1.5 text-xs text-slate-500">
-                                  {leg.fromStation.name.ja}
-                                </span>
-                              </div>
-                              <span className="text-xs font-bold text-slate-500">
-                                {t('Board', '上車', lang)}
-                              </span>
-                            </div>
-
-                            {/* Line Signboard Box */}
-                            <div
-                              className="rounded-xl border-l-4 bg-slate-50 p-3 flex flex-wrap items-center justify-between gap-2"
-                              style={{ borderLeftColor: leg.line.color }}
-                            >
-                              <div className="space-y-0.5">
-                                <div className="flex flex-wrap items-center gap-1.5">
-                                  <span
-                                    className="rounded-md px-2 py-0.5 text-xs font-extrabold text-white"
-                                    style={{ backgroundColor: leg.line.color }}
-                                  >
-                                    {leg.line.code} · {getLocalized(leg.line.name, lang)}
-                                  </span>
-                                </div>
-                                <p className="text-xs font-bold text-slate-700 mt-1">
-                                  ➔ {getLocalized(leg.directionTerminus, lang)}
-                                  {leg.directionTerminus.ja && (
-                                    <span className="ml-1.5 text-slate-500 font-medium">
-                                      ({leg.directionTerminus.ja})
-                                    </span>
-                                  )}
-                                </p>
-                              </div>
-                              <div className="text-right">
-                                <p className="text-sm font-black text-slate-900">
-                                  {leg.stopCount} {t('stops', '站', lang)}
-                                </p>
-                                <p className="text-xs font-bold text-orange-700">
-                                  ~{leg.estimatedMinutes} min
-                                </p>
-                              </div>
-                            </div>
-
-                            {/* Arrival Station */}
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                              <div>
-                                <span className="font-mono text-xs font-extrabold rounded bg-slate-900 px-1.5 py-0.5 text-white mr-1.5">
-                                  {leg.toStation.codes[0]}
-                                </span>
-                                <span className="text-sm sm:text-base font-extrabold text-slate-900">
-                                  {getLocalized(leg.toStation.name, lang)}
-                                </span>
-                                <span className="ml-1.5 text-xs text-slate-500">
-                                  {leg.toStation.name.ja}
-                                </span>
-                              </div>
-                              <span className="text-xs font-bold text-emerald-700">
-                                {t('Get Off', '下車', lang)}
-                              </span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {/* Exit, Fare & Practical Hints Footer */}
-                <div className="grid sm:grid-cols-2 gap-3 border-t border-slate-200 pt-4 text-xs">
-                  <div className="rounded-xl bg-orange-50 border border-orange-200 p-3 space-y-1">
-                    <p className="font-extrabold text-orange-900">
-                      🚪 {t('Recommended Exit & Walk', '推薦出口與步行', lang)}
-                    </p>
-                    <p className="font-bold text-slate-900">
-                      {activeRoute.recommendedExit || 'Main Exit'} · ~{activeRoute.walkMinutes}{' '}
-                      min
-                    </p>
-                    {(practicalFilters.elevator ||
-                      practicalFilters.lockers ||
-                      practicalFilters.luggage) && (
-                      <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-bold">
-                        {practicalFilters.elevator && (
-                          <span className="rounded bg-white px-2 py-0.5 text-emerald-800 border border-emerald-200">
-                            {activeRoute.toStation.hasElevator ? '✓ Elevator' : '⚠ Limited Elevator'}
-                          </span>
-                        )}
-                        {practicalFilters.lockers && (
-                          <span className="rounded bg-white px-2 py-0.5 text-blue-800 border border-blue-200">
-                            {activeRoute.toStation.hasCoinLockers ? '✓ Lockers' : '⚠ Few Lockers'}
-                          </span>
-                        )}
-                        {practicalFilters.luggage && (
-                          <span className="rounded bg-white px-2 py-0.5 text-orange-800 border border-orange-200">
-                            {activeRoute.toStation.luggageFriendly ? '✓ Luggage OK' : '⚠ Stairs'}
-                          </span>
-                        )}
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="rounded-xl bg-slate-50 border border-slate-200 p-3 space-y-1">
-                    <p className="font-extrabold text-slate-900">
-                      💳 {t('Payment & Fare Tip', '車資與付款建議', lang)}
-                    </p>
-                    <p className="text-slate-700 font-semibold">
-                      {getLocalized(activeRoute.estimatedFareNote, lang)}
-                    </p>
-                    {activeRoute.toStation.transferNotes && (
-                      <p className="text-[11px] text-blue-800 pt-0.5">
-                        💡 {getLocalized(activeRoute.toStation.transferNotes, lang)}
-                      </p>
-                    )}
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
+          <SmartRoutePlanner
+            dataset={dataset}
+            lang={lang}
+            onShowJapaneseCard={onShowJapaneseCard}
+            presetFromStationId={fromStationId}
+            presetToStationId={toStationId}
+          />
 
           {/* Quick Teaser Card to jump to Map or Passes */}
           <div className="grid sm:grid-cols-2 gap-3">
@@ -542,10 +163,10 @@ export const TransitHub: React.FC<TransitHubProps> = ({
             >
               <div>
                 <p className="text-sm font-extrabold text-orange-950">
-                  💳 {t('Subway ¥640 Credit Card Cap vs. IC & Passes', '地鐵刷信用卡 ¥640 上限 vs. IC 卡與周遊券攻略', lang)}
+                  💳 {t('Subway ¥640 Credit Card Cap vs. JR & SUNQ Passes', '地鐵刷信用卡 ¥640 上限 vs. JR／SUNQ 周遊券攻略', lang)}
                 </p>
                 <p className="text-xs text-orange-800 mt-0.5">
-                  {t('Save money without buying paper day passes', '免買實體一日券的最省錢刷卡教學', lang)}
+                  {t('2026 verified pass prices & Golden Payment Rule', '2026 最新票價與最省錢刷卡教學', lang)}
                 </p>
               </div>
               <ChevronRight className="h-5 w-5 text-orange-500 shrink-0" />

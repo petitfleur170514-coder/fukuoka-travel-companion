@@ -40,7 +40,7 @@ type TabId = 'itinerary' | 'flights' | 'transit' | 'hotels' | 'places' | 'extern
 const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>; en: string; zh: string }[] = [
   { id: 'itinerary', icon: Calendar, en: 'Itinerary', zh: '行程規劃' },
   { id: 'flights', icon: Plane, en: 'Flights', zh: '航班退稅' },
-  { id: 'transit', icon: Train, en: 'Transit', zh: '地鐵交通' },
+  { id: 'transit', icon: Train, en: 'Smart Transit', zh: '智能交通' },
   { id: 'hotels', icon: Building2, en: 'Hotels', zh: '飯店訂房' },
   { id: 'places', icon: MapPin, en: 'Places', zh: '景點美食' },
   { id: 'external', icon: Globe, en: 'Platforms', zh: '外部平台' },

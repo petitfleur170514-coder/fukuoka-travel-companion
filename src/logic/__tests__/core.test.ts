@@ -5,6 +5,7 @@ import { analyzeDayDiagnostics } from '../diagnostics';
 import { calculateAccommodationTax } from '../taxCalculator';
 import { externalSourceService } from '../../services/externalSourceService';
 import { parsePlacesCsv, validateDataset } from '../../services/schemaValidator';
+import { getAllRouteEndpoints, planSmartRoute } from '../smartRoutePlanner';
 
 describe('Fukuoka Travel Companion — Core Logic & Services', () => {
   const dataset = getSeedDataset();
@@ -131,5 +132,31 @@ Ichiran Main Shop,一蘭拉麵總本店,一蘭 本社総本店,food,nakasu,st-na
     expect(places.length).toBe(1);
     expect(places[0].name.zh).toBe('一蘭拉麵總本店');
     expect(places[0].source.providerId).toBe('chictrip');
+  });
+
+  it('plans multi-modal smart routes for Airport->Hotel, Hotel->Hita AoT, and flags Cash-Only destinations', () => {
+    const endpoints = getAllRouteEndpoints(dataset);
+    const airport = endpoints.find((e) => e.id === 'ep-airport-intl')!;
+    const hotel = endpoints.find((e) => e.isActiveHotel)!;
+    const hitaAnnex = endpoints.find((e) => e.id === 'ep-place-place-hita-aot-annex')!;
+    const sofuren = endpoints.find((e) => e.id === 'ep-place-place-hita-sofuren')!;
+
+    // 3 travelers Airport -> Hotel recommends 3-person Taxi + Bus + Shuttle/Subway
+    const arrPlan = planSmartRoute(airport, hotel, dataset, 3);
+    expect(arrPlan.options.length).toBe(3);
+    expect(arrPlan.options[0].recommended).toBe(true);
+    expect(arrPlan.options[0].id).toBe('opt-airport-taxi');
+
+    // Hotel -> Hita AoT compares Car (w/ snow tires) + JR + SUNQ Bus
+    const hitaPlan = planSmartRoute(hotel, hitaAnnex, dataset, 3);
+    expect(hitaPlan.options.length).toBe(3);
+    expect(hitaPlan.options.some((o) => o.id === 'opt-fuk-hita-car')).toBe(true);
+    expect(hitaPlan.options.some((o) => o.id === 'opt-fuk-hita-jr')).toBe(true);
+    expect(hitaPlan.options.some((o) => o.id === 'opt-fuk-hita-bus')).toBe(true);
+
+    // Destination Sofuren automatically triggers CASH ONLY alert
+    const foodPlan = planSmartRoute(hitaAnnex, sofuren, dataset, 3);
+    expect(foodPlan.destinationPaymentAlert).toBeDefined();
+    expect(foodPlan.destinationPaymentAlert!.zh).toContain('僅收現金');
   });
 });
