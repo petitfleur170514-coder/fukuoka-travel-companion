@@ -144,6 +144,42 @@
     "supportsActivities": true
   },
   {
+    "id": "tabelog",
+    "name": {
+      "en": "Tabelog Reviews",
+      "zh": "Tabelog 日本食評"
+    },
+    "category": "planning",
+    "badgeColor": "#D97706",
+    "hostPatterns": ["tabelog.com"],
+    "searchUrlTemplate": "https://tabelog.com/fukuoka/rstLst/?sw={{query}}",
+    "homepageUrl": "https://tabelog.com/fukuoka/",
+    "description": {
+      "en": "Japan's #1 restaurant ratings, menus, photos & online reservations.",
+      "zh": "日本最具公信力的餐廳評分、實拍菜單與線上預約平台。"
+    },
+    "supportsHotels": false,
+    "supportsActivities": true
+  },
+  {
+    "id": "blog-reviews",
+    "name": {
+      "en": "Traveler Blogs & Reviews",
+      "zh": "網友食記・攻略文章"
+    },
+    "category": "planning",
+    "badgeColor": "#4F46E5",
+    "hostPatterns": ["dcard.tw", "ptt.cc", "pixnet.net", "letsgojp.com"],
+    "searchUrlTemplate": "https://www.google.com/search?q={{query}}+%E9%A3%9F%E8%A8%98+OR+%E5%BF%83%E5%BE%97+OR+%E6%94%BB%E7%95%A5",
+    "homepageUrl": "https://gofukuoka.jp/",
+    "description": {
+      "en": "Search real Taiwanese & Japanese traveler reviews, blog articles, Dcard & PTT guides.",
+      "zh": "一鍵搜尋台灣部落格、Dcard、PTT 與實訪攻略分享文章。"
+    },
+    "supportsHotels": true,
+    "supportsActivities": true
+  },
+  {
     "id": "google-maps",
     "name": {
       "en": "Google Maps",

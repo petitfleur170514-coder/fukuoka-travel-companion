@@ -11,6 +11,7 @@ import {
   CreditCard,
   Banknote,
   Smartphone,
+  BookOpen,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -392,6 +393,58 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                     <CarTaxiFront className="h-3.5 w-3.5" />
                     JP
                   </button>
+                </div>
+
+                {/* Curated Official Guides, Articles & Traveler Reviews */}
+                <div className="flex flex-wrap items-center gap-1 text-[10px]">
+                  <span className="inline-flex items-center gap-0.5 font-bold text-indigo-600 mr-0.5">
+                    <BookOpen className="h-3 w-3" />
+                    {t('Guides & Reviews:', '攻略／分享文章：', lang)}
+                  </span>
+                  {(place.externalLinks ?? [])
+                    .filter((lnk) => lnk.url)
+                    .map((lnk, idx) => (
+                      <a
+                        key={`${lnk.providerId}-${idx}`}
+                        href={lnk.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-0.5 rounded bg-indigo-50 border border-indigo-200 px-1.5 py-0.5 font-bold text-indigo-800 hover:bg-indigo-600 hover:text-white transition"
+                      >
+                        {lnk.label ? getLocalized(lnk.label, lang) : lnk.providerId}
+                        <ExternalLink className="h-2.5 w-2.5" />
+                      </a>
+                    ))}
+                  <a
+                    href={externalSourceService.buildSearchUrl(
+                      dataset.providers,
+                      'blog-reviews',
+                      (place.name.zh || place.name.en).split('（')[0].trim()
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-0.5 rounded bg-violet-50 border border-violet-200 px-1.5 py-0.5 font-bold text-violet-800 hover:bg-violet-600 hover:text-white transition"
+                  >
+                    {place.category === 'food'
+                      ? t('Food Blogs', '網友食記', lang)
+                      : t('Traveler Reviews', '心得／遊記', lang)}
+                    <ExternalLink className="h-2.5 w-2.5" />
+                  </a>
+                  {place.category === 'food' && (
+                    <a
+                      href={externalSourceService.buildSearchUrl(
+                        dataset.providers,
+                        'tabelog',
+                        (place.name.ja || place.name.en).split('（')[0].trim()
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-0.5 rounded bg-amber-50 border border-amber-200 px-1.5 py-0.5 font-bold text-amber-800 hover:bg-amber-600 hover:text-white transition"
+                    >
+                      ⭐ Tabelog
+                      <ExternalLink className="h-2.5 w-2.5" />
+                    </a>
+                  )}
                 </div>
 
                 {/* External Launchers (ChicTrip · Klook · KKday · Google Maps) */}

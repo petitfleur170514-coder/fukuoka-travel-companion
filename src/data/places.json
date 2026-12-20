@@ -49,7 +49,25 @@
     "paymentNote": {
       "en": "ANNEX ¥700 / Combined w/ Main Museum ¥1,000 (Under 18 Free; card & cash accepted, bring JPY cash just in case)",
       "zh": "門票 ¥700／雙館聯票 ¥1,000（未滿 18 歲免費；支援刷卡與現金，建議備日圓現金）"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://shingeki-hita.com/",
+        "label": {
+          "en": "AoT Hita Official Guide",
+          "zh": "進擊的巨人日田官網"
+        }
+      },
+      {
+        "providerId": "official",
+        "url": "https://www.oidehita.com/",
+        "label": {
+          "en": "Hita Tourism Guide",
+          "zh": "日田觀光官方攻略"
+        }
+      }
+    ]
   },
   {
     "id": "place-hita-aot-museum",
@@ -102,7 +120,17 @@
     "paymentNote": {
       "en": "Main Museum ¥500 / Combined w/ ANNEX ¥1,000 (Under 18 Free; roadside station accepts card & cash)",
       "zh": "門票 ¥500／雙館聯票 ¥1,000（未滿 18 歲免費；道之驛可刷卡與現金）"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://shingeki-hita.com/",
+        "label": {
+          "en": "AoT Hita Official Guide",
+          "zh": "進擊的巨人日田官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-hita-tree-on-hill",
@@ -153,7 +181,17 @@
     "paymentNote": {
       "en": "Free admission & parking",
       "zh": "免費參觀與停車"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.oidehita.com/",
+        "label": {
+          "en": "Hita Tourism Info",
+          "zh": "日田觀光資訊"
+        }
+      }
+    ]
   },
   {
     "id": "place-hita-forest-adventure",
@@ -205,7 +243,17 @@
     "paymentNote": {
       "en": "Online card prepayment / on-site cash (⚠️ Closed Dec–Feb winter)",
       "zh": "線上刷卡預約或現場現金（⚠️ 12–2 月冬季休業）"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://fa-okuhita.foret-aventure.jp/",
+        "label": {
+          "en": "Official Winter Schedule",
+          "zh": "官網營業日查詢"
+        }
+      }
+    ]
   },
   {
     "id": "place-hita-oyama-dam",
@@ -256,7 +304,17 @@
     "paymentNote": {
       "en": "Free open-air landmark & parking",
       "zh": "免費開放參觀與停車"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://shingeki-hita.com/",
+        "label": {
+          "en": "AoT Hita Statues Map",
+          "zh": "巨人銅像官方介紹"
+        }
+      }
+    ]
   },
   {
     "id": "place-hita-mameda-machi",
@@ -309,7 +367,17 @@
     "paymentNote": {
       "en": "Small Edo heritage shops & ice-cream stalls mostly prefer Cash (Senya / Kuncho accept cards)",
       "zh": "老街小吃與傳統小店多以現金為主（千屋／薰長酒造可刷卡，務必帶現金）"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.oidehita.com/",
+        "label": {
+          "en": "Mameda-machi Official Guide",
+          "zh": "豆田町官方散策攻略"
+        }
+      }
+    ]
   },
   {
     "id": "place-hita-sofuren",
@@ -361,7 +429,17 @@
     "paymentNote": {
       "en": "CASH ONLY at Main Shop & most Hita branches — bring JPY cash!",
       "zh": "⚠️ 總本店與多數日田分店「僅收現金」，務必備妥日圓現鈔！"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.sofuren.com/",
+        "label": {
+          "en": "Sofuren Official Site",
+          "zh": "想夫戀官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-mentaiju",
@@ -413,7 +491,17 @@
     "paymentNote": {
       "en": "Credit Card, IC Card, QR & Cash accepted",
       "zh": "可刷信用卡、交通 IC 卡、電子支付與現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.mentaiju.com/",
+        "label": {
+          "en": "Mentaiju Official & Booking",
+          "zh": "明太重官網／訂位"
+        }
+      }
+    ]
   },
   {
     "id": "place-uoden-seafood",
@@ -465,7 +553,8 @@
     "paymentNote": {
       "en": "Credit Card & Cash accepted",
       "zh": "可刷信用卡與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-kiwamiya-hamburg",
@@ -517,7 +606,8 @@
     "paymentNote": {
       "en": "Visa / Mastercard / JCB, IC Card & Cash accepted",
       "zh": "可刷主流信用卡、IC 卡與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-nikuichi-yakiniku",
@@ -569,7 +659,8 @@
     "paymentNote": {
       "en": "Credit Card & Cash accepted (Chinese tablet ordering)",
       "zh": "可刷信用卡與現金（中文平板點餐）"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-maedaya-motsunabe",
@@ -621,7 +712,8 @@
     "paymentNote": {
       "en": "Major Credit Cards & Cash accepted (some e-wallets unsupported)",
       "zh": "可刷主流信用卡與現金（部分電子錢包不支援）"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-amam-dacotan",
@@ -675,7 +767,8 @@
     "paymentNote": {
       "en": "Card / Cashless strongly preferred (sister shops like I’m donut? are Cashless Only!)",
       "zh": "可刷卡／無現金為主（姊妹店 I’m donut? 等多為「不收現金」無現金店！）"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-donki-biccamera",
@@ -728,7 +821,8 @@
     "paymentNote": {
       "en": "Credit Card, IC, Mobile Wallet & Cash accepted (Tax-Free)",
       "zh": "全館可刷卡、行動支付、IC 卡與現金（可辦退稅）"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-hakata-souvenir-market",
@@ -782,7 +876,8 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted across almost all stalls",
       "zh": "幾乎全櫃位皆可刷卡、刷交通 IC 卡與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-kushida-shrine",
@@ -833,7 +928,8 @@
     "paymentNote": {
       "en": "Free grounds; bring ¥5/¥100 coins for offerings & omikuji/charms (Cash Only)",
       "zh": "參拜免費；賽錢、抽籤與御守僅收現金（請備零錢）"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-ohori-park",
@@ -887,7 +983,17 @@
     "paymentNote": {
       "en": "Park free; Starbucks takes Card/IC; Japanese Garden admission (~¥250) Cash/IC",
       "zh": "公園免費；湖景星巴克可刷卡；日本庭園門票備現金／IC 卡"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.ohorikouen.jp/",
+        "label": {
+          "en": "Ohori Park Official",
+          "zh": "大濠公園官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-fukuoka-art-museum",
@@ -941,7 +1047,17 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted at ticket counter",
       "zh": "售票處支援刷卡、IC 卡與現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.fukuoka-art-museum.jp/",
+        "label": {
+          "en": "Art Museum Official",
+          "zh": "福岡市美術館官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-fukuoka-tower",
@@ -994,7 +1110,17 @@
     "paymentNote": {
       "en": "Admission ~¥800–¥1,000; Credit Card, IC & Cash accepted (Klook/KKday QR OK)",
       "zh": "門票可刷卡、IC 卡、現金或出示 Klook／KKday 電子票"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.fukuokatower.co.jp/",
+        "label": {
+          "en": "Fukuoka Tower Official",
+          "zh": "福岡塔官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-nakasu-yatai",
@@ -1046,7 +1172,17 @@
     "paymentNote": {
       "en": "~90% of Yatai stalls are CASH ONLY — bring ¥1,000 bills & coins!",
       "zh": "⚠️ 約 9 成屋台「僅收現金」！務必多備 ¥1,000 日圓鈔票與零錢"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://gofukuoka.jp/",
+        "label": {
+          "en": "Go Fukuoka Official Yatai Guide",
+          "zh": "福岡官方屋台指南"
+        }
+      }
+    ]
   },
   {
     "id": "place-shinshin-ramen",
@@ -1098,7 +1234,8 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted (varies slightly by branch)",
       "zh": "可刷卡、部分分店支援交通 IC 卡與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-motsunabe-rakutenchi",
@@ -1150,7 +1287,8 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted at KITTE / major branches",
       "zh": "KITTE 與主要分店皆可刷卡、IC 卡與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-fullfull-mentaiko",
@@ -1204,7 +1342,8 @@
     "paymentNote": {
       "en": "Credit Card, IC Card, e-money & Cash accepted",
       "zh": "可刷信用卡、交通 IC 卡、電子支付與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-fuk-coffee",
@@ -1256,7 +1395,8 @@
     "paymentNote": {
       "en": "100% CASHLESS ONLY — No cash accepted! Bring Credit Card or Suica/ICOCA",
       "zh": "⚠️ 全面無現金店（不收現金）！僅接受信用卡、IC 卡或行動支付"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-hakata-amu-city",
@@ -1310,7 +1450,17 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted mall-wide",
       "zh": "全館商場與餐廳支援刷卡、IC 卡與現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.jrhakatacity.com/",
+        "label": {
+          "en": "JR Hakata City Official",
+          "zh": "JR博多城官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-canal-city",
@@ -1364,7 +1514,17 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted (Ramen Stadium machines take IC/Cash)",
       "zh": "商場可刷卡；拉麵競技場部分食券機建議備 IC 卡或千元現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://canalcity.co.jp/",
+        "label": {
+          "en": "Canal City Official",
+          "zh": "博多運河城官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-tenjin-underground",
@@ -1418,7 +1578,17 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted in shops & bakeries",
       "zh": "地下街店家與甜點舖普遍可刷卡、IC 卡與現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.tenchika.com/",
+        "label": {
+          "en": "Tenjin Chikagai Official",
+          "zh": "天神地下街官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-one-fukuoka-parco",
@@ -1471,7 +1641,17 @@
     "paymentNote": {
       "en": "Credit Card, Mobile Wallet & Cash accepted",
       "zh": "全館支援刷卡、行動支付與現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://onefukuoka-building.jp/",
+        "label": {
+          "en": "ONE FUKUOKA Official",
+          "zh": "ONE FUKUOKA 官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-lalaport-fukuoka",
@@ -1524,7 +1704,17 @@
     "paymentNote": {
       "en": "Credit Card, IC Card & Cash accepted mall-wide",
       "zh": "全館商場與美食街皆可刷卡、IC 卡與現金"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://mitsui-shopping-park.com/lalaport/fukuoka/",
+        "label": {
+          "en": "LaLaport Fukuoka Official",
+          "zh": "LaLaport 福岡官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-dazaifu",
@@ -1577,7 +1767,17 @@
     "paymentNote": {
       "en": "Shrine free; street Umegae-mochi stalls & charms mostly CASH ONLY (Starbucks takes card)",
       "zh": "參拜免費；表參道現烤梅枝餅與御守多「僅收現金」（星巴克可刷卡）"
-    }
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.dazaifutenmangu.or.jp/",
+        "label": {
+          "en": "Dazaifu Tenmangu Official",
+          "zh": "太宰府天滿宮官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-yanagawa",
@@ -1629,7 +1829,8 @@
     "paymentNote": {
       "en": "Major unagi restaurants & boat tickets accept Card/Cash (bring cash for small snacks)",
       "zh": "大型鰻魚飯店與遊船窗口可刷卡／套票；路邊小點建議備現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-nanzoin",
@@ -1680,7 +1881,8 @@
     "paymentNote": {
       "en": "Small temple offerings / inner prayer room fee (~¥300) CASH ONLY",
       "zh": "寺院入場／祈福與香油錢「僅收現金」，請備零錢"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-yufuin",
@@ -1733,7 +1935,8 @@
     "paymentNote": {
       "en": "Many Yunotsubo street food stalls are CASH ONLY; cafes/big shops accept Card",
       "zh": "湯之坪街道小吃攤多「僅收現金」；大型名產店與咖啡廳可刷卡"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-itoshima",
@@ -1785,7 +1988,8 @@
     "paymentNote": {
       "en": "Most seaside cafes accept Credit Card & Cash (parking lots often cash-only)",
       "zh": "海景咖啡廳普遍可刷卡；部分停車場僅收現金硬幣"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-hakata-lockers-pharmacy",
@@ -1838,7 +2042,8 @@
     "paymentNote": {
       "en": "Lockers take IC Card / ¥100 coins; drugstores accept Credit Card & Cash",
       "zh": "置物櫃支援 IC 卡或百圓硬幣；藥妝店皆可刷卡與現金"
-    }
+    },
+    "externalLinks": []
   },
   {
     "id": "place-tempura-hirao",
@@ -1891,7 +2096,17 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.hirao-foods.net/",
+        "label": {
+          "en": "Hirao Official & Branches",
+          "zh": "平尾天婦羅官網／分店"
+        }
+      }
+    ]
   },
   {
     "id": "place-daichi-no-udon",
@@ -1944,7 +2159,17 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.daichinoudon.com/",
+        "label": {
+          "en": "Daichi Udon Official",
+          "zh": "大地のうどん官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-hakata-gomasabaya",
@@ -1999,7 +2224,8 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-gion-tetsunabe",
@@ -2054,7 +2280,8 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-torikawa-daijin",
@@ -2108,7 +2335,17 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://hakata-torikawa.com/",
+        "label": {
+          "en": "Torikawa Daijin Official",
+          "zh": "雞皮大臣官網"
+        }
+      }
+    ]
   },
   {
     "id": "place-hanamidori-mizutaki",
@@ -2161,7 +2398,17 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.hanamidori.net/",
+        "label": {
+          "en": "Hanamidori Official & Menu",
+          "zh": "華味鳥官網／訂位"
+        }
+      }
+    ]
   },
   {
     "id": "place-pain-stock-tenjin",
@@ -2216,7 +2463,8 @@
       "providerId": "chictrip",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-cafe-brasileiro",
@@ -2271,7 +2519,8 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-yanagibashi-market",
@@ -2326,7 +2575,8 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-tsunapaha-curry",
@@ -2379,7 +2629,8 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-kasanoya-dazaifu",
@@ -2433,7 +2684,8 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   },
   {
     "id": "place-hita-takaraya",
@@ -2486,6 +2738,7 @@
       "providerId": "manual",
       "lastVerifiedAt": "2026-12-20"
     },
-    "isSample": false
+    "isSample": false,
+    "externalLinks": []
   }
 ]

@@ -25,6 +25,8 @@ import {
   CarTaxiFront,
   ArrowUpRight,
   Info,
+  BookOpen,
+  ExternalLink,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -43,6 +45,7 @@ import {
 import { analyzeDayDiagnostics, getContextualSuggestions } from '../../logic/diagnostics';
 import { BilingualText } from '../common/BilingualText';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
+import { externalSourceService } from '../../services/externalSourceService';
 
 interface ItineraryOrganizerProps {
   dataset: AppDataset;
@@ -567,6 +570,54 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                                 <CarTaxiFront className="h-3 w-3" />
                                 JP
                               </button>
+
+                              {linkedPlace.externalLinks?.[0]?.url && (
+                                <a
+                                  href={linkedPlace.externalLinks[0].url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center gap-0.5 rounded-md bg-indigo-50 border border-indigo-200 px-2 py-0.5 text-[10px] font-bold text-indigo-800 hover:bg-indigo-600 hover:text-white transition"
+                                >
+                                  <BookOpen className="h-3 w-3" />
+                                  {linkedPlace.externalLinks[0].label
+                                    ? getLocalized(linkedPlace.externalLinks[0].label, lang)
+                                    : t('Official Guide', '官方攻略', lang)}
+                                  <ExternalLink className="h-2.5 w-2.5" />
+                                </a>
+                              )}
+
+                              <a
+                                href={externalSourceService.buildSearchUrl(
+                                  dataset.providers,
+                                  'blog-reviews',
+                                  (linkedPlace.name.zh || linkedPlace.name.en).split('（')[0].trim()
+                                )}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-0.5 rounded-md bg-violet-50 border border-violet-200 px-2 py-0.5 text-[10px] font-bold text-violet-800 hover:bg-violet-600 hover:text-white transition"
+                              >
+                                <BookOpen className="h-3 w-3" />
+                                {linkedPlace.category === 'food'
+                                  ? t('Food Blogs', '食記文章', lang)
+                                  : t('Reviews', '心得文章', lang)}
+                                <ExternalLink className="h-2.5 w-2.5" />
+                              </a>
+
+                              {linkedPlace.category === 'food' && (
+                                <a
+                                  href={externalSourceService.buildSearchUrl(
+                                    dataset.providers,
+                                    'tabelog',
+                                    (linkedPlace.name.ja || linkedPlace.name.en).split('（')[0].trim()
+                                  )}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center gap-0.5 rounded-md bg-amber-50 border border-amber-200 px-2 py-0.5 text-[10px] font-bold text-amber-800 hover:bg-amber-600 hover:text-white transition"
+                                >
+                                  ⭐ Tabelog
+                                  <ExternalLink className="h-2.5 w-2.5" />
+                                </a>
+                              )}
                             </div>
                           )}
 
