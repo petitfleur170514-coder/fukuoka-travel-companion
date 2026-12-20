@@ -86,6 +86,15 @@ export default function App() {
     query?: string;
     nonce: number;
   } | null>(null);
+  const [itineraryIntent, setItineraryIntent] = useState<{
+    dayId?: string;
+    nonce: number;
+  } | null>(null);
+
+  const navigateToItinerary = (dayId: string) => {
+    setItineraryIntent({ dayId, nonce: Date.now() });
+    setActiveTab('itinerary');
+  };
 
   const navigateToTransit = (
     subTab: 'route' | 'map' | 'passes',
@@ -523,6 +532,7 @@ export default function App() {
             onNavigateToTransit={navigateToTransit}
             onNavigateToPlaces={navigateToPlaces}
             onNavigateToFlights={navigateToFlights}
+            navigationIntent={itineraryIntent}
           />
         )}
         {activeTab === 'flights' && (
@@ -560,6 +570,7 @@ export default function App() {
             lang={lang}
             onAddPlaceToItinerary={handleAddPlaceToDay}
             onShowJapaneseCard={setJapaneseCard}
+            onNavigateToItinerary={navigateToItinerary}
             navigationIntent={placesIntent}
           />
         )}
@@ -589,6 +600,8 @@ export default function App() {
             lang={lang}
             onToggleChecklist={handleToggleChecklist}
             onShowJapaneseCard={setJapaneseCard}
+            onAddPlaceToItinerary={handleAddPlaceToDay}
+            onNavigateToItinerary={navigateToItinerary}
             onNavigateToTransit={navigateToTransit}
             onNavigateToPlaces={navigateToPlaces}
           />

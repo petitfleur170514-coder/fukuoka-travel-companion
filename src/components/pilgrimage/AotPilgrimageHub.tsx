@@ -18,10 +18,11 @@ import {
   ShoppingBag,
   Compass,
 } from 'lucide-react';
-import type { AppDataset, LanguageMode, LocalizedText } from '../../types';
+import type { AppDataset, LanguageMode, LocalizedText, TimeSlot } from '../../types';
 import { getLocalized, t } from '../../logic/i18n';
 import { externalSourceService } from '../../services/externalSourceService';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
+import { AddToItineraryPicker } from '../common/AddToItineraryPicker';
 
 interface AotCharacterSlide {
   id: string;
@@ -184,6 +185,8 @@ interface AotPilgrimageHubProps {
   lang: LanguageMode;
   onToggleChecklist: (stepId: string) => void;
   onShowJapaneseCard: (card: JapaneseCardData) => void;
+  onAddPlaceToItinerary: (placeId: string, dayId: string, slot?: TimeSlot) => void;
+  onNavigateToItinerary: (dayId: string) => void;
   onNavigateToTransit: (
     subTab: 'route' | 'map' | 'passes',
     fromStationId?: string,
@@ -197,6 +200,8 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
   lang,
   onToggleChecklist,
   onShowJapaneseCard,
+  onAddPlaceToItinerary,
+  onNavigateToItinerary,
   onNavigateToTransit,
   onNavigateToPlaces,
 }) => {
@@ -800,6 +805,16 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                           <ExternalLink className="h-2.5 w-2.5" />
                         </a>
                       </div>
+                      <div className="pt-1">
+                        <AddToItineraryPicker
+                          days={dataset.itinerary.days}
+                          lang={lang}
+                          defaultDayId={dataset.itinerary.days[1]?.id || 'day-2'}
+                          onAdd={(dayId, slot) => onAddPlaceToItinerary(place.id, dayId, slot)}
+                          onViewDay={onNavigateToItinerary}
+                          compact
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -889,6 +904,16 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                             <ExternalLink className="h-2.5 w-2.5" />
                           </a>
                         )}
+                      </div>
+                      <div className="pt-1">
+                        <AddToItineraryPicker
+                          days={dataset.itinerary.days}
+                          lang={lang}
+                          defaultDayId={dataset.itinerary.days[2]?.id || 'day-3'}
+                          onAdd={(dayId, slot) => onAddPlaceToItinerary(place.id, dayId, slot)}
+                          onViewDay={onNavigateToItinerary}
+                          compact
+                        />
                       </div>
                     </div>
                   </div>

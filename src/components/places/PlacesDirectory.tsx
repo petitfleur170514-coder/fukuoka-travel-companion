@@ -3,11 +3,9 @@ import {
   MapPin,
   Search,
   Clock,
-  PlusCircle,
   ExternalLink,
   CarTaxiFront,
   CalendarCheck,
-  Check,
   CreditCard,
   Banknote,
   Smartphone,
@@ -21,9 +19,11 @@ import type {
   Place,
   PlaceCategory,
   PlaceTag,
+  TimeSlot,
 } from '../../types';
 import { BilingualText } from '../common/BilingualText';
 import { SampleBadge } from '../common/SampleBadge';
+import { AddToItineraryPicker } from '../common/AddToItineraryPicker';
 import {
   CATEGORY_LABELS,
   DAY_NAMES,
@@ -38,8 +38,9 @@ import type { JapaneseCardData } from '../common/JapaneseCardModal';
 interface PlacesDirectoryProps {
   dataset: AppDataset;
   lang: LanguageMode;
-  onAddPlaceToItinerary: (placeId: string, dayId: string) => void;
+  onAddPlaceToItinerary: (placeId: string, dayId: string, slot?: TimeSlot) => void;
   onShowJapaneseCard: (card: JapaneseCardData) => void;
+  onNavigateToItinerary?: (dayId: string) => void;
   navigationIntent?: {
     query?: string;
     nonce: number;
@@ -51,6 +52,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   lang,
   onAddPlaceToItinerary,
   onShowJapaneseCard,
+  onNavigateToItinerary,
   navigationIntent,
 }) => {
   const [query, setQuery] = useState('');
@@ -60,7 +62,6 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
   const [paymentFilter, setPaymentFilter] = useState<'all' | PaymentAcceptance>('all');
   const [selectedTags, setSelectedTags] = useState<PlaceTag[]>([]);
   const [targetDayId, setTargetDayId] = useState<string>(dataset.itinerary.days[0]?.id || 'day-1');
-  const [justAddedId, setJustAddedId] = useState<string | null>(null);
 
   useEffect(() => {
     if (!navigationIntent) return;
@@ -95,10 +96,9 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
       prev.includes(tg) ? prev.filter((x) => x !== tg) : [...prev, tg]
     );
 
-  const handleAdd = (place: Place) => {
-    onAddPlaceToItinerary(place.id, targetDayId);
-    setJustAddedId(place.id);
-    setTimeout(() => setJustAddedId(null), 1600);
+  const handleAdd = (place: Place, dayId: string, slot: TimeSlot) => {
+    setTargetDayId(dayId);
+    onAddPlaceToItinerary(place.id, dayId, slot);
   };
 
   const buildSocialQuery = (place: Place) => {
@@ -215,7 +215,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
 
           <div className="flex items-center gap-2 text-xs">
             <span className="font-bold text-slate-500">
-              {t('Quick-add target:', '一鍵加入至：', lang)}
+              {t('Default Day:', '預設天數：', lang)}
             </span>
             <select
               value={targetDayId}
@@ -237,7 +237,6 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
         {filteredPlaces.map((place) => {
           const station = dataset.stations.find((s) => s.id === place.nearestStationId);
           const provider = dataset.providers.find((pr) => pr.id === place.source.providerId);
-          const added = justAddedId === place.id;
 
           return (
             <article
@@ -364,27 +363,16 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
 
               {/* Action Footer */}
               <div className="space-y-2 border-t border-slate-100 pt-3">
-                <div className="flex flex-wrap items-center gap-1.5">
-                  <button
-                    onClick={() => handleAdd(place)}
-                    className={`flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-extrabold transition ${
-                      added
-                        ? 'bg-emerald-600 text-white'
-                        : 'bg-orange-600 text-white hover:bg-orange-500'
-                    }`}
-                  >
-                    {added ? (
-                      <>
-                        <Check className="h-3.5 w-3.5" />
-                        {t('Added to Day!', '已加入行程！', lang)}
-                      </>
-                    ) : (
-                      <>
-                        <PlusCircle className="h-3.5 w-3.5" />
-                        {t('Add to Itinerary', '加入行程', lang)}
-                      </>
-                    )}
-                  </button>
+                <div className="flex items-start gap-1.5">
+                  <div className="flex-1 min-w-0">
+                    <AddToItineraryPicker
+                      days={dataset.itinerary.days}
+                      lang={lang}
+                      defaultDayId={targetDayId}
+                      onAdd={(dayId, slot) => handleAdd(place, dayId, slot)}
+                      onViewDay={onNavigateToItinerary}
+                    />
+                  </div>
                   <button
                     onClick={() =>
                       onShowJapaneseCard({
@@ -396,7 +384,7 @@ export const PlacesDirectory: React.FC<PlacesDirectoryProps> = ({
                           : undefined,
                       })
                     }
-                    className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800 hover:bg-slate-900 hover:text-white transition"
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800 hover:bg-slate-900 hover:text-white transition shrink-0"
                     title="Show Japanese Taxi Card"
                   >
                     <CarTaxiFront className="h-3.5 w-3.5" />

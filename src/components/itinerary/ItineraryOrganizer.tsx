@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Calendar,
   Sparkles,
@@ -62,6 +62,10 @@ interface ItineraryOrganizerProps {
   ) => void;
   onNavigateToPlaces: (query?: string) => void;
   onNavigateToFlights: () => void;
+  navigationIntent?: {
+    dayId?: string;
+    nonce: number;
+  } | null;
 }
 
 const SLOT_LABELS: Record<TimeSlot, { en: string; zh: string; badge: string }> = {
@@ -81,10 +85,17 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
   onNavigateToTransit,
   onNavigateToPlaces,
   onNavigateToFlights,
+  navigationIntent,
 }) => {
   const [selectedDayId, setSelectedDayId] = useState<string>(
     dataset.itinerary.days[0]?.id || 'day-1'
   );
+
+  useEffect(() => {
+    if (navigationIntent?.dayId) {
+      setSelectedDayId(navigationIntent.dayId);
+    }
+  }, [navigationIntent]);
   const [dragState, setDragState] = useState<{ dayId: string; itemId: string } | null>(null);
   const [diffPreview, setDiffPreview] = useState<RouteOptimizationDiff | null>(null);
   const [undoSnapshot, setUndoSnapshot] = useState<{
