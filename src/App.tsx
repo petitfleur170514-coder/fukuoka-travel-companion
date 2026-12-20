@@ -10,6 +10,7 @@ import {
   ClipboardPaste,
   Printer,
   Languages,
+  Swords,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -32,10 +33,19 @@ import { ItineraryOrganizer } from './components/itinerary/ItineraryOrganizer';
 import { ExternalHub } from './components/external/ExternalHub';
 import { QuickCaptureDrawer } from './components/external/QuickCaptureDrawer';
 import { DataManager } from './components/data-manager/DataManager';
+import { AotPilgrimageHub } from './components/pilgrimage/AotPilgrimageHub';
 import { JapaneseCardModal, type JapaneseCardData } from './components/common/JapaneseCardModal';
 import { PrintSnapshotView } from './components/common/PrintSnapshotView';
 
-type TabId = 'itinerary' | 'flights' | 'transit' | 'hotels' | 'places' | 'external' | 'data';
+type TabId =
+  | 'itinerary'
+  | 'flights'
+  | 'transit'
+  | 'hotels'
+  | 'places'
+  | 'external'
+  | 'data'
+  | 'pilgrimage';
 
 const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>; en: string; zh: string }[] = [
   { id: 'itinerary', icon: Calendar, en: 'Itinerary', zh: '行程規劃' },
@@ -45,6 +55,7 @@ const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>;
   { id: 'places', icon: MapPin, en: 'Places', zh: '景點美食' },
   { id: 'external', icon: Globe, en: 'Platforms', zh: '外部平台' },
   { id: 'data', icon: Database, en: 'Data', zh: '資料管理' },
+  { id: 'pilgrimage', icon: Swords, en: 'AoT Pilgrimage', zh: '巨人朝聖' },
 ];
 
 const FONT_SCALES = [87.5, 100, 112.5, 125] as const;
@@ -464,17 +475,32 @@ export default function App() {
           <div className="mx-auto max-w-7xl px-6 flex items-center gap-1 overflow-x-auto">
             {NAV_ITEMS.map(({ id, icon: Icon, en, zh }) => {
               const active = activeTab === id;
+              const isAot = id === 'pilgrimage';
               return (
                 <button
                   key={id}
                   onClick={() => setActiveTab(id)}
-                  className={`inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-xs font-extrabold transition shrink-0 ${
+                  className={`inline-flex items-center gap-2 border-b-2 px-3.5 py-2.5 text-xs font-extrabold transition shrink-0 ${
                     active
-                      ? 'border-orange-600 text-slate-950 bg-white'
-                      : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-white/60'
+                      ? isAot
+                        ? 'border-emerald-700 text-emerald-950 bg-emerald-50/70'
+                        : 'border-orange-600 text-slate-950 bg-white'
+                      : isAot
+                        ? 'border-transparent text-emerald-800 hover:text-emerald-950 hover:bg-emerald-50/50'
+                        : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-white/60'
                   }`}
                 >
-                  <Icon className={`h-4 w-4 ${active ? 'text-orange-600' : 'text-slate-400'}`} />
+                  <Icon
+                    className={`h-4 w-4 ${
+                      active
+                        ? isAot
+                          ? 'text-emerald-700'
+                          : 'text-orange-600'
+                        : isAot
+                          ? 'text-emerald-600'
+                          : 'text-slate-400'
+                    }`}
+                  />
                   <span>{t(en, zh, lang)}</span>
                 </button>
               );
@@ -557,23 +583,42 @@ export default function App() {
             onAddProvider={handleAddProvider}
           />
         )}
+        {activeTab === 'pilgrimage' && (
+          <AotPilgrimageHub
+            dataset={dataset}
+            lang={lang}
+            onToggleChecklist={handleToggleChecklist}
+            onShowJapaneseCard={setJapaneseCard}
+            onNavigateToTransit={navigateToTransit}
+            onNavigateToPlaces={navigateToPlaces}
+          />
+        )}
       </main>
 
       {/* Mobile-First Bottom Navigation Bar */}
       <nav className="fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur-md md:hidden no-print">
-        <div className="grid grid-cols-7">
+        <div className="grid grid-cols-8">
           {NAV_ITEMS.map(({ id, icon: Icon, en, zh }) => {
             const active = activeTab === id;
+            const isAot = id === 'pilgrimage';
             return (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
-                className={`flex flex-col items-center justify-center py-2 text-[10px] font-bold transition ${
-                  active ? 'text-orange-600' : 'text-slate-500'
+                className={`flex flex-col items-center justify-center py-2 text-[9px] font-bold transition ${
+                  active
+                    ? isAot
+                      ? 'text-emerald-700'
+                      : 'text-orange-600'
+                    : isAot
+                      ? 'text-emerald-700/80'
+                      : 'text-slate-500'
                 }`}
               >
                 <Icon className="h-4 w-4 mb-0.5" />
-                <span className="truncate max-w-full px-0.5">{lang === 'en' ? en : zh.slice(0, 2)}</span>
+                <span className="truncate max-w-full px-0.5">
+                  {lang === 'en' ? (isAot ? 'AoT' : en.split(' ')[0]) : zh.slice(0, 2)}
+                </span>
               </button>
             );
           })}
