@@ -175,6 +175,356 @@
     "isSample": false
   },
   {
+    "id": "place-hita-mameda-machi",
+    "name": {
+      "en": "Mameda-machi Old Town & Kuncho Sake Brewery (Little Kyoto of Kyushu)",
+      "zh": "日田豆田町老街・薰長酒造・日田まぶし千屋（九州小京都）",
+      "ja": "豆田町商店街・薫長酒造・日田まぶし千屋"
+    },
+    "description": {
+      "en": "Preserved Edo-period merchant street in Hita with white-walled storehouses, free sake tastings at 300-year-old Kuncho Brewery, famous Hita-mabushi eel rice (Senya), and soy sauce soft-serve. Late Jan kicks off Hita's winter Hina Doll festival!",
+      "zh": "江戶時代白壁老街「九州小京都」！必逛 300 年薰長酒造免費試飲與酒粕霜淇淋、百年名店「千屋」日田鰻魚飯三吃、日田醬油霜淇淋；1 月底起更有冬季女兒節古董人偶展。"
+    },
+    "address": {
+      "en": "Mamedamachi, Hita, Oita",
+      "zh": "大分縣日田市豆田町",
+      "ja": "〒877-0005 大分県日田市豆田町"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "Hita Station (15 min walk / 5 min taxi)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:00",
+      "text": { "en": "Shops ~09:30–17:00 (Senya lunch 11:00–)", "zh": "老街店家約 09:30–17:00（千屋鰻魚飯 11:00 起）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "coffee-dessert", "family-friendly"],
+    "coords": { "lat": 33.3292, "lng": 130.9351 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-hita-sofuren",
+    "name": {
+      "en": "Sofuren Hita Yakisoba (Main / Oyama Branch — Isayama's High School Job!)",
+      "zh": "想夫戀 日田炒麵（總本店／大山店 — 諫山創高中打工聖地！）",
+      "ja": "想夫恋 総本店・大山店（日田焼きそば）"
+    },
+    "description": {
+      "en": "Originator of crispy griddle-seared Hita Yakisoba packed with crunchy bean sprouts & pork. Bonus AoT lore: Hajime Isayama worked part-time at the Oyama branch in high school and left his autograph inside!",
+      "zh": "日田靈魂 B 級美食元祖！把生麵煎到外焦脆內 Q 彈配大量爽脆豆芽菜。朝聖彩蛋：大山分店是《進擊的巨人》作者諫山創高中打工處，店內還留有親筆簽名！"
+    },
+    "address": {
+      "en": "416-1 Wakamiyamachi, Hita, Oita (Also Oyama Branch near AoT Museum)",
+      "zh": "大分縣日田市若宮町 416-1（大山店近巨人本館）",
+      "ja": "〒877-0024 大分県日田市若宮町416-1 想夫恋総本店"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "Car / Taxi from Hita or Oyama",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "11:00",
+      "close": "21:00",
+      "text": { "en": "11:00–21:00 (Verify Oyama branch hours)", "zh": "11:00–21:00（大山店營業時間請先核對）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.3106, "lng": 130.9410 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-mentaiju",
+    "name": {
+      "en": "Ganso Hakata Mentaiju (Fukuoka's #1 Mentaiko Rice Box)",
+      "zh": "元祖博多明太重（PTT/Dcard 網友第一名明太子料理）",
+      "ja": "元祖博多めんたい重 西中洲"
+    },
+    "description": {
+      "en": "Fukuoka's most iconic dining spot: a whole kelp-wrapped mentaiko over warm rice with custom spice sauce, plus rich mentaiko tsukemen dipping noodles. Opens 07:00 for early breakfast!",
+      "zh": "網友狂推福岡必吃天花板！整條昆布漬明太子鋪滿白飯淋秘製醬汁，招牌明太煮沾麵也超驚豔。早上 07:00 就營業，排早餐或先線上訂位最省時！"
+    },
+    "address": {
+      "en": "6-15 Nishinakasu, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區西中洲 6-15",
+      "ja": "〒810-0002 福岡県福岡市中央区西中洲6-15"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Exit 6 / Nakasu-Kawabata Exit 1",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "07:00",
+      "close": "22:30",
+      "text": { "en": "07:00–22:30 (Long queue; reserve online or go early!)", "zh": "07:00–22:30（排隊名店，強烈建議線上預約或吃早餐時段）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5912, "lng": 130.4044 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-uoden-seafood",
+    "name": {
+      "en": "Hakata Seafood Uoden (Viral Mentaiko, Ikura & Tamagoyaki Bowl)",
+      "zh": "博多海鮮 魚田（爆量明太子鮭魚卵玉子燒丼）",
+      "ja": "博多シーフード うお田"
+    },
+    "description": {
+      "en": "Social-media sensation serving an overflowing bowl topped with a whole mentaiko, thick fluffy tamagoyaki omelette, and glistening salmon roe (ikura).",
+      "zh": "Threads/Dcard 洗版名店！整條新鮮明太子橫跨厚實滑嫩玉子燒與爆量鮭魚卵，視覺與味覺雙重爆擊（建議提前候位／預約）。"
+    },
+    "address": {
+      "en": "Nakasu / Hakata area (Verify latest relocated address on Google Maps)",
+      "zh": "福岡市博多區中洲周邊（店家已搬遷，出發前請核對最新 Google 地圖位置）",
+      "ja": "福岡県福岡市博多区中洲 博多シーフードうお田"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-nakasu-kawabata",
+    "recommendedExit": "Exit 1",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "11:30",
+      "close": "15:00",
+      "text": { "en": "Lunch 11:30–15:00 (Verify live hours & queue rules)", "zh": "午餐為主 11:30–15:00（請核對最新營業時段與抽號規則）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5920, "lng": 130.4068 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-kiwamiya-hamburg",
+    "name": {
+      "en": "Kiwamiya Hamburg Steak (Fukuoka PARCO / Hakata)",
+      "zh": "極味屋漢堡排（天神 PARCO / 博多站）",
+      "ja": "極味や 福岡パルコ店・博多店"
+    },
+    "description": {
+      "en": "Cult-favorite Imari Wagyu beef hamburg steak seared tableside bite-by-bite on a personal sizzling lava stone. Tip: smoky—avoid wearing dry-clean-only coats!",
+      "zh": "台灣旅客到福岡必排神級伊萬里和牛漢堡排！用桌前熱石一口一口自己炙燒熟度，肉汁爆棚配無限續白飯（小提醒：油煙偏重，建議別穿難洗大衣）。"
+    },
+    "address": {
+      "en": "Fukuoka PARCO B1F, 2-11-1 Tenjin, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區天神 2-11-1 福岡 PARCO B1F（另有博多站店）",
+      "ja": "〒810-0001 福岡県福岡市中央区天神2-11-1 福岡パルコB1F"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Exit 7 (PARCO Direct)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "11:00",
+      "close": "22:00",
+      "text": { "en": "11:00–22:00 (Queue 30–60 min; go off-peak ~15:00)", "zh": "11:00–22:00（尖峰排 30–60 分，建議下午茶冷門時段吃）" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5912, "lng": 130.3988 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-nikuichi-yakiniku",
+    "name": {
+      "en": "Yakiniku Nikuichi (Top CP-Value Kuroge Wagyu BBQ — Hakata / Yakuin)",
+      "zh": "藥院燒肉 Nikuichi（博多店／藥院店 — 網友狂推高 CP 和牛燒肉）",
+      "ja": "薬院焼肉 NIKUICHI 博多店・薬院店"
+    },
+    "description": {
+      "en": "PTT/Dcard #1 Wagyu yakiniku pick! Order the 7-cut Kuroge Wagyu platter at shockingly friendly prices with Chinese tablet ordering. BOOK WEEKS AHEAD!",
+      "zh": "PTT/Dcard 口碑第一神級黑毛和牛燒肉！必點「特選和牛七種拼盤」，有中文平板點餐對旅客超友善。務必提前數週網路訂位，現場幾乎吃不到！"
+    },
+    "address": {
+      "en": "1-2-18 Hakataeki Minami, Hakata-ku, Fukuoka (Also Yakuin Main Shop)",
+      "zh": "福岡市博多區博多站南 1-2-18（另有藥院本店）",
+      "ja": "〒812-0016 福岡県福岡市博多区博多駅南1-2-18 薬院焼肉NIKUICHI博多店"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Chikushi Exit",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "17:00",
+      "close": "24:00",
+      "text": { "en": "17:00–24:00 (Advance online reservation strongly required!)", "zh": "17:00–24:00（極熱門，強烈建議提前 2–4 週訂位！）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5872, "lng": 130.4220 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-maedaya-motsunabe",
+    "name": {
+      "en": "Hakata Motsunabe Maedaya (BTS & Local Favorite Miso Hotpot)",
+      "zh": "博多牛腸鍋 前田屋（總本店／博多店 — 網友評選必吃味噌牛腸鍋）",
+      "ja": "博多もつ鍋 前田屋 総本店・博多店"
+    },
+    "description": {
+      "en": "Acclaimed miso motsunabe loved by celebrities and locals alike—ultra-clean plump beef offal with zero gaminess, rich garlic-miso soup, and fresh Hakata sesame mackerel (goma-saba).",
+      "zh": "連名人都朝聖的超高分牛腸鍋！牛腸處理得乾淨 Q 彈完全無腥味，大推濃郁味噌湯底配胡麻鯖魚，最後加拉麵或煮雜炊必點（建議提前預約）。"
+    },
+    "address": {
+      "en": "2-9-20 Hakataeki Higashi, Hakata-ku, Fukuoka",
+      "zh": "福岡市博多區博多站東 2-9-20（另有中洲／大名店）",
+      "ja": "〒812-0013 福岡県福岡市博多区博多駅東2-9-20 博多もつ鍋前田屋"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Chikushi Exit",
+    "walkMinutes": 6,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "11:00",
+      "close": "23:00",
+      "text": { "en": "11:00–14:30 / 17:00–23:00 (Reserve online)", "zh": "11:00–14:30 / 17:00–23:00（建議線上預約）" }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": ["local-food", "rainy-day"],
+    "coords": { "lat": 33.5887, "lng": 130.4264 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-amam-dacotan",
+    "name": {
+      "en": "AMAM DACOTAN & REC COFFEE (Viral Bakery & Champion Coffee)",
+      "zh": "AMAM DACOTAN 魔法麵包店 & REC COFFEE 冠軍精品咖啡",
+      "ja": "アマムダコタン六本松・REC COFFEE天神"
+    },
+    "description": {
+      "en": "Two Fukuoka cafe-culture legends: AMAM DACOTAN (fairy-tale artisanal bakery that sparked Japan's cream-bun craze, near Ropponmatsu/Ohori) and REC COFFEE (Japan Barista Champion specialty roaster in Tenjin & Hakata).",
+      "zh": "福岡咖啡甜點控朝聖組合！風靡全日本的童話森林麵包名店 AMAM DACOTAN（創始本店），以及日本咖啡師冠軍創立的 REC COFFEE（天神／博多皆有分店）。"
+    },
+    "address": {
+      "en": "Ropponmatsu / Tenjin, Chuo-ku, Fukuoka",
+      "zh": "福岡市中央區六本松 3-7-6（AMAM）／天神・博多（REC COFFEE）",
+      "ja": "〒810-0044 福岡県福岡市中央区六本松3-7-6 アマムダコタン"
+    },
+    "category": "food",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Nanakuma Ropponmatsu / Tenjin",
+    "walkMinutes": 8,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "openingHours": {
+      "open": "10:00",
+      "close": "18:00",
+      "text": { "en": "AMAM 10:00–18:00 (Closed Wed; sells out early) · REC 08:00–21:00", "zh": "AMAM 10:00–18:00（週三休、常提早售完）· REC 08:00–21:00" }
+    },
+    "closedDays": [3],
+    "reservationRequired": false,
+    "tags": ["coffee-dessert", "rainy-day"],
+    "coords": { "lat": 33.5784, "lng": 130.3761 },
+    "source": { "providerId": "chictrip", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-donki-biccamera",
+    "name": {
+      "en": "Don Quijote Tenjin / Nakasu (24H) & Bic Camera (Electronics / Cosmetics)",
+      "zh": "唐吉訶德 24H（天神本店／中洲店）& Bic Camera 家電藥妝",
+      "ja": "ドン・キホーテ福岡天神本店・中洲店 / ビックカメラ"
+    },
+    "description": {
+      "en": "Late-night shopping paradise: 24-hour Don Quijote for snacks, skincare & souvenirs, plus Bic Camera Tenjin/Hakata for Refa, Panasonic hair dryers & gadgets. Remember Post-Nov 2026 Airport Tax-Free Refund rules!",
+      "zh": "夜貓血拼必逛！24 小時營業的唐吉訶德掃藥妝零食，搭 Bic Camera 買 Refa、Panasonic 吹風機與 3C（別忘記 2026/11 後採機場退稅查驗制）。"
+    },
+    "address": {
+      "en": "1-20-17 Imaizumi, Chuo-ku, Fukuoka (Donki Tenjin) / 3-7-1 Nakasu (Donki Nakasu)",
+      "zh": "福岡市中央區今泉 1-20-17（唐吉訶德天神本店）／中洲 3-7-1（中洲店）",
+      "ja": "〒810-0021 福岡県福岡市中央区今泉1-20-17 ドン・キホーテ福岡天神本店"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Exit 1 / Nishitetsu Tenjin South",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 90,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "00:00",
+      "close": "23:59",
+      "text": { "en": "Donki 24 Hours · Bic Camera 10:00–21:00", "zh": "唐吉訶德 24 小時營業 · Bic Camera 10:00–21:00" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "night-view"],
+    "coords": { "lat": 33.5869, "lng": 130.3996 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
+    "id": "place-hakata-souvenir-market",
+    "name": {
+      "en": "Hakata Deitos Miyagemon & Hankyu B1F (Top 10 Souvenir Hunt)",
+      "zh": "博多伴手禮一條街（DEITOS 銘品藏・博多阪急 B1 必買掃貨）",
+      "ja": "博多デイトス みやげもん市場・博多阪急B1F"
+    },
+    "description": {
+      "en": "One-stop souvenir checklist: Hakata Torimon, Menbei mentaiko crackers, Kyushu-exclusive Amaou Strawberry Sugar Butter Tree, Kayanoya Dashi broth packs, Fukusaya Castella, and Chikushi Mochi!",
+      "zh": "一站買齊網友必買 Top 10：明月堂博多通饅頭、福太郎明太子仙貝、九州限定甘王草莓砂糖奶油樹、茅乃舍高湯包、福砂屋長崎蛋糕、如水庵筑紫麻糬！"
+    },
+    "address": {
+      "en": "1-1 Hakataeki Chuogai, Hakata-ku, Fukuoka (Inside Hakata Station)",
+      "zh": "福岡市博多區博多站中央街 1-1（博多站內 1F / B1F）",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1 博多デイトス"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Chikushi Exit / Central Concourse",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "openingHours": {
+      "open": "08:00",
+      "close": "21:00",
+      "text": { "en": "Deitos 08:00–21:00 · Hakata Hankyu 10:00–20:00", "zh": "DEITOS 08:00–21:00 · 博多阪急 10:00–20:00" }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": ["rainy-day", "tax-free", "local-food", "luggage-friendly"],
+    "coords": { "lat": 33.5901, "lng": 130.4216 },
+    "source": { "providerId": "manual", "lastVerifiedAt": "2026-12-20" },
+    "isSample": false
+  },
+  {
     "id": "place-kushida-shrine",
     "name": {
       "en": "Kushida Shrine",
