@@ -44,6 +44,7 @@ import { QuickCaptureDrawer } from './components/external/QuickCaptureDrawer';
 import { DataManager } from './components/data-manager/DataManager';
 import { AotPilgrimageHub } from './components/pilgrimage/AotPilgrimageHub';
 import { JournalHub } from './components/journal/JournalHub';
+import { PracticalToolkitHub } from './components/toolkit/PracticalToolkitHub';
 import { SyncModal } from './components/common/SyncModal';
 import { JapaneseCardModal, type JapaneseCardData } from './components/common/JapaneseCardModal';
 import { PrintSnapshotView } from './components/common/PrintSnapshotView';
@@ -55,6 +56,7 @@ type TabId =
   | 'hotels'
   | 'places'
   | 'external'
+  | 'toolkit'
   | 'journal'
   | 'data'
   | 'pilgrimage';
@@ -66,6 +68,7 @@ const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>;
   { id: 'hotels', icon: Building2, en: 'Hotels', zh: '飯店訂房' },
   { id: 'places', icon: MapPin, en: 'Places', zh: '景點美食' },
   { id: 'external', icon: Globe, en: 'Platforms', zh: '平台優惠' },
+  { id: 'toolkit', icon: Languages, en: 'JP & Suica', zh: '日文西瓜卡' },
   { id: 'journal', icon: NotebookPen, en: 'Journal', zh: '紀錄心得' },
   { id: 'data', icon: Database, en: 'Data', zh: '資料管理' },
   { id: 'pilgrimage', icon: Swords, en: 'AoT Pilgrimage', zh: '巨人朝聖' },
@@ -730,6 +733,13 @@ export default function App() {
             onOpenQuickCapture={() => setQuickCaptureOpen(true)}
             onUpdateExternalItem={handleUpdateExternal}
             onDeleteExternalItem={handleDeleteExternal}
+          />
+        )}
+        {activeTab === 'toolkit' && (
+          <PracticalToolkitHub
+            dataset={dataset}
+            lang={lang}
+            onShowJapaneseCard={setJapaneseCard}
           />
         )}
         {activeTab === 'journal' && (

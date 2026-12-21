@@ -386,9 +386,41 @@ export interface ShoppingCoupon {
   lastVerifiedAt: string;
 }
 
+export type JapanesePhraseCategory = 'hotel' | 'food' | 'transit' | 'shopping' | 'aot';
+
+export interface JapanesePhrase {
+  id: string;
+  category: JapanesePhraseCategory;
+  zh: string;
+  en: string;
+  ja: string;
+  kana: string;
+  romaji: string;
+  zhPronunciation: string;
+  note?: LocalizedText;
+}
+
+export interface SuicaGuideSection {
+  id: string;
+  title: LocalizedText;
+  badge: LocalizedText;
+  steps: LocalizedText[];
+  tip?: LocalizedText;
+}
+
+export interface SuicaGuide {
+  intro: LocalizedText;
+  fukuokaGoldenRule: LocalizedText;
+  sections: SuicaGuideSection[];
+  whereToUse: LocalizedText[];
+  cannotUseWarnings: LocalizedText[];
+}
+
 export interface GuidesDataset {
   groupCoordination?: GroupCoordinationGuide;
   shoppingCoupons?: ShoppingCoupon[];
+  suicaGuide?: SuicaGuide;
+  japanesePhrases?: JapanesePhrase[];
   arrivalSteps: WorkflowStep[];
   arrivalTransferOptions: {
     id: string;

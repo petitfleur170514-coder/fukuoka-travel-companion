@@ -1157,5 +1157,412 @@
       },
       "lastVerifiedAt": "2026-12-20"
     }
+  ],
+  "suicaGuide": {
+    "intro": {
+      "en": "Suica (JR East) works seamlessly across Fukuoka & Kyushu via Japan's nationwide IC Card inter-compatibility network—use it on Fukuoka Subway, JR Kyushu, Nishitetsu trains/buses, convenience stores, vending machines, and coin lockers!",
+      "zh": "西瓜卡（Suica）與九州在地的 Hayakaken（はやかけん）／SUGOCA／nimoca 全面全國互通！在福岡地鐵、JR 九州、西鐵電車與公車、超商、販賣機、置物櫃都能「嗶」一下秒過！"
+    },
+    "fukuokaGoldenRule": {
+      "en": "Fukuoka Pro Tip: On Fukuoka City Subway (Kuko / Hakozaki / Nanakuma), tap a contactless CREDIT CARD for the automatic ¥640/day cap (Suica has NO daily cap on subway!). Use Apple Pay Suica / IC Card for JR trains, Nishitetsu buses/Dazaifu, 7-Eleven/Lawson, vending machines & coin lockers!",
+      "zh": "🏆 福岡黃金搭配法：搭「福岡市營地鐵（空港／箱崎／七隈線）」請刷感應信用卡享單日 ¥640 上限（刷西瓜卡沒有 ¥640 封頂！）；搭 JR、西鐵太宰府、公車、超商結帳、投販賣機與置物櫃，就用西瓜卡嗶一下超順手！"
+    },
+    "sections": [
+      {
+        "id": "suica-iphone-setup",
+        "title": {
+          "en": "1. iPhone Apple Pay Suica / ICOCA — Instant Setup & Card Top-Up (Best!)",
+          "zh": "1. iPhone Apple Pay 西瓜卡開卡與刷卡加值（最推薦！免排隊免押金）"
+        },
+        "badge": {
+          "en": "iPhone 8+ / Apple Watch",
+          "zh": "iPhone 最省事首選"
+        },
+        "steps": [
+          {
+            "en": "Open Apple Wallet → tap '+' → Transit Card → search 'Japan' → choose Suica (or ICOCA / PASMO). No Japanese app needed!",
+            "zh": "打開 iPhone 內建「錢包（Wallet）」→ 右上角「＋」→「交通卡」→ 搜尋「日本」→ 選擇「Suica（西瓜卡）」（免下載額外 App，免押金 ¥500！）。"
+          },
+          {
+            "en": "Enter initial top-up amount (min ¥1,000, max balance ¥20,000) and pay via Apple Pay using a Mastercard or JCB credit card.",
+            "zh": "輸入儲值金額（最低 ¥1,000，卡片餘額上限 ¥20,000），用 Apple Pay 綁定的台灣「Mastercard 或 JCB」信用卡秒儲值！"
+          },
+          {
+            "en": "Enable 'Express Transit Card' (Settings → Wallet & Apple Pay → Express Transit) so you can tap gates WITHOUT Face ID or waking the screen!",
+            "zh": "開啟「快速交通卡」（設定 → 錢包與 Apple Pay → 快速交通卡 → 選 Suica）：過閘門免解鎖、免 Face ID，甚至手機剛沒電也能靠備用電力刷出站！"
+          },
+          {
+            "en": "Top up anytime later: open Wallet → tap Suica → 'Add Money' (加值) → enter ¥1,000+ → Face ID confirm (10 seconds!).",
+            "zh": "旅途中餘額不夠隨時加值：打開錢包 → 點西瓜卡 → 按「加值」→ 輸入金額 → Face ID 驗證，10 秒即時入帳！"
+          }
+        ],
+        "tip": {
+          "en": "⚠️ Card Tip: Taiwan Mastercard & JCB cards (e.g. Fubon J / Cathay / E.SUN) have the highest success rate; Taiwan Visa cards frequently fail on Apple Pay Suica! Also avoid midnight maintenance (01:00–03:00 TST). Test ¥1,000 before flying!",
+          "zh": "⚠️ 刷卡避雷：台灣 Mastercard 與 JCB 卡成功率最高（如富邦 J 卡常有儲值回饋）；台灣 Visa 卡刷 Apple Pay 西瓜卡很容易失敗！另外避開凌晨 01:00–03:00（台灣時間）系統維護，建議出發前先在台灣試儲 ¥1,000！"
+        }
+      },
+      {
+        "id": "suica-android-physical",
+        "title": {
+          "en": "2. Android Users & Physical IC Cards in Fukuoka (Hayakaken / SUGOCA)",
+          "zh": "2. Android 手機與福岡購買實體交通卡（Hayakaken／SUGOCA）"
+        },
+        "badge": {
+          "en": "Android / Physical Card",
+          "zh": "Android 必看指南"
+        },
+        "steps": [
+          {
+            "en": "Non-Japanese Android phones lack Japan's FeliCa (Osaifu-Keitai) chip and CANNOT add Suica to Google Pay.",
+            "zh": "海外版 Android 手機（台灣買的三星／Pixel／小米等）沒有日本 FeliCa 晶片，無法綁定 Google Pay 西瓜卡，請改買實體卡或直接刷實體感應信用卡！"
+          },
+          {
+            "en": "Where to buy in Fukuoka: Buy a physical Hayakaken (福岡地鐵售票機) or SUGOCA (JR 博多站售票機) for ¥2,000 (¥500 refundable deposit + ¥1,500 usable balance). Works 100% identically to Suica nationwide!",
+            "zh": "在福岡哪裡買：直接在「福岡機場國內線地鐵站」或「博多站」自動售票機買福岡當地卡 Hayakaken（はやかけん）或 JR SUGOCA，¥2,000（含 ¥500 押金＋¥1,500 可用餘額），功能與西瓜卡 100% 互通！"
+          },
+          {
+            "en": "Already have an old physical Suica / ICOCA from Tokyo or Osaka? Bring it—it works directly in Fukuoka (valid for 10 years from last use)!",
+            "zh": "以前去東京／大阪留著的實體 Suica／ICOCA／PASMO 直接帶來福岡就能用（最後使用日起 10 年內有效）！"
+          }
+        ],
+        "tip": {
+          "en": "Physical IC cards can ONLY be topped up with JPY CASH—credit cards cannot top up physical Suica/Hayakaken/SUGOCA at station machines.",
+          "zh": "⚠️ 重要：所有「實體交通卡」在日本車站機台或超商加值「一律只能用日圓現鈔」，不能刷信用卡加值！"
+        }
+      },
+      {
+        "id": "suica-cash-topup",
+        "title": {
+          "en": "3. How to Top Up With JPY Cash (Station Machines, 7-Eleven ATM & Konbini)",
+          "zh": "3. 現金加值三招（車站售票機・7-Eleven ATM・超商櫃檯）"
+        },
+        "badge": {
+          "en": "Cash Top-Up (JPY)",
+          "zh": "日圓現金儲值教學"
+        },
+        "steps": [
+          {
+            "en": "Subway / JR Ticket Machine: Tap 'English / 中文' → 'Charge (チャージ)' → insert physical card (or place iPhone on tray reader if equipped) → choose ¥1,000/¥2,000/¥5,000 → insert JPY cash.",
+            "zh": "【地鐵／JR 售票機】點選「繁體中文」→「儲值（チャージ）」→ 插入實體卡（若機台有感應平台亦可放 iPhone）→ 選金額（¥1,000 起）→ 投入日圓現金即可！"
+          },
+          {
+            "en": "Convenience Store Register (7-Eleven / Lawson / FamilyMart): Tell cashier 'Chāji onegaishimasu (チャージお願いします)', say the amount (e.g. 'Sen-en' ¥1,000), tap your card/iPhone on the reader, and hand over cash!",
+            "zh": "【超商櫃檯最簡單】對店員說「チャージお願いします（Chāji onegaishimasu）」並比出要加值的日圓現鈔，將卡片或 iPhone 放上結帳感應區嗶一聲就完成！"
+          },
+          {
+            "en": "7-Eleven Seven Bank ATM: Tap 'Electronic Money Charge (電子マネーチャージ)' → place physical IC card or iPhone on the NFC reader pad → insert JPY bills (gives change automatically!).",
+            "zh": "【7-Eleven ATM】免開口！點螢幕「電子貨幣儲值」→ 將實體卡或 iPhone 放在感應區 → 投入日圓鈔票（會自動找零！）。"
+          }
+        ],
+        "tip": {
+          "en": "Pro Tip for leftover ¥10/¥100 coins: Convenience store registers & subway machines let you dump small coins to top up or pay down your Suica balance before flying home!",
+          "zh": "回台前清零錢神招：最後一天去機場前在超商或免稅店把西瓜卡餘額全部刷光（餘額不足可補刷信用卡或補現金），不留殘額！"
+        }
+      }
+    ],
+    "whereToUse": [
+      {
+        "en": "Fukuoka Subway, JR Kyushu local/rapid trains & Nishitetsu trains/buses (tap in & tap out)",
+        "zh": "福岡市營地鐵、JR 九州普通／快速列車、西鐵電車（往太宰府）與西鐵公車（上下車皆嗶卡）"
+      },
+      {
+        "en": "7-Eleven, Lawson, FamilyMart, drugstores & station bakeries",
+        "zh": "7-Eleven、Lawson、全家超商、藥妝店與車站伴手禮店"
+      },
+      {
+        "en": "Drink vending machines & Hakata/Tenjin station coin lockers (tap IC card instead of hunting ¥100 coins!)",
+        "zh": "路邊自動販賣機、博多／天神車站電子置物櫃（免找一堆 ¥100 硬幣！）"
+      },
+      {
+        "en": "Many Fukuoka chain restaurants, cafes & taxis (look for the IC logo)",
+        "zh": "多數連鎖餐廳、咖啡廳與支援電子支付的計程車"
+      }
+    ],
+    "cannotUseWarnings": [
+      {
+        "en": "Shinkansen & Limited Express (Yufuin no Mori / Sonic) require separate Limited Express tickets or JR Pass—never tap Suica alone for Shinkansen!",
+        "zh": "⚠️ 新幹線與 JR 特急（由布院之森、Sonic）不能單刷西瓜卡搭乘，須另購特急券或使用 JR Pass！"
+      },
+      {
+        "en": "Cash-only spots in our itinerary: Karato Market sushi & ¥400 Kanmon Ferry, Sofuren Hita Yakisoba, Nakasu Yatai stalls, and Fukuoka Hotel Accommodation Tax!",
+        "zh": "⚠️ 本趟僅收現金處無法刷西瓜卡：唐戶市場壽司＆¥400 關門汽船、想夫戀日田炒麵、中洲屋台、飯店現場住宿稅！"
+      }
+    ]
+  },
+  "japanesePhrases": [
+    {
+      "id": "jp-hotel-checkin",
+      "category": "hotel",
+      "zh": "你好，我要辦理入住，這是我的預約。",
+      "en": "Hello, I'd like to check in. Here is my reservation.",
+      "ja": "チェックインをお願いします。",
+      "kana": "ちぇっくいん を おねがいします。",
+      "romaji": "Chekku-in o onegaishimasu.",
+      "zhPronunciation": "切苦印 歐 歐內蓋以希馬斯"
+    },
+    {
+      "id": "jp-hotel-luggage",
+      "category": "hotel",
+      "zh": "請問可以先寄放行李嗎？（入住前／退房後）",
+      "en": "Could you hold our luggage before check-in / after check-out?",
+      "ja": "荷物を預かってもらえますか？",
+      "kana": "にもつ を あずかって もらえますか？",
+      "romaji": "Nimotsu o azukatte moraemasu ka?",
+      "zhPronunciation": "尼莫茲 歐 阿茲卡貼 莫拉A馬斯卡？",
+      "note": {
+        "en": "Essential on Day 7 checkout before heading to FUK at 16:15!",
+        "zh": "Day 7 退房寄放行李必備神句！"
+      }
+    },
+    {
+      "id": "jp-hotel-tax",
+      "category": "hotel",
+      "zh": "住宿稅可以刷卡付嗎？",
+      "en": "Can we pay the accommodation tax by credit card?",
+      "ja": "宿泊税はカードで払えますか？",
+      "kana": "しゅくはくぜい は かーど で はらえますか？",
+      "romaji": "Shukuhakuzei wa kādo de haraemasu ka?",
+      "zhPronunciation": "休苦哈苦賊 哇 卡多 德 哈拉A馬斯卡？"
+    },
+    {
+      "id": "jp-hotel-checkout",
+      "category": "hotel",
+      "zh": "我要辦理退房，謝謝你們的照顧。",
+      "en": "I'd like to check out. Thank you very much.",
+      "ja": "チェックアウトをお願いします。ありがとうございました。",
+      "kana": "ちぇっくあうと を おねがいします。",
+      "romaji": "Chekku-auto o onegaishimasu. Arigatou gozaimashita.",
+      "zhPronunciation": "切苦阿烏托 歐 歐內蓋以希馬斯"
+    },
+    {
+      "id": "jp-food-3pax",
+      "category": "food",
+      "zh": "我們有三位。（進餐廳比 3 根手指）",
+      "en": "Table for three, please.",
+      "ja": "三人です。",
+      "kana": "さんにん です。",
+      "romaji": "San-nin desu.",
+      "zhPronunciation": "三您 德斯"
+    },
+    {
+      "id": "jp-food-wait",
+      "category": "food",
+      "zh": "請問大概要等多久？",
+      "en": "About how long is the wait?",
+      "ja": "どのくらい待ちますか？",
+      "kana": "どのくらい まちますか？",
+      "romaji": "Dono kurai machimasu ka?",
+      "zhPronunciation": "多諾 苦來 媽七馬斯卡？"
+    },
+    {
+      "id": "jp-food-recommend",
+      "category": "food",
+      "zh": "請問推薦點什麼呢？",
+      "en": "What do you recommend?",
+      "ja": "おすすめは何ですか？",
+      "kana": "おすすめ は なんですか？",
+      "romaji": "Osusume wa nan desu ka?",
+      "zhPronunciation": "歐蘇蘇美 哇 南德斯卡？"
+    },
+    {
+      "id": "jp-food-this",
+      "category": "food",
+      "zh": "我要這個，請給我三份。（指菜單超好用！）",
+      "en": "Three of these, please.",
+      "ja": "これを三つください。",
+      "kana": "これ を みっつ ください。",
+      "romaji": "Kore o mittsu kudasai.",
+      "zhPronunciation": "口雷 歐 米茲 苦達賽（1份=Hitotsu / 2份=Futatsu / 3份=Mittsu）"
+    },
+    {
+      "id": "jp-food-card",
+      "category": "food",
+      "zh": "請問這裡可以刷信用卡嗎？",
+      "en": "Do you accept credit cards here?",
+      "ja": "クレジットカードは使えますか？",
+      "kana": "くれじっとかーど は つかえますか？",
+      "romaji": "Kurejitto kādo wa tsukaemasu ka?",
+      "zhPronunciation": "苦雷吉托卡多 哇 茲卡A馬斯卡？",
+      "note": {
+        "en": "Super useful at Hita / Mojiko / local Fukuoka restaurants!",
+        "zh": "問能不能刷卡最實用的一句！"
+      }
+    },
+    {
+      "id": "jp-food-check",
+      "category": "food",
+      "zh": "不好意思，我要結帳。",
+      "en": "Excuse me, check please.",
+      "ja": "すみません、お会計お願いします。",
+      "kana": "すみません、おかいけい おねがいします。",
+      "romaji": "Sumimasen, okaikei onegaishimasu.",
+      "zhPronunciation": "蘇米馬先，歐開K 歐內蓋以希馬斯"
+    },
+    {
+      "id": "jp-food-delicious",
+      "category": "food",
+      "zh": "非常好吃！謝謝款待！",
+      "en": "It was delicious! Thank you for the meal!",
+      "ja": "とても美味しかったです！ごちそうさまでした！",
+      "kana": "とても おいしかった です！ごちそうさま でした！",
+      "romaji": "Totemo oishikatta desu! Gochisousama deshita!",
+      "zhPronunciation": "托貼莫 歐以希卡塔 德斯！勾七搜撒媽 德希塔！"
+    },
+    {
+      "id": "jp-transit-charge",
+      "category": "transit",
+      "zh": "我要幫西瓜卡加值（1,000 日圓）。（超商櫃檯用）",
+      "en": "I'd like to charge (top up) my Suica with ¥1,000, please.",
+      "ja": "Suicaに千円チャージお願いします。",
+      "kana": "すいか に せんえん ちゃーじ おねがいします。",
+      "romaji": "Suica ni sen-en chāji onegaishimasu.",
+      "zhPronunciation": "蘇伊卡 尼 仙煙 恰吉 歐內蓋以希馬斯（¥2000=Nisen-en / ¥5000=Gosen-en）",
+      "note": {
+        "en": "Tap your card or iPhone on the register NFC pad right after saying this!",
+        "zh": "超商現金加值西瓜卡必備神句！"
+      }
+    },
+    {
+      "id": "jp-transit-fuk-intl",
+      "category": "transit",
+      "zh": "請載我們到福岡機場「國際線航廈 3 樓」！（搭計程車必講！）",
+      "en": "To Fukuoka Airport International Terminal 3F, please!",
+      "ja": "福岡空港の国際線ターミナル3階までお願いします。",
+      "kana": "ふくおかくうこう の こくさいせん たーみなる さんかい まで おねがいします。",
+      "romaji": "Fukuoka Kūkō no Kokusaisen Tāminaru sankai made onegaishimasu.",
+      "zhPronunciation": "福苦歐卡苦口 諾 口苦賽仙 塔米納魯 三開 馬德 歐內蓋以希馬斯",
+      "note": {
+        "en": "CRITICAL: Always emphasize 'Kokusaisen' (International), NOT Domestic!",
+        "zh": "⚠️ 2/3 回程搭計程車務必強調「Kokusaisen（國際線）」！"
+      }
+    },
+    {
+      "id": "jp-transit-where-station",
+      "category": "transit",
+      "zh": "請問往博多站的月台／巴士站在哪裡？",
+      "en": "Where is the platform / bus stop for Hakata Station?",
+      "ja": "博多駅行きの乗り場はどこですか？",
+      "kana": "はかたえき いき の のりば は どこですか？",
+      "romaji": "Hakata-eki iki no noriba wa doko desu ka?",
+      "zhPronunciation": "哈卡塔Aki 一ki 諾 諾里巴 哇 多口德斯卡？"
+    },
+    {
+      "id": "jp-transit-locker",
+      "category": "transit",
+      "zh": "請問哪裡有大型寄物櫃？",
+      "en": "Where are the large coin lockers?",
+      "ja": "大きいコインロッカーはどこにありますか？",
+      "kana": "おおきい こいんろっかー は どこに ありますか？",
+      "romaji": "Ōkii koin rokkā wa doko ni arimasu ka?",
+      "zhPronunciation": "歐歐ki 口印羅卡 哇 多口尼 阿里馬斯卡？"
+    },
+    {
+      "id": "jp-shop-taxfree",
+      "category": "shopping",
+      "zh": "請問可以辦理免稅嗎？",
+      "en": "Is tax-free shopping available here?",
+      "ja": "免税できますか？",
+      "kana": "めんぜい できますか？",
+      "romaji": "Menzei dekimasu ka?",
+      "zhPronunciation": "門賊 德ki馬斯卡？"
+    },
+    {
+      "id": "jp-shop-coupon",
+      "category": "shopping",
+      "zh": "我想使用這張優惠券。（出示唐吉訶德／Bic／松本清條碼）",
+      "en": "I'd like to use this coupon, please.",
+      "ja": "このクーポンを使いたいです。",
+      "kana": "この くーぽん を つかいたい です。",
+      "romaji": "Kono kūpon o tsukaitai desu.",
+      "zhPronunciation": "口諾 苦碰 歐 茲開泰 德斯"
+    },
+    {
+      "id": "jp-shop-bag",
+      "category": "shopping",
+      "zh": "不用塑膠袋，謝謝。（／請給我一個袋子）",
+      "en": "No bag needed, thank you. (/ One bag please: Fukuro o kudasai.)",
+      "ja": "袋はいりません。",
+      "kana": "ふくろ は いりません。",
+      "romaji": "Fukuro wa irimasen.",
+      "zhPronunciation": "福苦羅 哇 伊里馬先（要袋子：福苦羅 苦達賽）"
+    },
+    {
+      "id": "jp-shop-stock",
+      "category": "shopping",
+      "zh": "請問這個還有庫存／新的嗎？（指手機照片找商品超好用！）",
+      "en": "Do you have this item in stock?",
+      "ja": "これの在庫はありますか？",
+      "kana": "これ の ざいこ は ありますか？",
+      "romaji": "Kore no zaiko wa arimasu ka?",
+      "zhPronunciation": "口雷 諾 賽口 哇 阿里馬斯卡？"
+    },
+    {
+      "id": "jp-aot-combined-ticket",
+      "category": "aot",
+      "zh": "請給我三張進擊的巨人雙館聯票！（在 ANNEX 刷卡買 ¥1,000！）",
+      "en": "Three combined museum tickets, please! (Buy by card at ANNEX!)",
+      "ja": "共通券を三枚ください。",
+      "kana": "きょうつうけん を さんまい ください。",
+      "romaji": "Kyōtsūken o san-mai kudasai.",
+      "zhPronunciation": "kyo茲肯 歐 三買 苦達賽",
+      "note": {
+        "en": "Saves ¥200/person vs buying ANNEX & Main Museum separately!",
+        "zh": "第一站先在 ANNEX 講這句刷卡買 ¥1,000 雙館聯票最划算！"
+      }
+    },
+    {
+      "id": "jp-aot-photo",
+      "category": "aot",
+      "zh": "不好意思，請問可以幫我們三人拍張合照嗎？",
+      "en": "Excuse me, could you take a photo of the three of us?",
+      "ja": "すみません、写真を撮っていただけますか？",
+      "kana": "すみません、しゃしん を とって いただけますか？",
+      "romaji": "Sumimasen, shashin o totte itadakemasu ka?",
+      "zhPronunciation": "蘇米馬先，蝦新 歐 托貼 伊塔達K馬斯卡？",
+      "note": {
+        "en": "Must-use at Levi Statue & Oyama Dam Eren/Mikasa/Armin statues!",
+        "zh": "在日田站兵長銅像＆大山大壩請路人幫三人拍神照必備！"
+      }
+    },
+    {
+      "id": "jp-aot-merch",
+      "category": "aot",
+      "zh": "請問有進擊的巨人日田限定周邊嗎？",
+      "en": "Do you have Hita-exclusive Attack on Titan merchandise?",
+      "ja": "進撃の巨人の日田限定グッズはありますか？",
+      "kana": "しんげきのきょじん の ひた げんてい ぐっず は ありますか？",
+      "romaji": "Shingeki no Kyojin no Hita gentei guzzu wa arimasu ka?",
+      "zhPronunciation": "新給ki諾kyo金 諾 希塔 ゲン貼 谷茲 哇 阿里馬斯卡？"
+    },
+    {
+      "id": "jp-aot-taxi",
+      "category": "aot",
+      "zh": "請載我們到大山大壩（進擊的巨人銅像）與水邊之鄉大山。",
+      "en": "Please take us to Oyama Dam (AoT Statues) & Mizube-no-Sato Oyama.",
+      "ja": "大山ダムと水辺の郷おおやままでお願いします。",
+      "kana": "おおやまだむ と みずべのさと おおやま まで おねがいします。",
+      "romaji": "Ōyama Damu to Mizube-no-Sato Ōyama made onegaishimasu.",
+      "zhPronunciation": "歐歐亞媽達姆 托 米茲貝諾薩托 歐歐亞媽 馬德 歐內蓋以希馬斯"
+    },
+    {
+      "id": "jp-basic-excuseme",
+      "category": "food",
+      "zh": "萬用開場：不好意思／請問一下！",
+      "en": "Excuse me! (Universal polite opener)",
+      "ja": "すみません！",
+      "kana": "すみません！",
+      "romaji": "Sumimasen!",
+      "zhPronunciation": "蘇米馬先！"
+    },
+    {
+      "id": "jp-basic-thanks",
+      "category": "shopping",
+      "zh": "萬用致謝：非常謝謝您！",
+      "en": "Thank you very much!",
+      "ja": "ありがとうございます！",
+      "kana": "ありがとうございます！",
+      "romaji": "Arigatou gozaimasu!",
+      "zhPronunciation": "阿里嘎托 勾賽馬斯！"
+    }
   ]
 }

@@ -17,6 +17,7 @@ import {
 import type { AppDataset, LanguageMode } from '../../types';
 import { FukuokaTransitMap } from './FukuokaTransitMap';
 import { SmartRoutePlanner } from './SmartRoutePlanner';
+import { SuicaGuideSection } from '../toolkit/SuicaGuideSection';
 import { BilingualText } from '../common/BilingualText';
 import { SampleBadge } from '../common/SampleBadge';
 import { getLocalized, t } from '../../logic/i18n';
@@ -526,6 +527,15 @@ export const TransitHub: React.FC<TransitHubProps> = ({
               </div>
             ))}
           </div>
+
+          {/* Dedicated Suica / IC Card Setup & Top-Up Guide */}
+          {dataset.guides.suicaGuide && (
+            <SuicaGuideSection
+              guide={dataset.guides.suicaGuide}
+              lang={lang}
+              onShowJapaneseCard={onShowJapaneseCard}
+            />
+          )}
         </div>
       )}
     </div>
