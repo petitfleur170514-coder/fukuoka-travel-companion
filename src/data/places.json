@@ -282,7 +282,7 @@
     "id": "place-hita-oyama-dam",
     "name": {
       "en": "Oyama Dam (Eren, Mikasa & Armin Bronze Statues)",
-      "zh": "大山大壩（進擊的巨人 艾連・米卡莎・阿爾敏幼年銅像）",
+      "zh": "大山大壩／大山水壩（進擊的巨人 艾連・米卡莎・阿爾敏幼年銅像）",
       "ja": "大山ダム（進撃の巨人 エレン・ミカサ・アルミン少年期銅像）"
     },
     "description": {
@@ -3751,7 +3751,7 @@
     "id": "place-toriden-mizutaki",
     "name": {
       "en": "Hakata Mizutaki Toriden (Hakata Main Store)",
-      "zh": "博多水炊き とり田（博多本店 — 4.4★ 米其林推薦濃郁雞湯水炊鍋）",
+      "zh": "水炊き名店 鳥田（博多水炊き とり田 博多本店 — 4.4★ 米其林推薦濃郁雞湯水炊鍋）",
       "ja": "博多水炊き とり田 博多本店"
     },
     "description": {
@@ -3814,7 +3814,7 @@
     "id": "place-musashi-gyumabushi",
     "name": {
       "en": "Musashi — Kuroge Wagyu Hakata Gyu Mabushi",
-      "zh": "博多牛まぶし 武蔵（4.6★ 黑毛和牛牛排三吃丼・博多筑紫口 2 分）",
+      "zh": "武藏黑毛和牛 博多牛まぶし 武蔵（4.6★ 黑毛和牛牛排三吃丼・博多筑紫口 2 分）",
       "ja": "黒毛和牛 博多牛まぶし 武蔵"
     },
     "description": {

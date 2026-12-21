@@ -15,8 +15,8 @@
     "neighborhood": "hakata",
     "linkedDayId": "day-1",
     "pricePlaceholder": {
-      "en": "~NT$70–100 / ¥310 (Sample — Verify Live)",
-      "zh": "約 NT$70–100 / ¥310（範例參考 — 請查即時價格）"
+      "en": "¥380 IC/Credit Card · ¥400 Cash (~NT$80–90; Verify Live)",
+      "zh": "刷 IC 卡／信用卡 ¥380 · 現金 ¥400（約 NT$80–90；請查即時票價）"
     },
     "meetingPoint": {
       "en": "FUK International Terminal 1F Access Hall Bus Berths #2–3",
@@ -31,23 +31,23 @@
   {
     "id": "ext-japan-esim",
     "title": {
-      "en": "Japan 5G Unlimited / 10GB eSIM (SoftBank / Docomo, 5 Days)",
-      "zh": "日本 5G eSIM（SoftBank / Docomo 5 日方案）"
+      "en": "Japan 5G Unlimited / 10GB eSIM (SoftBank / Docomo, 7 Days — Jan 28–Feb 3)",
+      "zh": "日本 5G eSIM（SoftBank / Docomo 7 日方案・1/28–2/3）"
     },
     "itemType": "esim",
-    "status": "booked",
+    "status": "wishlist",
     "source": {
       "providerId": "kkday",
       "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=Japan+eSIM",
-      "lastVerifiedAt": "2026-12-20"
+      "lastVerifiedAt": "2026-12-21"
     },
     "linkedDayId": "day-1",
     "pricePlaceholder": {
-      "en": "~NT$260–420 (Sample — Verify Live)",
-      "zh": "約 NT$260–420（範例參考 — 請查即時價格）"
+      "en": "~NT$350–550 for 7 days (Sample — Verify Live)",
+      "zh": "7 日方案約 NT$350–550（範例參考 — 請查即時價格）"
     },
-    "cancellationDeadline": "2027-04-01",
-    "confirmationCode": "KK-ESIM-SAMPLE",
+    "cancellationDeadline": "2027-01-26",
+    "confirmationCode": "PENDING-ADD-ESIM",
     "notes": {
       "en": "Install QR code at home in Taiwan the night before flying; turn on Data Roaming upon landing at FUK.",
       "zh": "出發前一晚在台灣先安裝 eSIM，抵達福岡機場落地後再開啟漫遊即可。"
