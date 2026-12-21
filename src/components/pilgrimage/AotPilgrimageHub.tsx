@@ -342,7 +342,7 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
   const slides = useMemo(() => [...OFFICIAL_SLIDES, ...customSlides], [customSlides]);
   const [activeIdx, setActiveIdx] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
-  const [intervalSec, setIntervalSec] = useState<3 | 5 | 8>(5);
+  const [intervalSec, setIntervalSec] = useState<5 | 10 | 20 | 30>(20);
   const [imgErrorIds, setImgErrorIds] = useState<Record<string, boolean>>({});
   const [showAddPhoto, setShowAddPhoto] = useState(false);
   const [customTitle, setCustomTitle] = useState('');
@@ -646,13 +646,14 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                 </button>
                 <select
                   value={intervalSec}
-                  onChange={(e) => setIntervalSec(Number(e.target.value) as 3 | 5 | 8)}
+                  onChange={(e) => setIntervalSec(Number(e.target.value) as 5 | 10 | 20 | 30)}
                   aria-label="Rotation speed"
                   className="rounded-lg border border-white/20 bg-slate-900/90 px-2 py-1 text-[11px] font-bold text-slate-200"
                 >
-                  <option value={3}>3s</option>
                   <option value={5}>5s</option>
-                  <option value={8}>8s</option>
+                  <option value={10}>10s</option>
+                  <option value={20}>20s</option>
+                  <option value={30}>30s</option>
                 </select>
               </div>
             </div>
