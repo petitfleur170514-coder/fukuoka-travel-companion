@@ -439,7 +439,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 pb-20 md:pb-8">
+    <div className="min-h-screen flex flex-col cat-paw-page-bg text-slate-900 pb-20 md:pb-8">
       {/* Persistent Japanese Transit Signage Top Header */}
       <header className="sticky top-0 z-40 border-b-2 border-slate-900 bg-white/95 backdrop-blur-md no-print">
         {/* Thin Fukuoka 3-line subway color bar */}

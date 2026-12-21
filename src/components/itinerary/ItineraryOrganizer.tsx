@@ -373,23 +373,78 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
 
       {/* Official Path to Liberty Quick Hyperlinks & Packing Strip */}
       {dataset.guides.pathToLibertyLinks && dataset.guides.pathToLibertyLinks.length > 0 && (
-        <section className="rounded-2xl border border-indigo-200 bg-indigo-50/60 px-4 py-3 space-y-2">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span className="font-extrabold text-indigo-950">
-              📄 {t('Synced from "The Paths to Liberty" Doc — Key Hyperlinks & Packing:', '以《The Paths to Liberty》原檔為主 — 全部重要超連結與必帶提醒：', lang)}
+        <section className="relative overflow-hidden rounded-2xl border border-rose-200/80 bg-gradient-to-br from-rose-50/75 via-indigo-50/60 to-amber-50/50 cat-paw-banner-bg px-4 py-3.5 space-y-2.5 shadow-xs">
+          {/* Decorative soft cat paw watermarks in corners */}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 56 50"
+            className="pointer-events-none select-none absolute -right-2 -top-2 h-16 w-16 text-rose-400/20 rotate-12"
+            fill="currentColor"
+          >
+            <ellipse cx="12" cy="15" rx="4.8" ry="6.4" transform="rotate(-16 12 15)" />
+            <ellipse cx="22" cy="9.5" rx="4.6" ry="6.2" transform="rotate(-5 22 9.5)" />
+            <ellipse cx="34" cy="9.5" rx="4.6" ry="6.2" transform="rotate(5 34 9.5)" />
+            <ellipse cx="44" cy="15" rx="4.8" ry="6.4" transform="rotate(16 44 15)" />
+            <path d="M28 19c-7.5 0-14 6.2-13.5 12.2.4 4.8 4.4 7.3 8.4 6.7 2.2-.3 3.7-1.2 5.1-1.2s2.9.9 5.1 1.2c4 .6 8-1.9 8.4-6.7.5-6-6-12.2-13.5-12.2z" />
+          </svg>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 56 50"
+            className="pointer-events-none select-none absolute -left-2 -bottom-2 h-14 w-14 text-pink-400/15 -rotate-12"
+            fill="currentColor"
+          >
+            <ellipse cx="12" cy="15" rx="4.8" ry="6.4" transform="rotate(-16 12 15)" />
+            <ellipse cx="22" cy="9.5" rx="4.6" ry="6.2" transform="rotate(-5 22 9.5)" />
+            <ellipse cx="34" cy="9.5" rx="4.6" ry="6.2" transform="rotate(5 34 9.5)" />
+            <ellipse cx="44" cy="15" rx="4.8" ry="6.4" transform="rotate(16 44 15)" />
+            <path d="M28 19c-7.5 0-14 6.2-13.5 12.2.4 4.8 4.4 7.3 8.4 6.7 2.2-.3 3.7-1.2 5.1-1.2s2.9.9 5.1 1.2c4 .6 8-1.9 8.4-6.7.5-6-6-12.2-13.5-12.2z" />
+          </svg>
+
+          <div className="relative flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="inline-flex flex-wrap items-center gap-1.5 font-extrabold text-indigo-950">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/90 border border-rose-200 px-2.5 py-0.5 text-rose-950 shadow-2xs">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 56 50"
+                  className="h-4 w-4 text-rose-400 shrink-0"
+                  fill="currentColor"
+                >
+                  <ellipse cx="12" cy="15" rx="4.8" ry="6.4" transform="rotate(-16 12 15)" />
+                  <ellipse cx="22" cy="9.5" rx="4.6" ry="6.2" transform="rotate(-5 22 9.5)" />
+                  <ellipse cx="34" cy="9.5" rx="4.6" ry="6.2" transform="rotate(5 34 9.5)" />
+                  <ellipse cx="44" cy="15" rx="4.8" ry="6.4" transform="rotate(16 44 15)" />
+                  <path d="M28 19c-7.5 0-14 6.2-13.5 12.2.4 4.8 4.4 7.3 8.4 6.7 2.2-.3 3.7-1.2 5.1-1.2s2.9.9 5.1 1.2c4 .6 8-1.9 8.4-6.7.5-6-6-12.2-13.5-12.2z" />
+                </svg>
+                <span>Path to Liberty</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 56 50"
+                  className="h-4 w-4 text-rose-400 shrink-0"
+                  fill="currentColor"
+                >
+                  <ellipse cx="12" cy="15" rx="4.8" ry="6.4" transform="rotate(-16 12 15)" />
+                  <ellipse cx="22" cy="9.5" rx="4.6" ry="6.2" transform="rotate(-5 22 9.5)" />
+                  <ellipse cx="34" cy="9.5" rx="4.6" ry="6.2" transform="rotate(5 34 9.5)" />
+                  <ellipse cx="44" cy="15" rx="4.8" ry="6.4" transform="rotate(16 44 15)" />
+                  <path d="M28 19c-7.5 0-14 6.2-13.5 12.2.4 4.8 4.4 7.3 8.4 6.7 2.2-.3 3.7-1.2 5.1-1.2s2.9.9 5.1 1.2c4 .6 8-1.9 8.4-6.7.5-6-6-12.2-13.5-12.2z" />
+                </svg>
+              </span>
+              <span className="text-indigo-900">
+                {t('— Key Hyperlinks & Packing:', '— 全部重要超連結與必帶提醒：', lang)}
+              </span>
             </span>
-            <span className="rounded-full bg-amber-100 border border-amber-300 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-950">
+            <span className="rounded-full bg-amber-100/95 border border-amber-300 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-950">
               🎒 記得攜帶：調查兵團披風・拍照娃娃・資料夾（裝貼紙）・行充・行李秤（瑄）
             </span>
           </div>
-          <div className="flex flex-wrap gap-1.5">
+          <div className="relative flex flex-wrap gap-1.5">
             {dataset.guides.pathToLibertyLinks.map((lnk) => (
               <a
                 key={lnk.id}
                 href={lnk.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 rounded-lg border border-indigo-200 bg-white px-2.5 py-1 text-[11px] font-bold text-indigo-900 hover:bg-indigo-600 hover:text-white transition"
+                className="inline-flex items-center gap-1 rounded-lg border border-indigo-200/90 bg-white/95 px-2.5 py-1 text-[11px] font-bold text-indigo-900 hover:bg-indigo-600 hover:text-white transition"
               >
                 {getLocalized(lnk.label, lang)}
                 <ExternalLink className="h-3 w-3 shrink-0" />
