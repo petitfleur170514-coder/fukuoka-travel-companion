@@ -66,7 +66,8 @@ function speakWithWebSpeech(
     onEnd?.();
     return;
   }
-  if (!('speechSynthesis' in window)) {
+  const synth = window.speechSynthesis;
+  if (!synth) {
     onEnd?.();
     window.open(
       `https://translate.google.com/?sl=ja&tl=zh-TW&text=${encodeURIComponent(text)}&op=translate`,
@@ -76,7 +77,6 @@ function speakWithWebSpeech(
     return;
   }
 
-  const synth = window.speechSynthesis;
   const needsCancelDelay = synth.speaking || synth.pending;
   if (needsCancelDelay) {
     synth.cancel();
