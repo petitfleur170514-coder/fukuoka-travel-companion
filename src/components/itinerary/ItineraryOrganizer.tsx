@@ -371,6 +371,34 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
         </div>
       </div>
 
+      {/* Official Path to Liberty Quick Hyperlinks & Packing Strip */}
+      {dataset.guides.pathToLibertyLinks && dataset.guides.pathToLibertyLinks.length > 0 && (
+        <section className="rounded-2xl border border-indigo-200 bg-indigo-50/60 px-4 py-3 space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="font-extrabold text-indigo-950">
+              📄 {t('Synced from "The Paths to Liberty" Doc — Key Hyperlinks & Packing:', '以《The Paths to Liberty》原檔為主 — 全部重要超連結與必帶提醒：', lang)}
+            </span>
+            <span className="rounded-full bg-amber-100 border border-amber-300 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-950">
+              🎒 記得攜帶：調查兵團披風・拍照娃娃・資料夾（裝貼紙）・行充・行李秤（瑄）
+            </span>
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {dataset.guides.pathToLibertyLinks.map((lnk) => (
+              <a
+                key={lnk.id}
+                href={lnk.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg border border-indigo-200 bg-white px-2.5 py-1 text-[11px] font-bold text-indigo-900 hover:bg-indigo-600 hover:text-white transition"
+              >
+                {getLocalized(lnk.label, lang)}
+                <ExternalLink className="h-3 w-3 shrink-0" />
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Day Tabs (also drop targets for cross-day drag-and-drop!) */}
       <div className="flex gap-2 overflow-x-auto pb-1">
         {dataset.itinerary.days.map((day) => {

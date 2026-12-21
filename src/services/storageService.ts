@@ -132,6 +132,8 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         };
       });
 
+      const isOfficialDocSyncUpgrade = parsed.version !== seed.version;
+
       const merged: AppDataset = {
         ...seed,
         ...parsed,
@@ -148,18 +150,22 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
           hotels: mergeNewSeedIntoUser(parsed.hotelsData?.hotels, seed.hotelsData.hotels),
           stays: parsed.hotelsData?.stays ?? seed.hotelsData.stays,
         },
-        // CRITICAL: Always keep the user's customized itinerary intact!
-        itinerary: parsed.itinerary
-          ? {
-              ...seed.itinerary,
-              ...parsed.itinerary,
-              days:
-                Array.isArray(parsed.itinerary.days) && parsed.itinerary.days.length > 0
-                  ? parsed.itinerary.days
-                  : seed.itinerary.days,
-            }
-          : seed.itinerary,
-        // Keep latest static guide additions (e.g. coupons, group coordination)
+        // Keep user's customized itinerary on normal refreshes; refresh from Path to Liberty only when official doc version upgrades
+        itinerary:
+          !isOfficialDocSyncUpgrade && parsed.itinerary
+            ? {
+                ...seed.itinerary,
+                ...parsed.itinerary,
+                days:
+                  Array.isArray(parsed.itinerary.days) && parsed.itinerary.days.length > 0
+                    ? parsed.itinerary.days
+                    : seed.itinerary.days,
+              }
+            : {
+                ...seed.itinerary,
+                hotelId: parsed.hotelsData?.activeHotelId ?? seed.itinerary.hotelId,
+              },
+        // Keep latest static guide additions (e.g. coupons, Suica, JP phrases, Path to Liberty links)
         guides: {
           ...(parsed.guides ?? {}),
           ...seed.guides,
@@ -170,10 +176,12 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         journalEntries:
           Array.isArray(parsed.journalEntries) ? parsed.journalEntries : seed.journalEntries ?? [],
         sharedMemo:
-          typeof parsed.sharedMemo === 'string' ? parsed.sharedMemo : seed.sharedMemo ?? '',
+          typeof parsed.sharedMemo === 'string' && parsed.sharedMemo.trim()
+            ? parsed.sharedMemo
+            : seed.sharedMemo ?? '',
       };
 
-      if (migratedFromLegacy) {
+      if (migratedFromLegacy || isOfficialDocSyncUpgrade) {
         this.save(merged);
       }
 

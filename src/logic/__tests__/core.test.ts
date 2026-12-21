@@ -25,9 +25,22 @@ describe('Fukuoka Travel Companion — Core Logic & Services', () => {
     expect(result.warnings).toEqual([]);
   });
 
-  it('optimizes Day 3 zigzag route and reduces travel distance while preserving locked anchors', () => {
-    const day3 = dataset.itinerary.days.find((d) => d.id === 'day-3')!;
-    const diff = optimizeDayRoute(day3, dataset, activeHotel);
+  it('optimizes a Fukuoka city zigzag route and reduces travel distance while preserving locked anchors', () => {
+    const zigzagDay = {
+      id: 'day-zigzag-test',
+      dayNumber: 5,
+      date: '2027-02-01',
+      dayOfWeek: 1,
+      title: { en: 'Synthetic Zigzag Day', zh: '測試折返日' },
+      items: [
+        { id: 'z1', kind: 'place' as const, slot: 'morning' as const, startTime: '09:30', durationMin: 60, placeId: 'place-ohori-park' },
+        { id: 'z2', kind: 'place' as const, slot: 'morning' as const, startTime: '11:00', durationMin: 45, placeId: 'place-kushida-shrine' },
+        { id: 'z3', kind: 'place' as const, slot: 'afternoon' as const, startTime: '12:15', durationMin: 60, placeId: 'place-shinshin-ramen' },
+        { id: 'z4', kind: 'place' as const, slot: 'afternoon' as const, startTime: '13:45', durationMin: 90, placeId: 'place-one-fukuoka-parco' },
+        { id: 'z5', kind: 'place' as const, slot: 'evening' as const, startTime: '17:15', durationMin: 90, placeId: 'place-fukuoka-tower' },
+      ],
+    };
+    const diff = optimizeDayRoute(zigzagDay, dataset, activeHotel);
     expect(diff.changed).toBe(true);
     expect(diff.distanceAfterKm).toBeLessThan(diff.distanceBeforeKm);
     expect(diff.savedKm).toBeGreaterThan(0);
@@ -39,10 +52,21 @@ describe('Fukuoka Travel Companion — Core Logic & Services', () => {
     expect(diff1.afterOrder[0].locked).toBe(true);
   });
 
-  it('detects zigzag on Day 3 and closed-day conflict when a Monday-closed place is scheduled on Monday (Day 5)', () => {
-    const day3 = dataset.itinerary.days.find((d) => d.id === 'day-3')!;
-    const day3Warnings = analyzeDayDiagnostics(day3, dataset, activeHotel);
-    expect(day3Warnings.some((w) => w.type === 'zigzag')).toBe(true);
+  it('detects zigzag on a backtracking day and closed-day conflict when a Monday-closed place is scheduled on Monday (Day 5)', () => {
+    const zigzagDay = {
+      id: 'day-zigzag-test',
+      dayNumber: 5,
+      date: '2027-02-01',
+      dayOfWeek: 1,
+      title: { en: 'Synthetic Zigzag Day', zh: '測試折返日' },
+      items: [
+        { id: 'z1', kind: 'place' as const, slot: 'morning' as const, startTime: '09:30', durationMin: 60, placeId: 'place-ohori-park' },
+        { id: 'z2', kind: 'place' as const, slot: 'morning' as const, startTime: '11:00', durationMin: 45, placeId: 'place-kushida-shrine' },
+        { id: 'z3', kind: 'place' as const, slot: 'evening' as const, startTime: '17:15', durationMin: 90, placeId: 'place-fukuoka-tower' },
+      ],
+    };
+    const zigzagWarnings = analyzeDayDiagnostics(zigzagDay, dataset, activeHotel);
+    expect(zigzagWarnings.some((w) => w.type === 'zigzag')).toBe(true);
 
     const day5 = dataset.itinerary.days.find((d) => d.id === 'day-5')!; // Monday 2027-02-01 (dayOfWeek = 1)
     const modifiedDay5 = {

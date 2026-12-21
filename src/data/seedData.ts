@@ -20,7 +20,7 @@ import type {
   TransitLine,
 } from '../types';
 
-export const SEED_VERSION = '2.0.0';
+export const SEED_VERSION = '2.1.0-path-to-liberty';
 
 export function getSeedDataset(): AppDataset {
   return structuredClone({
@@ -41,15 +41,15 @@ export function getSeedDataset(): AppDataset {
         dayId: 'prep',
         category: 'prep',
         author: '朝聖三人組',
-        title: '2027 福岡・日田《朝聖之路》行前備忘與心得板',
+        title: '2027 福岡・日田《The Paths to Liberty》行前與心得板',
         content:
-          '這裡可以隨時寫下行前待辦、每天吃完拉麵／和牛的評分心得、日田進擊的巨人朝聖感動、以及買到的戰利品紀錄！\n修改內容都會自動存在本機不會消失，想分享給另外兩位旅伴時，點右上角「同步旅伴」複製連結貼到 LINE 就完成了！',
+          '所有行程已依 Google Drive《The Paths to Liberty》同步！這裡可隨時記錄每日美食評分、日田朝聖感想與花費。\n本機修改會自動保存不會消失；要分享給另兩位旅伴請點右上角「同步旅伴」複製連結貼到 LINE！',
         rating: 5,
-        createdAt: '2026-12-20T14:00:00.000Z',
-        updatedAt: '2026-12-20T14:00:00.000Z',
+        createdAt: '2026-12-21T06:00:00.000Z',
+        updatedAt: '2026-12-21T06:00:00.000Z',
       },
     ],
     sharedMemo:
-      '【行前必帶／備忘清單】\n- 護照正本（免稅＋優惠券必備）、Visit Japan Web QR Code\n- 感應信用卡（地鐵 ¥640 上限＋無現金店）＋ 日圓千元鈔（日田炒麵／唐戶市場／屋台）\n- 冬季防風外套＆紅圍巾（1 月底日田山區偏冷！）\n- 1/28 高雄 BR120 先出關在 1F Tully’s Coffee 等台北 BR102 會合\n',
+      '【《The Paths to Liberty》行前＆必帶清單】\n- 行前：入境日本填寫 Visit Japan Web、買好 eSIM\n- 必帶小物：調查兵團披風、拍照娃娃、資料夾（裝貼紙）、行充、行李秤（瑄）\n- 證件與支付：護照正本（免稅＋優惠券必備）、感應信用卡（地鐵 ¥640 上限＋無現金店）＋ 日圓千元鈔（日田炒麵／唐戶市場）\n- 重要預約提醒：水炊き鳥田（Day 1）、日田巨人觀光計程車（Day 2）、Sabataro 鯖魚早餐（TableCheck）、Full Full 明太子麵包先訂購！\n',
   });
 }

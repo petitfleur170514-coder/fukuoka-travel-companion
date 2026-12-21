@@ -24,10 +24,10 @@
     "priceTier": "$",
     "openingHours": {
       "open": "10:00",
-      "close": "17:00",
+      "close": "19:00",
       "text": {
-        "en": "10:00–17:00 (Verify brewery & museum holiday calendar)",
-        "zh": "10:00–17:00（出發前請核對工廠與展館休館日）"
+        "en": "10:00–19:00",
+        "zh": "10:00–19:00"
       }
     },
     "closedDays": [],
@@ -53,6 +53,14 @@
       "zh": "門票 ¥700／雙館聯票 ¥1,000（未滿 18 歲免費；支援刷卡與現金，建議備日圓現金）"
     },
     "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://oidehita.com/shingeki21",
+        "label": {
+          "en": "Book AoT Sightseeing Taxi",
+          "zh": "日田巨人計程車預約"
+        }
+      },
       {
         "providerId": "official",
         "url": "https://shingeki-hita.com/",
@@ -96,10 +104,10 @@
     "priceTier": "Free",
     "openingHours": {
       "open": "09:30",
-      "close": "16:00",
+      "close": "17:00",
       "text": {
-        "en": "09:30–16:00 weekdays / until 17:00 weekends (Verify live)",
-        "zh": "平日 09:30–16:00／假日 09:30–17:00（請核對官網）"
+        "en": "09:30–17:00",
+        "zh": "09:30–17:00"
       }
     },
     "closedDays": [],
@@ -126,6 +134,14 @@
       "zh": "門票 ¥500／雙館聯票 ¥1,000（未滿 18 歲免費；道之驛可刷卡與現金）"
     },
     "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://shingeki-hita.com/guidance/sr/index.html#stamp-rally",
+        "label": {
+          "en": "App Stamp Rally & Coupons",
+          "zh": "手機 App 集章＋優惠券活動"
+        }
+      },
       {
         "providerId": "official",
         "url": "https://shingeki-hita.com/",
@@ -1227,10 +1243,10 @@
     "priceTier": "$",
     "openingHours": {
       "open": "11:00",
-      "close": "23:00",
+      "close": "23:59",
       "text": {
-        "en": "11:00–23:00 (Expect 15–30 min queue at peak meal times)",
-        "zh": "11:00–23:00（用餐尖峰排隊約 15–30 分）"
+        "en": "11:00–03:00 (Late-night supper friendly!)",
+        "zh": "11:00–03:00（超適合 Day 1 深夜宵夜！）"
       }
     },
     "closedDays": [],
@@ -1254,7 +1270,16 @@
       "en": "Credit Card, IC Card & Cash accepted (varies slightly by branch)",
       "zh": "可刷卡、部分分店支援交通 IC 卡與現金"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://share.google/D8FkfMUo1kWGkUSQy",
+        "label": {
+          "en": "ShinShin Share Link",
+          "zh": "ShinShin 蔥拉麵連結"
+        }
+      }
+    ]
   },
   {
     "id": "place-motsunabe-rakutenchi",
@@ -1336,8 +1361,8 @@
       "open": "10:00",
       "close": "19:00",
       "text": {
-        "en": "10:00–19:00 (Closed Tuesdays; verify live)",
-        "zh": "10:00–19:00（週二公休，出發前請核對）"
+        "en": "10:00–19:00 (Closed Tue · Pre-order Mentai France!)",
+        "zh": "10:00–19:00（週二公休・明太子麵包建議先訂購！）"
       }
     },
     "closedDays": [
@@ -1364,7 +1389,16 @@
       "en": "Credit Card, IC Card, e-money & Cash accepted",
       "zh": "可刷信用卡、交通 IC 卡、電子支付與現金"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://share.google/DIdED1RZaVYSnsQG7",
+        "label": {
+          "en": "Full Full Share Link",
+          "zh": "The Full Full Hakata 連結"
+        }
+      }
+    ]
   },
   {
     "id": "place-fuk-coffee",
@@ -2820,6 +2854,30 @@
     "externalLinks": [
       {
         "providerId": "official",
+        "url": "https://shingeki-hita.com/guidance/sr/index.html#stamp-rally",
+        "label": {
+          "en": "App Stamp Rally & Coupons",
+          "zh": "手機 App 集章＋優惠券活動"
+        }
+      },
+      {
+        "providerId": "official",
+        "url": "https://oidehita.com/shingeki21",
+        "label": {
+          "en": "Book AoT Sightseeing Taxi",
+          "zh": "日田巨人觀光計程車預約"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/EvwkTcp8oAGHVwKA9",
+        "label": {
+          "en": "Hita Info Center Map",
+          "zh": "日田市觀光案內所地圖"
+        }
+      },
+      {
+        "providerId": "official",
         "url": "https://shingeki-hita.com/",
         "label": {
           "en": "Attack on Titan in HITA",
@@ -3806,7 +3864,16 @@
       "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
       "lastVerifiedAt": "2026-12-20"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://share.google/ciJwz5RE2AQjcJBYv",
+        "label": {
+          "en": "Musashi Wagyu Link",
+          "zh": "武藏黑毛和牛連結"
+        }
+      }
+    ]
   },
   {
     "id": "place-attack-on-hita-cafe",
@@ -3837,11 +3904,11 @@
       "zh": "⚠️ 完全無現金支付！僅收信用卡與電子支付（不收現金），每週一公休。"
     },
     "openingHours": {
-      "open": "11:00",
-      "close": "16:00",
+      "open": "10:00",
+      "close": "18:00",
       "text": {
-        "en": "11:00–16:00 (Check Patria Hita calendar; Closed Mon)",
-        "zh": "11:00–16:00（週一公休，建議早點前往）"
+        "en": "10:00–18:00 (Check Mon holidays; Cashless only!)",
+        "zh": "10:00–18:00（留意週一公休；完全無現金！）"
       }
     },
     "closedDays": [
@@ -4172,7 +4239,16 @@
       "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
       "lastVerifiedAt": "2026-12-20"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://share.google/IAV0h6HYLcDe7HwMm",
+        "label": {
+          "en": "Princess Phi Phi Link",
+          "zh": "Princess Phi Phi 連結"
+        }
+      }
+    ]
   },
   {
     "id": "place-curry-honpo-mojiko",
@@ -4225,7 +4301,16 @@
       "url": "https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA",
       "lastVerifiedAt": "2026-12-20"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://share.google/HI11HNi7bIq9yqfMS",
+        "label": {
+          "en": "Curry Honpo Link",
+          "zh": "伽哩本舖連結"
+        }
+      }
+    ]
   },
   {
     "id": "place-moji-mitsui-club",
@@ -4508,6 +4593,383 @@
         "label": {
           "en": "Railway Museum Official",
           "zh": "九州鐵道紀念館官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kokura-castle",
+    "name": {
+      "en": "Kokura Castle (Kitakyushu Landmark)",
+      "zh": "小倉城（北九州經典名城・09:00–19:00）",
+      "ja": "小倉城"
+    },
+    "description": {
+      "en": "From The Paths to Liberty Day 3! Iconic 1602 reconstructed castle in Kitakyushu with interactive samurai exhibits, Japanese garden & panoramic 5F lounge—perfect first stop before heading 13 min by JR to Mojiko!",
+      "zh": "《The Paths to Liberty》Day 3 行程首站！北九州代表名城，天守閣內有互動歷史展與 5F 景觀空間，從 JR 小倉站步行約 15 分，逛完搭 JR 13 分鐘即抵門司港！"
+    },
+    "address": {
+      "en": "2-1 Jonai, Kokurakita-ku, Kitakyushu, Fukuoka 803-0813",
+      "zh": "福岡縣北九州市小倉北區城內 2-1（JR 小倉站步行 15 分／西小倉站 10 分）",
+      "ja": "〒803-0813 福岡県北九州市小倉北区城内2-1"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Kokura South Exit (小倉站南口步行 15 分)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 75,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Adult ¥350 (cards & IC accepted at ticket desk).",
+      "zh": "成人門票 ¥350（售票處可刷卡／IC 卡）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "19:00",
+      "text": {
+        "en": "09:00–19:00 (Winter hours may close 19:00; last entry 30m prior)",
+        "zh": "09:00–19:00（最後入城為閉館前 30 分）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.8844,
+      "lng": 130.8744
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-21"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.kokura-castle.jp/",
+        "label": {
+          "en": "Kokura Castle Official",
+          "zh": "小倉城官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-maguro-to-kame",
+    "name": {
+      "en": "Ichiba Shokudo Maguro to Kame (Karato Market 2F Tuna Trio Bowl)",
+      "zh": "市場食堂 まぐろとかめ（唐戶市場必吃鮪魚三昧丼・07:00–14:00）",
+      "ja": "市場食堂 まぐろとかめ（唐戸市場）"
+    },
+    "description": {
+      "en": "From The Paths to Liberty Day 3! Tuna-wholesaler-run seafood diner inside Karato Market famous for its ultra-fresh Tuna Trio Donburi (鮪魚三昧丼) & Shimonoseki fugu sets. Closed Wed & Fri (Open Sat 1/30!).",
+      "zh": "《The Paths to Liberty》Day 3 唐戶市場指定名店！鮪魚批發商直營食堂，招牌「鮪魚三昧丼」與河豚定食 CP 值爆棚，週六 1/30 正常營業（週三、五公休）！"
+    },
+    "address": {
+      "en": "Karato Market 2F, 5-50 Karatocho, Shimonoseki, Yamaguchi 750-0005",
+      "zh": "山口縣下關市唐戶町 5-50 唐戶市場內（從門司港搭關門汽船 5 分）",
+      "ja": "〒750-0005 山口県下関市唐戸町5-50 唐戸市場"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "Kanmon Ferry → Karato Market",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 50,
+    "priceTier": "$$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Order via ticket vending machine at entrance—bring JPY cash! Closed Wed & Fri.",
+      "zh": "門口食券機點餐，務必備日圓現金！每週三、五公休（Day 3 週六有開！）。"
+    },
+    "openingHours": {
+      "open": "07:00",
+      "close": "14:00",
+      "text": {
+        "en": "07:00–14:00 (LO 13:30; Closed Wed & Fri)",
+        "zh": "07:00–14:00（最後點餐 13:30；週三、五公休）"
+      }
+    },
+    "closedDays": [
+      3,
+      5
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.9561,
+      "lng": 130.9463
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-21"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.karatoichiba.com/",
+        "label": {
+          "en": "Karato Market Official",
+          "zh": "唐戶市場官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-mojiko-observatory",
+    "name": {
+      "en": "Mojiko Retro Observation Room (Night View) & Blue Wing Drawbridge",
+      "zh": "門司港懷舊展望室（31F 夜景）＆ 藍翼門司吊橋開門秀",
+      "ja": "門司港レトロ展望室・ブルーウィングもじ"
+    },
+    "description": {
+      "en": "From The Paths to Liberty Day 3! Blue Wing Moji pedestrian drawbridge opens at 10:00, 11:00, 13:00, 14:00, 15:00, 16:00 (closes +20 min); end the day at the 31F Mojiko Retro Observation Room (103m high) for sweeping Kanmon Strait sunset & night views!",
+      "zh": "《The Paths to Liberty》Day 3 壓軸夜景！藍翼門司吊橋【開橋】10:00／11:00／13:00／14:00／15:00／16:00（20 分後閉橋）；傍晚登上 103 公尺高 31F 門司港懷舊展望室俯瞰關門海峽與門司港璀璨夜景！"
+    },
+    "address": {
+      "en": "1-32 Higashiminatomachi, Moji-ku, Kitakyushu, Fukuoka 801-0853 (31F)",
+      "zh": "福岡縣北九州市門司區東港町 1-32（門司港懷舊大樓 31F，JR 門司港站步行 8 分）",
+      "ja": "〒801-0853 福岡県北九州市門司区東港町1-32 門司港レトロハイマート31F"
+    },
+    "category": "daytrip",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 8 分)",
+    "walkMinutes": 8,
+    "estimatedDurationMin": 45,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Adult ¥300 (cards/IC/cash OK); last entry 21:30.",
+      "zh": "成人門票 ¥300（可刷卡／IC 卡／現金），最後入場 21:30。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "22:00",
+      "text": {
+        "en": "10:00–22:00 (Last entry 21:30 · Great sunset & night view!)",
+        "zh": "10:00–22:00（最後入場 21:30・絕美海峽夜景！）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "night-view",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.9498,
+      "lng": 130.9642
+    },
+    "source": {
+      "providerId": "manual",
+      "lastVerifiedAt": "2026-12-21"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.mojiko.info/",
+        "label": {
+          "en": "Mojiko Retro Official",
+          "zh": "門司港懷舊官網"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-bear-fruits-mojiko",
+    "name": {
+      "en": "BEAR FRUITS Main Store (Mojiko Super Baked Curry)",
+      "zh": "焗烤咖哩飯 BEAR FRUITS 本店（門司港超人氣燒咖哩・11:00–20:30）",
+      "ja": "焼きカレー専門店 BEAR FRUITS（ベアーフルーツ）本店"
+    },
+    "description": {
+      "en": "From The Paths to Liberty Day 3! Beloved celebrity-favorite Mojiko Baked Curry right outside JR Mojiko Station (1–2 min walk)—famous for its fragrant beef-and-cheese 'Super Yaki Curry' & house 'Bikkuri' spice!",
+      "zh": "《The Paths to Liberty》Day 3 燒咖哩名單！距 JR 門司港站步行僅 1–2 分鐘，上戶彩等日本藝人激推的招牌「Super 燒咖哩」，搭特製辣粉超香濃！"
+    },
+    "address": {
+      "en": "1-4-7 Nishikaigan, Moji-ku, Kitakyushu, Fukuoka 801-0841 (1F)",
+      "zh": "福岡縣北九州市門司區西海岸 1-4-7 1F（JR 門司港站步行 2 分）",
+      "ja": "〒801-0841 福岡県北九州市門司区西海岸1-4-7"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Main Exit (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 60,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards & cash accepted (Fri/Sat open late until ~22:00!).",
+      "zh": "可刷信用卡與現金（週五、六營業至較晚約 22:00！）。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "20:30",
+      "text": {
+        "en": "11:00–20:30 (Fri/Sat open later ~22:00)",
+        "zh": "11:00–20:30（週五六營業至約 22:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.9461,
+      "lng": 130.9627
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://share.google/0UNboww0SxDvTaPp0",
+      "lastVerifiedAt": "2026-12-21"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://share.google/0UNboww0SxDvTaPp0",
+        "label": {
+          "en": "BEAR FRUITS Link",
+          "zh": "BEAR FRUITS 本店連結"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-sabataro",
+    "name": {
+      "en": "Sabataro (Reservation-Only Claypot Rice & Kyushu Mackerel Breakfast)",
+      "zh": "Sabataro さばたろう（完全預約制・極致九州鯖魚土鍋飯早餐！）",
+      "ja": "さばたろう（Sabataro）"
+    },
+    "description": {
+      "en": "From The Paths to Liberty 'Must-Eat' list! Cult-favorite Akasaka breakfast spot serving freshly cooked individual claypot rice & flame-kissed Kyushu mackerel. 100% online reservation via TableCheck (no walk-ins; closed Sundays!).",
+      "zh": "《The Paths to Liberty》吃吃必訪！福岡超夯一人一鍋現煮土鍋釜飯＋極鮮炙燒九州鯖魚早餐名店！⚠️ 採 100% TableCheck 線上預約制（不收現場候位，週日公休！）。"
+    },
+    "address": {
+      "en": "1-5-11 Akasaka, Chuo-ku, Fukuoka 810-0042 (Abundant 89 1F)",
+      "zh": "福岡市中央區赤坂 1-5-11 1F（地鐵赤坂站 5 號出口步行 4 分）",
+      "ja": "〒810-0042 福岡県福岡市中央区赤坂1-5-11 アバンダント89 1F"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Akasaka Exit 5 (赤坂站 5 號出口步行 4 分)",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 55,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards & PayPay accepted (NO IC/e-money); MUST book via TableCheck ahead! Closed Sundays.",
+      "zh": "可刷信用卡與 PayPay（不收 IC 卡）；⚠️ 必須提前上 TableCheck 預約，週日公休！"
+    },
+    "openingHours": {
+      "open": "07:30",
+      "close": "14:30",
+      "text": {
+        "en": "Breakfast 07:30/08:30/09:30 · Lunch 11:30/12:30/13:30 (Closed Sun)",
+        "zh": "早餐 07:30／08:30／09:30、午餐 11:30／12:30／13:30（週日公休）"
+      }
+    },
+    "closedDays": [
+      0
+    ],
+    "reservationRequired": true,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.5867,
+      "lng": 130.3886
+    },
+    "source": {
+      "providerId": "manual",
+      "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve",
+      "lastVerifiedAt": "2026-12-21"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve",
+        "label": {
+          "en": "Reserve on TableCheck",
+          "zh": "TableCheck 早餐預約"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-yokomasa-gyutan",
+    "name": {
+      "en": "Gyutan-Yaki Senmonten Yokomasa (Daimyo Charcoal Beef Tongue)",
+      "zh": "牛舌燒專門店 橫政 Yokomasa（大名・《幫他吃牛舌》必吃厚切牛舌！）",
+      "ja": "牛たん焼専門店 横政"
+    },
+    "description": {
+      "en": "From The Paths to Liberty 'Must-Eat' list ('幫他吃牛舌')! Celebrated charcoal-grilled thick-cut beef tongue specialist in Daimyo (Tenjin) open for lunch & late dinner until 23:00!",
+      "zh": "《The Paths to Liberty》吃吃清單指定「幫他吃牛舌」！位於天神大名的炭火厚切牛舌專賣名店，午晚餐皆營業且開到 23:00，逛完天神／大名剛好去大快朵頤！"
+    },
+    "address": {
+      "en": "1-8-33 Daimyo 2F, Chuo-ku, Fukuoka 810-0041",
+      "zh": "福岡市中央區大名 1-8-33 2F（地鐵赤坂／天神步行約 7 分）",
+      "ja": "〒810-0041 福岡県福岡市中央区大名1-8-33 2F"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Tenjin West Exit / Akasaka Exit 5 (步行約 7 分)",
+    "walkMinutes": 7,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards accepted (confirm at counter); popular at dinner so booking ahead is smart.",
+      "zh": "一般可刷信用卡（現場確認）；晚餐尖峰建議先訂位或避開正餐高峰。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "23:00",
+      "text": {
+        "en": "11:00–14:00 & 17:00–23:00",
+        "zh": "11:00–14:00、17:00–23:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5877,
+      "lng": 130.3919
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/zZer5dxf4Mdi6QuN7?g_st=ic",
+      "lastVerifiedAt": "2026-12-21"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/zZer5dxf4Mdi6QuN7?g_st=ic",
+        "label": {
+          "en": "Google Maps Pin",
+          "zh": "幫他吃牛舌 Google 地圖"
         }
       }
     ]

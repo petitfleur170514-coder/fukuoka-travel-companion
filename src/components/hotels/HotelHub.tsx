@@ -30,6 +30,7 @@ import { getLocalized, PERK_LABELS, t } from '../../logic/i18n';
 import { calculateAccommodationTax } from '../../logic/taxCalculator';
 import { externalSourceService } from '../../services/externalSourceService';
 import { buildHotelGoogleMapsUrl } from '../../logic/maps';
+import { HotelPriceComparator } from './HotelPriceComparator';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 
 interface HotelHubProps {
@@ -353,6 +354,9 @@ export const HotelHub: React.FC<HotelHubProps> = ({
         </div>
         <SampleBadge lang={lang} />
       </div>
+
+      {/* Multi-Platform Hotel Price Comparison Hub */}
+      <HotelPriceComparator dataset={dataset} lang={lang} />
 
       {/* 1. Neighborhood Comparison Matrix */}
       <section className="space-y-3">

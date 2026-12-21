@@ -416,11 +416,20 @@ export interface SuicaGuide {
   cannotUseWarnings: LocalizedText[];
 }
 
+export interface PathToLibertyLink {
+  id: string;
+  group: 'prep' | 'hita' | 'mojiko' | 'food';
+  label: LocalizedText;
+  url: string;
+  note?: LocalizedText;
+}
+
 export interface GuidesDataset {
   groupCoordination?: GroupCoordinationGuide;
   shoppingCoupons?: ShoppingCoupon[];
   suicaGuide?: SuicaGuide;
   japanesePhrases?: JapanesePhrase[];
+  pathToLibertyLinks?: PathToLibertyLink[];
   arrivalSteps: WorkflowStep[];
   arrivalTransferOptions: {
     id: string;

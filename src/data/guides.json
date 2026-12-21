@@ -1564,5 +1564,124 @@
       "romaji": "Arigatou gozaimasu!",
       "zhPronunciation": "阿里嘎托 勾賽馬斯！"
     }
+  ],
+  "pathToLibertyLinks": [
+    {
+      "id": "ptl-gmaps",
+      "group": "prep",
+      "label": {
+        "en": "Our Google Maps List",
+        "zh": "我們的 Google Maps 共用清單"
+      },
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6"
+    },
+    {
+      "id": "ptl-vjw",
+      "group": "prep",
+      "label": {
+        "en": "Visit Japan Web (Entry Form)",
+        "zh": "入境日本填寫（Visit Japan Web）"
+      },
+      "url": "https://www.vjw.digital.go.jp/main/#/vjwplo001"
+    },
+    {
+      "id": "ptl-hita-info",
+      "group": "hita",
+      "label": {
+        "en": "Hita Tourist Info Center (Stamp Book)",
+        "zh": "日田市觀光案內所（集章冊）"
+      },
+      "url": "https://maps.app.goo.gl/EvwkTcp8oAGHVwKA9"
+    },
+    {
+      "id": "ptl-hita-taxi",
+      "group": "hita",
+      "label": {
+        "en": "Hita AoT Sightseeing Taxi Booking",
+        "zh": "日田進擊的巨人計程車預約"
+      },
+      "url": "https://oidehita.com/shingeki21"
+    },
+    {
+      "id": "ptl-hita-app",
+      "group": "hita",
+      "label": {
+        "en": "Hita AoT App Stamp Rally & Coupons",
+        "zh": "手機 App 集章＋優惠券活動"
+      },
+      "url": "https://shingeki-hita.com/guidance/sr/index.html#stamp-rally"
+    },
+    {
+      "id": "ptl-phiphi",
+      "group": "mojiko",
+      "label": {
+        "en": "Princess Phi Phi Baked Curry (11:00–20:30)",
+        "zh": "Princess Phi Phi 燒咖哩"
+      },
+      "url": "https://share.google/IAV0h6HYLcDe7HwMm"
+    },
+    {
+      "id": "ptl-curryhonpo",
+      "group": "mojiko",
+      "label": {
+        "en": "Curry Honpo Mojiko Retro (11:00–20:00)",
+        "zh": "伽哩本舖門司港 RETRO 店"
+      },
+      "url": "https://share.google/HI11HNi7bIq9yqfMS"
+    },
+    {
+      "id": "ptl-bearfruits",
+      "group": "mojiko",
+      "label": {
+        "en": "BEAR FRUITS Main Store (11:00–20:30)",
+        "zh": "焗烤咖哩飯 BEAR FRUITS 本店"
+      },
+      "url": "https://share.google/0UNboww0SxDvTaPp0"
+    },
+    {
+      "id": "ptl-shinshin",
+      "group": "food",
+      "label": {
+        "en": "ShinShin Ramen (11:00–03:00)",
+        "zh": "ShinShin 蔥拉麵（至 03:00）"
+      },
+      "url": "https://share.google/D8FkfMUo1kWGkUSQy"
+    },
+    {
+      "id": "ptl-fullfull",
+      "group": "food",
+      "label": {
+        "en": "The Full Full Hakata (Pre-order! Closed Tue)",
+        "zh": "The Full Full Hakata（先訂購・週二休）"
+      },
+      "url": "https://share.google/DIdED1RZaVYSnsQG7"
+    },
+    {
+      "id": "ptl-musashi",
+      "group": "food",
+      "label": {
+        "en": "Musashi Kuroge Wagyu (Closed Tue)",
+        "zh": "武藏黑毛和牛（週二休）"
+      },
+      "url": "https://share.google/ciJwz5RE2AQjcJBYv"
+    },
+    {
+      "id": "ptl-sabataro",
+      "group": "food",
+      "label": {
+        "en": "Sabataro Breakfast Reservation (TableCheck)",
+        "zh": "Sabataro 鯖魚早餐預約（TableCheck）"
+      },
+      "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve"
+    },
+    {
+      "id": "ptl-gyutan",
+      "group": "food",
+      "label": {
+        "en": "Yokomasa Beef Tongue (11:00–14:00, 17:00–23:00)",
+        "zh": "幫他吃牛舌（牛舌燒橫政）"
+      },
+      "url": "https://maps.app.goo.gl/zZer5dxf4Mdi6QuN7?g_st=ic"
+    }
   ]
 }

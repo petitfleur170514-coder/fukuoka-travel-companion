@@ -1,6 +1,6 @@
 import type { Hotel, Place, Station } from '../types';
 
-export const GROUP_GOOGLE_MAPS_LIST_URL = 'https://maps.app.goo.gl/6WV7EuFsfoCmnyCFA';
+export const GROUP_GOOGLE_MAPS_LIST_URL = 'https://maps.app.goo.gl/b9SBYFB93HgFEm3U6';
 
 /**
  * Builds a clean, reliable Google Maps search URL for any Place, Hotel, or Station.
