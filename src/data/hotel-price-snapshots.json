@@ -1,0 +1,159 @@
+{
+  "queriedAt": "2026-12-21",
+  "sourceLabel": {
+    "en": "Live Google Hotels & OTA check (2026-12-21) · Taxes & fees included (excl. Fukuoka City local accommodation tax paid at check-in)",
+    "zh": "2026-12-21 實查 Google Hotels／各訂房網含稅報價（不含現場另收之福岡住宿稅）"
+  },
+  "checkIn": "2027-01-28",
+  "checkOut": "2027-02-03",
+  "nights": 6,
+  "defaultGuests": 3,
+  "defaultRooms": 2,
+  "currency": "TWD",
+  "hotels": [
+    {
+      "hotelId": "hotel-the-b-hakata",
+      "availability": "available",
+      "singleRoomVerified": true,
+      "cheapestTip": {
+        "en": "Official Site (Free cancel til Jan 24) is cheapest for 3 guests / 2 rooms — saves NT$11,400+ vs Booking.com!",
+        "zh": "官網直訂（1/24 前免費取消）3 人 2 間房 6 晚只要 NT$29,844，比 Booking.com 省破 NT$11,400！"
+      },
+      "quotes": [
+        { "platformId": "official", "platformName": "飯店官方網站", "nightly2AdultsTwd": 2708, "nightly1AdultTwd": 2266, "freeCancelUntil": "2027-01-24" },
+        { "platformId": "traveloka", "platformName": "Traveloka", "nightly2AdultsTwd": 2629, "nightly1AdultTwd": 2370, "freeCancelUntil": "2027-01-25" },
+        { "platformId": "klook", "platformName": "Klook", "nightly2AdultsTwd": 2779 },
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 2817, "nightly1AdultTwd": 2538, "freeCancelUntil": "2027-01-25" },
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 2824, "nightly1AdultTwd": 2543 },
+        { "platformId": "expedia", "platformName": "Expedia", "nightly2AdultsTwd": 3686, "nightly1AdultTwd": 3083 },
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 3747, "nightly1AdultTwd": 3135, "note": "含會員優惠" },
+        { "platformId": "rakuten", "platformName": "樂天旅遊 Rakuten", "nightly2AdultsTwd": 3868, "freeCancelUntil": "2027-01-26" }
+      ]
+    },
+    {
+      "hotelId": "hotel-candeo-tenjin",
+      "availability": "available",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "Official Site member rate (-5%) beats OTAs by ~NT$500–1,050/room/night, with rooftop Sky Spa included!",
+        "zh": "官網會員價（95 折）每房每晚比訂房網省 NT$500–1,050，還附頂樓露天大浴場 Sky Spa！"
+      },
+      "quotes": [
+        { "platformId": "official", "platformName": "飯店官方網站（會員價）", "nightly2AdultsTwd": 4262, "note": "一般價 NT$4,487" },
+        { "platformId": "klook", "platformName": "Klook", "nightly2AdultsTwd": 4766 },
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 4835, "freeCancelUntil": "2027-01-26" },
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 4847, "freeCancelUntil": "2027-01-26" },
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 5311, "freeCancelUntil": "2027-01-26" }
+      ]
+    },
+    {
+      "hotelId": "hotel-dormy-inn-canal-city",
+      "availability": "available",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "Booking.com & Official Site lead (~NT$4,752–4,795/room/night with free cancellation + free nightly ramen & onsen!).",
+        "zh": "Booking.com 與官網最省（約 NT$4,752–4,795／房／晚，免費取消＋免費天然溫泉與宵夜拉麵）！"
+      },
+      "quotes": [
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 4752, "freeCancelUntil": "2027-01-26", "note": "Eco 方案" },
+        { "platformId": "official", "platformName": "飯店官方網站", "nightly2AdultsTwd": 4795, "freeCancelUntil": "2027-01-25" },
+        { "platformId": "klook", "platformName": "Klook", "nightly2AdultsTwd": 5059, "freeCancelUntil": "2027-01-25" },
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 5270, "freeCancelUntil": "2027-01-26" },
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 5304, "freeCancelUntil": "2027-01-26" },
+        { "platformId": "rakuten", "platformName": "樂天旅遊 Rakuten", "nightly2AdultsTwd": 6515 }
+      ]
+    },
+    {
+      "hotelId": "hotel-blossom-hakata-central",
+      "availability": "available",
+      "singleRoomVerified": true,
+      "cheapestTip": {
+        "en": "Official Site member rate (-5%) drops 1-adult room to NT$4,707 — 3 guests / 2 rooms totals NT$60,312 (saves NT$5,800+ vs Booking/Trip)!",
+        "zh": "官網會員 95 折單人房降至 NT$4,707，3 人 2 間房 6 晚合計 NT$60,312（比 Booking / Trip 省約 NT$6,000）！"
+      },
+      "quotes": [
+        { "platformId": "official", "platformName": "飯店官方網站（會員價）", "nightly2AdultsTwd": 5345, "nightly1AdultTwd": 4707, "note": "單人房約 88 折" },
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 5515, "nightly1AdultTwd": 5515, "note": "免費取消方案 NT$6,016" },
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 5606, "nightly1AdultTwd": 5606, "freeCancelUntil": "2027-01-27" },
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 5776 },
+        { "platformId": "rakuten", "platformName": "樂天旅遊 Rakuten", "nightly2AdultsTwd": 6042, "freeCancelUntil": "2027-01-24" }
+      ]
+    },
+    {
+      "hotelId": "hotel-okura-fukuoka",
+      "availability": "available",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "Agoda & Booking.com (NT$5,864/room/night) beat the Official Site (NT$8,079) by over NT$2,200/room/night — rare 5-star bargain!",
+        "zh": "Agoda 與 Booking.com 每晚僅 NT$5,864，竟比官網會員價（NT$8,079）每房每晚便宜逾 NT$2,200，五星級超值價！"
+      },
+      "quotes": [
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 5864 },
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 5864 },
+        { "platformId": "official", "platformName": "飯店官方網站（會員價）", "nightly2AdultsTwd": 8079, "note": "會員 9 折" },
+        { "platformId": "expedia", "platformName": "Expedia", "nightly2AdultsTwd": 9608, "freeCancelUntil": "2027-01-26" }
+      ]
+    },
+    {
+      "hotelId": "hotel-solaria-nishitetsu",
+      "availability": "limited",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "⚠️ Tight inventory for Jan 28–Feb 3! Booking/Agoda/Official not showing rooms — Trip.com (NT$8,623, free cancel til Jan 24) has stock.",
+        "zh": "⚠️ 1/28–2/3 房源緊張！Booking／Agoda／官網暫無顯示空房，目前僅 Trip.com（1/24 前免費取消）等少數平台有房。"
+      },
+      "quotes": [
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 8623, "freeCancelUntil": "2027-01-24" },
+        { "platformId": "zenhotels", "platformName": "ZenHotels", "nightly2AdultsTwd": 8880 }
+      ]
+    },
+    {
+      "hotelId": "hotel-grand-hyatt-fukuoka",
+      "availability": "available",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "Agoda (NT$9,077) saves ~NT$1,900/room/night vs Booking/Official (NT$10,993) and ~NT$4,180 vs Trip.com!",
+        "zh": "Agoda（NT$9,077）每晚比 Booking／官網省約 NT$1,900、比 Trip.com 省破 NT$4,100（但需留意取消條款）！"
+      },
+      "quotes": [
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 9077 },
+        { "platformId": "official", "platformName": "飯店官方網站", "nightly2AdultsTwd": 10993, "freeCancelUntil": "2027-01-25" },
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 10993, "freeCancelUntil": "2027-01-27" },
+        { "platformId": "klook", "platformName": "Klook", "nightly2AdultsTwd": 10996, "freeCancelUntil": "2027-01-26" },
+        { "platformId": "expedia", "platformName": "Expedia", "nightly2AdultsTwd": 11025, "freeCancelUntil": "2027-01-27" },
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 13261, "freeCancelUntil": "2027-01-27" }
+      ]
+    },
+    {
+      "hotelId": "hotel-miyako-hakata",
+      "availability": "limited",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "⚠️ Major OTAs & Official Site sold out on Jan 28–Feb 3 — only reseller rooms left at high rates (~NT$16,783+/night). Consider Blossom or Okura instead!",
+        "zh": "⚠️ 1/28–2/3 主流平台與官網已售罄，僅剩少數轉售網高價房（NT$16,783+／晚），建議改看 Blossom 或大倉飯店！"
+      },
+      "quotes": [
+        { "platformId": "amimir", "platformName": "Amimir（轉售網）", "nightly2AdultsTwd": 16783 },
+        { "platformId": "trivago", "platformName": "trivago 比價", "nightly2AdultsTwd": 16969 }
+      ]
+    },
+    {
+      "hotelId": "hotel-one-fukuoka",
+      "availability": "available",
+      "singleRoomVerified": false,
+      "cheapestTip": {
+        "en": "Official Site (NT$17,905/night, free cancel til Jan 24) is by far the best deal — saves NT$3,500–6,300/room/night vs Agoda/Trip/Booking!",
+        "zh": "官網直訂（1/24 前免費取消）最便宜！每房每晚比 Agoda／Trip／Booking 省下 NT$3,500–6,300！"
+      },
+      "quotes": [
+        { "platformId": "official", "platformName": "飯店官方網站", "nightly2AdultsTwd": 17905, "freeCancelUntil": "2027-01-24" },
+        { "platformId": "expedia", "platformName": "Expedia", "nightly2AdultsTwd": 19775 },
+        { "platformId": "klook", "platformName": "Klook", "nightly2AdultsTwd": 20453 },
+        { "platformId": "agoda", "platformName": "Agoda", "nightly2AdultsTwd": 21436 },
+        { "platformId": "trip", "platformName": "Trip.com", "nightly2AdultsTwd": 21594 },
+        { "platformId": "rakuten", "platformName": "樂天旅遊 Rakuten", "nightly2AdultsTwd": 22561 },
+        { "platformId": "booking", "platformName": "Booking.com", "nightly2AdultsTwd": 24233 }
+      ]
+    }
+  ]
+}

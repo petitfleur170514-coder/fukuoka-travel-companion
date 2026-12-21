@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import {
   Scale,
   ExternalLink,
@@ -8,28 +8,49 @@ import {
   Trophy,
   Search,
   CheckCircle2,
-  RotateCcw,
   Sparkles,
+  AlertTriangle,
+  Info,
 } from 'lucide-react';
 import type { AppDataset, LanguageMode } from '../../types';
 import { getLocalized, t } from '../../logic/i18n';
-import { calculateAccommodationTax } from '../../logic/taxCalculator';
+import priceSnapshotsRaw from '../../data/hotel-price-snapshots.json';
 
 interface HotelPriceComparatorProps {
   dataset: AppDataset;
   lang: LanguageMode;
 }
 
-const COMPARE_STORAGE_KEY = 'fukuoka_hotel_compare_quotes_v1';
-
-interface PlatformQuotes {
-  booking: string;
-  agoda: string;
-  trip: string;
-  rakuten: string;
-  jalan: string;
-  official: string;
+interface SnapshotQuote {
+  platformId: string;
+  platformName: string;
+  nightly2AdultsTwd: number;
+  nightly1AdultTwd?: number;
+  freeCancelUntil?: string;
+  note?: string;
 }
+
+interface HotelSnapshot {
+  hotelId: string;
+  availability: 'available' | 'limited';
+  singleRoomVerified: boolean;
+  cheapestTip: { en: string; zh: string };
+  quotes: SnapshotQuote[];
+}
+
+interface PriceSnapshotData {
+  queriedAt: string;
+  sourceLabel: { en: string; zh: string };
+  checkIn: string;
+  checkOut: string;
+  nights: number;
+  defaultGuests: number;
+  defaultRooms: number;
+  currency: 'TWD';
+  hotels: HotelSnapshot[];
+}
+
+const SNAPSHOTS = priceSnapshotsRaw as PriceSnapshotData;
 
 interface CompareCriteria {
   hotelId: string;
@@ -40,62 +61,100 @@ interface CompareCriteria {
   rooms: number;
 }
 
-const EMPTY_QUOTES: PlatformQuotes = {
-  booking: '',
-  agoda: '',
-  trip: '',
-  rakuten: '',
-  jalan: '',
-  official: '',
-};
+/**
+ * Compute estimated total TWD for the chosen guests & rooms based on real queried nightly prices.
+ * - For 3 guests / 2 rooms: 1 double room (2 adults) + 1 single room (verified 1-adult rate, or 0.92x estimate if not separately queried).
+ * - For other room/guest combinations: scales cleanly by room count.
+ */
+function calcQuoteTotalTwd(
+  q: SnapshotQuote,
+  nights: number,
+  guests: number,
+  rooms: number
+): { totalTwd: number; nightlyCombinedTwd: number; isExactSingle: boolean } {
+  if (rooms === 1) {
+    const rate = guests === 1 && q.nightly1AdultTwd ? q.nightly1AdultTwd : q.nightly2AdultsTwd;
+    return {
+      nightlyCombinedTwd: rate,
+      totalTwd: rate * nights,
+      isExactSingle: guests === 1 ? Boolean(q.nightly1AdultTwd) : true,
+    };
+  }
+  if (rooms === 2 && guests === 3) {
+    // 1 room for 2 adults + 1 room for 1 adult
+    const singleRate = q.nightly1AdultTwd ?? Math.round(q.nightly2AdultsTwd * 0.92);
+    const nightlyCombinedTwd = q.nightly2AdultsTwd + singleRate;
+    return {
+      nightlyCombinedTwd,
+      totalTwd: nightlyCombinedTwd * nights,
+      isExactSingle: Boolean(q.nightly1AdultTwd),
+    };
+  }
+  // General fallback for arbitrary rooms
+  const nightlyCombinedTwd = q.nightly2AdultsTwd * rooms;
+  return {
+    nightlyCombinedTwd,
+    totalTwd: nightlyCombinedTwd * nights,
+    isExactSingle: false,
+  };
+}
+
+function buildPlatformBookingUrl(
+  platformId: string,
+  hotelEn: string,
+  hotelJa: string,
+  officialUrl: string | undefined,
+  c: CompareCriteria,
+  nights: number
+): string {
+  const encEn = encodeURIComponent(hotelEn);
+  const encJa = encodeURIComponent(hotelJa);
+  switch (platformId) {
+    case 'booking':
+      return `https://www.booking.com/searchresults.html?ss=${encEn}&checkin=${c.checkIn}&checkout=${c.checkOut}&group_adults=${c.guests}&no_rooms=${c.rooms}`;
+    case 'agoda':
+      return `https://www.agoda.com/search?text=${encEn}&checkIn=${c.checkIn}&los=${nights}&rooms=${c.rooms}&adults=${c.guests}`;
+    case 'trip':
+      return `https://tw.trip.com/hotels/list?keyword=${encEn}&checkin=${c.checkIn}&checkout=${c.checkOut}&adult=${c.guests}&room=${c.rooms}`;
+    case 'rakuten':
+      return `https://travel.rakuten.com/search?keyword=${encEn}&checkIn=${c.checkIn}&checkOut=${c.checkOut}&adults=${c.guests}&rooms=${c.rooms}`;
+    case 'klook':
+      return `https://www.klook.com/zh-TW/hotels/search/?query=${encEn}&check_in=${c.checkIn}&check_out=${c.checkOut}&adult=${c.guests}&room=${c.rooms}`;
+    case 'expedia':
+      return `https://www.expedia.com.tw/Hotel-Search?destination=${encEn}&startDate=${c.checkIn}&endDate=${c.checkOut}&adults=${c.guests}&rooms=${c.rooms}`;
+    case 'jalan':
+      return `https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=${encJa}`;
+    case 'official':
+      return officialUrl || `https://www.google.com/search?q=${encEn}+official+site`;
+    default:
+      return `https://www.google.com/travel/hotels?q=${encEn}&dates=${c.checkIn}_${c.checkOut}&adults=${c.guests}`;
+  }
+}
 
 export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ dataset, lang }) => {
   const activeHotel = dataset.hotelsData.hotels.find(
     (h) => h.id === dataset.hotelsData.activeHotelId
   );
-
   const initialHotelId = activeHotel?.id || dataset.hotelsData.hotels[0]?.id || 'custom';
 
-  // Draft inputs (default: 3 guests, 2 rooms for Jan 28 – Feb 3, 2027)
+  // Draft controls — default 3 guests, 2 rooms for Jan 28 – Feb 3, 2027
   const [selectedHotelId, setSelectedHotelId] = useState<string>(initialHotelId);
   const [customHotelName, setCustomHotelName] = useState<string>('');
-  const [checkIn, setCheckIn] = useState<string>('2027-01-28');
-  const [checkOut, setCheckOut] = useState<string>('2027-02-03');
-  const [guests, setGuests] = useState<number>(3);
-  const [rooms, setRooms] = useState<number>(2);
+  const [checkIn, setCheckIn] = useState<string>(SNAPSHOTS.checkIn);
+  const [checkOut, setCheckOut] = useState<string>(SNAPSHOTS.checkOut);
+  const [guests, setGuests] = useState<number>(SNAPSHOTS.defaultGuests);
+  const [rooms, setRooms] = useState<number>(SNAPSHOTS.defaultRooms);
 
-  // Confirmed comparison criteria (updated when clicking "確認比較")
   const [confirmed, setConfirmed] = useState<CompareCriteria>({
     hotelId: initialHotelId,
     customHotelName: '',
-    checkIn: '2027-01-28',
-    checkOut: '2027-02-03',
-    guests: 3,
-    rooms: 2,
+    checkIn: SNAPSHOTS.checkIn,
+    checkOut: SNAPSHOTS.checkOut,
+    guests: SNAPSHOTS.defaultGuests,
+    rooms: SNAPSHOTS.defaultRooms,
   });
-  const [justConfirmedAt, setJustConfirmedAt] = useState<number>(0);
-  const [showQuoteRanking, setShowQuoteRanking] = useState<boolean>(false);
-  const resultsRef = useRef<HTMLDivElement | null>(null);
-  const rankingRef = useRef<HTMLDivElement | null>(null);
-
-  const [currency, setCurrency] = useState<'JPY' | 'TWD'>('JPY');
-  const [quotes, setQuotes] = useState<PlatformQuotes>(() => {
-    try {
-      const raw = window.localStorage.getItem(COMPARE_STORAGE_KEY);
-      if (raw) return { ...EMPTY_QUOTES, ...(JSON.parse(raw) as Partial<PlatformQuotes>) };
-    } catch {
-      // ignore
-    }
-    return EMPTY_QUOTES;
-  });
-
-  useEffect(() => {
-    try {
-      window.localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(quotes));
-    } catch {
-      // ignore
-    }
-  }, [quotes]);
+  const [areaFilter, setAreaFilter] = useState<'all' | 'hakata' | 'nakasu' | 'tenjin'>('all');
+  const detailRef = useRef<HTMLDivElement | null>(null);
 
   const hasPendingChanges =
     selectedHotelId !== confirmed.hotelId ||
@@ -105,42 +164,8 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
     guests !== confirmed.guests ||
     rooms !== confirmed.rooms;
 
-  const handleConfirmCompare = () => {
-    setConfirmed({
-      hotelId: selectedHotelId,
-      customHotelName: customHotelName.trim(),
-      checkIn,
-      checkOut,
-      guests,
-      rooms,
-    });
-    setJustConfirmedAt(Date.now());
-    setTimeout(() => {
-      resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }, 60);
-  };
-
-  const selectedHotel =
-    confirmed.hotelId === 'custom'
-      ? undefined
-      : dataset.hotelsData.hotels.find((h) => h.id === confirmed.hotelId);
-
-  const hotelDisplayName =
-    confirmed.hotelId === 'custom'
-      ? confirmed.customHotelName || t('Custom Fukuoka Hotel', '自訂福岡飯店', lang)
-      : selectedHotel
-        ? getLocalized(selectedHotel.name, lang)
-        : 'Hakata Hotel';
-
-  const hotelQueryName =
-    confirmed.hotelId === 'custom'
-      ? confirmed.customHotelName || 'Hakata Station Hotel Fukuoka'
-      : selectedHotel?.name.en || 'Hakata Hotel Fukuoka';
-
-  const hotelJaName =
-    confirmed.hotelId === 'custom'
-      ? confirmed.customHotelName || '福岡 博多 ホテル'
-      : selectedHotel?.name.ja || selectedHotel?.name.en || '博多 ホテル';
+  const isTripDefaultDates =
+    confirmed.checkIn === SNAPSHOTS.checkIn && confirmed.checkOut === SNAPSHOTS.checkOut;
 
   const nights = useMemo(() => {
     const start = new Date(confirmed.checkIn);
@@ -149,472 +174,584 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
     return Number.isFinite(diff) && diff > 0 ? diff : 1;
   }, [confirmed.checkIn, confirmed.checkOut]);
 
-  const encodedEn = encodeURIComponent(hotelQueryName);
-  const encodedJa = encodeURIComponent(hotelJaName);
-
-  const platforms = [
-    {
-      id: 'google-hotels' as const,
-      name: 'Google Hotels（全網總覽）',
-      badge: 'bg-emerald-700',
-      desc: t('Instant side-by-side prices across all OTAs', '一次看所有訂房網即時含稅比價！', lang),
-      url: `https://www.google.com/travel/hotels?q=${encodedEn}&dates=${confirmed.checkIn}_${confirmed.checkOut}&adults=${confirmed.guests}`,
-    },
-    {
-      id: 'booking' as const,
-      name: 'Booking.com',
-      badge: 'bg-blue-700',
-      desc: t('Free cancellation & clear room m²', '免費取消房源齊全、坪數標示清楚（已帶入房數）', lang),
-      url: `https://www.booking.com/searchresults.html?ss=${encodedEn}&checkin=${confirmed.checkIn}&checkout=${confirmed.checkOut}&group_adults=${confirmed.guests}&no_rooms=${confirmed.rooms}`,
-    },
-    {
-      id: 'agoda' as const,
-      name: 'Agoda',
-      badge: 'bg-purple-700',
-      desc: t('Flash deals — check final tax-incl. total!', '常有快閃價，已帶入人數房數，務必點到最後看含稅總價', lang),
-      url: `https://www.agoda.com/search?text=${encodedEn}&checkIn=${confirmed.checkIn}&los=${nights}&rooms=${confirmed.rooms}&adults=${confirmed.guests}`,
-    },
-    {
-      id: 'trip' as const,
-      name: 'Trip.com',
-      badge: 'bg-sky-600',
-      desc: t('Popular in Taiwan + extra coupon perks', '台灣常用介面，已帶入人數房數，常有信用卡折扣碼', lang),
-      url: `https://tw.trip.com/hotels/list?keyword=${encodedEn}&checkin=${confirmed.checkIn}&checkout=${confirmed.checkOut}&adult=${confirmed.guests}&room=${confirmed.rooms}`,
-    },
-    {
-      id: 'rakuten' as const,
-      name: '樂天旅遊 Rakuten',
-      badge: 'bg-red-600',
-      desc: t('Japanese OTA early-bird & breakfast plans', '日本大型訂房網，已帶入人數房數與早鳥方案', lang),
-      url: `https://travel.rakuten.com/search?keyword=${encodedEn}&checkIn=${confirmed.checkIn}&checkOut=${confirmed.checkOut}&adults=${confirmed.guests}&rooms=${confirmed.rooms}`,
-    },
-    {
-      id: 'jalan' as const,
-      name: 'Jalan じゃらん',
-      badge: 'bg-orange-600',
-      desc: t('Domestic Japan portal & local guest plans', '日本在地訂房網，可查日文限定方案', lang),
-      url: `https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=${encodedJa}`,
-    },
-    {
-      id: 'official' as const,
-      name: t('Official Site', '飯店官方網站', lang),
-      badge: 'bg-slate-800',
-      desc: t('Check member early-bird & late check-out', '查官網會員價與最新公告／連住優惠', lang),
-      url:
-        selectedHotel?.platformUrls?.official ||
-        `https://www.google.com/search?q=${encodedEn}+official+site`,
-    },
-  ];
-
-  // Compute cheapest recorded quote
-  const quoteEntries = (
-    [
-      ['booking', 'Booking.com'],
-      ['agoda', 'Agoda'],
-      ['trip', 'Trip.com'],
-      ['rakuten', '樂天旅遊'],
-      ['jalan', 'Jalan'],
-      ['official', '官方網站'],
-    ] as const
-  ).map(([key, label]) => {
-    const rawVal = Number(quotes[key]);
-    const valid = Number.isFinite(rawVal) && rawVal > 0;
-    const perNightRoom = valid ? rawVal / nights / Math.max(1, confirmed.rooms) : 0;
-    const taxResult =
-      valid && currency === 'JPY'
-        ? calculateAccommodationTax({
-            roomNightlyBaseYen: perNightRoom,
-            guests: confirmed.guests,
-            nights,
-            tiers: dataset.guides.accommodationTaxConfig.tiers,
-          })
-        : null;
-    const grandTotal = valid ? rawVal + (taxResult?.totalTaxYen ?? 0) : 0;
-    return { key, label, rawVal, valid, taxYen: taxResult?.totalTaxYen ?? 0, grandTotal };
-  });
-
-  const rankedQuotes = quoteEntries
-    .filter((q) => q.valid)
-    .sort((a, b) => a.grandTotal - b.grandTotal);
-
-  const bestQuote = rankedQuotes[0];
-  const secondQuote = rankedQuotes[1];
-
-  const handleConfirmQuoteCompare = () => {
-    setShowQuoteRanking(true);
+  const handleConfirmCompare = (overrideHotelId?: string) => {
+    const targetHotelId = overrideHotelId ?? selectedHotelId;
+    if (overrideHotelId) setSelectedHotelId(overrideHotelId);
+    setConfirmed({
+      hotelId: targetHotelId,
+      customHotelName: customHotelName.trim(),
+      checkIn,
+      checkOut,
+      guests,
+      rooms,
+    });
     setTimeout(() => {
-      rankingRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }, 60);
   };
 
-  const formatMoney = (val: number) =>
-    currency === 'JPY'
-      ? `¥${Math.round(val).toLocaleString()}`
-      : `NT$${Math.round(val).toLocaleString()}`;
+  // Build ranked summary of all 9 curated hotels using real queried prices
+  const rankedHotels = useMemo(() => {
+    return SNAPSHOTS.hotels
+      .map((snap) => {
+        const hotel = dataset.hotelsData.hotels.find((h) => h.id === snap.hotelId);
+        if (!hotel) return null;
+        const pricedQuotes = snap.quotes
+          .map((q) => ({
+            ...q,
+            ...calcQuoteTotalTwd(q, nights, confirmed.guests, confirmed.rooms),
+          }))
+          .sort((a, b) => a.totalTwd - b.totalTwd);
+        const best = pricedQuotes[0];
+        const highest = pricedQuotes[pricedQuotes.length - 1];
+        return {
+          hotel,
+          snap,
+          pricedQuotes,
+          best,
+          highest,
+          savingsVsHighest: best && highest ? highest.totalTwd - best.totalTwd : 0,
+        };
+      })
+      .filter((x): x is NonNullable<typeof x> => Boolean(x))
+      .filter((x) => areaFilter === 'all' || x.hotel.neighborhood === areaFilter)
+      .sort((a, b) => (a.best?.totalTwd ?? Infinity) - (b.best?.totalTwd ?? Infinity));
+  }, [dataset.hotelsData.hotels, nights, confirmed.guests, confirmed.rooms, areaFilter]);
+
+  const selectedEntry = rankedHotels.find((r) => r.hotel.id === confirmed.hotelId) ||
+    SNAPSHOTS.hotels
+      .map((snap) => {
+        const hotel = dataset.hotelsData.hotels.find((h) => h.id === snap.hotelId);
+        if (!hotel || hotel.id !== confirmed.hotelId) return null;
+        const pricedQuotes = snap.quotes
+          .map((q) => ({
+            ...q,
+            ...calcQuoteTotalTwd(q, nights, confirmed.guests, confirmed.rooms),
+          }))
+          .sort((a, b) => a.totalTwd - b.totalTwd);
+        return {
+          hotel,
+          snap,
+          pricedQuotes,
+          best: pricedQuotes[0],
+          highest: pricedQuotes[pricedQuotes.length - 1],
+          savingsVsHighest:
+            pricedQuotes[0] && pricedQuotes[pricedQuotes.length - 1]
+              ? pricedQuotes[pricedQuotes.length - 1].totalTwd - pricedQuotes[0].totalTwd
+              : 0,
+        };
+      })
+      .find(Boolean);
+
+  const selectedHotelObj =
+    confirmed.hotelId === 'custom'
+      ? undefined
+      : dataset.hotelsData.hotels.find((h) => h.id === confirmed.hotelId);
+
+  const hotelQueryName =
+    confirmed.hotelId === 'custom'
+      ? confirmed.customHotelName || 'Hakata Station Hotel Fukuoka'
+      : selectedHotelObj?.name.en || 'Hakata Hotel Fukuoka';
+
+  const hotelJaName =
+    confirmed.hotelId === 'custom'
+      ? confirmed.customHotelName || '福岡 博多 ホテル'
+      : selectedHotelObj?.name.ja || selectedHotelObj?.name.en || '博多 ホテル';
+
+  const googleHotelsUrl = `https://www.google.com/travel/hotels?q=${encodeURIComponent(hotelQueryName)}&dates=${confirmed.checkIn}_${confirmed.checkOut}&adults=${confirmed.guests}`;
+
+  // Estimated Fukuoka local accommodation tax for confirmed guests & nights
+  // (¥200/person/night for room base <¥20,000; ¥500/person/night for ≥¥20,000)
+  const localTaxMinYen = confirmed.guests * nights * 200;
+  const localTaxMaxYen = confirmed.guests * nights * 500;
 
   return (
-    <section className="rounded-2xl border-2 border-indigo-200 bg-gradient-to-br from-indigo-50/60 via-white to-orange-50/40 p-5 shadow-sm space-y-5">
+    <section className="rounded-2xl border-2 border-indigo-200 bg-gradient-to-br from-indigo-50/60 via-white to-orange-50/40 p-4 sm:p-5 shadow-sm space-y-5">
       {/* Header */}
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <span className="inline-flex items-center gap-1.5 rounded-md bg-indigo-700 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-white">
             <Scale className="h-3 w-3" />
-            MULTI-PLATFORM HOTEL PRICE COMPARATOR
+            REAL MULTI-PLATFORM HOTEL PRICE BOARD · 2027/1/28–2/3
           </span>
           <h3 className="mt-1.5 text-base sm:text-lg font-extrabold text-slate-900">
-            💰 {t('Instant Multi-Platform Hotel Price Comparison Hub', '住宿跨平台即時比價區（輸入日期與飯店一鍵比價）', lang)}
+            💰 {t('Live-Checked Multi-Platform Hotel Comparison (3 Guests · 2 Rooms)', '福岡 9 間精選飯店各平台實查比價榜（預設 3 人 2 間房・免自己查！）', lang)}
           </h3>
           <p className="text-xs text-slate-600 mt-0.5">
-            {t(
-              'Default set to 3 Guests · 2 Rooms. Adjust your hotel & dates, click "Confirm & Compare" to lock in parameters across all 7 platforms, then enter totals below to compare the cheapest deal!',
-              '預設為 3 人・2 間房（1/28–2/3 共 6 晚）。選好飯店與日期後按「確認比較」，系統立即套用至 7 大平台連結；查完填入總價按「確認比價計算」自動排出最省方案！',
-              lang
-            )}
+            {getLocalized(SNAPSHOTS.sourceLabel, lang)}
           </p>
         </div>
 
         <span className="rounded-xl bg-slate-900 px-3 py-1.5 text-xs font-extrabold text-white">
           {nights} {t('Nights', '晚', lang)} · {confirmed.guests} {t('Guests', '人', lang)} ·{' '}
-          {confirmed.rooms} {t('Room(s)', '間房', lang)}
+          {confirmed.rooms} {t('Rooms', '間房', lang)}
         </span>
       </div>
 
-      {/* Input Controls */}
-      <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-5 text-xs">
-        <div className="lg:col-span-2 space-y-1">
-          <label className="font-bold text-slate-700 flex items-center gap-1">
-            <Search className="h-3.5 w-3.5 text-indigo-600" />
-            {t('Hotel to Compare', '選擇或自行輸入飯店名稱', lang)}
-          </label>
-          <select
-            value={selectedHotelId}
-            onChange={(e) => setSelectedHotelId(e.target.value)}
-            className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-bold text-slate-900 focus:border-indigo-500 focus:outline-none"
-          >
-            {dataset.hotelsData.hotels.map((h) => (
-              <option key={h.id} value={h.id}>
-                {getLocalized(h.name, lang)}
+      {/* Filter & Condition Controls + Explicit Confirm Button */}
+      <div className="rounded-2xl border border-indigo-200/80 bg-white/95 p-3.5 space-y-3">
+        <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-5 text-xs">
+          <div className="lg:col-span-2 space-y-1">
+            <label className="font-bold text-slate-700 flex items-center gap-1">
+              <Search className="h-3.5 w-3.5 text-indigo-600" />
+              {t('Select Hotel to Inspect Platform Prices', '選擇要查看各平台明細的飯店', lang)}
+            </label>
+            <select
+              value={selectedHotelId}
+              onChange={(e) => setSelectedHotelId(e.target.value)}
+              className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-bold text-slate-900 focus:border-indigo-500 focus:outline-none"
+            >
+              {dataset.hotelsData.hotels.map((h) => (
+                <option key={h.id} value={h.id}>
+                  {getLocalized(h.name, lang)}
+                </option>
+              ))}
+              <option value="custom">
+                ✏️ {t('Other / Search Custom Hotel on Google Hotels...', '自行輸入其他飯店（直連 Google Hotels 查價）...', lang)}
               </option>
-            ))}
-            <option value="custom">✏️ {t('Other / Type Custom Hotel Name...', '自行輸入其他飯店名稱...', lang)}</option>
-          </select>
-          {selectedHotelId === 'custom' && (
-            <input
-              value={customHotelName}
-              onChange={(e) => setCustomHotelName(e.target.value)}
-              placeholder={t('e.g. Hotel Nikko Fukuoka / Mitsui Garden Hakata', '輸入飯店名稱（中／英／日皆可，如：博多日航飯店）', lang)}
-              className="mt-1.5 w-full rounded-xl border border-indigo-300 bg-white px-3 py-2 text-xs font-semibold focus:border-indigo-500 focus:outline-none"
-            />
-          )}
-        </div>
+            </select>
+            {selectedHotelId === 'custom' && (
+              <input
+                value={customHotelName}
+                onChange={(e) => setCustomHotelName(e.target.value)}
+                placeholder={t('e.g. Hotel Nikko Fukuoka / Mitsui Garden Hakata', '輸入飯店名稱（中／英／日皆可，如：博多日航飯店）', lang)}
+                className="mt-1.5 w-full rounded-xl border border-indigo-300 bg-white px-3 py-2 text-xs font-semibold focus:border-indigo-500 focus:outline-none"
+              />
+            )}
+          </div>
 
-        <div className="space-y-1">
-          <label className="font-bold text-slate-700 flex items-center gap-1">
-            <Calendar className="h-3.5 w-3.5 text-indigo-600" />
-            {t('Check-In', '入住日期', lang)}
-          </label>
-          <input
-            type="date"
-            value={checkIn}
-            onChange={(e) => setCheckIn(e.target.value)}
-            className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-bold text-slate-900"
-          />
-        </div>
-
-        <div className="space-y-1">
-          <label className="font-bold text-slate-700 flex items-center gap-1">
-            <Calendar className="h-3.5 w-3.5 text-indigo-600" />
-            {t('Check-Out', '退房日期', lang)}
-          </label>
-          <input
-            type="date"
-            value={checkOut}
-            onChange={(e) => setCheckOut(e.target.value)}
-            className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-bold text-slate-900"
-          />
-        </div>
-
-        <div className="grid grid-cols-2 gap-2">
           <div className="space-y-1">
             <label className="font-bold text-slate-700 flex items-center gap-1">
-              <Users className="h-3.5 w-3.5 text-indigo-600" />
-              {t('Guests', '人數', lang)}
+              <Calendar className="h-3.5 w-3.5 text-indigo-600" />
+              {t('Check-In', '入住日期', lang)}
             </label>
             <input
-              type="number"
-              min={1}
-              max={10}
-              value={guests}
-              onChange={(e) => setGuests(Math.max(1, Number(e.target.value) || 1))}
-              className="w-full rounded-xl border border-slate-300 bg-white px-2.5 py-2 font-bold text-slate-900"
+              type="date"
+              value={checkIn}
+              onChange={(e) => setCheckIn(e.target.value)}
+              className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-bold text-slate-900"
             />
           </div>
+
           <div className="space-y-1">
             <label className="font-bold text-slate-700 flex items-center gap-1">
-              <BedDouble className="h-3.5 w-3.5 text-indigo-600" />
-              {t('Rooms', '房數', lang)}
+              <Calendar className="h-3.5 w-3.5 text-indigo-600" />
+              {t('Check-Out', '退房日期', lang)}
             </label>
             <input
-              type="number"
-              min={1}
-              max={5}
-              value={rooms}
-              onChange={(e) => setRooms(Math.max(1, Number(e.target.value) || 1))}
-              className="w-full rounded-xl border border-slate-300 bg-white px-2.5 py-2 font-bold text-slate-900"
+              type="date"
+              value={checkOut}
+              onChange={(e) => setCheckOut(e.target.value)}
+              className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 font-bold text-slate-900"
             />
           </div>
-        </div>
-      </div>
 
-      {/* Explicit Confirm & Compare Action Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-indigo-200/80 bg-white/90 px-4 py-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={handleConfirmCompare}
-            className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-extrabold text-white shadow-sm transition cursor-pointer ${
-              hasPendingChanges
-                ? 'bg-orange-600 hover:bg-orange-500 ring-2 ring-orange-300'
-                : 'bg-indigo-700 hover:bg-indigo-600'
-            }`}
-          >
-            <CheckCircle2 className="h-4 w-4" />
-            {hasPendingChanges
-              ? t('Apply Changes & Compare Now', '確認套用變更並開始比較', lang)
-              : t('Confirm & Compare Platforms', '確認條件・開始跨平台比價', lang)}
-          </button>
-
-          <a
-            href={platforms[0].url}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => {
-              if (hasPendingChanges) handleConfirmCompare();
-            }}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3.5 py-2.5 text-xs font-extrabold text-emerald-900 hover:bg-emerald-600 hover:text-white transition"
-          >
-            <Sparkles className="h-3.5 w-3.5" />
-            {t('Open Google Hotels Overview', '一鍵開啟 Google Hotels 全網總覽', lang)}
-            <ExternalLink className="h-3.5 w-3.5" />
-          </a>
-        </div>
-
-        <div className="text-[11px] font-bold text-slate-600">
-          {hasPendingChanges ? (
-            <span className="text-orange-700">
-              ⚠️ {t('Inputs edited — click Confirm to update links!', '條件已更改，請按左側「確認套用」更新比價連結！', lang)}
-            </span>
-          ) : (
-            <span className="text-emerald-800">
-              ✓ {t('Active:', '目前比價條件：', lang)}{' '}
-              <strong className="text-slate-900">{hotelDisplayName}</strong>（{confirmed.checkIn} →{' '}
-              {confirmed.checkOut} · {nights}晚 · {confirmed.guests}人 · {confirmed.rooms}間房）
-            </span>
-          )}
-        </div>
-      </div>
-
-      {/* 7 Pre-Filled One-Click Comparison Launchers */}
-      <div
-        ref={resultsRef}
-        className={`grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl transition ${
-          justConfirmedAt > 0 ? 'ring-2 ring-indigo-300/80 p-1.5 -m-1.5 bg-indigo-50/40' : ''
-        }`}
-      >
-        {platforms.map((pf) => (
-          <a
-            key={pf.id}
-            href={pf.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group rounded-xl border border-slate-200 bg-white p-3 hover:border-slate-900 hover:shadow-sm transition flex flex-col justify-between gap-1.5"
-          >
-            <div className="flex items-center justify-between gap-2">
-              <span className={`rounded-md px-2 py-0.5 text-[11px] font-extrabold text-white ${pf.badge}`}>
-                {pf.name}
-              </span>
-              <ExternalLink className="h-3.5 w-3.5 text-slate-400 group-hover:text-slate-900 shrink-0" />
+          <div className="grid grid-cols-2 gap-2">
+            <div className="space-y-1">
+              <label className="font-bold text-slate-700 flex items-center gap-1">
+                <Users className="h-3.5 w-3.5 text-indigo-600" />
+                {t('Guests', '人數', lang)}
+              </label>
+              <input
+                type="number"
+                min={1}
+                max={10}
+                value={guests}
+                onChange={(e) => setGuests(Math.max(1, Number(e.target.value) || 1))}
+                className="w-full rounded-xl border border-slate-300 bg-white px-2.5 py-2 font-bold text-slate-900"
+              />
             </div>
-            <p className="text-[11px] text-slate-600 leading-snug">{pf.desc}</p>
-          </a>
-        ))}
+            <div className="space-y-1">
+              <label className="font-bold text-slate-700 flex items-center gap-1">
+                <BedDouble className="h-3.5 w-3.5 text-indigo-600" />
+                {t('Rooms', '房數', lang)}
+              </label>
+              <input
+                type="number"
+                min={1}
+                max={5}
+                value={rooms}
+                onChange={(e) => setRooms(Math.max(1, Number(e.target.value) || 1))}
+                className="w-full rounded-xl border border-slate-300 bg-white px-2.5 py-2 font-bold text-slate-900"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-slate-100">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => handleConfirmCompare()}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs sm:text-sm font-extrabold text-white shadow-sm transition cursor-pointer ${
+                hasPendingChanges
+                  ? 'bg-orange-600 hover:bg-orange-500 ring-2 ring-orange-300'
+                  : 'bg-indigo-700 hover:bg-indigo-600'
+              }`}
+            >
+              <CheckCircle2 className="h-4 w-4" />
+              {hasPendingChanges
+                ? t('Confirm & Update Comparison', '確認變更並更新比價結果', lang)
+                : t('Confirm & Show Platform Breakdown', '確認比較・查看各平台詳細報價', lang)}
+            </button>
+
+            <a
+              href={googleHotelsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-2 text-xs font-extrabold text-emerald-900 hover:bg-emerald-600 hover:text-white transition"
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              {t('Verify Live on Google Hotels', '前往 Google Hotels 查即時最新變動', lang)}
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </div>
+
+          <span className="text-[11px] font-semibold text-slate-500">
+            📅 {t(`Snapshot date: ${SNAPSHOTS.queriedAt}`, `實查報價基準日：${SNAPSHOTS.queriedAt}`, lang)}
+          </span>
+        </div>
       </div>
 
-      {/* Side-by-Side Quote Recording & True Total Calculator */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-3">
+      {!isTripDefaultDates && (
+        <div className="rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-950 flex items-start gap-2">
+          <Info className="h-4 w-4 text-amber-700 shrink-0 mt-0.5" />
+          <span>
+            {t(
+              `Note: Below prices were verified for ${SNAPSHOTS.checkIn}–${SNAPSHOTS.checkOut} and scaled to ${nights} nights. Click any "Book / Check Live" button to verify exact prices for ${confirmed.checkIn}–${confirmed.checkOut}.`,
+              `提醒：下方實查報價係以 ${SNAPSHOTS.checkIn}–${SNAPSHOTS.checkOut} 查詢並按 ${nights} 晚換算；點擊右側「前往訂房／查即時價」會自動帶入你選的新日期（${confirmed.checkIn}–${confirmed.checkOut}）！`,
+              lang
+            )}
+          </span>
+        </div>
+      )}
+
+      {/* VIEW 1: ALL 9 HOTELS SIDE-BY-SIDE RANKED OVERVIEW */}
+      <div className="space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h4 className="text-xs sm:text-sm font-extrabold text-slate-900">
-              📊 {t('Log Final Checkout Totals to Compare Side-by-Side (Auto-Saved)', '查完填入各平台「最終含稅結帳總價」按確認比高低（自動保存）', lang)}
-            </h4>
-            <p className="text-[11px] text-slate-500">
-              {t(
-                'Enter the combined total for all rooms & nights; in JPY mode, Fukuoka City Accommodation Tax is automatically added!',
-                `請填入 ${confirmed.rooms} 間房、共 ${nights} 晚的「總價」；選擇日圓 (JPY) 會自動加上現場福岡住宿稅並算出每人平均價！`,
-                lang
-              )}
-            </p>
-          </div>
-          <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-0.5 text-[11px] font-extrabold">
-            {(['JPY', 'TWD'] as const).map((cur) => (
+          <h4 className="text-xs sm:text-sm font-extrabold text-slate-900 flex items-center gap-1.5">
+            <Trophy className="h-4 w-4 text-amber-600" />
+            {t(
+              `All 9 Curated Hotels Ranked by Lowest Price (${confirmed.guests} Guests · ${confirmed.rooms} Rooms · ${nights} Nights)`,
+              `9 間候選飯店最低價總排行（${confirmed.guests} 人・${confirmed.rooms} 間房・共 ${nights} 晚含稅）— 點任一間看各平台報價`,
+              lang
+            )}
+          </h4>
+          <div className="inline-flex rounded-xl border border-slate-200 bg-white p-0.5 text-[11px] font-bold">
+            {(
+              [
+                ['all', t('All Areas', '全區', lang)],
+                ['hakata', t('Hakata', '博多', lang)],
+                ['nakasu', t('Nakasu', '中洲運河城', lang)],
+                ['tenjin', t('Tenjin', '天神', lang)],
+              ] as const
+            ).map(([k, label]) => (
               <button
-                key={cur}
+                key={k}
                 type="button"
-                onClick={() => setCurrency(cur)}
-                className={`rounded-lg px-2.5 py-1 transition ${
-                  currency === cur ? 'bg-slate-900 text-white' : 'text-slate-600'
+                onClick={() => setAreaFilter(k)}
+                className={`rounded-lg px-2.5 py-1 transition cursor-pointer ${
+                  areaFilter === k ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                {cur === 'JPY' ? '¥ JPY' : 'NT$ TWD'}
+                {label}
               </button>
             ))}
           </div>
         </div>
 
-        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 text-xs">
-          {quoteEntries.map((item) => {
-            const isBest = bestQuote?.key === item.key;
-            return (
-              <div
-                key={item.key}
-                className={`rounded-xl border p-2.5 space-y-1.5 transition ${
-                  isBest
-                    ? 'border-emerald-500 bg-emerald-50/70 ring-1 ring-emerald-400'
-                    : 'border-slate-200 bg-slate-50/60'
-                }`}
-              >
-                <div className="flex items-center justify-between">
-                  <label className="font-extrabold text-slate-800">{item.label}</label>
-                  {isBest && (
-                    <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-black text-white">
-                      <Trophy className="h-3 w-3" />
-                      {t('Cheapest!', '目前最便宜', lang)}
-                    </span>
-                  )}
-                </div>
-                <input
-                  type="number"
-                  min={0}
-                  value={quotes[item.key]}
-                  onChange={(e) => setQuotes((prev) => ({ ...prev, [item.key]: e.target.value }))}
-                  placeholder={
-                    currency === 'JPY'
-                      ? `${confirmed.rooms}間房×${nights}晚總價 (¥)`
-                      : `${confirmed.rooms}間房×${nights}晚總價 (NT$)`
-                  }
-                  className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 font-mono text-xs font-bold"
-                />
-                {item.valid && (
-                  <div className="text-[11px] text-slate-600 space-y-0.5">
-                    {currency === 'JPY' && (
-                      <p>
-                        + 福岡住宿稅約 <strong>¥{item.taxYen.toLocaleString()}</strong> → 實付{' '}
-                        <strong className="text-slate-950">
-                          ¥{item.grandTotal.toLocaleString()}
-                        </strong>
+        <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-2xs">
+          <table className="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr className="bg-slate-900 text-white text-[11px]">
+                <th className="px-3 py-2.5 font-extrabold">#</th>
+                <th className="px-3 py-2.5 font-extrabold">{t('Hotel & Area', '飯店名稱／區域', lang)}</th>
+                <th className="px-3 py-2.5 font-extrabold">{t('Cheapest Platform', '最低價平台', lang)}</th>
+                <th className="px-3 py-2.5 font-extrabold text-right">
+                  {t('2-Room / Night', `${confirmed.rooms}間房／晚`, lang)}
+                </th>
+                <th className="px-3 py-2.5 font-extrabold text-right">
+                  {t(`${nights}-Night Total`, `${nights}晚總價（含稅）`, lang)}
+                </th>
+                <th className="px-3 py-2.5 font-extrabold text-right">
+                  {t('Per Person', '每人均攤', lang)}
+                </th>
+                <th className="px-3 py-2.5 font-extrabold text-center">{t('Action', '各平台明細', lang)}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {rankedHotels.map((row, idx) => {
+                const isSelected = row.hotel.id === confirmed.hotelId;
+                const areaBadge =
+                  row.hotel.neighborhood === 'hakata'
+                    ? 'bg-orange-100 text-orange-800'
+                    : row.hotel.neighborhood === 'nakasu'
+                      ? 'bg-purple-100 text-purple-800'
+                      : 'bg-sky-100 text-sky-800';
+                const areaLabel =
+                  row.hotel.neighborhood === 'hakata'
+                    ? '博多'
+                    : row.hotel.neighborhood === 'nakasu'
+                      ? '中洲'
+                      : '天神';
+                return (
+                  <tr
+                    key={row.hotel.id}
+                    onClick={() => handleConfirmCompare(row.hotel.id)}
+                    className={`cursor-pointer transition ${
+                      isSelected
+                        ? 'bg-indigo-50/90 ring-1 ring-inset ring-indigo-300'
+                        : 'hover:bg-slate-50'
+                    }`}
+                  >
+                    <td className="px-3 py-2.5 font-black text-slate-700">
+                      {idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : idx + 1}
+                    </td>
+                    <td className="px-3 py-2.5">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className={`rounded px-1.5 py-0.5 text-[10px] font-extrabold ${areaBadge}`}>
+                          {areaLabel}
+                        </span>
+                        <span className="font-extrabold text-slate-900">
+                          {getLocalized(row.hotel.name, lang)}
+                        </span>
+                        {row.snap.availability === 'limited' && (
+                          <span className="inline-flex items-center gap-0.5 rounded bg-rose-100 px-1.5 py-0.5 text-[10px] font-extrabold text-rose-800">
+                            <AlertTriangle className="h-3 w-3" />
+                            {t('Tight Stock', '房源緊張', lang)}
+                          </span>
+                        )}
+                        {row.snap.singleRoomVerified && confirmed.guests === 3 && confirmed.rooms === 2 && (
+                          <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                            {t('2+1 Exact', '實測2+1房', lang)}
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-[11px] text-slate-500 mt-0.5 line-clamp-1">
+                        {getLocalized(row.snap.cheapestTip, lang)}
                       </p>
-                    )}
-                    <p className="font-bold text-indigo-800">
-                      👤 每人總計約：{formatMoney(item.grandTotal / confirmed.guests)}（每晚/人{' '}
-                      {formatMoney(item.grandTotal / confirmed.guests / nights)}）
-                    </p>
-                  </div>
-                )}
-              </div>
-            );
-          })}
+                    </td>
+                    <td className="px-3 py-2.5">
+                      <span className="inline-block rounded-md bg-emerald-700 px-2 py-0.5 text-[11px] font-extrabold text-white">
+                        {row.best?.platformName}
+                      </span>
+                      {row.best?.freeCancelUntil && (
+                        <div className="text-[10px] text-emerald-700 font-bold mt-0.5">
+                          ✓ {row.best.freeCancelUntil.slice(5)} 前免費取消
+                        </div>
+                      )}
+                    </td>
+                    <td className="px-3 py-2.5 text-right font-mono font-bold text-slate-700">
+                      NT${row.best?.nightlyCombinedTwd.toLocaleString()}
+                    </td>
+                    <td className="px-3 py-2.5 text-right font-mono font-black text-slate-950">
+                      NT${row.best?.totalTwd.toLocaleString()}
+                    </td>
+                    <td className="px-3 py-2.5 text-right font-mono font-extrabold text-indigo-700">
+                      NT${Math.round((row.best?.totalTwd ?? 0) / confirmed.guests).toLocaleString()}
+                    </td>
+                    <td className="px-3 py-2.5 text-center">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleConfirmCompare(row.hotel.id);
+                        }}
+                        className={`rounded-lg px-2.5 py-1 text-[11px] font-extrabold transition cursor-pointer ${
+                          isSelected
+                            ? 'bg-indigo-700 text-white'
+                            : 'border border-indigo-200 bg-indigo-50 text-indigo-800 hover:bg-indigo-700 hover:text-white'
+                        }`}
+                      >
+                        {isSelected ? t('Viewing', '檢視中', lang) : t('Compare', '看各平台', lang)}
+                      </button>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
+      </div>
 
-        {/* Confirm Quote Comparison Action Buttons */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={handleConfirmQuoteCompare}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-extrabold text-white hover:bg-emerald-600 shadow-xs transition cursor-pointer"
-            >
-              <Scale className="h-3.5 w-3.5" />
-              {t('Compare Entered Prices', '確認比較各平台金額（排出最省名次）', lang)}
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setQuotes(EMPTY_QUOTES);
-                setShowQuoteRanking(false);
-              }}
-              className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 transition cursor-pointer"
-            >
-              <RotateCcw className="h-3.5 w-3.5" />
-              {t('Clear Prices', '清空金額', lang)}
-            </button>
+      {/* VIEW 2: SELECTED HOTEL PLATFORM-BY-PLATFORM BREAKDOWN */}
+      <div
+        ref={detailRef}
+        className="rounded-2xl border-2 border-emerald-200 bg-white p-4 space-y-3.5 shadow-2xs"
+      >
+        {selectedEntry ? (
+          <>
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="rounded-md bg-emerald-700 px-2 py-0.5 text-[10px] font-extrabold text-white">
+                    {t('PLATFORM BREAKDOWN', '單間飯店各平台實查明細', lang)}
+                  </span>
+                  <h4 className="text-sm sm:text-base font-extrabold text-slate-900">
+                    🏨 {getLocalized(selectedEntry.hotel.name, lang)}
+                  </h4>
+                </div>
+                <p className="text-xs text-emerald-900 font-semibold mt-1">
+                  💡 {getLocalized(selectedEntry.snap.cheapestTip, lang)}
+                </p>
+              </div>
+              {selectedEntry.savingsVsHighest > 0 && (
+                <span className="rounded-xl bg-emerald-50 border border-emerald-300 px-3 py-1 text-xs font-extrabold text-emerald-900">
+                  💰 {t('Max platform spread:', '不同平台最大價差：', lang)} NT$
+                  {selectedEntry.savingsVsHighest.toLocaleString()}
+                </span>
+              )}
+            </div>
+
+            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 text-xs">
+              {selectedEntry.pricedQuotes.map((q, idx) => {
+                const isWinner = idx === 0;
+                const diffFromWinner = q.totalTwd - (selectedEntry.best?.totalTwd ?? q.totalTwd);
+                const bookingUrl = buildPlatformBookingUrl(
+                  q.platformId,
+                  selectedEntry.hotel.name.en,
+                  selectedEntry.hotel.name.ja || selectedEntry.hotel.name.en,
+                  selectedEntry.hotel.platformUrls?.official,
+                  confirmed,
+                  nights
+                );
+
+                return (
+                  <div
+                    key={q.platformId + q.platformName}
+                    className={`rounded-xl border p-3 flex flex-col justify-between gap-2 transition ${
+                      isWinner
+                        ? 'border-emerald-500 bg-emerald-50/75 ring-1 ring-emerald-400'
+                        : 'border-slate-200 bg-slate-50/60'
+                    }`}
+                  >
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-extrabold text-slate-900 text-sm">
+                          {idx === 0 ? '🥇 ' : idx === 1 ? '🥈 ' : idx === 2 ? '🥉 ' : ''}
+                          {q.platformName}
+                        </span>
+                        {isWinner ? (
+                          <span className="rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-black text-white">
+                            {t('Lowest', '最便宜', lang)}
+                          </span>
+                        ) : (
+                          <span className="text-[10px] font-bold text-rose-700">
+                            +NT${diffFromWinner.toLocaleString()}
+                          </span>
+                        )}
+                      </div>
+
+                      <div className="font-mono text-base font-black text-slate-950">
+                        NT${q.totalTwd.toLocaleString()}
+                        <span className="text-[11px] font-sans font-semibold text-slate-500 ml-1">
+                          （{nights}晚・{confirmed.rooms}間房含稅）
+                        </span>
+                      </div>
+
+                      <div className="text-[11px] text-slate-700 space-y-0.5">
+                        <p className="font-bold text-indigo-800">
+                          👤 每人 {nights} 晚約 NT$
+                          {Math.round(q.totalTwd / confirmed.guests).toLocaleString()}（每晚/人 NT$
+                          {Math.round(q.totalTwd / confirmed.guests / nights).toLocaleString()}）
+                        </p>
+                        {confirmed.rooms === 2 && confirmed.guests === 3 && (
+                          <p className="text-slate-500">
+                            {q.isExactSingle
+                              ? `實測：雙人房 NT$${q.nightly2AdultsTwd.toLocaleString()} ＋ 單人房 NT$${q.nightly1AdultTwd?.toLocaleString()}/晚`
+                              : `參考：雙人房 NT$${q.nightly2AdultsTwd.toLocaleString()}/晚 × 雙房估算`}
+                          </p>
+                        )}
+                        <div className="flex flex-wrap gap-1 pt-0.5">
+                          {q.freeCancelUntil && (
+                            <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">
+                              ✓ {q.freeCancelUntil.slice(5)} 前免費取消
+                            </span>
+                          )}
+                          {q.note && (
+                            <span className="rounded bg-slate-200/80 px-1.5 py-0.5 text-[10px] font-semibold text-slate-700">
+                              {q.note}
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+
+                    <a
+                      href={bookingUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-extrabold transition ${
+                        isWinner
+                          ? 'bg-emerald-700 text-white hover:bg-emerald-600'
+                          : 'border border-slate-300 bg-white text-slate-800 hover:bg-slate-900 hover:text-white'
+                      }`}
+                    >
+                      {t('Check / Book on Platform', '前往此平台查看／訂房', lang)}
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  </div>
+                );
+              })}
+            </div>
+          </>
+        ) : (
+          <div className="space-y-3">
+            <h4 className="text-sm font-extrabold text-slate-900">
+              🔎 {t(`Live Comparison Links for "${hotelQueryName}"`, `「${hotelQueryName}」各平台直達比價連結（${confirmed.guests} 人・${confirmed.rooms} 間房）`, lang)}
+            </h4>
+            <div className="flex flex-wrap gap-2">
+              {(['google', 'booking', 'agoda', 'trip', 'rakuten', 'klook', 'official'] as const).map(
+                (pid) => (
+                  <a
+                    key={pid}
+                    href={buildPlatformBookingUrl(
+                      pid,
+                      hotelQueryName,
+                      hotelJaName,
+                      undefined,
+                      confirmed,
+                      nights
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3.5 py-2 text-xs font-extrabold text-indigo-900 hover:bg-indigo-700 hover:text-white transition"
+                  >
+                    {pid === 'google'
+                      ? 'Google Hotels 總覽'
+                      : pid === 'booking'
+                        ? 'Booking.com'
+                        : pid === 'agoda'
+                          ? 'Agoda'
+                          : pid === 'trip'
+                            ? 'Trip.com'
+                            : pid === 'rakuten'
+                              ? '樂天旅遊'
+                              : pid === 'klook'
+                                ? 'Klook'
+                                : '官方網站'}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                )
+              )}
+            </div>
           </div>
-          <span className="text-[11px] text-slate-500">
+        )}
+
+        {/* Transparent Local Accommodation Tax & Single-Room Note */}
+        <div className="rounded-xl bg-slate-50 border border-slate-200 px-3 py-2 text-[11px] text-slate-600 flex flex-wrap items-center justify-between gap-2">
+          <span>
+            🧾{' '}
             {t(
-              `Entered ${rankedQuotes.length} of 6 platforms`,
-              `目前已填入 ${rankedQuotes.length} / 6 個平台報價`,
+              `Fukuoka City Accommodation Tax (paid separately at hotel check-in): est. ¥${localTaxMinYen.toLocaleString()}–¥${localTaxMaxYen.toLocaleString()} total for ${confirmed.guests} guests × ${nights} nights.`,
+              `現場另付「福岡市住宿稅」估算：${confirmed.guests} 人 × ${nights} 晚共約 ¥${localTaxMinYen.toLocaleString()}–¥${localTaxMaxYen.toLocaleString()}（約 NT$750–NT$1,900，依每房每晚未稅價是否達 ¥20,000 分級）。`,
               lang
             )}
           </span>
+          <span className="font-semibold text-slate-500">
+            {t('Prices fluctuate daily — tap platform button to confirm before booking.', '房價隨時浮動，下訂前請以該平台即時結帳畫面為準。', lang)}
+          </span>
         </div>
-
-        {/* Ranked Comparison Result Summary */}
-        {showQuoteRanking && (
-          <div
-            ref={rankingRef}
-            className="rounded-xl border-2 border-emerald-300 bg-emerald-50/80 p-3.5 space-y-2 text-xs"
-          >
-            {rankedQuotes.length === 0 ? (
-              <p className="font-bold text-amber-900">
-                ⚠️{' '}
-                {t(
-                  'Please enter at least one platform price above first, then click Compare!',
-                  '請先在上方填入至少 1～2 個平台查到的總價，再按「確認比較」喔！',
-                  lang
-                )}
-              </p>
-            ) : (
-              <>
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <p className="font-extrabold text-emerald-950 flex items-center gap-1.5">
-                    <Trophy className="h-4 w-4 text-emerald-700" />
-                    {t(
-                      `Winner: ${bestQuote.label} (${formatMoney(bestQuote.grandTotal)} total · ${formatMoney(bestQuote.grandTotal / confirmed.guests)}/person)`,
-                      `🏆 比價結果：${bestQuote.label} 最省！實付總計 ${formatMoney(bestQuote.grandTotal)}（每人約 ${formatMoney(bestQuote.grandTotal / confirmed.guests)}）`,
-                      lang
-                    )}
-                  </p>
-                  {secondQuote && (
-                    <span className="rounded-full bg-emerald-700 px-2.5 py-0.5 text-[11px] font-extrabold text-white">
-                      {t(
-                        `Saves ${formatMoney(secondQuote.grandTotal - bestQuote.grandTotal)} vs #2`,
-                        `比第 2 名省下 ${formatMoney(secondQuote.grandTotal - bestQuote.grandTotal)}`,
-                        lang
-                      )}
-                    </span>
-                  )}
-                </div>
-                <ol className="space-y-1">
-                  {rankedQuotes.map((q, idx) => (
-                    <li
-                      key={q.key}
-                      className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white/90 px-3 py-1.5 border border-emerald-200/80"
-                    >
-                      <span className="font-extrabold text-slate-900">
-                        {idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `#${idx + 1}`}{' '}
-                        {q.label}
-                      </span>
-                      <span className="font-mono font-bold text-slate-800">
-                        {formatMoney(q.grandTotal)}
-                        {currency === 'JPY' ? `（含稅 ¥${q.taxYen.toLocaleString()}）` : ''} · 每人{' '}
-                        {formatMoney(q.grandTotal / confirmed.guests)}
-                      </span>
-                    </li>
-                  ))}
-                </ol>
-              </>
-            )}
-          </div>
-        )}
       </div>
     </section>
   );
