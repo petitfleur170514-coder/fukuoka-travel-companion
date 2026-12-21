@@ -64,8 +64,8 @@ export const HotelHub: React.FC<HotelHubProps> = ({
 
   // Tax Calculator inputs
   const [taxRoomRate, setTaxRoomRate] = useState<number>(24000);
-  const [taxGuests, setTaxGuests] = useState<number>(2);
-  const [taxNights, setTaxNights] = useState<number>(3);
+  const [taxGuests, setTaxGuests] = useState<number>(3);
+  const [taxNights, setTaxNights] = useState<number>(6);
 
   // New Stay Tracker Form
   const [showAddStay, setShowAddStay] = useState(false);

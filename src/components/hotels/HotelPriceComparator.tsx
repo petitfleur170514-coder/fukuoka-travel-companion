@@ -1,5 +1,16 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { Scale, ExternalLink, Calendar, Users, BedDouble, Trophy, Search } from 'lucide-react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Scale,
+  ExternalLink,
+  Calendar,
+  Users,
+  BedDouble,
+  Trophy,
+  Search,
+  CheckCircle2,
+  RotateCcw,
+  Sparkles,
+} from 'lucide-react';
 import type { AppDataset, LanguageMode } from '../../types';
 import { getLocalized, t } from '../../logic/i18n';
 import { calculateAccommodationTax } from '../../logic/taxCalculator';
@@ -20,6 +31,15 @@ interface PlatformQuotes {
   official: string;
 }
 
+interface CompareCriteria {
+  hotelId: string;
+  customHotelName: string;
+  checkIn: string;
+  checkOut: string;
+  guests: number;
+  rooms: number;
+}
+
 const EMPTY_QUOTES: PlatformQuotes = {
   booking: '',
   agoda: '',
@@ -34,14 +54,30 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
     (h) => h.id === dataset.hotelsData.activeHotelId
   );
 
-  const [selectedHotelId, setSelectedHotelId] = useState<string>(
-    activeHotel?.id || dataset.hotelsData.hotels[0]?.id || 'custom'
-  );
+  const initialHotelId = activeHotel?.id || dataset.hotelsData.hotels[0]?.id || 'custom';
+
+  // Draft inputs (default: 3 guests, 2 rooms for Jan 28 – Feb 3, 2027)
+  const [selectedHotelId, setSelectedHotelId] = useState<string>(initialHotelId);
   const [customHotelName, setCustomHotelName] = useState<string>('');
   const [checkIn, setCheckIn] = useState<string>('2027-01-28');
   const [checkOut, setCheckOut] = useState<string>('2027-02-03');
   const [guests, setGuests] = useState<number>(3);
-  const [rooms, setRooms] = useState<number>(1);
+  const [rooms, setRooms] = useState<number>(2);
+
+  // Confirmed comparison criteria (updated when clicking "確認比較")
+  const [confirmed, setConfirmed] = useState<CompareCriteria>({
+    hotelId: initialHotelId,
+    customHotelName: '',
+    checkIn: '2027-01-28',
+    checkOut: '2027-02-03',
+    guests: 3,
+    rooms: 2,
+  });
+  const [justConfirmedAt, setJustConfirmedAt] = useState<number>(0);
+  const [showQuoteRanking, setShowQuoteRanking] = useState<boolean>(false);
+  const resultsRef = useRef<HTMLDivElement | null>(null);
+  const rankingRef = useRef<HTMLDivElement | null>(null);
+
   const [currency, setCurrency] = useState<'JPY' | 'TWD'>('JPY');
   const [quotes, setQuotes] = useState<PlatformQuotes>(() => {
     try {
@@ -61,27 +97,57 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
     }
   }, [quotes]);
 
+  const hasPendingChanges =
+    selectedHotelId !== confirmed.hotelId ||
+    customHotelName.trim() !== confirmed.customHotelName.trim() ||
+    checkIn !== confirmed.checkIn ||
+    checkOut !== confirmed.checkOut ||
+    guests !== confirmed.guests ||
+    rooms !== confirmed.rooms;
+
+  const handleConfirmCompare = () => {
+    setConfirmed({
+      hotelId: selectedHotelId,
+      customHotelName: customHotelName.trim(),
+      checkIn,
+      checkOut,
+      guests,
+      rooms,
+    });
+    setJustConfirmedAt(Date.now());
+    setTimeout(() => {
+      resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 60);
+  };
+
   const selectedHotel =
-    selectedHotelId === 'custom'
+    confirmed.hotelId === 'custom'
       ? undefined
-      : dataset.hotelsData.hotels.find((h) => h.id === selectedHotelId);
+      : dataset.hotelsData.hotels.find((h) => h.id === confirmed.hotelId);
+
+  const hotelDisplayName =
+    confirmed.hotelId === 'custom'
+      ? confirmed.customHotelName || t('Custom Fukuoka Hotel', '自訂福岡飯店', lang)
+      : selectedHotel
+        ? getLocalized(selectedHotel.name, lang)
+        : 'Hakata Hotel';
 
   const hotelQueryName =
-    selectedHotelId === 'custom'
-      ? customHotelName.trim() || 'Hakata Station Hotel Fukuoka'
+    confirmed.hotelId === 'custom'
+      ? confirmed.customHotelName || 'Hakata Station Hotel Fukuoka'
       : selectedHotel?.name.en || 'Hakata Hotel Fukuoka';
 
   const hotelJaName =
-    selectedHotelId === 'custom'
-      ? customHotelName.trim() || '福岡 博多 ホテル'
+    confirmed.hotelId === 'custom'
+      ? confirmed.customHotelName || '福岡 博多 ホテル'
       : selectedHotel?.name.ja || selectedHotel?.name.en || '博多 ホテル';
 
   const nights = useMemo(() => {
-    const start = new Date(checkIn);
-    const end = new Date(checkOut);
+    const start = new Date(confirmed.checkIn);
+    const end = new Date(confirmed.checkOut);
     const diff = Math.round((end.getTime() - start.getTime()) / (1000 * 60 * 60 * 24));
     return Number.isFinite(diff) && diff > 0 ? diff : 1;
-  }, [checkIn, checkOut]);
+  }, [confirmed.checkIn, confirmed.checkOut]);
 
   const encodedEn = encodeURIComponent(hotelQueryName);
   const encodedJa = encodeURIComponent(hotelJaName);
@@ -92,35 +158,35 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
       name: 'Google Hotels（全網總覽）',
       badge: 'bg-emerald-700',
       desc: t('Instant side-by-side prices across all OTAs', '一次看所有訂房網即時含稅比價！', lang),
-      url: `https://www.google.com/travel/hotels?q=${encodedEn}&dates=${checkIn}_${checkOut}&adults=${guests}`,
+      url: `https://www.google.com/travel/hotels?q=${encodedEn}&dates=${confirmed.checkIn}_${confirmed.checkOut}&adults=${confirmed.guests}`,
     },
     {
       id: 'booking' as const,
       name: 'Booking.com',
       badge: 'bg-blue-700',
-      desc: t('Free cancellation & clear room m²', '免費取消房源齊全、坪數標示清楚', lang),
-      url: `https://www.booking.com/searchresults.html?ss=${encodedEn}&checkin=${checkIn}&checkout=${checkOut}&group_adults=${guests}&no_rooms=${rooms}`,
+      desc: t('Free cancellation & clear room m²', '免費取消房源齊全、坪數標示清楚（已帶入房數）', lang),
+      url: `https://www.booking.com/searchresults.html?ss=${encodedEn}&checkin=${confirmed.checkIn}&checkout=${confirmed.checkOut}&group_adults=${confirmed.guests}&no_rooms=${confirmed.rooms}`,
     },
     {
       id: 'agoda' as const,
       name: 'Agoda',
       badge: 'bg-purple-700',
-      desc: t('Flash deals — check final tax-incl. total!', '常有快閃價，務必點到最後看含稅總價', lang),
-      url: `https://www.agoda.com/search?text=${encodedEn}&checkIn=${checkIn}&los=${nights}&rooms=${rooms}&adults=${guests}`,
+      desc: t('Flash deals — check final tax-incl. total!', '常有快閃價，已帶入人數房數，務必點到最後看含稅總價', lang),
+      url: `https://www.agoda.com/search?text=${encodedEn}&checkIn=${confirmed.checkIn}&los=${nights}&rooms=${confirmed.rooms}&adults=${confirmed.guests}`,
     },
     {
       id: 'trip' as const,
       name: 'Trip.com',
       badge: 'bg-sky-600',
-      desc: t('Popular in Taiwan + extra coupon perks', '台灣常用介面，常有信用卡折扣碼', lang),
-      url: `https://tw.trip.com/hotels/list?keyword=${encodedEn}&checkin=${checkIn}&checkout=${checkOut}&adult=${guests}&room=${rooms}`,
+      desc: t('Popular in Taiwan + extra coupon perks', '台灣常用介面，已帶入人數房數，常有信用卡折扣碼', lang),
+      url: `https://tw.trip.com/hotels/list?keyword=${encodedEn}&checkin=${confirmed.checkIn}&checkout=${confirmed.checkOut}&adult=${confirmed.guests}&room=${confirmed.rooms}`,
     },
     {
       id: 'rakuten' as const,
       name: '樂天旅遊 Rakuten',
       badge: 'bg-red-600',
-      desc: t('Japanese OTA early-bird & breakfast plans', '日本大型訂房網，常有日系早鳥方案', lang),
-      url: `https://travel.rakuten.com/search?keyword=${encodedEn}&checkIn=${checkIn}&checkOut=${checkOut}&adults=${guests}&rooms=${rooms}`,
+      desc: t('Japanese OTA early-bird & breakfast plans', '日本大型訂房網，已帶入人數房數與早鳥方案', lang),
+      url: `https://travel.rakuten.com/search?keyword=${encodedEn}&checkIn=${confirmed.checkIn}&checkOut=${confirmed.checkOut}&adults=${confirmed.guests}&rooms=${confirmed.rooms}`,
     },
     {
       id: 'jalan' as const,
@@ -153,12 +219,12 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
   ).map(([key, label]) => {
     const rawVal = Number(quotes[key]);
     const valid = Number.isFinite(rawVal) && rawVal > 0;
-    const perNightRoom = valid ? rawVal / nights / Math.max(1, rooms) : 0;
+    const perNightRoom = valid ? rawVal / nights / Math.max(1, confirmed.rooms) : 0;
     const taxResult =
       valid && currency === 'JPY'
         ? calculateAccommodationTax({
             roomNightlyBaseYen: perNightRoom,
-            guests,
+            guests: confirmed.guests,
             nights,
             tiers: dataset.guides.accommodationTaxConfig.tiers,
           })
@@ -167,9 +233,24 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
     return { key, label, rawVal, valid, taxYen: taxResult?.totalTaxYen ?? 0, grandTotal };
   });
 
-  const bestQuote = quoteEntries
+  const rankedQuotes = quoteEntries
     .filter((q) => q.valid)
-    .sort((a, b) => a.grandTotal - b.grandTotal)[0];
+    .sort((a, b) => a.grandTotal - b.grandTotal);
+
+  const bestQuote = rankedQuotes[0];
+  const secondQuote = rankedQuotes[1];
+
+  const handleConfirmQuoteCompare = () => {
+    setShowQuoteRanking(true);
+    setTimeout(() => {
+      rankingRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 60);
+  };
+
+  const formatMoney = (val: number) =>
+    currency === 'JPY'
+      ? `¥${Math.round(val).toLocaleString()}`
+      : `NT$${Math.round(val).toLocaleString()}`;
 
   return (
     <section className="rounded-2xl border-2 border-indigo-200 bg-gradient-to-br from-indigo-50/60 via-white to-orange-50/40 p-5 shadow-sm space-y-5">
@@ -185,16 +266,16 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
           </h3>
           <p className="text-xs text-slate-600 mt-0.5">
             {t(
-              'Enter your dates, guests, and hotel once — open pre-filled searches across Google Hotels, Booking, Agoda, Trip.com, Rakuten, Jalan & Official Site, then log totals below to find the true cheapest deal!',
-              '輸入入住日期、人數、房數與飯店名稱，自動帶入參數一鍵開啟 7 大平台比價；還能把查到的含稅總價填進下方比價表，自動加上福岡住宿稅算出每人最省價！',
+              'Default set to 3 Guests · 2 Rooms. Adjust your hotel & dates, click "Confirm & Compare" to lock in parameters across all 7 platforms, then enter totals below to compare the cheapest deal!',
+              '預設為 3 人・2 間房（1/28–2/3 共 6 晚）。選好飯店與日期後按「確認比較」，系統立即套用至 7 大平台連結；查完填入總價按「確認比價計算」自動排出最省方案！',
               lang
             )}
           </p>
         </div>
 
         <span className="rounded-xl bg-slate-900 px-3 py-1.5 text-xs font-extrabold text-white">
-          {nights} {t('Nights', '晚', lang)} · {guests} {t('Guests', '人', lang)} · {rooms}{' '}
-          {t('Room(s)', '間房', lang)}
+          {nights} {t('Nights', '晚', lang)} · {confirmed.guests} {t('Guests', '人', lang)} ·{' '}
+          {confirmed.rooms} {t('Room(s)', '間房', lang)}
         </span>
       </div>
 
@@ -285,8 +366,61 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
         </div>
       </div>
 
+      {/* Explicit Confirm & Compare Action Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-indigo-200/80 bg-white/90 px-4 py-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={handleConfirmCompare}
+            className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-extrabold text-white shadow-sm transition cursor-pointer ${
+              hasPendingChanges
+                ? 'bg-orange-600 hover:bg-orange-500 ring-2 ring-orange-300'
+                : 'bg-indigo-700 hover:bg-indigo-600'
+            }`}
+          >
+            <CheckCircle2 className="h-4 w-4" />
+            {hasPendingChanges
+              ? t('Apply Changes & Compare Now', '確認套用變更並開始比較', lang)
+              : t('Confirm & Compare Platforms', '確認條件・開始跨平台比價', lang)}
+          </button>
+
+          <a
+            href={platforms[0].url}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => {
+              if (hasPendingChanges) handleConfirmCompare();
+            }}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-3.5 py-2.5 text-xs font-extrabold text-emerald-900 hover:bg-emerald-600 hover:text-white transition"
+          >
+            <Sparkles className="h-3.5 w-3.5" />
+            {t('Open Google Hotels Overview', '一鍵開啟 Google Hotels 全網總覽', lang)}
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+        </div>
+
+        <div className="text-[11px] font-bold text-slate-600">
+          {hasPendingChanges ? (
+            <span className="text-orange-700">
+              ⚠️ {t('Inputs edited — click Confirm to update links!', '條件已更改，請按左側「確認套用」更新比價連結！', lang)}
+            </span>
+          ) : (
+            <span className="text-emerald-800">
+              ✓ {t('Active:', '目前比價條件：', lang)}{' '}
+              <strong className="text-slate-900">{hotelDisplayName}</strong>（{confirmed.checkIn} →{' '}
+              {confirmed.checkOut} · {nights}晚 · {confirmed.guests}人 · {confirmed.rooms}間房）
+            </span>
+          )}
+        </div>
+      </div>
+
       {/* 7 Pre-Filled One-Click Comparison Launchers */}
-      <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+      <div
+        ref={resultsRef}
+        className={`grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl transition ${
+          justConfirmedAt > 0 ? 'ring-2 ring-indigo-300/80 p-1.5 -m-1.5 bg-indigo-50/40' : ''
+        }`}
+      >
         {platforms.map((pf) => (
           <a
             key={pf.id}
@@ -311,12 +445,12 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h4 className="text-xs sm:text-sm font-extrabold text-slate-900">
-              📊 {t('Log Final Checkout Totals to Compare Side-by-Side (Auto-Saved)', '查完填入各平台「最終含稅結帳總價」自動比高低（自動保存）', lang)}
+              📊 {t('Log Final Checkout Totals to Compare Side-by-Side (Auto-Saved)', '查完填入各平台「最終含稅結帳總價」按確認比高低（自動保存）', lang)}
             </h4>
             <p className="text-[11px] text-slate-500">
               {t(
-                'When using JPY, automatically adds estimated Fukuoka City Accommodation Tax paid at check-in!',
-                '選擇日圓 (JPY) 時，會自動幫你加上退房／入住現場收的福岡市住宿稅並算出每人平均價！',
+                'Enter the combined total for all rooms & nights; in JPY mode, Fukuoka City Accommodation Tax is automatically added!',
+                `請填入 ${confirmed.rooms} 間房、共 ${nights} 晚的「總價」；選擇日圓 (JPY) 會自動加上現場福岡住宿稅並算出每人平均價！`,
                 lang
               )}
             </p>
@@ -365,8 +499,8 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
                   onChange={(e) => setQuotes((prev) => ({ ...prev, [item.key]: e.target.value }))}
                   placeholder={
                     currency === 'JPY'
-                      ? `${nights}晚總價 (¥ 日圓)`
-                      : `${nights}晚總價 (NT$ 台幣)`
+                      ? `${confirmed.rooms}間房×${nights}晚總價 (¥)`
+                      : `${confirmed.rooms}間房×${nights}晚總價 (NT$)`
                   }
                   className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 font-mono text-xs font-bold"
                 />
@@ -381,15 +515,8 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
                       </p>
                     )}
                     <p className="font-bold text-indigo-800">
-                      👤 每人總計約：
-                      {currency === 'JPY'
-                        ? `¥${Math.round(item.grandTotal / guests).toLocaleString()}`
-                        : `NT$${Math.round(item.grandTotal / guests).toLocaleString()}`}{' '}
-                      （每晚/人{' '}
-                      {currency === 'JPY'
-                        ? `¥${Math.round(item.grandTotal / guests / nights).toLocaleString()}`
-                        : `NT$${Math.round(item.grandTotal / guests / nights).toLocaleString()}`}
-                      ）
+                      👤 每人總計約：{formatMoney(item.grandTotal / confirmed.guests)}（每晚/人{' '}
+                      {formatMoney(item.grandTotal / confirmed.guests / nights)}）
                     </p>
                   </div>
                 )}
@@ -397,6 +524,97 @@ export const HotelPriceComparator: React.FC<HotelPriceComparatorProps> = ({ data
             );
           })}
         </div>
+
+        {/* Confirm Quote Comparison Action Buttons */}
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={handleConfirmQuoteCompare}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2 text-xs font-extrabold text-white hover:bg-emerald-600 shadow-xs transition cursor-pointer"
+            >
+              <Scale className="h-3.5 w-3.5" />
+              {t('Compare Entered Prices', '確認比較各平台金額（排出最省名次）', lang)}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setQuotes(EMPTY_QUOTES);
+                setShowQuoteRanking(false);
+              }}
+              className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 transition cursor-pointer"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              {t('Clear Prices', '清空金額', lang)}
+            </button>
+          </div>
+          <span className="text-[11px] text-slate-500">
+            {t(
+              `Entered ${rankedQuotes.length} of 6 platforms`,
+              `目前已填入 ${rankedQuotes.length} / 6 個平台報價`,
+              lang
+            )}
+          </span>
+        </div>
+
+        {/* Ranked Comparison Result Summary */}
+        {showQuoteRanking && (
+          <div
+            ref={rankingRef}
+            className="rounded-xl border-2 border-emerald-300 bg-emerald-50/80 p-3.5 space-y-2 text-xs"
+          >
+            {rankedQuotes.length === 0 ? (
+              <p className="font-bold text-amber-900">
+                ⚠️{' '}
+                {t(
+                  'Please enter at least one platform price above first, then click Compare!',
+                  '請先在上方填入至少 1～2 個平台查到的總價，再按「確認比較」喔！',
+                  lang
+                )}
+              </p>
+            ) : (
+              <>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="font-extrabold text-emerald-950 flex items-center gap-1.5">
+                    <Trophy className="h-4 w-4 text-emerald-700" />
+                    {t(
+                      `Winner: ${bestQuote.label} (${formatMoney(bestQuote.grandTotal)} total · ${formatMoney(bestQuote.grandTotal / confirmed.guests)}/person)`,
+                      `🏆 比價結果：${bestQuote.label} 最省！實付總計 ${formatMoney(bestQuote.grandTotal)}（每人約 ${formatMoney(bestQuote.grandTotal / confirmed.guests)}）`,
+                      lang
+                    )}
+                  </p>
+                  {secondQuote && (
+                    <span className="rounded-full bg-emerald-700 px-2.5 py-0.5 text-[11px] font-extrabold text-white">
+                      {t(
+                        `Saves ${formatMoney(secondQuote.grandTotal - bestQuote.grandTotal)} vs #2`,
+                        `比第 2 名省下 ${formatMoney(secondQuote.grandTotal - bestQuote.grandTotal)}`,
+                        lang
+                      )}
+                    </span>
+                  )}
+                </div>
+                <ol className="space-y-1">
+                  {rankedQuotes.map((q, idx) => (
+                    <li
+                      key={q.key}
+                      className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white/90 px-3 py-1.5 border border-emerald-200/80"
+                    >
+                      <span className="font-extrabold text-slate-900">
+                        {idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `#${idx + 1}`}{' '}
+                        {q.label}
+                      </span>
+                      <span className="font-mono font-bold text-slate-800">
+                        {formatMoney(q.grandTotal)}
+                        {currency === 'JPY' ? `（含稅 ¥${q.taxYen.toLocaleString()}）` : ''} · 每人{' '}
+                        {formatMoney(q.grandTotal / confirmed.guests)}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </>
+            )}
+          </div>
+        )}
       </div>
     </section>
   );
