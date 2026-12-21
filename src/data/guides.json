@@ -1298,7 +1298,8 @@
       "ja": "チェックインをお願いします。",
       "kana": "ちぇっくいん を おねがいします。",
       "romaji": "Chekku-in o onegaishimasu.",
-      "zhPronunciation": "切苦印 歐 歐內蓋以希馬斯"
+      "zhPronunciation": "切苦印 歐 歐內蓋以希馬斯",
+      "audioFile": "audio/jp/jp-hotel-checkin.mp3"
     },
     {
       "id": "jp-hotel-luggage",
@@ -1312,7 +1313,8 @@
       "note": {
         "en": "Essential on Day 7 checkout before heading to FUK at 16:15!",
         "zh": "Day 7 退房寄放行李必備神句！"
-      }
+      },
+      "audioFile": "audio/jp/jp-hotel-luggage.mp3"
     },
     {
       "id": "jp-hotel-tax",
@@ -1322,7 +1324,8 @@
       "ja": "宿泊税はカードで払えますか？",
       "kana": "しゅくはくぜい は かーど で はらえますか？",
       "romaji": "Shukuhakuzei wa kādo de haraemasu ka?",
-      "zhPronunciation": "休苦哈苦賊 哇 卡多 德 哈拉A馬斯卡？"
+      "zhPronunciation": "休苦哈苦賊 哇 卡多 德 哈拉A馬斯卡？",
+      "audioFile": "audio/jp/jp-hotel-tax.mp3"
     },
     {
       "id": "jp-hotel-checkout",
@@ -1330,9 +1333,10 @@
       "zh": "我要辦理退房，謝謝你們的照顧。",
       "en": "I'd like to check out. Thank you very much.",
       "ja": "チェックアウトをお願いします。ありがとうございました。",
-      "kana": "ちぇっくあうと を おねがいします。",
+      "kana": "ちぇっくあうと を おねがいします。ありがとう ございました。",
       "romaji": "Chekku-auto o onegaishimasu. Arigatou gozaimashita.",
-      "zhPronunciation": "切苦阿烏托 歐 歐內蓋以希馬斯"
+      "zhPronunciation": "切苦阿烏托 歐 歐內蓋以希馬斯。阿里嘎托 勾在馬希塔。",
+      "audioFile": "audio/jp/jp-hotel-checkout.mp3"
     },
     {
       "id": "jp-food-3pax",
@@ -1342,7 +1346,8 @@
       "ja": "三人です。",
       "kana": "さんにん です。",
       "romaji": "San-nin desu.",
-      "zhPronunciation": "三您 德斯"
+      "zhPronunciation": "三您 德斯",
+      "audioFile": "audio/jp/jp-food-3pax.mp3"
     },
     {
       "id": "jp-food-wait",
@@ -1352,7 +1357,8 @@
       "ja": "どのくらい待ちますか？",
       "kana": "どのくらい まちますか？",
       "romaji": "Dono kurai machimasu ka?",
-      "zhPronunciation": "多諾 苦來 媽七馬斯卡？"
+      "zhPronunciation": "多諾 苦來 媽七馬斯卡？",
+      "audioFile": "audio/jp/jp-food-wait.mp3"
     },
     {
       "id": "jp-food-recommend",
@@ -1362,7 +1368,8 @@
       "ja": "おすすめは何ですか？",
       "kana": "おすすめ は なんですか？",
       "romaji": "Osusume wa nan desu ka?",
-      "zhPronunciation": "歐蘇蘇美 哇 南德斯卡？"
+      "zhPronunciation": "歐蘇蘇美 哇 南德斯卡？",
+      "audioFile": "audio/jp/jp-food-recommend.mp3"
     },
     {
       "id": "jp-food-this",
@@ -1372,7 +1379,8 @@
       "ja": "これを三つください。",
       "kana": "これ を みっつ ください。",
       "romaji": "Kore o mittsu kudasai.",
-      "zhPronunciation": "口雷 歐 米茲 苦達賽（1份=Hitotsu / 2份=Futatsu / 3份=Mittsu）"
+      "zhPronunciation": "口雷 歐 米茲 苦達賽（1份=Hitotsu / 2份=Futatsu / 3份=Mittsu）",
+      "audioFile": "audio/jp/jp-food-this.mp3"
     },
     {
       "id": "jp-food-card",
@@ -1386,7 +1394,8 @@
       "note": {
         "en": "Super useful at Hita / Mojiko / local Fukuoka restaurants!",
         "zh": "問能不能刷卡最實用的一句！"
-      }
+      },
+      "audioFile": "audio/jp/jp-food-card.mp3"
     },
     {
       "id": "jp-food-check",
@@ -1396,7 +1405,8 @@
       "ja": "すみません、お会計お願いします。",
       "kana": "すみません、おかいけい おねがいします。",
       "romaji": "Sumimasen, okaikei onegaishimasu.",
-      "zhPronunciation": "蘇米馬先，歐開K 歐內蓋以希馬斯"
+      "zhPronunciation": "蘇米馬先，歐開K 歐內蓋以希馬斯",
+      "audioFile": "audio/jp/jp-food-check.mp3"
     },
     {
       "id": "jp-food-delicious",
@@ -1406,7 +1416,8 @@
       "ja": "とても美味しかったです！ごちそうさまでした！",
       "kana": "とても おいしかった です！ごちそうさま でした！",
       "romaji": "Totemo oishikatta desu! Gochisousama deshita!",
-      "zhPronunciation": "托貼莫 歐以希卡塔 德斯！勾七搜撒媽 德希塔！"
+      "zhPronunciation": "托貼莫 歐以希卡塔 德斯！勾七搜撒媽 德希塔！",
+      "audioFile": "audio/jp/jp-food-delicious.mp3"
     },
     {
       "id": "jp-transit-charge",
@@ -1420,7 +1431,8 @@
       "note": {
         "en": "Tap your card or iPhone on the register NFC pad right after saying this!",
         "zh": "超商現金加值西瓜卡必備神句！"
-      }
+      },
+      "audioFile": "audio/jp/jp-transit-charge.mp3"
     },
     {
       "id": "jp-transit-fuk-intl",
@@ -1434,7 +1446,8 @@
       "note": {
         "en": "CRITICAL: Always emphasize 'Kokusaisen' (International), NOT Domestic!",
         "zh": "⚠️ 2/3 回程搭計程車務必強調「Kokusaisen（國際線）」！"
-      }
+      },
+      "audioFile": "audio/jp/jp-transit-fuk-intl.mp3"
     },
     {
       "id": "jp-transit-where-station",
@@ -1444,7 +1457,8 @@
       "ja": "博多駅行きの乗り場はどこですか？",
       "kana": "はかたえき いき の のりば は どこですか？",
       "romaji": "Hakata-eki iki no noriba wa doko desu ka?",
-      "zhPronunciation": "哈卡塔Aki 一ki 諾 諾里巴 哇 多口德斯卡？"
+      "zhPronunciation": "哈卡塔Aki 一ki 諾 諾里巴 哇 多口德斯卡？",
+      "audioFile": "audio/jp/jp-transit-where-station.mp3"
     },
     {
       "id": "jp-transit-locker",
@@ -1454,7 +1468,8 @@
       "ja": "大きいコインロッカーはどこにありますか？",
       "kana": "おおきい こいんろっかー は どこに ありますか？",
       "romaji": "Ōkii koin rokkā wa doko ni arimasu ka?",
-      "zhPronunciation": "歐歐ki 口印羅卡 哇 多口尼 阿里馬斯卡？"
+      "zhPronunciation": "歐歐ki 口印羅卡 哇 多口尼 阿里馬斯卡？",
+      "audioFile": "audio/jp/jp-transit-locker.mp3"
     },
     {
       "id": "jp-shop-taxfree",
@@ -1464,7 +1479,8 @@
       "ja": "免税できますか？",
       "kana": "めんぜい できますか？",
       "romaji": "Menzei dekimasu ka?",
-      "zhPronunciation": "門賊 德ki馬斯卡？"
+      "zhPronunciation": "門賊 德ki馬斯卡？",
+      "audioFile": "audio/jp/jp-shop-taxfree.mp3"
     },
     {
       "id": "jp-shop-coupon",
@@ -1474,7 +1490,8 @@
       "ja": "このクーポンを使いたいです。",
       "kana": "この くーぽん を つかいたい です。",
       "romaji": "Kono kūpon o tsukaitai desu.",
-      "zhPronunciation": "口諾 苦碰 歐 茲開泰 德斯"
+      "zhPronunciation": "口諾 苦碰 歐 茲開泰 德斯",
+      "audioFile": "audio/jp/jp-shop-coupon.mp3"
     },
     {
       "id": "jp-shop-bag",
@@ -1484,7 +1501,8 @@
       "ja": "袋はいりません。",
       "kana": "ふくろ は いりません。",
       "romaji": "Fukuro wa irimasen.",
-      "zhPronunciation": "福苦羅 哇 伊里馬先（要袋子：福苦羅 苦達賽）"
+      "zhPronunciation": "福苦羅 哇 伊里馬先（要袋子：福苦羅 苦達賽）",
+      "audioFile": "audio/jp/jp-shop-bag.mp3"
     },
     {
       "id": "jp-shop-stock",
@@ -1494,7 +1512,8 @@
       "ja": "これの在庫はありますか？",
       "kana": "これ の ざいこ は ありますか？",
       "romaji": "Kore no zaiko wa arimasu ka?",
-      "zhPronunciation": "口雷 諾 賽口 哇 阿里馬斯卡？"
+      "zhPronunciation": "口雷 諾 在口 哇 阿里馬斯卡？",
+      "audioFile": "audio/jp/jp-shop-stock.mp3"
     },
     {
       "id": "jp-aot-combined-ticket",
@@ -1508,7 +1527,8 @@
       "note": {
         "en": "Saves ¥200/person vs buying ANNEX & Main Museum separately!",
         "zh": "第一站先在 ANNEX 講這句刷卡買 ¥1,000 雙館聯票最划算！"
-      }
+      },
+      "audioFile": "audio/jp/jp-aot-combined-ticket.mp3"
     },
     {
       "id": "jp-aot-photo",
@@ -1522,7 +1542,8 @@
       "note": {
         "en": "Must-use at Levi Statue & Oyama Dam Eren/Mikasa/Armin statues!",
         "zh": "在日田站兵長銅像＆大山大壩請路人幫三人拍神照必備！"
-      }
+      },
+      "audioFile": "audio/jp/jp-aot-photo.mp3"
     },
     {
       "id": "jp-aot-merch",
@@ -1532,7 +1553,8 @@
       "ja": "進撃の巨人の日田限定グッズはありますか？",
       "kana": "しんげきのきょじん の ひた げんてい ぐっず は ありますか？",
       "romaji": "Shingeki no Kyojin no Hita gentei guzzu wa arimasu ka?",
-      "zhPronunciation": "新給ki諾kyo金 諾 希塔 ゲン貼 谷茲 哇 阿里馬斯卡？"
+      "zhPronunciation": "新給ki 諾 kyo金 諾 希塔 甘貼 谷茲 哇 阿里馬斯卡？",
+      "audioFile": "audio/jp/jp-aot-merch.mp3"
     },
     {
       "id": "jp-aot-taxi",
@@ -1542,7 +1564,8 @@
       "ja": "大山ダムと水辺の郷おおやままでお願いします。",
       "kana": "おおやまだむ と みずべのさと おおやま まで おねがいします。",
       "romaji": "Ōyama Damu to Mizube-no-Sato Ōyama made onegaishimasu.",
-      "zhPronunciation": "歐歐亞媽達姆 托 米茲貝諾薩托 歐歐亞媽 馬德 歐內蓋以希馬斯"
+      "zhPronunciation": "歐歐亞媽達姆 托 米茲貝諾薩托 歐歐亞媽 馬德 歐內蓋以希馬斯",
+      "audioFile": "audio/jp/jp-aot-taxi.mp3"
     },
     {
       "id": "jp-basic-excuseme",
@@ -1552,7 +1575,8 @@
       "ja": "すみません！",
       "kana": "すみません！",
       "romaji": "Sumimasen!",
-      "zhPronunciation": "蘇米馬先！"
+      "zhPronunciation": "蘇米馬先！",
+      "audioFile": "audio/jp/jp-basic-excuseme.mp3"
     },
     {
       "id": "jp-basic-thanks",
@@ -1562,7 +1586,8 @@
       "ja": "ありがとうございます！",
       "kana": "ありがとうございます！",
       "romaji": "Arigatou gozaimasu!",
-      "zhPronunciation": "阿里嘎托 勾賽馬斯！"
+      "zhPronunciation": "阿里嘎托 勾在馬斯！",
+      "audioFile": "audio/jp/jp-basic-thanks.mp3"
     }
   ],
   "pathToLibertyLinks": [

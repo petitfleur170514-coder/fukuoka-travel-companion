@@ -11,6 +11,7 @@ import {
 import type { LanguageMode, SuicaGuide } from '../../types';
 import { getLocalized, t } from '../../logic/i18n';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
+import { playJapaneseAudio } from '../../logic/jpAudio';
 
 interface SuicaGuideSectionProps {
   guide: SuicaGuide;
@@ -26,31 +27,14 @@ export const SuicaGuideSection: React.FC<SuicaGuideSectionProps> = ({
   const [speaking, setSpeaking] = useState(false);
 
   const speakChargePhrase = () => {
-    const phrase = 'Suicaに千円チャージお願いします。';
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      try {
-        window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(phrase);
-        utter.lang = 'ja-JP';
-        utter.rate = 0.92;
-        const jaVoice = window.speechSynthesis
-          .getVoices()
-          .find((v) => v.lang.toLowerCase().startsWith('ja'));
-        if (jaVoice) utter.voice = jaVoice;
-        utter.onstart = () => setSpeaking(true);
-        utter.onend = () => setSpeaking(false);
-        utter.onerror = () => setSpeaking(false);
-        window.speechSynthesis.speak(utter);
-        return;
-      } catch {
-        // fallback below
-      }
-    }
-    window.open(
-      `https://translate.google.com/?sl=ja&tl=zh-TW&text=${encodeURIComponent(phrase)}&op=translate`,
-      '_blank',
-      'noopener,noreferrer'
-    );
+    playJapaneseAudio({
+      text: 'スイカに千円チャージお願いします。',
+      kanaFallback: 'すいかにせんえんちゃーじおねがいします。',
+      audioFile: 'audio/jp/jp-transit-charge.mp3',
+      rate: 1.0,
+      onStart: () => setSpeaking(true),
+      onEnd: () => setSpeaking(false),
+    });
   };
 
   return (

@@ -24,6 +24,7 @@ import type {
 import { getLocalized, t } from '../../logic/i18n';
 import type { JapaneseCardData } from '../common/JapaneseCardModal';
 import { SuicaGuideSection } from './SuicaGuideSection';
+import { playJapaneseAudio } from '../../logic/jpAudio';
 
 interface PracticalToolkitHubProps {
   dataset: AppDataset;
@@ -130,32 +131,21 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
     [phrases, catFilter]
   );
 
-  const speakJapanese = (text: string, id: string, rate = 0.95) => {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      try {
-        window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = 'ja-JP';
-        utter.rate = rate;
-        const voices = window.speechSynthesis.getVoices();
-        const jaVoice =
-          voices.find((v) => v.lang.toLowerCase() === 'ja-jp' && /kyoko|google|o-ren|haruka/i.test(v.name)) ||
-          voices.find((v) => v.lang.toLowerCase().startsWith('ja'));
-        if (jaVoice) utter.voice = jaVoice;
-        utter.onstart = () => setSpeakingId(`${id}-${rate}`);
-        utter.onend = () => setSpeakingId(null);
-        utter.onerror = () => setSpeakingId(null);
-        window.speechSynthesis.speak(utter);
-        return;
-      } catch {
-        // Fallback to Google Translate live audio page
-      }
-    }
-    window.open(
-      `https://translate.google.com/?sl=ja&tl=zh-TW&text=${encodeURIComponent(text)}&op=translate`,
-      '_blank',
-      'noopener,noreferrer'
-    );
+  const speakJapanese = (
+    text: string,
+    id: string,
+    rate = 1.0,
+    options?: { audioFile?: string; kanaFallback?: string }
+  ) => {
+    const key = `${id}-${rate}`;
+    playJapaneseAudio({
+      text,
+      audioFile: options?.audioFile,
+      kanaFallback: options?.kanaFallback,
+      rate,
+      onStart: () => setSpeakingId(key),
+      onEnd: () => setSpeakingId((prev) => (prev === key ? null : prev)),
+    });
   };
 
   const copyJapanese = async (phrase: JapanesePhrase) => {
@@ -235,8 +225,8 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
               <p className="font-semibold">
                 🎧{' '}
                 {t(
-                  'Tap 🔊 Play (Normal) or 🐢 Slow to hear real Japanese pronunciation right away, or click Google Audio / Forvo for external native audio clips!',
-                  '點「🔊 播放」或「🐢 慢速」可直接聽真實日語發音（手機請關閉靜音鍵！），每句皆附 Google 語音音檔頁、Forvo 真人發音連結與「📱 給店員看」大字卡！',
+                  'All 25 phrases now play built-in native Japanese MP3 audio (accurate Hita / Oyama / Suica pronunciation!). Tap 🔊 Play or 🐢 Slow (0.72x)!',
+                  '全部 25 句皆已內建「真實母語日語 MP3 音檔」（已精準校對日田 Hita、大山 Ōyama、水邊之鄉、Suica 發音！），點「🔊 播放發音」或「🐢 慢速」即刻響亮播放！',
                   lang
                 )}
               </p>
@@ -273,8 +263,8 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
           <div className="grid gap-4 md:grid-cols-2">
             {filteredPhrases.map((phrase) => {
               const catMeta = PHRASE_CATS[phrase.category];
-              const isPlayingNormal = speakingId === `${phrase.id}-0.95`;
-              const isPlayingSlow = speakingId === `${phrase.id}-0.7`;
+              const isPlayingNormal = speakingId === `${phrase.id}-1`;
+              const isPlayingSlow = speakingId === `${phrase.id}-0.72`;
               const googleAudioUrl = `https://translate.google.com/?sl=ja&tl=zh-TW&text=${encodeURIComponent(
                 phrase.ja
               )}&op=translate`;
@@ -341,7 +331,12 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
                   <div className="flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-2.5">
                     <button
                       type="button"
-                      onClick={() => speakJapanese(phrase.ja, phrase.id, 0.95)}
+                      onClick={() =>
+                        speakJapanese(phrase.ja, phrase.id, 1, {
+                          audioFile: phrase.audioFile,
+                          kanaFallback: phrase.kana,
+                        })
+                      }
                       className={`inline-flex items-center gap-1 rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
                         isPlayingNormal
                           ? 'bg-emerald-600 text-white animate-pulse'
@@ -356,7 +351,12 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
 
                     <button
                       type="button"
-                      onClick={() => speakJapanese(phrase.ja, phrase.id, 0.7)}
+                      onClick={() =>
+                        speakJapanese(phrase.ja, phrase.id, 0.72, {
+                          audioFile: phrase.audioFile,
+                          kanaFallback: phrase.kana,
+                        })
+                      }
                       className={`inline-flex items-center gap-1 rounded-xl border px-2.5 py-1.5 text-[11px] font-bold transition ${
                         isPlayingSlow
                           ? 'border-emerald-500 bg-emerald-50 text-emerald-800'

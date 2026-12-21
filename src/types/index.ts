@@ -397,6 +397,7 @@ export interface JapanesePhrase {
   kana: string;
   romaji: string;
   zhPronunciation: string;
+  audioFile?: string;
   note?: LocalizedText;
 }
 

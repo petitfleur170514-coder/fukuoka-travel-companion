@@ -282,6 +282,24 @@ const OFFICIAL_SLIDES: AotCharacterSlide[] = [
       zh: '在大山大壩使用官方 AR App，重現第 1 話超大型巨人從 94 公尺高牆探出頭的經典畫面！',
     },
   },
+  {
+    id: 'char-pieck',
+    name: { en: 'Pieck Finger', zh: '皮克・芬格爾', ja: 'ピーク・フィンガー' },
+    title: {
+      en: 'Cart Titan · Marley Warrior Tactician',
+      zh: '車力巨人・冷靜機敏的瑪雷戰士智將',
+    },
+    quoteJa: '「私はマーレを信じてない。信じてるのは、一緒に戦ってきた仲間だけだ」',
+    quoteZh: '「我不相信瑪雷，我只相信一路並肩作戰的夥伴。」',
+    quoteEn: '“I don’t trust Marley. I trust the comrades who fought alongside me.”',
+    imageUrl: 'https://s4.anilist.co/file/anilistcdn/character/large/b125603-Z2rgiHUGbAmY.png',
+    accentGradient: 'from-slate-900 via-teal-950 to-indigo-950',
+    badgeColor: '#0D9488',
+    pilgrimageNote: {
+      en: 'Fan-favorite Marley tactician! Look for Final Season Pieck figures, acrylics & badges at Animate PARCO & Hakata Surugaya!',
+      zh: '最終季人氣爆棚的皮克小姐！可在天神 PARCO animate ANNEX、博多丸井 6F 駿河屋與大名 Mandarake 尋找最終季皮克立牌與景品！',
+    },
+  },
 ];
 
 const CUSTOM_PHOTOS_KEY = 'fukuoka_aot_custom_photos_v1';
@@ -436,8 +454,8 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
           </span>
           <h2 className="mt-2 text-xl sm:text-2xl font-extrabold text-slate-900">
             {t(
-              'Attack on Titan — Hita Pilgrimage Guide, AR App, Taxi & 13-Character Gallery',
-              '《進擊的巨人》日田聖地巡禮百科・角色輪播牆與周邊完全攻略',
+              'Attack on Titan — Hita Pilgrimage Guide, AR App, Taxi & 14-Character Gallery',
+              '《進擊的巨人》日田聖地巡禮百科・14 位角色輪播牆與周邊完全攻略',
               lang
             )}
           </h2>
@@ -674,8 +692,8 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
             <div className="space-y-1.5">
               <p className="text-[11px] font-bold text-slate-300">
                 {t(
-                  'Tap any character or iconic scene (13 slides — incl. Eren Freedom Clouds, Levi, 104th & Marley Warriors):',
-                  '點選角色頭像立即切換（收錄艾連雲端自由、兵長、EMA、團長、漢吉、約翰、科尼、莎夏、萊納、亞妮、貝爾托特）：',
+                  'Tap any character or iconic scene (14 slides — incl. Eren Freedom Clouds, Levi, 104th & Marley Warriors incl. Pieck):',
+                  '點選角色頭像立即切換（收錄艾連雲端自由、兵長、EMA、團長、漢吉、約翰、科尼、莎夏、萊納、亞妮、貝爾托特、皮克）：',
                   lang
                 )}
               </p>
@@ -819,7 +837,8 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
                 <strong>#3 貝爾托特（超大型巨人）</strong> · <strong>#4 亞妮（女巨人）</strong> ·{' '}
                 <strong>#5 艾連（進擊／始祖巨人）</strong> · <strong>#6 約翰</strong> ·{' '}
                 <strong>#8 科尼</strong> · <strong>#9 莎夏</strong> · <strong>#10 希絲特莉亞</strong>（加上智將{' '}
-                <strong>阿爾敏</strong>，以及調查兵團核心 <strong>艾爾文團長、里維兵長、漢吉</strong>）。
+                <strong>阿爾敏</strong>、瑪雷智將 <strong>皮克（車力巨人）</strong>，以及調查兵團核心{' '}
+                <strong>艾爾文團長、里維兵長、漢吉</strong>）。
               </p>
             </div>
 
