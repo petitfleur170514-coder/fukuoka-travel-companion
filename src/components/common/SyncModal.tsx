@@ -165,9 +165,25 @@ export const SyncModal: React.FC<SyncModalProps> = ({
                 <input
                   value={authorName}
                   onChange={(e) => handleAuthorChange(e.target.value)}
-                  placeholder="建亨 / Yu Hsuan / 旅伴"
+                  placeholder="建亨 / 又瑄 / 軒旻"
                   className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold focus:border-emerald-500 focus:outline-none"
                 />
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  {['建亨', '又瑄', '軒旻'].map((name) => (
+                    <button
+                      key={name}
+                      type="button"
+                      onClick={() => handleAuthorChange(name)}
+                      className={`rounded-lg px-2.5 py-1 text-[11px] font-extrabold transition ${
+                        authorName === name
+                          ? 'bg-slate-900 text-white'
+                          : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                      }`}
+                    >
+                      {name}
+                    </button>
+                  ))}
+                </div>
               </div>
 
               <div className="space-y-2">

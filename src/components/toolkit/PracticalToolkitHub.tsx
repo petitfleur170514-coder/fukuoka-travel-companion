@@ -12,6 +12,8 @@ import {
   Sparkles,
   Copy,
   Check,
+  Loader2,
+  Send,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -60,9 +62,67 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
   const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
-  // Live Translator state
+  // Live In-Page Translator state
   const [translateDir, setTranslateDir] = useState<'zh-to-ja' | 'ja-to-zh'>('zh-to-ja');
   const [translateText, setTranslateText] = useState('我們有三個人，請問可以刷信用卡嗎？');
+  const [translatedResult, setTranslatedResult] = useState<string>(
+    '私たち3人ですが、クレジットカードで支払えますか？'
+  );
+  const [isTranslating, setIsTranslating] = useState(false);
+  const [translateError, setTranslateError] = useState<string | null>(null);
+  const [copiedResult, setCopiedResult] = useState(false);
+  const [history, setHistory] = useState<{ src: string; dst: string; dir: 'zh-to-ja' | 'ja-to-zh' }[]>([]);
+
+  const runLiveTranslate = async (
+    overrideText?: string,
+    overrideDir?: 'zh-to-ja' | 'ja-to-zh'
+  ) => {
+    const text = (overrideText ?? translateText).trim();
+    const dir = overrideDir ?? translateDir;
+    if (!text) return;
+
+    setIsTranslating(true);
+    setTranslateError(null);
+    const langpair = dir === 'zh-to-ja' ? 'zh-TW|ja' : 'ja|zh-TW';
+
+    try {
+      const resp = await fetch(
+        `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=${encodeURIComponent(
+          langpair
+        )}`
+      );
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = (await resp.json()) as {
+        responseData?: { translatedText?: string };
+        responseStatus?: number;
+      };
+      const out = data.responseData?.translatedText?.trim();
+      if (!out) throw new Error('Empty response');
+      setTranslatedResult(out);
+      setHistory((prev) => [{ src: text, dst: out, dir }, ...prev.filter((h) => h.src !== text)].slice(0, 6));
+    } catch {
+      setTranslateError(
+        t(
+          'Live API temporarily unavailable or offline — tap Google Translate / DeepL below!',
+          '即時翻譯暫時無法連線（可能離線或達到免費額度），請點下方「Google 翻譯／DeepL」按鈕直接開啟！',
+          lang
+        )
+      );
+    } finally {
+      setIsTranslating(false);
+    }
+  };
+
+  const copyTranslated = async () => {
+    if (!translatedResult) return;
+    try {
+      await navigator.clipboard.writeText(translatedResult);
+    } catch {
+      // ignore
+    }
+    setCopiedResult(true);
+    setTimeout(() => setCopiedResult(false), 1600);
+  };
 
   const phrases = dataset.guides.japanesePhrases ?? [];
   const filteredPhrases = useMemo(
@@ -353,21 +413,21 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
       )}
 
       {/* ================================================================= */}
-      {/* SUB-TAB 2: LIVE JAPANESE TRANSLATION PLATFORM HUB                 */}
+      {/* SUB-TAB 2: LIVE IN-PAGE JAPANESE TRANSLATION PLATFORM HUB         */}
       {/* ================================================================= */}
       {subTab === 'translator' && (
         <div className="space-y-5">
-          {/* Interactive Live Translation Launcher */}
+          {/* Interactive In-Page Live Translator */}
           <section className="rounded-2xl border-2 border-blue-200 bg-white p-5 shadow-sm space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <h3 className="text-base sm:text-lg font-extrabold text-slate-900 flex items-center gap-2">
-                  🌐 {t('Instant Japanese Translation Launchpad', '日文即時翻譯快速台（輸入即帶字翻譯！）', lang)}
+                  🌐 {t('In-Page Live Chinese ⇄ Japanese Translator', '介面內直接中日即時翻譯台（可即時唸出日文＋大字給店員看！）', lang)}
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
                   {t(
-                    'Type any sentence below (or tap a preset) and open directly in Google Translate, DeepL, or Papago with your text pre-filled!',
-                    '在下方輸入任何想說的話（或點常用句），一鍵直接帶入 Google 翻譯、DeepL 或 Papago 進行即時翻譯與語音朗讀！',
+                    'Type any sentence (or tap a preset) and translate right inside this page—then play Japanese audio or show full-screen big text to staff!',
+                    '直接輸入句子或點選常用句，免跳轉即可在本頁即時翻譯，翻好還能立刻播放日語發音或放大給店員看！',
                     lang
                   )}
                 </p>
@@ -375,9 +435,14 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
 
               <button
                 type="button"
-                onClick={() =>
-                  setTranslateDir((d) => (d === 'zh-to-ja' ? 'ja-to-zh' : 'zh-to-ja'))
-                }
+                onClick={() => {
+                  const nextDir = translateDir === 'zh-to-ja' ? 'ja-to-zh' : 'zh-to-ja';
+                  setTranslateDir(nextDir);
+                  if (translatedResult) {
+                    setTranslateText(translatedResult);
+                    setTranslatedResult('');
+                  }
+                }}
                 className="inline-flex items-center gap-1.5 rounded-xl border border-blue-300 bg-blue-50 px-3 py-1.5 text-xs font-extrabold text-blue-900 hover:bg-blue-600 hover:text-white transition"
               >
                 <ArrowLeftRight className="h-3.5 w-3.5" />
@@ -387,7 +452,7 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
               </button>
             </div>
 
-            {/* Quick Presets */}
+            {/* Quick Presets (Click to fill + auto-translate immediately!) */}
             <div className="flex flex-wrap gap-1.5">
               {QUICK_TRANSLATE_PRESETS.map((preset) => (
                 <button
@@ -396,6 +461,7 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
                   onClick={() => {
                     setTranslateDir('zh-to-ja');
                     setTranslateText(preset);
+                    void runLiveTranslate(preset, 'zh-to-ja');
                   }}
                   className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-400 hover:bg-blue-50 hover:text-blue-900 transition"
                 >
@@ -404,107 +470,239 @@ export const PracticalToolkitHub: React.FC<PracticalToolkitHubProps> = ({
               ))}
             </div>
 
-            <textarea
-              rows={3}
-              value={translateText}
-              onChange={(e) => setTranslateText(e.target.value)}
-              placeholder={
-                translateDir === 'zh-to-ja'
-                  ? '輸入中文句子，例如：不好意思，我們三位沒有預約，請問現在有位子嗎？'
-                  : '貼上日文句子，例如：お会計は現金のみとなります。'
-              }
-              className="w-full rounded-2xl border border-slate-300 p-3.5 text-sm font-medium text-slate-900 focus:border-blue-500 focus:outline-none"
-            />
-
-            {/* Direct Platform Launchers */}
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              <a
-                href={googleTranslateUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-2xl border-2 border-blue-600 bg-blue-600 p-3.5 text-white hover:bg-blue-500 transition flex flex-col justify-between gap-2"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-sm font-black">Google 翻譯</span>
-                  <ExternalLink className="h-4 w-4" />
-                </div>
-                <p className="text-[11px] text-blue-100 leading-snug">
-                  {t(
-                    'Best all-rounder: live 2-way voice conversation + camera menu scan + neural Japanese voice!',
-                    '最全能首選：帶字直開＋現場語音雙向口譯＋相機即時拍日文菜單！',
-                    lang
+            {/* Split Input & Live Output Panels */}
+            <div className="grid gap-3 md:grid-cols-2">
+              <div className="space-y-2">
+                <label className="text-[11px] font-extrabold text-slate-500 uppercase">
+                  {translateDir === 'zh-to-ja'
+                    ? t('Input: Traditional Chinese', '輸入：繁體中文', lang)
+                    : t('Input: Japanese', '輸入：日本語', lang)}
+                </label>
+                <textarea
+                  rows={4}
+                  value={translateText}
+                  onChange={(e) => setTranslateText(e.target.value)}
+                  onKeyDown={(e) => {
+                    if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+                      void runLiveTranslate();
+                    }
+                  }}
+                  placeholder={
+                    translateDir === 'zh-to-ja'
+                      ? '輸入中文句子，例如：不好意思，我們三位沒有預約，請問現在有位子嗎？'
+                      : '貼上日文句子，例如：お会計は現金のみとなります。'
+                  }
+                  className="w-full rounded-2xl border border-slate-300 p-3.5 text-sm font-medium text-slate-900 focus:border-blue-500 focus:outline-none"
+                />
+                <button
+                  type="button"
+                  disabled={isTranslating || !translateText.trim()}
+                  onClick={() => void runLiveTranslate()}
+                  className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-blue-500 disabled:opacity-40 transition"
+                >
+                  {isTranslating ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                      {t('Translating...', '即時翻譯中...', lang)}
+                    </>
+                  ) : (
+                    <>
+                      <Send className="h-3.5 w-3.5" />
+                      {t('Translate Now (In-Page)', '立即在介面翻譯', lang)}
+                    </>
                   )}
-                </p>
-              </a>
+                </button>
+              </div>
 
-              <a
-                href={deepLUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-2xl border border-slate-900 bg-slate-900 p-3.5 text-white hover:bg-slate-800 transition flex flex-col justify-between gap-2"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-sm font-black">DeepL 翻譯</span>
-                  <ExternalLink className="h-4 w-4" />
-                </div>
-                <p className="text-[11px] text-slate-300 leading-snug">
-                  {t(
-                    'Most natural polite Japanese phrasing—ideal for emailing hotels or restaurant inquiries!',
-                    '日文語氣最自然禮貌！寫信問飯店寄放行李、延後入住或訂位首選。',
-                    lang
-                  )}
-                </p>
-              </a>
+              {/* Live Translated Output Card */}
+              <div className="rounded-2xl border-2 border-teal-200 bg-teal-50/50 p-3.5 flex flex-col justify-between gap-3">
+                <div className="space-y-1.5">
+                  <div className="flex items-center justify-between">
+                    <span className="text-[11px] font-extrabold text-teal-800 uppercase">
+                      {translateDir === 'zh-to-ja'
+                        ? t('Result: Japanese (日本語)', '翻譯結果：日本語', lang)
+                        : t('Result: Traditional Chinese', '翻譯結果：繁體中文', lang)}
+                    </span>
+                    {translatedResult && (
+                      <button
+                        type="button"
+                        onClick={copyTranslated}
+                        className="inline-flex items-center gap-1 rounded-lg bg-white border border-teal-200 px-2 py-0.5 text-[10px] font-bold text-teal-800 hover:bg-teal-700 hover:text-white transition"
+                      >
+                        {copiedResult ? (
+                          <>
+                            <Check className="h-3 w-3" />
+                            {t('Copied', '已複製', lang)}
+                          </>
+                        ) : (
+                          <>
+                            <Copy className="h-3 w-3" />
+                            {t('Copy', '複製譯文', lang)}
+                          </>
+                        )}
+                      </button>
+                    )}
+                  </div>
 
-              <a
-                href={papagoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-2xl border border-emerald-600 bg-emerald-600 p-3.5 text-white hover:bg-emerald-500 transition flex flex-col justify-between gap-2"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-sm font-black">Naver Papago</span>
-                  <ExternalLink className="h-4 w-4" />
-                </div>
-                <p className="text-[11px] text-emerald-100 leading-snug">
-                  {t(
-                    'Super accurate Asian language & vertical Japanese menu photo translator!',
-                    '亞洲語言與日本「直排菜單」拍照翻譯超準確，旅日網友大推！',
-                    lang
+                  {translateError ? (
+                    <p className="text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl p-2.5">
+                      {translateError}
+                    </p>
+                  ) : translatedResult ? (
+                    <p className="text-base sm:text-lg font-black text-slate-950 leading-relaxed whitespace-pre-wrap pt-1">
+                      {translatedResult}
+                    </p>
+                  ) : (
+                    <p className="text-xs text-slate-400 italic pt-2">
+                      {t('Tap "Translate Now" to see instant translation here...', '點「立即在介面翻譯」即刻顯示結果...', lang)}
+                    </p>
                   )}
-                </p>
-              </a>
+                </div>
 
-              <a
-                href="https://voicetra.nict.go.jp/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-2xl border border-amber-500 bg-amber-500 p-3.5 text-slate-950 hover:bg-amber-400 transition flex flex-col justify-between gap-2"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-sm font-black">VoiceTra（日本官方）</span>
-                  <ExternalLink className="h-4 w-4" />
-                </div>
-                <p className="text-[11px] text-amber-950 font-semibold leading-snug">
-                  {t(
-                    'Free Japanese Gov (NICT) travel speech translator app—ultra-accurate for Japanese dialects & travel!',
-                    '日本政府 NICT 開發免費旅遊語音口譯 App，對日文口說與旅遊情境辨識超強！',
-                    lang
-                  )}
-                </p>
-              </a>
+                {/* Instant Audio & Show-Staff Actions for Japanese Result */}
+                {translatedResult && (
+                  <div className="flex flex-wrap items-center gap-1.5 border-t border-teal-200/70 pt-2.5">
+                    {translateDir === 'zh-to-ja' && (
+                      <>
+                        <button
+                          type="button"
+                          onClick={() => speakJapanese(translatedResult, 'live-result', 0.95)}
+                          className={`inline-flex items-center gap-1 rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
+                            speakingId === 'live-result-0.95'
+                              ? 'bg-emerald-600 text-white animate-pulse'
+                              : 'bg-slate-900 text-white hover:bg-teal-700'
+                          }`}
+                        >
+                          <Volume2 className="h-3.5 w-3.5" />
+                          {t('Play JP Audio', '播放日文發音', lang)}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => speakJapanese(translatedResult, 'live-result', 0.72)}
+                          className="inline-flex items-center gap-1 rounded-xl border border-teal-300 bg-white px-2.5 py-1.5 text-[11px] font-bold text-teal-900 hover:bg-teal-100"
+                        >
+                          🐢 {t('Slow', '慢速', lang)}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            onShowJapaneseCard({
+                              title: { en: translateText, zh: translateText },
+                              jaName: translatedResult,
+                              jaAddress: translateText,
+                              stationNote: 'Live Translation · 日文即時翻譯大字卡',
+                            })
+                          }
+                          className="inline-flex items-center gap-1 rounded-xl bg-orange-600 px-2.5 py-1.5 text-[11px] font-extrabold text-white hover:bg-orange-500 ml-auto"
+                        >
+                          <CarTaxiFront className="h-3.5 w-3.5" />
+                          {t('Big Screen Card', '全螢幕給店員看', lang)}
+                        </button>
+                      </>
+                    )}
+                    {translateDir === 'ja-to-zh' && translateText.trim() && (
+                      <button
+                        type="button"
+                        onClick={() => speakJapanese(translateText.trim(), 'custom-jp', 0.9)}
+                        className="inline-flex items-center gap-1 rounded-xl bg-slate-900 px-3 py-1.5 text-xs font-extrabold text-white hover:bg-teal-700"
+                      >
+                        <Volume2 className="h-3.5 w-3.5" />
+                        {t('Play Original JP', '唸出原文日文', lang)}
+                      </button>
+                    )}
+                  </div>
+                )}
+              </div>
             </div>
 
-            {translateDir === 'ja-to-zh' && translateText.trim() && (
-              <button
-                type="button"
-                onClick={() => speakJapanese(translateText.trim(), 'custom-jp', 0.9)}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-bold text-slate-800 hover:bg-slate-900 hover:text-white transition"
-              >
-                <Volume2 className="h-4 w-4" />
-                {t('Read This Japanese Aloud', '直接朗讀上方日文發音', lang)}
-              </button>
+            {/* Recent Session History */}
+            {history.length > 0 && (
+              <div className="space-y-1.5 pt-1">
+                <p className="text-[11px] font-bold text-slate-400">
+                  {t('Recent Translations:', '剛才翻譯紀錄：', lang)}
+                </p>
+                <div className="flex flex-wrap gap-1.5">
+                  {history.map((h, i) => (
+                    <button
+                      key={i}
+                      type="button"
+                      onClick={() => {
+                        setTranslateDir(h.dir);
+                        setTranslateText(h.src);
+                        setTranslatedResult(h.dst);
+                      }}
+                      className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-700 hover:border-teal-400 text-left"
+                    >
+                      <span className="font-bold">{h.src}</span> → <span className="text-teal-800">{h.dst}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
             )}
+
+            {/* External Power Tools (Camera Menu / Voice Conversation / DeepL Backup) */}
+            <div className="pt-2 border-t border-slate-100 space-y-2">
+              <p className="text-[11px] font-bold text-slate-500">
+                {t(
+                  'Need camera menu scan, 2-way voice conversation, or DeepL polish? Open pre-filled:',
+                  '需要「相機拍菜單」、「雙向語音口譯」或進階潤飾？一鍵帶字開啟外部平台：',
+                  lang
+                )}
+              </p>
+              <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+                <a
+                  href={googleTranslateUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-xl border border-blue-200 bg-blue-50/70 p-3 text-blue-950 hover:bg-blue-600 hover:text-white transition flex flex-col justify-between gap-1"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-black">Google 翻譯</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </div>
+                  <p className="text-[10px] opacity-85">語音雙向口譯＋相機拍菜單</p>
+                </a>
+
+                <a
+                  href={deepLUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-xl border border-slate-300 bg-slate-100 p-3 text-slate-900 hover:bg-slate-900 hover:text-white transition flex flex-col justify-between gap-1"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-black">DeepL 翻譯</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </div>
+                  <p className="text-[10px] opacity-85">最自然禮貌日文・寫飯店信首選</p>
+                </a>
+
+                <a
+                  href={papagoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-3 text-emerald-950 hover:bg-emerald-600 hover:text-white transition flex flex-col justify-between gap-1"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-black">Naver Papago</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </div>
+                  <p className="text-[10px] opacity-85">日本直排菜單拍照翻譯超準</p>
+                </a>
+
+                <a
+                  href="https://voicetra.nict.go.jp/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-amber-950 hover:bg-amber-500 hover:text-slate-950 transition flex flex-col justify-between gap-1"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-black">VoiceTra（日本官方）</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </div>
+                  <p className="text-[10px] opacity-85">日本政府免費旅遊即時口譯 App</p>
+                </a>
+              </div>
+            </div>
           </section>
 
           {/* 3-Second Field Guide for Japan Travel Translation */}

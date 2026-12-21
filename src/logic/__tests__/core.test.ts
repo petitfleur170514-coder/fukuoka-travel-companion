@@ -223,7 +223,7 @@ Ichiran Main Shop,一蘭拉麵總本店,一蘭 本社総本店,food,nakasu,st-na
           id: 'j-bob-1',
           dayId: 'day-4',
           category: 'food' as const,
-          author: 'Yu Hsuan',
+          author: '又瑄',
           title: '唐戶市場河豚壽司超新鮮',
           content: '週日 10 點去剛剛好！',
           rating: 5,

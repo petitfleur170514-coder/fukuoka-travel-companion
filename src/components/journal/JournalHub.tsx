@@ -42,7 +42,7 @@ const JOURNAL_CATS: Record<
   prep: { icon: '📋', en: 'Pre-Trip Prep', zh: '行前備忘', badge: 'bg-indigo-700 text-white' },
 };
 
-const QUICK_AUTHORS = ['建亨', 'Yu Hsuan', '旅伴 3', '朝聖三人組'];
+const QUICK_AUTHORS = ['建亨', '又瑄', '軒旻', '朝聖三人組'];
 
 export const JournalHub: React.FC<JournalHubProps> = ({
   dataset,
@@ -243,7 +243,7 @@ export const JournalHub: React.FC<JournalHubProps> = ({
               <input
                 value={author}
                 onChange={(e) => setAuthor(e.target.value)}
-                placeholder="建亨 / Yu Hsuan"
+                placeholder="建亨 / 又瑄 / 軒旻"
                 className="w-full rounded-xl border border-slate-300 px-2.5 py-1.5 font-semibold"
               />
               <div className="flex flex-wrap gap-1 pt-0.5">
