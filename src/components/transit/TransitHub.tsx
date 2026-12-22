@@ -454,6 +454,61 @@ export const TransitHub: React.FC<TransitHubProps> = ({
             </div>
           </div>
 
+          {/* First-Time Fukuoka Transit Pitfalls (Verified Dec 2026) */}
+          <div className="rounded-2xl border-2 border-rose-200 bg-rose-50/60 p-4 sm:p-5 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-sm font-extrabold text-rose-950">
+                🚨{' '}
+                {t(
+                  'First-Time Fukuoka Transit Traps — Verified Before You Go!',
+                  '第一次去福岡最常犯的 3 大交通地雷（出發前必看・2026/12 已查證）',
+                  lang
+                )}
+              </p>
+              <span className="rounded-full bg-rose-600 px-2.5 py-0.5 text-[10px] font-extrabold text-white">
+                {t('VERIFIED FOR JAN 2027', '2027/1 行程適用', lang)}
+              </span>
+            </div>
+            <div className="grid gap-2.5 md:grid-cols-3 text-xs">
+              <div className="rounded-xl border border-rose-200 bg-white p-3 space-y-1">
+                <p className="font-extrabold text-slate-900">
+                  🚇 {t('1. Subway Is NOT at Int’l Terminal', '1. 機場地鐵站不在國際線', lang)}
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  {t(
+                    'Fukuoka Airport Subway (K13) is in Domestic B2F only. From Int’l 1F, ride Berth #5 Free Shuttle (~10–15m + queue) to Domestic, OR take Direct Bus / Taxi.',
+                    '地鐵「福岡空港站 (K13)」只在國內線 B2F！台灣抵達國際線要搭地鐵須先到 1F 5 號月台搭免費接駁車（車程 10–15 分＋排隊），或改搭直達巴士／計程車。',
+                    lang
+                  )}
+                </p>
+              </div>
+              <div className="rounded-xl border border-rose-200 bg-white p-3 space-y-1">
+                <p className="font-extrabold text-slate-900">
+                  🚌 {t('2. Hakata Direct Bus Is Cashless', '2. 直達博多巴士原則不收現金', lang)}
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  {t(
+                    'Nishitetsu Cashless Trial (through Mar 2027) covers Hakata↔FUK Int’l, BRT & Dazaifu Tabito: tap IC/credit card on & off (¥380) or pre-buy ¥400 ticket (emergency cash only by telling driver).',
+                    '西鐵完全無現金實證至 2027/3（涵蓋博多⇄機場國際線、BRT、太宰府旅人）：車上原則不投現，請上下車刷 IC 卡／信用卡（¥380）或先買 ¥400 票！',
+                    lang
+                  )}
+                </p>
+              </div>
+              <div className="rounded-xl border border-rose-200 bg-white p-3 space-y-1">
+                <p className="font-extrabold text-slate-900">
+                  🚄 {t('3. JR Kyushu Pass ≠ Kokura Shinkansen', '3. 有 JR 九州 PASS 也不能搭新幹線去小倉', lang)}
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  {t(
+                    'Hakata–Kokura Shinkansen is JR WEST (Sanyo)! With JR Kyushu Pass on Day 3, take JR Sonic Express (~45m) or Rapid instead. (JR West / Nationwide Pass OK.)',
+                    '博多–小倉新幹線屬「JR 西日本」！持 JR 九州 Pass（Day 3 去小倉／門司港）請改搭在來線特急「音速號 Sonic（約 45 分）」或快速。（JR 西日本／全日本 Pass 才可搭。）',
+                    lang
+                  )}
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Detailed Payment & Pass Comparison Cards */}
           <div className="grid gap-4 md:grid-cols-2">
             {dataset.guides.paymentComparison.map((item, idx) => (

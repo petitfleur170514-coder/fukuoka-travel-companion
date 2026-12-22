@@ -988,8 +988,8 @@
       "toHakataFareYen": 1500
     },
     "transferNotes": {
-      "en": "JR Limited Express Sonic to Kokura (~45m) + Kagoshima Line to Mojiko (~13m), OR direct JR Rapid (~80m, ¥1,500; covered by JR Northern Kyushu Pass!). Ferry to Karato Market: 5m, ¥400.",
-      "zh": "博多搭 JR 特急 Sonic 至小倉（45 分）轉鹿兒島本線至門司港（13 分），或搭 JR 快速直達（約 80 分，JR 北九州周遊券可搭！）；站旁步行 3 分搭關門汽船 5 分鐘（¥400）即抵下關唐戶市場。"
+      "en": "JR Limited Express Sonic to Kokura (~45m) + Kagoshima Line to Mojiko (~13m), OR direct JR Rapid (~80m, ¥1,500; covered by JR Northern Kyushu Pass!). ⚠️ JR Kyushu Pass CANNOT ride Hakata–Kokura Shinkansen (operated by JR West). Ferry to Karato Market: 5m, ¥400 cash.",
+      "zh": "博多搭 JR 特急 Sonic 至小倉（45 分）轉鹿兒島本線至門司港（13 分），或搭 JR 快速直達（約 80 分，JR 北九州周遊券可搭！⚠️ 但 JR 九州 Pass 不能搭博多–小倉新幹線，該段屬 JR 西日本）；站旁步行 3 分搭關門汽船 5 分鐘（¥400 現金）即抵下關唐戶市場。"
     },
     "isSampleFare": true
   }

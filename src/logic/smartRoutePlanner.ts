@@ -362,8 +362,8 @@ export function planSmartRoute(
       modeLabel: { en: 'Nishitetsu Direct Airport Bus', zh: '西鐵國際線直達巴士' },
       totalMinutes: 22 + (goingToAirport ? from.walkToStationMin : to.walkToStationMin),
       fareSummary: {
-        en: '¥380 (IC Card / Credit Card) · ¥400 Cash',
-        zh: '刷 IC 卡／感應信用卡 ¥380 · 現金 ¥400',
+        en: 'Cashless in Principle: ¥380 (IC / Card) · ¥400 Pre-Bought Ticket',
+        zh: '原則無現金：刷 IC 卡／感應信用卡 ¥380 · 事前購票 ¥400',
       },
       boardingSpot: goingToAirport
         ? {
@@ -384,8 +384,8 @@ export function planSmartRoute(
             zh: `博多站筑紫口／天神下車 → 步行約 ${to.walkToStationMin} 分鐘至 ${toNameZh}`,
           },
       paymentAndPassTip: {
-        en: 'Tap Suica/ICOCA or contactless Visa/Mastercard/JCB on board for the ¥380 cashless discount.',
-        zh: '車上刷交通 IC 卡或感應信用卡享 ¥380 優惠（比現金省 ¥20）。',
+        en: 'Nishitetsu Cashless Bus Trial (through Mar 2027): NO cash coin drop in principle—tap Suica/ICOCA or contactless credit card (tap on & off) for ¥380, or pre-buy a ¥400 ticket.',
+        zh: '⚠️ 西鐵「完全無現金巴士」實證路線（至 2027/3）：車上原則不收現金投幣！上下車刷交通 IC 卡或感應信用卡享 ¥380（或先於售票機／my route 買 ¥400 票）。',
       },
       steps: [
         {
@@ -406,6 +406,10 @@ export function planSmartRoute(
       ],
       cautions: [
         ...destCautions,
+        {
+          en: 'Cashless in principle (Hakata↔FUK Int’l, BRT & Dazaifu Tabito): tap IC/credit card on & off (¥380) or pre-buy ticket (¥400); only tell driver if you strictly have cash only.',
+          zh: '⚠️ 直達博多巴士原則不收現金（同步適用 BRT 與太宰府「旅人」巴士）：請刷 IC 卡／信用卡（¥380）或事前購票（¥400），萬一僅有現金須主動告知司機。',
+        },
         {
           en: 'Direct bus from FUK ends around ~21:00! If arriving later (e.g. BR102 19:55), use Berth #5 Free Shuttle + Subway or Taxi.',
           zh: '⚠️ 國際線發直達巴士末班約 21:00！若晚班機（如 BR102）出關逾時請改搭 5 號免費接駁車或計程車。',

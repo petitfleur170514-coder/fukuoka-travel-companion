@@ -219,21 +219,21 @@
         "zh": "往博多筑紫口約 15–20 分鐘 · 往天神（8 號月台）約 25–30 分鐘"
       },
       "farePlaceholder": {
-        "en": "¥380 with IC Card / Contactless Credit Card · ¥400 Cash (Last bus ~21:00!)",
-        "zh": "刷 IC 卡／感應信用卡優惠 ¥380 · 現金 ¥400（⚠️ 末班車約 21:00！）"
+        "en": "Cashless in Principle: ¥380 IC / Contactless Card · ¥400 Pre-Bought Ticket (Last bus ~21:00!)",
+        "zh": "原則無現金：刷 IC 卡／感應信用卡 ¥380 · 大廳事前購票 ¥400（⚠️ 末班約 21:00！）"
       },
       "bestFor": {
-        "en": "Heavy suitcases & zero transfers—note last bus leaves ~21:00, so late BR102 (19:55 arrival) should watch the clock or share a taxi!",
-        "zh": "大件行李免轉乘直達筑紫口！留意機場發末班約 21:00，若 BR102 (19:55 抵) 出關較晚請改搭 5 號免費接駁車或 3 人共乘計程車。"
+        "en": "Heavy suitcases & zero transfers! Note: Nishitetsu's Cashless Bus Trial (through Mar 2027) means NO cash coin drop on board in principle—tap IC/credit card (tap on & off) or buy a ¥400 ticket first. Late BR102 (19:55) should watch the ~21:00 last bus!",
+        "zh": "大件行李免轉乘直達筑紫口！⚠️ 本線為西鐵「完全無現金巴士」實證路線（至 2027/3），車上原則不收現金投幣，請備妥 IC 卡／感應信用卡（上下車皆刷享 ¥380）或先於 1F 售票機買票 ¥400；末班約 21:00。"
       },
       "steps": [
         {
-          "en": "Exit Int'l 1F Access Hall to Berths #6–7 (Hakata) or Berth #8 (Tenjin).",
-          "zh": "步出國際線 1F 至 6–7 號月台（往博多）或 8 號月台（往天神）。"
+          "en": "Exit Int'l 1F Access Hall to Berths #6–7 (Hakata) or Berth #8 (Tenjin — contactless cards also supported from Dec 22, 2026!).",
+          "zh": "步出國際線 1F 至 6–7 號月台（往博多）或 8 號月台（往天神，2026/12/22 起亦支援信用卡感應乘車！）。"
         },
         {
-          "en": "Tap IC card or contactless credit card for the ¥380 cashless discount (or buy ¥400 ticket at hall machine).",
-          "zh": "刷交通 IC 卡或感應信用卡享 ¥380 無現金優惠（現金 ¥400，建議大廳先買票）。"
+          "en": "Tap IC card (Suica/ICOCA/Hayakaken) or contactless credit card (Visa/Mastercard/JCB/Amex/UnionPay) on BOTH boarding & alighting for ¥380, or pre-buy a ¥400 paper/my route digital ticket (emergency cash only by telling driver).",
+          "zh": "上下車皆感應交通 IC 卡或信用卡享 ¥380 優惠，或先於 1F 售票機／my route App 買 ¥400 車票（車上原則不收現金，萬一僅有現金須主動告知司機）。"
         },
         {
           "en": "Alight directly at Hakata Station Chikushi Exit (or Tenjin).",
@@ -326,12 +326,12 @@
         "zh": "約 15–20 分鐘直達福岡機場國際線"
       },
       "farePlaceholder": {
-        "en": "¥380 IC Card / Contactless Credit Card · ¥400 Cash",
-        "zh": "刷 IC 卡／感應信用卡 ¥380 · 現金 ¥400"
+        "en": "Cashless in Principle: ¥380 IC / Contactless Card · ¥400 Pre-Bought Ticket",
+        "zh": "原則無現金：刷 IC 卡／感應信用卡 ¥380 · 事前購票 ¥400"
       },
       "bestFor": {
-        "en": "Solo/duo budget direct ride from Hakata East (Chikushi) side with no transfer.",
-        "zh": "住在博多筑紫口側、想免轉車直達國際線的小資首選。"
+        "en": "Solo/duo budget direct ride from Hakata East (Chikushi) side with no transfer (Nishitetsu Cashless Bus Trial through Mar 2027).",
+        "zh": "住在博多筑紫口側、想免轉車直達國際線的小資首選（西鐵完全無現金實證路線至 2027/3）。"
       },
       "steps": [
         {
@@ -339,14 +339,18 @@
           "zh": "從博多站「筑紫口（新幹線側）」出站找機場直達巴士站牌（注意：已改至筑紫口發車，非博多口側舊巴士總站！）。"
         },
         {
-          "en": "Line up early during 15:00–17:30 afternoon rush; tap IC card or contactless credit card (¥380).",
-          "zh": "下午 15:00–17:30 尖峰排隊人多請提早到，刷 IC 卡或感應信用卡享 ¥380 優惠。"
+          "en": "Line up early during 15:00–17:30 afternoon rush; tap IC card or contactless credit card on BOTH boarding & alighting (¥380) — no cash coin drop on board in principle!",
+          "zh": "下午 15:00–17:30 尖峰排隊人多請提早到；車上原則不收現金投幣，請上下車感應 IC 卡或信用卡（¥380），或先買票（¥400）。"
         },
         {
           "en": "Alight at FUK International Terminal and take elevator to 3F Departure Lobby for Tax-Free verification first!",
           "zh": "抵國際線後搭電梯上 3F 出境大廳，先辦 2026/11 新制退稅查驗再託運！"
         }
-      ]
+      ],
+      "warning": {
+        "en": "Cashless bus in principle! Prepare IC card / contactless credit card (tap on & off) or pre-buy a ¥400 ticket; only inform the driver if you strictly have cash only.",
+        "zh": "本路線原則不收現金投幣！請備妥交通 IC 卡／感應信用卡（上下車皆刷）或事前購票，僅在不得已時才向司機說明付現。"
+      }
     },
     {
       "id": "ret-subway-shuttle",
@@ -388,16 +392,50 @@
       "icon": "🚇",
       "severity": "critical",
       "title": {
-        "en": "International Terminal Has NO Direct Subway — Allow Transfer Buffer!",
-        "zh": "福岡機場「國際線沒有地鐵直達」，務必預留轉乘時間！"
+        "en": "Mistake #1: Fukuoka Airport Subway Station Is NOT at the International Terminal!",
+        "zh": "常見地雷 1：福岡機場「地鐵站不在國際線」，只在國內線！"
       },
       "summary": {
-        "en": "'5 min to Hakata' is from the Domestic Terminal only; International requires Direct Bus, Free Shuttle (+15–25m), or Taxi.",
-        "zh": "常說的「5 分鐘到博多」是指國內線地鐵！國際線需搭直達巴士、5 號月台免費接駁轉地鐵，或計程車。"
+        "en": "✅ Verified: Kuko Subway 'Fukuoka Airport Station (K13)' connects ONLY to Domestic Terminal B2F. Int'l Terminal requires Free Shuttle (+10–15m ride + queue), Direct Bus, or Taxi.",
+        "zh": "✅ 已確認屬實：傳說「5 分鐘到博多」的地鐵站 (K13) 在國內線航廈 B2F！從台灣飛抵國際線想搭地鐵，必須先搭 5 號月台免費接駁巴士過去（車程 10–15 分＋排隊）。"
       },
       "details": {
-        "en": "International 1F Bus Berths: #5 Free Shuttle to Domestic/Subway · #6–7 Direct Bus to Hakata Chikushi Exit / Dazaifu · #8 Tenjin · #11 Yufuin. Return bus from Hakata leaves from Chikushi Exit (not old Bus Terminal).",
-        "zh": "國際線 1F 月台必記：5 號＝往國內線免費接駁、6–7 號＝往博多筑紫口／太宰府、8 號＝往天神、11 號＝往由布院。回程從博多搭直達巴士請去「筑紫口」。"
+        "en": "International 1F Bus Berths: #5 Free Shuttle to Domestic/Subway (last ~23:21) · #6–7 Direct Bus to Hakata Chikushi Exit / Dazaifu · #8 Tenjin · #11 Yufuin. Return bus from Hakata leaves from Chikushi Exit (not old Bus Terminal).",
+        "zh": "國際線 1F 月台必記：5 號＝往國內線免費接駁（末班約 23:21）、6–7 號＝往博多筑紫口／太宰府、8 號＝往天神、11 號＝往由布院。回程搭地鐵去機場也要多抓 35–45 分鐘含接駁轉乘！"
+      }
+    },
+    {
+      "id": "caution-direct-bus-cashless",
+      "icon": "🚌",
+      "severity": "critical",
+      "title": {
+        "en": "Mistake #2: Direct Bus to Hakata Is Cashless in Principle (No On-Board Cash Drop)!",
+        "zh": "常見地雷 2：直達博多的西鐵巴士「原則上不收現金」！"
+      },
+      "summary": {
+        "en": "✅ Verified (Extended through Mar 2027): Hakata Chikushi Exit ↔ FUK Int'l, Fukuoka BRT & Dazaifu 'Tabito' are Nishitetsu Cashless Bus routes—tap IC/credit card (¥380) or pre-buy ¥400 ticket!",
+        "zh": "✅ 已確認屬實（西鐵實證延長至 2027/3）：「博多筑紫口⇄機場國際線」、Fukuoka BRT、太宰府直達「旅人」3 條線為完全無現金巴士，車上原則不收投幣現金！"
+      },
+      "details": {
+        "en": "Tap Suica/ICOCA/Hayakaken or contactless Visa/Mastercard/JCB/Amex/UnionPay on BOTH boarding & alighting for ¥380 (¥20 off), or buy a ¥400 ticket at 1F machines / 'my route' app. Emergency cash-only riders must tell the driver (¥400). Bonus: Tenjin airport bus added card-tap on Dec 22, 2026; Nishitetsu's +¥30 fare hike takes effect Feb 27, 2027 (after our trip!).",
+        "zh": "請直接刷交通 IC 卡或感應信用卡（上下車皆感應享 ¥380，省 ¥20），或先於 1F 售票機／my route App 買 ¥400 票；不得已只有現金須主動告知司機。補充：2026/12/22 起天神機場線也開放刷信用卡；西鐵漲價 ¥30 為 2027/2/27 才生效，我們 1/28–2/3 還在舊價！"
+      }
+    },
+    {
+      "id": "caution-jr-pass-no-shinkansen-kokura",
+      "icon": "🚄",
+      "severity": "critical",
+      "title": {
+        "en": "Mistake #3: JR Kyushu Rail Pass CANNOT Ride Shinkansen to Kokura! (Day 3 Crucial)",
+        "zh": "常見地雷 3：有 JR 九州 PASS 也「不能搭新幹線去小倉」！（Day 3 必看）"
+      },
+      "summary": {
+        "en": "✅ Verified (JR Kyushu Official): Hakata–Kokura Shinkansen is the Sanyo Shinkansen operated by JR WEST, NOT JR Kyushu! Board JR Sonic Limited Express (~45m) or Rapid instead!",
+        "zh": "✅ 已確認屬實（JR 九州官網規定）：博多–小倉段新幹線屬「JR 西日本（山陽新幹線）」管轄，所有 JR 九州周遊券（北九州／全九州／福岡廣域券）皆不能搭！"
+      },
+      "details": {
+        "en": "With a JR Kyushu Pass on Day 3 (Kokura Castle & Mojiko), ride JR Kyushu's 'Sonic' Limited Express (Hakata → Kokura ~45–50m) or Kagoshima Main Line Rapid (~70m) — both 100% covered! Exception: JR WEST passes (e.g. Sanyo-San'in Northern Kyushu Pass) or Nationwide JR Pass CAN ride Hakata–Kokura Shinkansen (Nationwide JR Pass requires an extra ticket for Nozomi/Mizuho).",
+        "zh": "Day 3 持 JR 九州 Pass 去小倉城與門司港，請改搭在來線 JR 特急「音速號 Sonic（約 45–50 分）」或鹿兒島本線快速（約 70 分），全程免費！例外：若買的是「JR 西日本發行之山陽＆山陰＆北九州周遊券」或「全日本 JR Pass」則可搭（全日本 Pass 搭のぞみ／みずほ須另加購券）。"
       }
     },
     {
@@ -834,8 +872,8 @@
         "zh": "一趟博多來回由布院／日田加上熊本或長崎即回本；支援官網提早預約指定席（部分熱門觀光列車可能加收線上預訂費 ¥1,000–¥1,500）。"
       },
       "caveat": {
-        "en": "Fukuoka Wide Pass (¥3,500/2-day) does NOT reach Hita (Oita Pref)! Also excludes Hakata–Kokura Shinkansen (JR West), Fukuoka Subway & Nishitetsu.",
-        "zh": "⚠️ 便宜的「福岡廣域券 ¥3,500」不包含日田（屬大分縣）！且不含博多–小倉新幹線（JR 西日本）、地下鐵與西鐵。"
+        "en": "⚠️ CANNOT ride Hakata–Kokura Shinkansen (operated by JR West Sanyo Shinkansen)—use JR Kyushu Sonic Express (~45m) or Rapid instead! Also Fukuoka Wide Pass (¥3,500) does NOT reach Hita (Oita Pref), and pass excludes Subway & Nishitetsu.",
+        "zh": "⚠️ 重要：不能搭「博多–小倉」新幹線（該段屬 JR 西日本山陽新幹線），去小倉／門司港請改搭 JR 音速號 Sonic 特急（約 45 分）或快速！另注意福岡廣域券 ¥3,500 不含日田（屬大分縣），且皆不含地下鐵與西鐵。"
       },
       "providerIds": [
         "klook",

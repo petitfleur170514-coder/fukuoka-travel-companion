@@ -737,15 +737,15 @@ export const FlightHub: React.FC<FlightHubProps> = ({
             <h3 className="text-base sm:text-lg font-extrabold text-slate-900 flex items-center gap-2">
               <AlertTriangle className="h-5 w-5 text-amber-600" />
               {t(
-                'Essential Fukuoka & Winter Hita Travel Cautions',
-                '福岡＆1 月底日田自由行必讀注意事項總整理',
+                'Essential Fukuoka & Winter Hita Travel Cautions (First-Timer Traps Verified)',
+                '第一次去福岡必看避雷＆1 月底日田注意事項總整理（2026/12 最新查證）',
                 lang
               )}
             </h3>
             <p className="text-xs text-slate-500 mt-0.5">
               {t(
-                'Key traps & local rules to remember before boarding and on the ground.',
-                '出發前與落地後最容易踩雷的關鍵提醒（月台變動、末班車、冬季雪胎、現金／無現金、退稅順序）。',
+                'Key traps & local rules verified for Jan 2027: Int’l subway trap, cashless airport bus, JR Pass Kokura Shinkansen rule, bus cut-offs & Nov 2026 tax-free.',
+                '出發前先看！已查證 2027/1 最新現場規定：國際線無地鐵、直達博多巴士原則無現金、JR 九州 PASS 不能搭新幹線去小倉、末班車、雪胎與退稅新制。',
                 lang
               )}
             </p>

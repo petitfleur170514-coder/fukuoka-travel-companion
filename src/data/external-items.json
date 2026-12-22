@@ -10,23 +10,23 @@
     "source": {
       "providerId": "klook",
       "url": "https://www.klook.com/zh-TW/search/result/?query=Fukuoka+Airport+Bus",
-      "lastVerifiedAt": "2026-12-20"
+      "lastVerifiedAt": "2026-12-22"
     },
     "neighborhood": "hakata",
     "linkedDayId": "day-1",
     "pricePlaceholder": {
-      "en": "¥380 IC/Credit Card · ¥400 Cash (~NT$80–90; Verify Live)",
-      "zh": "刷 IC 卡／信用卡 ¥380 · 現金 ¥400（約 NT$80–90；請查即時票價）"
+      "en": "Cashless in Principle: ¥380 IC/Card · ¥400 Pre-Bought Ticket (Verify Live)",
+      "zh": "原則無現金：刷 IC 卡／信用卡 ¥380 · 事前購票 ¥400（請查即時票價）"
     },
     "meetingPoint": {
-      "en": "FUK International Terminal 1F Access Hall Bus Berths #2–3",
-      "zh": "福岡機場國際線 1F 交通大廳 2–3 號巴士月台"
+      "en": "FUK Int'l 1F Berths #6–7 (Hakata Chikushi Exit) or Berth #8 (Tenjin)",
+      "zh": "福岡機場國際線 1F「6–7 號月台（往博多筑紫口）」或「8 號月台（往天神）」"
     },
     "notes": {
-      "en": "Can also simply tap IC card or contactless credit card directly on board.",
-      "zh": "現場直接刷 IC 卡或感應信用卡也非常方便。"
+      "en": "Nishitetsu Cashless Bus Trial (through Mar 2027): no cash coin drop on board in principle—tap IC card or contactless credit card (tap on & off) for ¥380, or buy a ¥400 ticket at 1F machines/my route app.",
+      "zh": "⚠️ 西鐵完全無現金巴士實證至 2027/3：車上原則不收現金投幣！請上下車刷 IC 卡或感應信用卡（¥380），或先於 1F 售票機／my route App 買票（¥400）。"
     },
-    "isSample": true
+    "isSample": false
   },
   {
     "id": "ext-japan-esim",
@@ -65,7 +65,7 @@
     "source": {
       "providerId": "klook",
       "url": "https://www.klook.com/zh-TW/search/result/?query=JR+Kyushu+Rail+Pass",
-      "lastVerifiedAt": "2026-12-20"
+      "lastVerifiedAt": "2026-12-22"
     },
     "neighborhood": "hakata",
     "linkedDayId": "day-2",
@@ -78,8 +78,8 @@
       "zh": "JR 博多站綠色窗口（外國旅客專用櫃檯兌換）"
     },
     "notes": {
-      "en": "Max 6 free reserved seats. Worth buying ONLY if combining Hita with Yufuin / Kumamoto / Nagasaki; note Fukuoka Wide Pass (¥3,500) does NOT cover Hita!",
-      "zh": "免費指定席上限 6 次。若除日田外還排熊本／由布院／長崎才回本；注意便宜的福岡廣域券 ¥3,500 不含日田！"
+      "en": "Max 6 free reserved seats. ⚠️ CANNOT ride Hakata–Kokura Shinkansen (JR West Sanyo Shinkansen)—take JR Kyushu Sonic Express (~45m) or Rapid instead! Also Fukuoka Wide Pass (¥3,500) does NOT cover Hita.",
+      "zh": "免費指定席上限 6 次。⚠️ 不能搭博多–小倉新幹線（屬 JR 西日本山陽新幹線），去小倉／門司港請改搭 JR 音速號 Sonic 特急（約 45 分）或快速！另注意福岡廣域券 ¥3,500 不含日田。"
     },
     "isSample": false
   },
