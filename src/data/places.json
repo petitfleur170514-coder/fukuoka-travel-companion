@@ -4973,5 +4973,1047 @@
         }
       }
     ]
+  },
+  {
+    "id": "place-ganso-motoyoshiya",
+    "name": {
+      "en": "Ganso Motoyoshiya Main Store (Yanagawa Steamed Unagi since 1681)",
+      "zh": "元祖 本吉屋 本店（柳川名物蒸籠鰻魚飯・創業 340 年老舖）",
+      "ja": "元祖 本吉屋 本店"
+    },
+    "description": {
+      "en": "From our Google Maps list! The legendary birthplace of Yanagawa's steamed eel over sauced rice (Unagi no Seiromushi) since 1681. Fluffy charcoal-grilled eel steamed in a wooden box—pair with Yanagawa's winter Kotatsu river boat! Closed Mondays.",
+      "zh": "我們 Google Maps 清單必吃！1681 年創業的柳川「蒸籠鰻魚飯（せいろ蒸し）」發源元祖老舖！蒲燒鰻魚與醬汁飯一起蒸得軟嫩入味，搭完柳川冬季暖桌遊船來吃最銷魂！（⚠️ 每週一公休！）"
+    },
+    "address": {
+      "en": "69 Asahimachi, Yanagawa, Fukuoka 832-0017",
+      "zh": "福岡縣柳川市旭町 69（西鐵柳川站步行約 12–15 分，或遊船下船處轉接駁）",
+      "ja": "〒832-0017 福岡県柳川市旭町69"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yanagawa",
+    "recommendedExit": "Nishitetsu Yanagawa Station (西鐵柳川站／暖桌遊船順遊)",
+    "walkMinutes": 14,
+    "estimatedDurationMin": 70,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards & cash accepted; ⚠️ Closed Mondays (open Sunday Day 4!). Arrive early around 11:00 to beat weekend lunch queues.",
+      "zh": "可刷信用卡與現金；⚠️ 每週一公休（Day 4 週日正常營業！），建議 11:00 左右入座避開假日尖峰排隊。"
+    },
+    "openingHours": {
+      "open": "10:30",
+      "close": "19:00",
+      "text": {
+        "en": "10:30–19:00 (Closed Mon; check seasonal hours)",
+        "zh": "10:30–19:00（每週一公休；假日客滿提早候位）"
+      }
+    },
+    "closedDays": [
+      1
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.1627,
+      "lng": 130.409
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.motoyoshiya.jp/",
+        "label": {
+          "en": "Motoyoshiya Official",
+          "zh": "元祖本吉屋官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96+%E6%9C%AC%E5%90%89%E5%B1%8B+%E6%9C%AC%E5%BA%97+%E6%9F%B3%E5%B7%9D",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kaiboku-inari",
+    "name": {
+      "en": "Dashi Inari Kaiboku Fukuoka Main Store (Watanabe-dori Takeout)",
+      "zh": "だしいなり 海木 福岡本店（渡邊通・限量爆汁高湯豆皮壽司外帶）",
+      "ja": "だしいなり 海木 福岡本店"
+    },
+    "description": {
+      "en": "From our Google Maps list! Iconic Fukuoka delicacy: handmade Kumamoto Nankan fried tofu pockets soaked in fragrant dashi broth. Takeout only (4 pcs ¥1,650 / 8 pcs ¥3,300 as of Dec 2026); advance reservation strongly recommended before sellout! Closed Sundays & holidays.",
+      "zh": "我們 Google Maps 清單人氣名物！福岡渡邊通限定「外帶專賣」高湯豆皮壽司，使用熊本南關豆皮吸飽鮮甜柴魚高湯，咬下去會爆汁！⚠️ 4 入 ¥1,650／8 入 ¥3,300（2026/12 新價），售完即關門強烈建議事先預約，週日＆國定假日公休！"
+    },
+    "address": {
+      "en": "1-9-3 Watanabe-dori, Chuo-ku, Fukuoka 810-0004",
+      "zh": "福岡市中央區渡邊通 1-9-3（七隈線渡邊通站步行 3 分／天神南步行 8 分）",
+      "ja": "〒810-0004 福岡県福岡市中央区渡辺通1-9-3"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Watanabe-dori / Tenjin-Minami (渡邊通站步行 3 分)",
+    "walkMinutes": 8,
+    "estimatedDurationMin": 30,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Takeout only (4 pcs ¥1,650 / 8 pcs ¥3,300). Closed Sundays & holidays; reserve ahead by phone/store visit as daily batches sell out fast!",
+      "zh": "外帶限定（4 入 ¥1,650／8 入 ¥3,300），週日＆國定假日公休！每日限量售完即打烊，建議提前預約取貨（可當下午茶或宵夜）。"
+    },
+    "openingHours": {
+      "open": "11:30",
+      "close": "17:30",
+      "text": {
+        "en": "11:30–17:30 until sold out (Closed Sun & Holidays · Reserve ahead!)",
+        "zh": "11:30–17:30 售完為止（週日＆國定假日公休・強烈建議預約！）"
+      }
+    },
+    "closedDays": [
+      0
+    ],
+    "reservationRequired": true,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5835,
+      "lng": 130.4048
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://kaiboku.jp/",
+        "label": {
+          "en": "Kaiboku Official",
+          "zh": "海木官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A0%E3%81%97%E3%81%84%E3%81%AA%E3%82%8A+%E6%B5%B7%E6%9C%A8+%E7%A6%8F%E5%B2%A1%E6%9C%AC%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-torimabushi",
+    "name": {
+      "en": "Torimabushi Hakata Main Store (Hakata Grilled Chicken 4-Way Rice Bowl)",
+      "zh": "とりまぶし 博多本店（住吉／櫛田旁・博多名物炭烤雞肉四吃御膳＆水炊鍋）",
+      "ja": "とりまぶし 博多本店"
+    },
+    "description": {
+      "en": "From our Google Maps list! Hakata specialty 'Torimabushi' (charcoal-grilled Kyushu chicken over rice enjoyed 4 ways: straight, with condiments, with soft-boiled egg, and poured over rich mizutaki chicken broth!). Right near Kushida Shrine & Canal City.",
+      "zh": "我們 Google Maps 清單人氣名店！博多名物「雞肉四吃御膳（とりまぶし）」：原味炭烤華味鳥 → 搭柚子胡椒藥味 → 拌半熟溫泉蛋 → 最後淋上熬煮 7–8 小時的濃郁水炊雞白湯茶泡飯！就在櫛田神社／運河城旁，營業至 22:30 超好排！"
+    },
+    "address": {
+      "en": "2-16-42 Sumiyoshi, Hakata-ku, Fukuoka 812-0018 (1F)",
+      "zh": "福岡市博多區住吉 2-16-42 1F（櫛田神社前站步行 4 分／運河城旁）",
+      "ja": "〒812-0018 福岡県福岡市博多区住吉2-16-42"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Kushida Shrine Exit (櫛田神社前站步行 4 分)",
+    "walkMinutes": 4,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Credit cards accepted; open 10:00–22:30 daily (supports online queue/reservation).",
+      "zh": "可刷信用卡；每日 10:00–22:30 長時段營業，幾乎無休超好安排！"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "22:30",
+      "text": {
+        "en": "10:00–22:30 daily (Great for lunch or dinner near Canal City)",
+        "zh": "每日 10:00–22:30（運河城／櫛田神社周邊午晚餐首選）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5882,
+      "lng": 130.4138
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://torimabushi.com/",
+        "label": {
+          "en": "Torimabushi Official",
+          "zh": "とりまぶし 官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%8A%E3%81%BE%E3%81%B6%E3%81%97+%E5%8D%9A%E5%A4%9A%E6%9C%AC%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-yufu-mabushi-shin",
+    "name": {
+      "en": "Yufu Mabushi 'Shin' Yufuin Ekimae Branch (Bungo Beef / Eel / Chicken Pot Rice)",
+      "zh": "由布まぶし「心」由布院站前店（必吃豐後牛／鰻魚／地雞釜飯三吃！）",
+      "ja": "由布まぶし 心 由布院駅前支店"
+    },
+    "description": {
+      "en": "From our Google Maps list! Yufuin's #1 must-eat meal literally 1 min from JR Yufuin Station (2F). Charcoal-seared Oita Bungo Wagyu beef, unagi, or jidori chicken cooked in an earthenware pot—hit right at 10:30 opening to avoid 60+ min midday lines!",
+      "zh": "我們 Google Maps 清單由布院頭號必吃！距 JR 由布院站出站步行僅 1 分鐘（左手邊 2F），現烤大分豐後牛／鰻魚／地雞土鍋釜飯三吃！強烈建議 10:30 開門搶第一輪早午餐，避開正午排 1 小時長龍！"
+    },
+    "address": {
+      "en": "5-3 Kawakita 2F, Yufuin-cho, Yufu, Oita 879-5114",
+      "zh": "大分縣由布市湯布院町川北 5-3 2F（JR 由布院站步行 1 分）",
+      "ja": "〒879-5114 大分県由布市湯布院町川北5-3 2F"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "recommendedExit": "JR Yufuin Station Exit (出站左前方步行 1 分)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 65,
+    "priceTier": "$$$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "⚠️ Bring JPY cash (historically cash-only at Ekimae branch; confirm on site). Go at 10:30 opening for shortest wait!",
+      "zh": "⚠️ 強烈建議備妥日圓現金（站前店以現金為主，現場確認）；10:30 開門就去排最省時！"
+    },
+    "openingHours": {
+      "open": "10:30",
+      "close": "19:00",
+      "text": {
+        "en": "10:30–19:00 / 20:30 (Irregular holidays · Best at 10:30 opening!)",
+        "zh": "10:30–19:00（不定休・10:30 開門搶頭香免久候！）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.2627,
+      "lng": 131.3554
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://yufumabushi-shin.com/",
+        "label": {
+          "en": "Yufu Mabushi Shin Official",
+          "zh": "由布まぶし 心 官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E3%81%BE%E3%81%B6%E3%81%97+%E5%BF%83+%E7%94%B1%E5%B8%83%E9%99%A2%E9%A7%85%E5%89%8D%E6%94%AF%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-carandonel-yufuin",
+    "name": {
+      "en": "CARANDONEL Yufuin (Artisan Canelé Patisserie)",
+      "zh": "Carandonel カランドネル（由布院站前・4.5★ 質感可麗露專賣店）",
+      "ja": "カランドネル（CARANDONEL）"
+    },
+    "description": {
+      "en": "From our Google Maps list! Celebrated Yufuin artisan canelé shop 3 min from Yufuin Station along Yufumi-dori—crisp caramelized exterior with seasonal Oita flavors (classic, matcha, apple). Closed Wed & Thu (Open Tue Day 6!).",
+      "zh": "我們 Google Maps 清單人氣甜點！由布院站步行 3 分鐘的精品可麗露專賣店，外脆內嫩、口味精緻（原味／抹茶／季節限定）。⚠️ 每週三、四公休（Day 6 週二正常營業，售完即止建議中午前買！）。"
+    },
+    "address": {
+      "en": "2939-4 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 2939-4（JR 由布院站步行 3 分）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上2939-4"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "recommendedExit": "JR Yufuin Station (由布見通步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 25,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards & cash accepted; ⚠️ Closed Wed & Thu! Sells out early in the afternoon.",
+      "zh": "可刷卡與現金；⚠️ 週三、四公休！人氣口味下午易完售，吃完由布まぶし心順路先買！"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "17:00",
+      "text": {
+        "en": "11:00–17:00 until sold out (Closed Wed & Thu)",
+        "zh": "11:00–17:00 售完為止（每週三、四公休）"
+      }
+    },
+    "closedDays": [
+      3,
+      4
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.2636,
+      "lng": 131.3568
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=CARANDONEL+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-bspeak-yufuin",
+    "name": {
+      "en": "B-speak Yufuin (Famous P-Roll Sponge Cake)",
+      "zh": "B-speak 由布院（必搶排隊名物 P-Roll 生乳捲）",
+      "ja": "B-speak（ビースピーク）"
+    },
+    "description": {
+      "en": "From our Google Maps list! Iconic Yufuin cake shop created by luxury ryokan Sansou Murata, famous for its cloud-soft P-Roll (plain & chocolate). Small rolls often sell out before noon—buy early or reserve ahead!",
+      "zh": "我們 Google Maps 清單必買神級生乳捲！由布院名宿「山莊無量塔」旗下蛋糕名店，P-Roll 蛋糕體極度鬆軟綿密（原味／巧克力）。⚠️ 小條常在中午前秒殺，進湯之坪街道前務必先買起來！"
+    },
+    "address": {
+      "en": "3040-2 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 3040-2（由布院站步行約 7–8 分，湯之坪入口處）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上3040-2"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "recommendedExit": "JR Yufuin Station (湯之坪入口步行 8 分)",
+    "walkMinutes": 8,
+    "estimatedDurationMin": 25,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards & cash accepted (P-Roll ~¥1,620). Add a cooler bag if carrying back to Hakata!",
+      "zh": "可刷卡與現金（P-Roll 一條約 ¥1,620）；若要帶回博多飯店可加購保冷袋。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "10:00–17:00 (Irregular holidays twice/year · Buy before noon!)",
+        "zh": "10:00–17:00（年休 2 次不定休・建議中午前搶購！）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.2654,
+      "lng": 131.3601
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.b-speak.net/",
+        "label": {
+          "en": "B-speak Official",
+          "zh": "B-speak 官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=B-speak+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-agebiyori-yufuin",
+    "name": {
+      "en": "Agebiyori Yufuin (Freshly Fried Curry Bread)",
+      "zh": "揚げ日和 由布院（4.6★ 湯之坪街道・現炸熱騰騰酥脆咖哩麵包）",
+      "ja": "揚げ日和（カレーパン）"
+    },
+    "description": {
+      "en": "From our Google Maps list! 4.6★ hot crispy freshly-fried curry bread along Yunotsubo Street—perfect warm savory bite in late-January winter air!",
+      "zh": "我們 Google Maps 清單高分小吃（4.6★）！湯之坪街道現炸熱呼呼的酥脆咖哩麵包，1 月底冷天咬下去超暖胃！"
+    },
+    "address": {
+      "en": "Yunotsubo Street, Kawakami, Yufuin-cho, Yufu, Oita",
+      "zh": "大分縣由布市湯布院町川上 湯之坪街道沿線",
+      "ja": "大分県由布市湯布院町川上（湯の坪街道）"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 11,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Keep small JPY coins/bills handy for Yunotsubo street stalls.",
+      "zh": "湯之坪街道小吃攤建議備好日圓零錢與千元鈔。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "~10:00–17:00 (Yunotsubo street hours)",
+        "zh": "約 10:00–17:00（依湯之坪街道營業為準）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.2663,
+      "lng": 131.3627
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%8F%9A%E3%81%92%E6%97%A5%E5%92%8C+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-milch-yufuin",
+    "name": {
+      "en": "Milch Yufuin (Hot Baked Käsekuchen Cheesecake & Pudding)",
+      "zh": "Milch ミルヒ 由布院（4.5★ 必吃現烤熱呼呼半熟起司蛋糕＆布丁）",
+      "ja": "由布院 ミルヒ（Milch）"
+    },
+    "description": {
+      "en": "From our Google Maps list! Yufuin's iconic dairy dessert shop using 100% local Yufuin milk—order the freshly baked HOT Käsekuchen cheesecake (melty center!) and silky pudding!",
+      "zh": "我們 Google Maps 清單高分必吃（4.5★）！100% 由布院鮮奶製作的超人氣甜點，必點「熱的」現烤半熟起司蛋糕（Käsekuchen），挖下去半融濃郁奶香爆棚！"
+    },
+    "address": {
+      "en": "3015-1 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 3015-1（湯之坪街道中段）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上3015-1"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 12,
+    "estimatedDurationMin": 25,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards/IC/cash accepted; get the warm freshly baked cheesecake straight from the counter!",
+      "zh": "可刷卡／現金；強烈推薦點熱的半熟起司蛋糕現吃！"
+    },
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:30",
+      "text": {
+        "en": "09:30–17:30 daily",
+        "zh": "每日 09:30–17:30"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.2667,
+      "lng": 131.3635
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Milch+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-cucuchi-yufuin",
+    "name": {
+      "en": "CUCUCHI Sweets & Cafe (Yufuin Dorayaki, Apple Pie & Coffee)",
+      "zh": "CUCUCHI ククチ 鞠智（4.4★ 湯之坪超人氣銅鑼燒、蘋果派＆歇腳咖啡）",
+      "ja": "鞠智（CUCUCHI）sweets & cafe"
+    },
+    "description": {
+      "en": "From our Google Maps list! Charming garden sweets shop & cafe on Yunotsubo Street famous for fluffy cream dorayaki, crispy apple pie, and cozy warm drinks halfway to Lake Kinrin.",
+      "zh": "我們 Google Maps 清單高分甜點咖啡（4.4★）！湯之坪街道必逛庭園甜點館，招牌手烤鮮奶油銅鑼燒與酥皮蘋果派超受歡迎，走累剛好坐下喝熱飲歇腳！"
+    },
+    "address": {
+      "en": "3001-1 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 3001-1（湯之坪街道中段）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上3001-1"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 13,
+    "estimatedDurationMin": 35,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards & cash accepted; great mid-stroll rest stop.",
+      "zh": "可刷卡與現金；湯之坪逛街中場休息好去處。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:30",
+      "text": {
+        "en": "10:00–17:30 daily",
+        "zh": "每日 10:00–17:30"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.2673,
+      "lng": 131.3646
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=CUCUCHI+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kinsho-croquette-yufuin",
+    "name": {
+      "en": "Yufuin Kinsho Croquettes (Gold-Medal Beef & Cheese Croquette)",
+      "zh": "湯布院金賞可樂餅（湯之坪經典排隊現炸和牛／起司可樂餅）",
+      "ja": "湯布院金賞コロッケ"
+    },
+    "description": {
+      "en": "From our Google Maps list! Classic Yunotsubo Street hot snack—award-winning crispy mashed potato & Bungo beef croquette (~¥200), best eaten piping hot!",
+      "zh": "我們 Google Maps 清單湯之坪經典鹹食！全日本可樂餅比賽金賞名店，外酥內綿的牛肉馬鈴薯可樂餅（約 ¥200），現炸熱騰騰超涮嘴！"
+    },
+    "address": {
+      "en": "1079-8 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 1079-8（湯之坪街道，另有 2 號店）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上1079-8"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 14,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Cash preferred for ~¥200 street snacks.",
+      "zh": "路邊銅板價熱食建議備妥日圓零錢。"
+    },
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:30",
+      "text": {
+        "en": "Mon–Fri 09:30–17:30 · Sat–Sun 09:30–18:00",
+        "zh": "平日 09:30–17:30、週末 09:30–18:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.2678,
+      "lng": 131.3653
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E5%B8%83%E9%99%A2%E9%87%91%E8%B3%9E%E3%82%B3%E3%83%AD%E3%83%83%E3%82%B1",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kichigo-karaage-yufuin",
+    "name": {
+      "en": "Nakatsu Karaage Kichigo Yufuin (Gold-Medal Oita Fried Chicken)",
+      "zh": "中津からあげ 吉吾 湯布院店（4.5★ 大分金賞多汁現炸中津唐揚雞！）",
+      "ja": "中津からあげ 吉吾 湯布院店"
+    },
+    "description": {
+      "en": "From our Google Maps list! 4.5★ multi-year Grand Prix gold-medal Oita Nakatsu karaage—crispy garlicky soy-marinated juicy fried chicken fried to order along Yunotsubo Street!",
+      "zh": "我們 Google Maps 清單高分必吃（4.5★）！多次奪得日本炸雞大賽最高金賞的大分名物「中津唐揚雞」，現點現炸外皮薄脆、雞腿肉超多汁！"
+    },
+    "address": {
+      "en": "1524-1 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 1524-1（湯之坪街道近 Floral Village）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上1524-1"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Keep JPY cash/coins ready for fast street-side pickup.",
+      "zh": "街邊現炸小吃建議備妥日圓現金零錢。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "~10:00–17:00 daily",
+        "zh": "每日約 10:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.2683,
+      "lng": 131.3661
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%A5%E3%81%8B%E3%82%89%E3%81%82%E3%81%92+%E5%90%89%E5%90%BE+%E6%B9%AF%E5%B8%83%E9%99%A2%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-shiitake-kitchen-yufuin",
+    "name": {
+      "en": "Yufuin Shiitake Kitchen (Oita Specialty Grilled Mushroom Snacks)",
+      "zh": "由布院・しいたけキッチン（大分特產厚肉現烤香菇＆香菇小吃）",
+      "ja": "由布院・しいたけキッチン"
+    },
+    "description": {
+      "en": "From our Google Maps list! Oita Prefecture is Japan's #1 shiitake producer—try juicy thick-capped grilled/fried shiitake snacks along Yunotsubo Street!",
+      "zh": "我們 Google Maps 清單特色小吃！大分縣是日本第一香菇產地，現烤／酥炸厚實飽滿的在地香菇超級多汁清甜！"
+    },
+    "address": {
+      "en": "Yunotsubo Street, Kawakami, Yufuin-cho, Yufu, Oita",
+      "zh": "大分縣由布市湯布院町川上 湯之坪街道近 Floral Village",
+      "ja": "大分県由布市湯布院町川上（湯の坪街道）"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 15,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Keep small JPY cash handy.",
+      "zh": "建議備妥日圓零錢。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "~10:00–17:00",
+        "zh": "約 10:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.2684,
+      "lng": 131.3663
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E9%99%A2+%E3%81%97%E3%81%84%E3%81%9F%E3%81%91%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-nagomi-yufuin",
+    "name": {
+      "en": "NaGoMi Yufuin (Oita Regional Eats & Street Treats)",
+      "zh": "NaGoMi なごみ 由布院（4.3★ 湯之坪街道・大分鄉土小點）",
+      "ja": "NaGoMi（なごみ）由布院"
+    },
+    "description": {
+      "en": "From our Google Maps list! 4.3★ cozy local spot along Yunotsubo Street serving Oita regional dishes & warm street bites.",
+      "zh": "我們 Google Maps 清單高分小店（4.3★）！湯之坪街道沿線的大分鄉土風味小食，順路一併品嚐！"
+    },
+    "address": {
+      "en": "Yunotsubo Street, Kawakami, Yufuin-cho, Yufu, Oita",
+      "zh": "大分縣由布市湯布院町川上 湯之坪街道沿線",
+      "ja": "大分県由布市湯布院町川上（湯の坪街道）"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 14,
+    "estimatedDurationMin": 25,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Bring JPY cash for street-side items.",
+      "zh": "建議備妥日圓現金。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "~10:00–17:00",
+        "zh": "約 10:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.2676,
+      "lng": 131.365
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=NaGoMi+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-nihoncha-5toku-yufuin",
+    "name": {
+      "en": "Nihoncha 5toku Yufuin (Specialty Japanese Tea & Matcha Cafe)",
+      "zh": "日本茶 5toku 由布院（4.2★ 吃甜炸解膩必喝・職人現沖日本茶專賣）",
+      "ja": "日本茶5toku"
+    },
+    "description": {
+      "en": "From our Google Maps list! Refined specialty Japanese tea stand in Yufuin—ideal palate cleanser with freshly whisked matcha or roasted hojicha between rich cheesecakes and croquettes!",
+      "zh": "我們 Google Maps 清單茶飲愛店！由布院質感日本茶專賣，吃了一輪半熟起司蛋糕與炸物後，喝杯現沖煎茶／焙茶／抹茶瞬間解膩回血！"
+    },
+    "address": {
+      "en": "Kawakami, Yufuin-cho, Yufu, Oita",
+      "zh": "大分縣由布市湯布院町川上（湯之坪街道周邊）",
+      "ja": "大分県由布市湯布院町川上"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 12,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards & cash accepted.",
+      "zh": "可刷卡與現金。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "~10:00–17:00",
+        "zh": "約 10:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.2669,
+      "lng": 131.3639
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E8%8C%B65toku+%E7%94%B1%E5%B8%83%E9%99%A2",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-hinashin-yufuin",
+    "name": {
+      "en": "Hina Shin Confectionary Shop Yufuin (Local Sweets & Souvenirs)",
+      "zh": "ひなしん菓子店 Hina Shin（4.3★ 由布院站前・質感和洋菓子伴手禮）",
+      "ja": "ひなしん菓子店 由布院"
+    },
+    "description": {
+      "en": "From our Google Maps list! 4.3★ Yufuin confectionary & souvenir shop near Yufuin Station—great final stop before boarding the return train/bus back to Hakata!",
+      "zh": "我們 Google Maps 清單高分伴手禮店（4.3★）！回程搭由布院之森／高速巴士前順路採買質感由布院甜點伴手禮！"
+    },
+    "address": {
+      "en": "Kawakami, Yufuin-cho, Yufu, Oita (Near Yufuin Station)",
+      "zh": "大分縣由布市湯布院町川上（JR 由布院站周邊步行 3 分）",
+      "ja": "大分県由布市湯布院町川上"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards & cash accepted.",
+      "zh": "可刷卡與現金。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "~10:00–17:00",
+        "zh": "約 10:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.2633,
+      "lng": 131.3563
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hina+Shin+Confectionary+Shop+Yufuin",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kokura-yakitori-33",
+    "name": {
+      "en": "Kokura Yakitori 33 (Uomachi 1-6-10 Charcoal Skewers & Chicken Dashi Oden)",
+      "zh": "小倉燒鳥 33（魚町 1-6-10 釘選點・4.3★ 國產雞炭火串燒＆雞高湯關東煮）",
+      "ja": "小倉焼鳥33（さんさん）"
+    },
+    "description": {
+      "en": "Matched to our Google Maps list pin #28 (1-6-10 Uomachi, 2 min from JR Kokura Station)! Newly opened Jul 2026 charcoal yakitori & chicken-broth oden izakaya (16:00–24:00, closed Wed)—great Day 3 evening stopover in Kokura before Sonic back to Hakata!",
+      "zh": "對應我們 Google Maps 清單 #28 釘選地址（魚町 1-6-10，距 JR 小倉站僅 2 分鐘）！2026 年 7 月新開幕人氣串燒居酒屋，主打手串國產雞炭火燒鳥與雞高湯關東煮，Day 3 週六傍晚從門司港回小倉轉車時可當宵夜加碼！（每週三公休）"
+    },
+    "address": {
+      "en": "1-6-10 Uomachi 1F, Kokurakita-ku, Kitakyushu, Fukuoka 802-0006",
+      "zh": "福岡縣北九州市小倉北區魚町 1-6-10 1F（JR 小倉站步行 2 分）",
+      "ja": "〒802-0006 福岡県北九州市小倉北区魚町1-6-10 URG魚町ビル5 1F"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Kokura South Exit (小倉站南口步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Open 16:00–24:00 (LO 23:30); closed Wednesdays (Open Day 3 Saturday!).",
+      "zh": "營業 16:00–24:00（L.O. 23:30），每週三公休（Day 3 週六有開！）。"
+    },
+    "openingHours": {
+      "open": "16:00",
+      "close": "23:59",
+      "text": {
+        "en": "16:00–24:00 (LO 23:30 · Closed Wed)",
+        "zh": "16:00–24:00（L.O. 23:30・每週三公休）"
+      }
+    },
+    "closedDays": [
+      3
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "night-view"
+    ],
+    "coords": {
+      "lat": 33.8842,
+      "lng": 130.8805
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-23"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%80%89%E7%84%BC%E9%B3%A533+%E9%AD%9A%E7%94%BA",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
   }
 ]

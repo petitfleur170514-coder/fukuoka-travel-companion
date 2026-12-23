@@ -98,6 +98,8 @@ export function analyzeDayDiagnostics(
   for (let i = 0; i < day.items.length - 1; i++) {
     const a = day.items[i];
     const b = day.items[i + 1];
+    // Parallel companion flights (e.g. KHH + TPE flights on Day 1 / Day 7) are not sequential transfers
+    if (a.kind === 'flight' && b.kind === 'flight') continue;
     const aStart = parseTimeToMin(a.startTime);
     const bStart = parseTimeToMin(b.startTime);
     if (aStart !== null && bStart !== null) {

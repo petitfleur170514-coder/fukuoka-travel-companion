@@ -239,4 +239,15 @@ Ichiran Main Shop,一蘭拉麵總本店,一蘭 本社総本店,food,nakasu,st-na
     expect(entryIds).toContain('j-bob-1');
     expect(syncedBob.sharedMemo).toBe('公費先墊 ¥10,000');
   });
+
+  it('schedules Plan A across Days 4–7 with zero closed-day, opening-hours, tight-transfer, or zigzag warnings', () => {
+    for (const dayId of ['day-4', 'day-5', 'day-6', 'day-7']) {
+      const day = dataset.itinerary.days.find((d) => d.id === dayId)!;
+      expect(day.items.length).toBeGreaterThanOrEqual(5);
+      const conflicts = analyzeDayDiagnostics(day, dataset, activeHotel).filter(
+        (w) => w.severity !== 'info'
+      );
+      expect(conflicts, `Unexpected diagnostics on ${dayId}: ${JSON.stringify(conflicts)}`).toEqual([]);
+    }
+  });
 });
