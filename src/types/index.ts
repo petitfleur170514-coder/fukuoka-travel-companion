@@ -351,6 +351,8 @@ export interface PracticalCaution {
   title: LocalizedText;
   summary: LocalizedText;
   details: LocalizedText;
+  linkUrl?: string;
+  linkLabel?: LocalizedText;
 }
 
 export interface GroupTimelineSlot {

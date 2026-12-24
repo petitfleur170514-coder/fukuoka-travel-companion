@@ -154,8 +154,8 @@
         "zh": "記得填入福岡飯店日文地址與電話；多架航班同時抵達時機場 Wi-Fi 可能較擁擠，離線截圖最安心。"
       },
       "tip": {
-        "en": "Activate your Japan eSIM right after touchdown while taxiing.",
-        "zh": "飛機落地滑行時即可開啟日本 eSIM 漫遊。"
+        "en": "iPhone eSIM from Photos: open Camera → tap bottom-left Photo Album → long-press QR Code → tap 'Add eSIM'! Also turn on VoLTE & Wi-Fi Calling BEFORE flying (abroad: Airplane Mode + Wi-Fi for domestic-rate calls/SMS). Activate Japan eSIM right after touchdown.",
+        "zh": "iPhone 相簿裝 eSIM：開「相機」→ 按左下角相片簿 → 長按 QR Code → 按「加入 eSIM」！出國前先開 VoLTE＋Wi-Fi Calling（國外開飛航連 Wi-Fi 通話／簡訊比照國內費率）；飛機落地滑行時開啟日本 eSIM 漫遊。"
       }
     },
     {
@@ -521,6 +521,28 @@
       "details": {
         "en": "Public trash cans are rare in Japan (carry a small plastic bag for snack wrappers). At Nanzoin Temple, wear modest attire (avoid tank tops/short shorts) and follow quiet-zone photo signs.",
         "zh": "日本街頭垃圾桶稀少，建議隨身帶小塑膠袋裝包裝垃圾；參拜南藏院請穿著得體並遵守安靜與禁拍標示；搭電扶梯依現場排隊靠左站立。"
+      }
+    },
+    {
+      "id": "caution-esim-wifi-calling",
+      "icon": "📱",
+      "severity": "tip",
+      "title": {
+        "en": "eSIM (iPhone Photo Album QR) & Roaming VoLTE / Wi-Fi Calling Tips",
+        "zh": "eSIM 安裝（iPhone 相簿長按）與出國漫遊 VoLTE／Wi-Fi Calling 注意事項"
+      },
+      "summary": {
+        "en": "iPhone QR in Photos (iOS 17.4+): Open Camera → tap bottom-left Photo Album → long-press QR Code → tap 'Add eSIM'! Enable VoLTE & Wi-Fi Calling BEFORE flying for domestic-rate calls/SMS over Wi-Fi!",
+        "zh": "iPhone 相簿 QR 加入 eSIM：①開「相機」②點左下角相片簿 ③長按 QR Code ④按「加入 eSIM」！出國前先開 VoLTE ＋ Wi-Fi Calling，在國外開飛航＋連 Wi-Fi 通話＆簡訊比照國內費率！"
+      },
+      "details": {
+        "en": "① iPhone single-device eSIM install: open the Camera app (not just Photos) → tap the bottom-left photo thumbnail → open your saved QR image → long-press the QR code → tap 'Add eSIM' (needs internet; never delete after binding!). ② Abroad voice/SMS without high roaming fees: turn on VoLTE & Wi-Fi Calling in Taiwan BEFORE departure; once in Japan, switch to Airplane Mode + connect to local Wi-Fi to make/receive calls & SMS (e.g. bank OTPs) billed at domestic voice/SMS rates (see CHT official rate info below).",
+        "zh": "【iPhone 相簿免第二支手機裝 eSIM】1. 開啟「相機」（是相機 App）→ 2. 按左下角相片簿找到 QR Code 圖 → 3. 長按 QR Code → 4. 按「加入 eSIM」即可（須有網路，綁定後切勿刪除！）。【國外通話＆簡訊省漫遊費】若僅需語音通話及簡訊（如刷卡 OTP），出國前務必先開啟 VoLTE 與 Wi-Fi Calling；抵日後切「飛航模式」並連當地 Wi-Fi（避免訊號不穩跳成國際漫遊），即可透過 Wi-Fi Calling 通話＆收發簡訊，費用比照國內語音通信費率計收。"
+      },
+      "linkUrl": "https://www.cht.com.tw/home/consumer/mobservice/basic/744?Source=APP",
+      "linkLabel": {
+        "en": "CHT VoLTE & Wi-Fi Calling Domestic Rates",
+        "zh": "中華電信 VoLTE／Wi-Fi Calling 國內語音通信費率說明"
       }
     }
   ],
@@ -1646,6 +1668,15 @@
         "zh": "入境日本填寫（Visit Japan Web）"
       },
       "url": "https://www.vjw.digital.go.jp/main/#/vjwplo001"
+    },
+    {
+      "id": "ptl-cht-wificalling",
+      "group": "prep",
+      "label": {
+        "en": "CHT VoLTE & Wi-Fi Calling (Domestic Rates Abroad)",
+        "zh": "中華電信 VoLTE／Wi-Fi Calling 國內語音通信費率"
+      },
+      "url": "https://www.cht.com.tw/home/consumer/mobservice/basic/744?Source=APP"
     },
     {
       "id": "ptl-hita-info",

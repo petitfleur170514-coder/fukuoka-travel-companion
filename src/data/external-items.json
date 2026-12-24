@@ -39,7 +39,7 @@
     "source": {
       "providerId": "kkday",
       "url": "https://www.kkday.com/zh-tw/product/productlist?keyword=Japan+eSIM",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-24"
     },
     "linkedDayId": "day-1",
     "pricePlaceholder": {
@@ -49,8 +49,8 @@
     "cancellationDeadline": "2027-01-26",
     "confirmationCode": "PENDING-ADD-ESIM",
     "notes": {
-      "en": "Install QR code at home in Taiwan the night before flying; turn on Data Roaming upon landing at FUK.",
-      "zh": "出發前一晚在台灣先安裝 eSIM，抵達福岡機場落地後再開啟漫遊即可。"
+      "en": "iPhone QR in Photos: open Camera → tap bottom-left Photo Album → long-press QR Code → 'Add eSIM' (never delete after binding!). Also turn on VoLTE & Wi-Fi Calling BEFORE flying; abroad use Airplane Mode + Wi-Fi for domestic-rate calls/SMS.",
+      "zh": "iPhone 相簿裝 eSIM：開「相機」→ 按左下角相片簿 → 長按 QR Code → 按「加入 eSIM」（綁定後勿刪除！）。出國前先開 VoLTE＋Wi-Fi Calling，國外切飛航模式連 Wi-Fi 通話／簡訊比照國內費率。"
     },
     "isSample": true
   },

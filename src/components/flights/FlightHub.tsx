@@ -20,6 +20,7 @@ import {
   Users,
   Coffee,
   Clock,
+  ExternalLink,
 } from 'lucide-react';
 import type { AppDataset, FlightLeg, LanguageMode } from '../../types';
 import { BilingualText } from '../common/BilingualText';
@@ -744,8 +745,8 @@ export const FlightHub: React.FC<FlightHubProps> = ({
             </h3>
             <p className="text-xs text-slate-500 mt-0.5">
               {t(
-                'Key traps & local rules verified for Jan 2027: Int’l subway trap, cashless airport bus, JR Pass Kokura Shinkansen rule, bus cut-offs & Nov 2026 tax-free.',
-                '出發前先看！已查證 2027/1 最新現場規定：國際線無地鐵、直達博多巴士原則無現金、JR 九州 PASS 不能搭新幹線去小倉、末班車、雪胎與退稅新制。',
+                'Key traps & local rules verified for Jan 2027: Int’l subway trap, cashless airport bus, JR Pass Kokura Shinkansen rule, eSIM/Wi-Fi Calling, bus cut-offs & Nov 2026 tax-free.',
+                '出發前先看！已查證 2027/1 最新現場規定：國際線無地鐵、直達博多巴士原則無現金、JR 九州 PASS 不能搭新幹線去小倉、eSIM 與漫遊設定、末班車與退稅新制。',
                 lang
               )}
             </p>
@@ -777,6 +778,21 @@ export const FlightHub: React.FC<FlightHubProps> = ({
                 <p className="text-[11px] text-slate-600 leading-relaxed">
                   {getLocalized(c.details, lang)}
                 </p>
+                {c.linkUrl && (
+                  <a
+                    href={c.linkUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-lg border border-blue-200 bg-blue-50 px-2.5 py-1.5 text-[11px] font-bold text-blue-800 hover:bg-blue-100 transition"
+                  >
+                    <span>
+                      {c.linkLabel
+                        ? getLocalized(c.linkLabel, lang)
+                        : t('Official Details', '查看官方說明', lang)}
+                    </span>
+                    <ExternalLink className="h-3 w-3 shrink-0" />
+                  </a>
+                )}
               </div>
             ))}
           </div>
