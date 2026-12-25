@@ -63,23 +63,23 @@
     "itemType": "pass",
     "status": "wishlist",
     "source": {
-      "providerId": "klook",
-      "url": "https://www.klook.com/zh-TW/search/result/?query=JR+Kyushu+Rail+Pass",
-      "lastVerifiedAt": "2026-12-22"
+      "providerId": "official",
+      "url": "https://kyushurailpass.jrkyushu.co.jp/reserve/",
+      "lastVerifiedAt": "2026-12-25"
     },
     "neighborhood": "hakata",
     "linkedDayId": "day-2",
     "pricePlaceholder": {
-      "en": "Official Online: 3-Day ¥14,000 / 5-Day ¥16,000 (Agency/Counter: ¥15,000 / ¥17,000)",
-      "zh": "官網線上：3 日 ¥14,000 ／ 5 日 ¥16,000（平台／現場：¥15,000 ／ ¥17,000）"
+      "en": "Official Online: 5-Day ¥16,000 (+ ¥1,500×2 Yufuin no Mori seat = ¥19,000; saves ¥6,000+!)",
+      "zh": "官網推薦 5 日券 ¥16,000（1/29–2/2 含日田＋門司港＋由布院，加線上劃位 ¥3,000 仍省 ¥6,000+！）"
     },
     "meetingPoint": {
       "en": "JR Hakata Station Midori-no-Madoguchi (Foreign Tourist Counter)",
       "zh": "JR 博多站綠色窗口（外國旅客專用櫃檯兌換）"
     },
     "notes": {
-      "en": "Max 6 free reserved seats. ⚠️ CANNOT ride Hakata–Kokura Shinkansen (JR West Sanyo Shinkansen)—take JR Kyushu Sonic Express (~45m) or Rapid instead! Also Fukuoka Wide Pass (¥3,500) does NOT cover Hita.",
-      "zh": "免費指定席上限 6 次。⚠️ 不能搭博多–小倉新幹線（屬 JR 西日本山陽新幹線），去小倉／門司港請改搭 JR 音速號 Sonic 特急（約 45 分）或快速！另注意福岡廣域券 ¥3,500 不含日田。"
+      "en": "⏰ Yufuin no Mori for Feb 2 opens Jan 2 09:00 TST (10:00 JST) — target No. 1 (09:17→11:31) & No. 6 (17:17→19:28)! ⚠️ CANNOT ride Hakata–Kokura Shinkansen (JR West)—take JR Sonic (~45m) or Rapid instead!",
+      "zh": "⏰ 2/2 由布院之森於 1/2（六）09:00 台灣時間開搶（首選 1 號 09:17→11:31 ＋ 6 號 17:17→19:28；線上劃位每段 ¥1,500 不扣 6 次免費額度）！⚠️ 不能搭博多–小倉新幹線（屬 JR 西日本），請改搭 JR 音速號 Sonic／快速！"
     },
     "isSample": false
   },

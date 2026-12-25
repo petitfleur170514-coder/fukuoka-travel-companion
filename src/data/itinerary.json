@@ -448,28 +448,29 @@
       "date": "2027-02-02",
       "dayOfWeek": 2,
       "title": {
-        "en": "Plan A · Yufuin 12-Spot Food Trail & Lake Kinrin (Weekday Crowd-Free + Dodges Tue City Closures!)",
-        "zh": "方案 A · 由布院 12 家美食一條龍＆金鱗湖（週二平日人潮少＋完美避開市區 Full Full／武藏週二公休！）"
+        "en": "Plan A · Yufuin no Mori (09:17→11:31 / 17:17→19:28) + 12-Spot Food Trail & Lake Kinrin",
+        "zh": "方案 A · 由布院之森（09:17→11:31／17:17 回）＋ 12 家美食一條龍＆金鱗湖（1/2 09:00 搶票！）"
       },
       "items": [
         {
           "id": "it-d6-yufumabushi",
           "kind": "place",
           "slot": "morning",
-          "startTime": "10:30",
+          "startTime": "11:35",
           "durationMin": 65,
+          "locked": true,
           "placeId": "place-yufu-mabushi-shin",
           "notes": {
-            "en": "Arrive JR Yufuin Station (Yufuin no Mori / Highway Bus) → dash 1 min to Yufu Mabushi 'Shin' Ekimae (2F) at 10:30 opening for Bungo Beef / Eel / Chicken pot rice (⚠️ bring JPY cash)!",
-            "zh": "搭由布院之森／高速巴士抵 JR 由布院站 → 出站左前方走 1 分鐘 10:30 搶頭香吃「由布まぶし 心」豐後牛／鰻魚／地雞釜飯三吃（⚠️ 備日圓現金，避開正午大排隊）！"
+            "en": "🚂 Yufuin no Mori No. 1 (Hakata 09:17 → Yufuin 11:31; book Jan 2 at 09:00 TST!) → walk 1 min to Yufu Mabushi 'Shin' Ekimae (2F) for Bungo Beef / Eel / Chicken pot rice (⚠️ bring JPY cash; if taking Yufu 1 07:43→10:02, grab 10:30 first seating!).",
+            "zh": "🚂 搭「由布院之森 1 號」（09:17 博多發 → 11:31 抵由布院；⏰ 1/2 09:00 台灣時間開搶！）→ 出站左前方走 1 分直衝「由布まぶし 心」豐後牛／鰻魚／地雞釜飯三吃（⚠️ 備日圓現金；若搭特急由布 1 號 07:43→10:02 可 10:30 搶頭香！）。"
           }
         },
         {
           "id": "it-d6-carandonel",
           "kind": "place",
-          "slot": "morning",
-          "startTime": "11:45",
-          "durationMin": 25,
+          "slot": "afternoon",
+          "startTime": "12:45",
+          "durationMin": 20,
           "placeId": "place-carandonel-yufuin",
           "notes": {
             "en": "3 min walk from station: CARANDONEL artisan canelé (11:00–17:00, closed Wed/Thu → OPEN Tue!). Grab flavors before afternoon sellout!",
@@ -480,20 +481,20 @@
           "id": "it-d6-bspeak",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "12:20",
-          "durationMin": 25,
+          "startTime": "13:10",
+          "durationMin": 20,
           "placeId": "place-bspeak-yufuin",
           "notes": {
-            "en": "B-speak (Yunotsubo entrance): grab famous cloud-soft P-Roll sponge cake before small rolls sell out (add cooler bag if taking back to Hakata)!",
-            "zh": "湯之坪入口必搶「B-speak P-Roll 生乳捲」（小條常中午前秒殺，若要帶回飯店吃可加購保冷袋）！"
+            "en": "B-speak (Yunotsubo entrance): pick up P-Roll sponge cake (⚠️ small rolls sell out fast—reserve ahead or grab full roll w/ cooler bag for hotel!).",
+            "zh": "湯之坪入口必買「B-speak P-Roll 生乳捲」（⚠️ 小條常中午前秒殺，建議事前預約留貨或買整條加保冷袋帶回飯店吃！）。"
           }
         },
         {
           "id": "it-d6-yunotsubo-sweet",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "13:00",
-          "durationMin": 60,
+          "startTime": "13:40",
+          "durationMin": 55,
           "placeId": "place-milch-yufuin",
           "notes": {
             "en": "Yunotsubo Street Part 1 (Sweet & Warm Trail): Agebiyori Curry Bread (揚げ日和) → Milch HOT Käsekuchen cheesecake → Nihoncha 5toku tea cleanse (日本茶5toku) → CUCUCHI dorayaki & coffee rest!",
@@ -504,8 +505,8 @@
           "id": "it-d6-yunotsubo-savory",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "14:15",
-          "durationMin": 65,
+          "startTime": "14:45",
+          "durationMin": 55,
           "placeId": "place-kichigo-karaage-yufuin",
           "notes": {
             "en": "Yunotsubo Street Part 2 (Savory Trail): NaGoMi → Yufuin Kinsho Croquettes → Kichigo Nakatsu Karaage (金賞炸雞) → Shiitake Kitchen (香菇廚房) → Yufuin Floral Village & Donguri no Mori!",
@@ -516,12 +517,12 @@
           "id": "it-d6-kinrin",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "15:30",
-          "durationMin": 75,
+          "startTime": "15:50",
+          "durationMin": 65,
           "placeId": "place-yufuin",
           "notes": {
-            "en": "Stroll Lake Kinrin (金鱗湖), COMICO Art Museum / Showa-kan Museum, then swing by Hina Shin Confectionary (ひなしん菓子店) near Yufuin Station before taking the evening train/bus back to Hakata!",
-            "zh": "終點散步「金鱗湖」與 COMICO 美術館／昭和館，折返回由布院站前逛「ひなしん菓子店」買伴手禮，搭傍晚由布院之森／高速巴士返博多！"
+            "en": "Stroll Lake Kinrin (金鱗湖) & COMICO Art Museum / Showa-kan, then walk back (~16:55) past Hina Shin Confectionary (ひなしん菓子店) to board 🚂 Yufuin no Mori No. 6 (17:17 → 19:28 Hakata; alt No. 4 at 15:56)!",
+            "zh": "終點散步「金鱗湖」與 COMICO 美術館／昭和館，16:55 折返車站旁買「ひなしん菓子店」伴手禮，準時搭 🚂「由布院之森 6 號」（17:17 由布院發 → 19:28 抵博多；若改搭 4 號為 15:56 發）！"
           }
         }
       ]
