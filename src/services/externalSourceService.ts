@@ -72,7 +72,7 @@ const NEIGHBORHOOD_HINTS: {
   },
 ];
 
-const HOTEL_TERMS = ['hotel', 'inn', 'hyatt', 'okura', 'dormy', 'candeo', 'solaria', 'miyako', '飯店', '酒店', '旅館', '住宿', 'blossom'];
+const HOTEL_TERMS = ['hotel', 'inn', 'hyatt', 'okura', 'dormy', 'candeo', 'solaria', 'miyako', '飯店', '酒店', '旅館', '住宿', 'blossom', 'ffffff'];
 const PASS_TOUR_TERMS = ['pass', 'ticket', 'tour', 'esim', 'sim', 'bus', 'jr kyushu', '周遊券', '一日遊', '票券', '門票', '接駁', '包車', '網卡'];
 const FOOD_TERMS = ['ramen', 'yatai', 'cafe', 'coffee', 'motsunabe', 'sushi', 'izakaya', 'bakery', '拉麵', '屋台', '咖啡', '牛腸鍋', '美食', '餐廳', '明太子', '燒肉', '甜點'];
 const SHOPPING_TERMS = ['mall', 'plaza', 'parco', 'donki', 'drugstore', 'outlet', 'shopping', '百貨', '商場', '地下街', '藥妝', '伴手禮', '購物'];

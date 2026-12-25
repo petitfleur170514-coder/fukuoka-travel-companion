@@ -59,12 +59,12 @@
       {
         "time": "20:45",
         "label": {
-          "en": "All 3 Depart Together to Hotel!",
-          "zh": "三人合體出發進市區飯店！"
+          "en": "All 3 Depart Together to FFFFFF HOTEL!",
+          "zh": "三人合體出發前往 FFFFFF HOTEL！"
         },
         "detail": {
-          "en": "⚠️ Since the Direct Bus ends ~21:00, share a boxy JPN Taxi right outside 1F (~15m, ¥1,200–¥2,000 total ≈ ¥400–¥670/pax) → check in ~21:10! (Backup: Berth #5 Free Shuttle until 23:21 + Subway).",
-          "zh": "⚠️ 因直達巴士末班約 21:00，三人會合後最推薦直接在 1F 外搭黑色箱型 JPN Taxi（約 15 分、整台 ¥1,200–¥2,000，每人約 ¥400–¥670）21:10 舒舒服服抵飯店！（備案：5 號免費接駁至 23:21 轉地鐵）。"
+          "en": "⚠️ Since Direct Bus ends ~21:00 and FFFFFF HOTEL last self-check-in is 22:00, share a boxy JPN Taxi right outside 1F (~12–15m to Hakataeki Minami, ¥1,200–¥1,800 total ≈ ¥400–¥600/pax) → self-check-in ~21:05! (Save emailed door code before boarding!)",
+          "zh": "⚠️ 因直達巴士末班約 21:00 且 FFFFFF HOTEL 自助入住最晚至 22:00，三人會合後最推薦直接在 1F 外搭黑色箱型 JPN Taxi（直達博多站南僅約 12–15 分、整台 ¥1,200–¥1,800，每人約 ¥400–¥600）21:05 抵店辦入住！（出發前請存好 Email 門禁密碼！）"
         },
         "highlight": true
       }
@@ -74,19 +74,19 @@
       "zh": "2/3（三）三人同出：充裕返程出發時間軸（高雄 19:55 ＋ 台北 20:55）"
     },
     "recommendedLeaveCityTime": {
-      "en": "Leave Hakata Hotel Together at 16:15 JST (Arrives FUK 3F by 16:35–16:45 = 3h10m before BR119 & 4h10m before BR101!)",
-      "zh": "建議三人 16:15 準時從博多飯店出發（16:35–16:45 抵國際線 3F ＝ 距高雄班機 3 小時 10 分、台北班機 4 小時 10 分，全程從容不趕！）"
+      "en": "Leave Hakata (Chikushi Exit / FFFFFF HOTEL) Together at 16:15 JST (Arrives FUK 3F by 16:35–16:45 = 3h10m before BR119 & 4h10m before BR101!)",
+      "zh": "建議三人 16:15 準時從博多筑紫口／FFFFFF HOTEL 出發（16:35–16:45 抵國際線 3F ＝ 距高雄班機 3 小時 10 分、台北班機 4 小時 10 分，全程從容不趕！）"
     },
     "departureTimeline": [
       {
         "time": "15:45",
         "label": {
-          "en": "Meet at Hotel Lobby & Final Luggage Pack",
-          "zh": "飯店大廳會合領寄放行李、整理免稅品"
+          "en": "Collect Bags (Hakata Chikushi Lockers / FFFFFF HOTEL) & Final Pack",
+          "zh": "領取寄放行李（博多筑紫口置物櫃／FFFFFF HOTEL）、整理免稅品"
         },
         "detail": {
-          "en": "Collect stored suitcases; keep tax-free purchases easy to access (unopened consumables) BEFORE checking bags.",
-          "zh": "領取寄放行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。"
+          "en": "FFFFFF HOTEL checks out by 10:00 (unmanned) — collect suitcases from Hakata Station Chikushi Exit large lockers (or hotel if confirmed); keep tax-free consumables unopened & easy to access BEFORE bag drop.",
+          "zh": "FFFFFF HOTEL 為 10:00 無人退房，於博多站筑紫口大型置物櫃（或事先確認可寄放之飯店處）會合領取行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。"
         }
       },
       {
@@ -96,8 +96,8 @@
           "zh": "三人準時出發往福岡機場國際線 3F"
         },
         "detail": {
-          "en": "Best: JPN Taxi / Uber XL (~15–20m, beats 17:00 rush hour & drops at 3F Departure doors). Alt: Chikushi Exit Direct Bus (¥380 IC/Card, allow ~25m).",
-          "zh": "最推搭箱型計程車／Uber XL（避開 17:00 下班塞車，約 15–20 分直達 3F 出境大廳門口）；或至博多筑紫口搭直達巴士 ¥380。"
+          "en": "Best: JPN Taxi / Uber XL from Chikushi Exit or FFFFFF HOTEL (~12–18m, beats 17:00 rush hour & drops at 3F Departure doors). Alt: Chikushi Exit Direct Bus (¥380 IC/Card, allow ~25m).",
+          "zh": "最推從筑紫口或 FFFFFF HOTEL 搭箱型計程車／Uber XL（避開 17:00 下班塞車，約 12–18 分直達 3F 出境大廳門口）；或於博多筑紫口搭直達巴士 ¥380。"
         },
         "highlight": true
       },

@@ -1,5 +1,5 @@
 {
-  "activeHotelId": "hotel-blossom-hakata-central",
+  "activeHotelId": "hotel-ffffff-hakata",
   "neighborhoods": [
     {
       "id": "hakata",
@@ -102,6 +102,62 @@
     }
   ],
   "hotels": [
+    {
+      "id": "hotel-ffffff-hakata",
+      "name": {
+        "en": "FFFFFF HOTEL",
+        "zh": "FFFFFF 飯店（エフホテル）",
+        "ja": "FFFFFF HOTEL（エフホテル）"
+      },
+      "address": {
+        "en": "2-13-1 Hakataeki Minami, Hakata-ku, Fukuoka 812-0016",
+        "zh": "福岡市博多區博多站南 2-13-1",
+        "ja": "〒812-0016 福岡県福岡市博多区博多駅南2-13-1"
+      },
+      "neighborhood": "hakata",
+      "budgetTier": "value",
+      "priceRangePlaceholder": {
+        "en": "Verify live OTA / booked rate (Apartment-style · 30 rooms · Opened 2022)",
+        "zh": "請依實際訂房訂單為準（公寓型自助飯店・全 30 室・2022 開業）"
+      },
+      "travelerProfiles": ["couple", "family"],
+      "perks": ["room-18m2-plus", "luggage-friendly"],
+      "nearestStationId": "st-hakata",
+      "recommendedExit": "Chikushi Exit (筑紫口步行約 10 分 / 800m)",
+      "walkMinutes": 10,
+      "typicalRoomSizeSqm": 24,
+      "checkInTime": "16:00",
+      "checkOutTime": "10:00",
+      "maxGuestsNote": {
+        "en": "Opened Apr 2022 (30 rooms): Twin (2 semi-double), Double, and ~30m² Deluxe Family (2 full beds, fits up to 4). Phone: 092-753-6509.",
+        "zh": "2022 年開業（全 30 室）：雙床房、雙人房及約 30m² 豪華家庭房（2 張標準雙人床、最多 4 人）。聯絡電話：092-753-6509。"
+      },
+      "highlights": {
+        "en": "Modern unmanned self-check-in apartment hotel on Hakataeki Minami (Chikushi side, ~10–15 min taxi to FUK Airport!) with in-room balcony washing machine, microwave, fridge & separate toilet/shower.",
+        "zh": "博多站南（筑紫口側）現代化無人自助公寓型飯店，搭計程車往返福岡機場僅約 10–15 分鐘！房內附陽台洗衣機、微波爐、冰箱與乾濕分離衛浴，步行 2 分鐘有超商。"
+      },
+      "pros": [
+        { "en": "In-room washing machine (balcony), microwave, fridge, electric kettle & iron — great for a 6-night stay!", "zh": "房內即有陽台洗衣機、微波爐、冰箱、熱水壺與熨斗，連住 6 晚超方便！" },
+        { "en": "Hakataeki Minami (Chikushi side) is super quick by JPN Taxi to/from FUK Airport (~10–15 min) & 2 min to convenience store", "zh": "位處博多站南（筑紫口側），搭計程車往返福岡機場超快（約 10–15 分），步行 2 分鐘有便利商店" },
+        { "en": "Separate toilet & shower stall + elevator access; Deluxe Family rooms (~30m²) fit 3–4 travelers comfortably", "zh": "廁所與淋浴乾濕分離、備電梯；家庭房約 30m² 適合 3–4 人入住" }
+      ],
+      "caveats": [
+        { "en": "⚠️ Unmanned self-check-in 16:00–22:00 (LAST check-in 22:00)! Day 1 (~21:05) is close to cutoff — complete pre-check-in & save emailed entry codes BEFORE boarding, and notify hotel if delayed!", "zh": "⚠️ 無人自助入住 16:00–22:00（最晚 22:00）！Day 1 預計 21:05 抵店很接近截止時間，登機前務必收好 Email 門禁密碼與入住教學，若班機延誤請先聯繫飯店！" },
+        { "en": "⚠️ Check-out is 10:00 AM & no staffed front desk: confirm if post-checkout luggage storage is available; otherwise drop bags at Hakata Chikushi Exit large coin lockers before 10:00 AM on Day 7.", "zh": "⚠️ 退房時間為 10:00 且無駐點櫃檯：請先確認是否提供退房後自助寄放行李；若無，Day 7 退房後直接拉至博多站筑紫口大型置物櫃（10:00 前空位最多）。" },
+        { "en": "Shower stall only (no bathtub), ~10 min walk to Hakata Station Chikushi Exit, and check hotel email for online/cash Fukuoka accommodation tax instructions (no on-site credit card terminal).", "zh": "僅淋浴間（無浴缸）、步行至博多站筑紫口約 10 分鐘；現場不支援刷卡，請留意 Email 通知之福岡住宿稅繳納方式。" }
+      ],
+      "coords": { "lat": 33.5826, "lng": 130.4216 },
+      "platformUrls": {
+        "official": "https://www.gusuku.co.jp/facility/fhotel/",
+        "booking": "https://www.booking.com/hotel/jp/ffffffhoteru.zh-tw.html",
+        "agoda": "https://www.agoda.com/zh-tw/ffffff/hotel/fukuoka-jp.html",
+        "rakuten": "https://travel.rakuten.co.jp/HOTEL/183901/183901.html",
+        "klook": "https://www.klook.com/hotels/detail/960370-ffffff-hotel/",
+        "trip": "https://www.trip.com/hotels/fukuoka-hotel-detail-91247655/ffffff-hotel/"
+      },
+      "isSample": false,
+      "lastVerifiedAt": "2026-12-25"
+    },
     {
       "id": "hotel-miyako-hakata",
       "name": {
@@ -538,19 +594,19 @@
   "stays": [
     {
       "id": "stay-sample-1",
-      "hotelId": "hotel-blossom-hakata-central",
-      "status": "shortlist",
+      "hotelId": "hotel-ffffff-hakata",
+      "status": "booked",
       "checkInDate": "2027-01-28",
       "checkOutDate": "2027-02-03",
       "nights": 6,
       "guests": 3,
-      "roomType": "Twin + Single or Triple Room (Verify 3-person layout)",
-      "nightlyBaseYen": 32000,
+      "roomType": "FFFFFF HOTEL（請補填訂房房型／預約編號）",
+      "nightlyBaseYen": 18000,
       "platformId": "booking",
       "cancellationDeadline": "2027-01-24",
-      "confirmationCode": "PENDING-ADD-HOTEL",
-      "notes": "Update this once the 3 of you pick your hotel(s) for Jan 28 – Feb 3, 2027!",
-      "lastVerifiedAt": "2026-12-20"
+      "confirmationCode": "FFFFFF-HOTEL-CHECK-EMAIL",
+      "notes": "無人自助入住 16:00–22:00（Day 1 預計 21:05 抵店，出發前請存好 Email 門禁密碼並備註晚間抵達）／退房 10:00（Day 7 建議拉至博多站筑紫口大型置物櫃寄放）。房內附陽台洗衣機、微波爐、冰箱；電話 092-753-6509。",
+      "lastVerifiedAt": "2026-12-25"
     }
   ]
 }

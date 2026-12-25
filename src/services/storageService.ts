@@ -134,6 +134,21 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
 
       const isOfficialDocSyncUpgrade = parsed.version !== seed.version;
 
+      const shouldUpgradeDefaultHotel =
+        isOfficialDocSyncUpgrade &&
+        parsed.hotelsData?.activeHotelId === 'hotel-blossom-hakata-central';
+      const resolvedActiveHotelId = shouldUpgradeDefaultHotel
+        ? seed.hotelsData.activeHotelId
+        : parsed.hotelsData?.activeHotelId ?? seed.hotelsData.activeHotelId;
+      const resolvedStays = (parsed.hotelsData?.stays ?? seed.hotelsData.stays).map((s) =>
+        shouldUpgradeDefaultHotel &&
+        s.id === 'stay-sample-1' &&
+        s.hotelId === 'hotel-blossom-hakata-central' &&
+        s.confirmationCode === 'PENDING-ADD-HOTEL'
+          ? seed.hotelsData.stays[0] ?? s
+          : s
+      );
+
       const merged: AppDataset = {
         ...seed,
         ...parsed,
@@ -147,8 +162,9 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         hotelsData: {
           ...seed.hotelsData,
           ...(parsed.hotelsData ?? {}),
+          activeHotelId: resolvedActiveHotelId,
           hotels: mergeNewSeedIntoUser(parsed.hotelsData?.hotels, seed.hotelsData.hotels),
-          stays: parsed.hotelsData?.stays ?? seed.hotelsData.stays,
+          stays: resolvedStays,
         },
         // Keep user's customized itinerary on normal refreshes; refresh from Path to Liberty only when official doc version upgrades
         itinerary:
@@ -163,7 +179,7 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
               }
             : {
                 ...seed.itinerary,
-                hotelId: parsed.hotelsData?.activeHotelId ?? seed.itinerary.hotelId,
+                hotelId: resolvedActiveHotelId,
               },
         // Keep latest static guide additions (e.g. coupons, Suica, JP phrases, Path to Liberty links)
         guides: {

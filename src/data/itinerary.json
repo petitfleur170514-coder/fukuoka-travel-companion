@@ -3,7 +3,7 @@
     "en": "The Paths to Liberty — Fukuoka & Hita AoT Pilgrimage (Jan 28 – Feb 3, 2027)",
     "zh": "朝聖之路 The Paths to Liberty — 福岡・日田進擊的巨人 7 天 6 夜（1/28–2/3）"
   },
-  "hotelId": "hotel-blossom-hakata-central",
+  "hotelId": "hotel-ffffff-hakata",
   "days": [
     {
       "id": "day-1",
@@ -37,8 +37,8 @@
           "locked": true,
           "flightId": "flight-outbound-tpe",
           "notes": {
-            "en": "TPE → FUK (16:25–19:55). Meet at 1F Tully's (~20:40), then all 3 share a JPN Taxi to hotel (~15 min).",
-            "zh": "台北 BR102（16:25–19:55）抵福岡，約 20:40 在 1F Tully's 會合，三人共乘黑色箱型計程車進飯店最快！"
+            "en": "TPE → FUK (16:25–19:55). Meet at 1F Tully's (~20:40), then all 3 share a JPN Taxi to FFFFFF HOTEL (~12–15 min).",
+            "zh": "台北 BR102（16:25–19:55）抵福岡，約 20:40 在 1F Tully's 會合，三人共乘黑色箱型計程車直達 FFFFFF HOTEL（約 12–15 分）最快！"
           }
         },
         {
@@ -48,10 +48,10 @@
           "startTime": "21:05",
           "durationMin": 30,
           "locked": true,
-          "hotelId": "hotel-blossom-hakata-central",
+          "hotelId": "hotel-ffffff-hakata",
           "notes": {
-            "en": "Check in together (~21:05), drop bags & head out for dinner/supper!",
-            "zh": "三人約 21:05 一同辦理入住放行李（出發前先通知 21:00 後入住），準備吃第一晚大餐！"
+            "en": "FFFFFF HOTEL unmanned self-check-in (~21:05, cutoff 22:00!). ⚠️ Save emailed door code & pre-check-in instructions BEFORE boarding in Taiwan; notify hotel (092-753-6509) if flight delays near 22:00!",
+            "zh": "三人約 21:05 辦理 FFFFFF HOTEL 無人自助入住放行李（⚠️ 入住時段 16:00–22:00！登機前務必存好 Email 門禁密碼與自助報到教學，若班機延誤請先聯絡飯店 092-753-6509），接著出發吃第一晚大餐！"
           }
         },
         {
@@ -545,8 +545,8 @@
           "durationMin": 60,
           "placeId": "place-fullfull-mentaiko",
           "notes": {
-            "en": "Check out & store bags at hotel reception. Optional morning encore run to Full Full Hakata (open Wed!) for fresh Mentai France baguettes or morning coffee!",
-            "zh": "退房將大行李寄放飯店櫃檯！週三正常營業，若 Day 5 沒吃夠可趁 10:00 開門再去 Full Full 補買現烤明太子法棍（或改在博多站悠閒喝咖啡）。"
+            "en": "⚠️ Check out of FFFFFF HOTEL by 10:00 AM! Since it is unmanned, confirm luggage storage ahead or drop suitcases at Hakata Station Chikushi Exit large coin lockers (~09:40–10:00 while empty!). Then optional Full Full Hakata encore (open Wed!) or morning coffee.",
+            "zh": "⚠️ FFFFFF HOTEL 須於 10:00 前退房！因屬無人公寓型飯店，請先確認是否可自助寄放；否則建議 09:40 退房後直接拉去博多站「筑紫口大型置物櫃」寄放（10:00 前空位最多！），接著可趁 10:00 開門再去 Full Full 補買現烤明太子法棍或悠閒喝咖啡。"
           }
         },
         {
@@ -569,8 +569,8 @@
           "durationMin": 165,
           "placeId": "place-hakata-amu-city",
           "notes": {
-            "en": "Last-minute souvenir & Hakata Hankyu (5% OFF guest coupon!) shopping right inside JR Hakata City. Meet at hotel lobby at 15:45 & depart together at 16:15 sharp for FUK Int’l 3F!",
-            "zh": "於 JR 博多城 AMU／博多阪急（外國旅客 95 折券）做最後伴手禮採買，15:45 回飯店領行李整裝，16:15 三人準時同出出發往福岡機場國際線 3F！"
+            "en": "Last-minute souvenir & Hakata Hankyu (5% OFF guest coupon!) shopping right inside JR Hakata City. Collect bags at Hakata Chikushi Exit lockers (or FFFFFF HOTEL) at 15:45 & depart together at 16:15 sharp for FUK Int’l 3F!",
+            "zh": "於 JR 博多城 AMU／博多阪急（外國旅客 95 折券）做最後伴手禮採買，15:45 至博多站筑紫口置物櫃（或 FFFFFF HOTEL）領行李整裝，16:15 三人準時同出出發往福岡機場國際線 3F！"
           }
         },
         {
