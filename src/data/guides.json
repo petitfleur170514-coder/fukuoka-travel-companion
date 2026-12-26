@@ -81,12 +81,12 @@
       {
         "time": "15:45",
         "label": {
-          "en": "Collect Bags (Hakata Chikushi Lockers / FFFFFF HOTEL) & Final Pack",
-          "zh": "領取寄放行李（博多筑紫口置物櫃／FFFFFF HOTEL）、整理免稅品"
+          "en": "Collect Bags (Hakata Chikushi Lockers / 2F Manned Storage ¥1,000/pc) & Final Pack",
+          "zh": "博多站領寄放行李（筑紫口置物櫃／2F 人工寄放 ¥1,000/件）、整理免稅品"
         },
         "detail": {
-          "en": "FFFFFF HOTEL checks out by 10:00 (unmanned) — collect suitcases from Hakata Station Chikushi Exit large lockers (or hotel if confirmed); keep tax-free consumables unopened & easy to access BEFORE bag drop.",
-          "zh": "FFFFFF HOTEL 為 10:00 無人退房，於博多站筑紫口大型置物櫃（或事先確認可寄放之飯店處）會合領取行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。"
+          "en": "FFFFFF HOTEL checks out by 10:00 (unmanned) — collect suitcases from Hakata Station Chikushi Exit large lockers OR the 2F manned cloakroom (up Chikushi stairs, immediately on the left; ¥1,000/piece regardless of size, open 10:00–20:00); keep tax-free consumables unopened & easy to access BEFORE bag drop.",
+          "zh": "FFFFFF HOTEL 為 10:00 無人退房，於博多站筑紫口大型置物櫃或「筑紫口樓梯上 2F 左手邊人工寄放處」（不看體積每件 ¥1,000、開放 10:00–20:00）會合領取行李，將免稅戰利品集中方便查驗（消耗品勿拆封）。"
         }
       },
       {
@@ -511,16 +511,43 @@
       "icon": "🧳",
       "severity": "tip",
       "title": {
-        "en": "Large Coin Lockers, Garbage & Local Etiquette Tips",
-        "zh": "大型置物櫃、垃圾與在地禮儀小提醒"
+        "en": "Hakata Station Luggage Storage (Lockers + Chikushi 2F Manned ¥1,000/pc) & Etiquette",
+        "zh": "博多站行李寄放（置物櫃＋筑紫口 2F 人工寄放 ¥1,000/件）與禮儀小提醒"
       },
       "summary": {
-        "en": "Large 29\" suitcase lockers at Hakata Chikushi Exit fill up fast after 10:00 AM — since FFFFFF HOTEL checks out at 10:00 (unmanned), drop bags at Hakata lockers around 09:40–10:00 on Day 7!",
-        "zh": "博多站筑紫口可放 29 吋大箱的置物櫃上午 10 點後常滿櫃！因 FFFFFF HOTEL 屬無人飯店且 10:00 退房，Day 7 建議 09:40–10:00 直接拉去博多站筑紫口大型置物櫃最穩！"
+        "en": "Day 7 after 10:00 FFFFFF HOTEL checkout: use Hakata Chikushi Exit lockers (¥1,000) — if full, head up the Chikushi stairs to 2F (immediately LEFT = Manned Storage ¥1,000/piece regardless of size, 2 pcs = ¥2,000, open 10:00–20:00)!",
+        "zh": "最後一天不想拖行李逛街：先找博多站筑紫口大型置物櫃（¥1,000）；若滿櫃直接從「筑紫口方向樓梯上 2F，一上去左手邊」就有人工寄放處（佐川急便），算「件」不看體積（每件 ¥1,000、2 件 ¥2,000），可寄放至 20:00！"
       },
       "details": {
-        "en": "Public trash cans are rare in Japan (carry a small plastic bag for snack wrappers). At Nanzoin Temple, wear modest attire (avoid tank tops/short shorts) and follow quiet-zone photo signs.",
-        "zh": "日本街頭垃圾桶稀少，建議隨身帶小塑膠袋裝包裝垃圾；參拜南藏院請穿著得體並遵守安靜與禁拍標示；搭電扶梯依現場排隊靠左站立。"
+        "en": "Large 29\" lockers at Hakata fill up fast after 10:00 AM, so the Chikushi 2F manned counter (10:00–20:00, flat ¥1,000 per piece regardless of dimensions) is the best hands-free backup before collecting bags at 15:45 for FUK Airport. Also: public trash cans are rare in Japan (carry a small plastic bag), and dress modestly at temples/shrines.",
+        "zh": "博多站大型置物櫃 10:00 後容易客滿，剛好 10:00 開門的「筑紫口樓梯上 2F 左手邊人工寄放處（10:00–20:00）」不限大小一律 ¥1,000／件，逛完 15:45 領行李直接搭車去機場超順路！另提醒：日本街頭垃圾桶少（自備小塑膠袋）、參拜寺社請遵守安靜與禁拍規定。"
+      },
+      "linkUrl": "https://www.jrhakatacity.com/coinlocker/",
+      "linkLabel": {
+        "en": "JR Hakata City Locker Info",
+        "zh": "JR 博多城置物櫃官方資訊"
+      }
+    },
+    {
+      "id": "caution-medical-emergency",
+      "icon": "🏥",
+      "severity": "critical",
+      "title": {
+        "en": "Sudden Fever or Illness in Japan: 24/7 Chinese Hotline, Cash/Passport & Taiwan NHI Refund",
+        "zh": "在日本突然發燒、拉肚子就醫必備：24H 中文熱線、現金護照與台灣健保核退"
+      },
+      "summary": {
+        "en": "JNTO 24/7 Visitor Hotline 050-3816-2787 (Chinese/EN/KR, +81-50-3816-2787; Ambulance 119). Clinics are mostly cash-only & require Passport; keep original receipts, itemized bill & diagnosis certificate to claim Taiwan NHI refund within 6 months (capped)!",
+        "zh": "日本觀光局 JNTO 旅客熱線 050-3816-2787（全年 24 小時中文服務！救護車 119）。診所多半只收現金、無保險可能需全額自付，看診前會要求出示護照；務必留妥「收據正本＋費用明細＋診斷書」，於門急診當日或出院日起 6 個月內可申請台灣健保核退（有上限）！"
+      },
+      "details": {
+        "en": "① 24/7 Multilingual Help: Call JNTO Japan Visitor Hotline 050-3816-2787 (from overseas +81-50-3816-2787) for 24/7 Chinese assistance finding clinics/hospitals (call 119 for severe emergencies). ② Clinic Prep: Bring original Passport + sufficient JPY cash (many neighborhood clinics do not take credit cards; without travel insurance you pay 100% out of pocket). ③ Taiwan NHI Overseas Emergency Refund: Ask the clinic for ORIGINAL receipts, itemized fee breakdown, and a medical diagnosis certificate (Japanese docs require a Chinese translation when filing) and submit within 6 months of treatment/discharge date (subject to quarterly NHI caps — buying travel medical insurance before flying is strongly recommended! NHI inquiry: 0800-030598).",
+        "zh": "① 24H 中文諮詢：日本觀光局（JNTO）旅客熱線 050-3816-2787（海外撥 +81-50-3816-2787），全年 365 天 24 小時提供中文協助找醫院與急難支援（危急直接撥 119 救護車／110 警察）。② 看診準備：務必帶「護照正本」與足夠日圓現金（日本診所多半只收現金，無旅遊險須先全額自付）。③ 回台申請健保核退：務必向院所索取並保留「醫療費用收據正本、費用明細、診斷書」（日文文件申請時須附中文翻譯）及當次出入境紀錄，自門急診治療當日或出院之日起 6 個月內向健保署申請自墊醫療費用核退（⚠️ 依每季核退上限給付，非全額實支實付；出發前建議加保海外突發疾病旅平險！健保署免付費專線 0800-030598）。"
+      },
+      "linkUrl": "https://www.japan.travel/hk/plan/hotline/",
+      "linkLabel": {
+        "en": "JNTO 24/7 Japan Visitor Hotline (050-3816-2787)",
+        "zh": "JNTO 24H 日本遊客熱線官方說明（050-3816-2787）"
       }
     },
     {
@@ -1699,6 +1726,24 @@
         "zh": "中華電信 VoLTE／Wi-Fi Calling 國內語音通信費率"
       },
       "url": "https://www.cht.com.tw/home/consumer/mobservice/basic/744?Source=APP"
+    },
+    {
+      "id": "ptl-jnto-hotline",
+      "group": "prep",
+      "label": {
+        "en": "JNTO 24/7 Visitor Hotline (050-3816-2787 · Chinese Medical/Emergency Help)",
+        "zh": "日本觀光局 24H 中文熱線（050-3816-2787・就醫急難支援）"
+      },
+      "url": "https://www.japan.travel/hk/plan/hotline/"
+    },
+    {
+      "id": "ptl-nhi-refund",
+      "group": "prep",
+      "label": {
+        "en": "Taiwan NHI Overseas Emergency Medical Refund (6-Month Window)",
+        "zh": "台灣健保海外緊急就醫核退說明（6 個月內・留收據正本＆診斷書）"
+      },
+      "url": "https://www.mohw.gov.tw/cp-4636-51106-1.html"
     },
     {
       "id": "ptl-yufuin-pass-book",

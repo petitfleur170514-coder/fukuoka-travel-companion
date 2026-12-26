@@ -1109,12 +1109,12 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                 {dayBriefing.hasReturnFlight && (
                   <div className="rounded-xl bg-white/10 border border-rose-400/40 p-3 space-y-2">
                     <p className="font-extrabold text-rose-300">
-                      🛫 {t('Same-Out Plan: Leave Hotel at 16:15 Sharp!', '三人同出黃金時間：16:15 準時從飯店出發！', lang)}
+                      🛫 {t('Same-Out Plan: Leave Hakata Chikushi Exit at 16:15 Sharp!', '三人同出黃金時間：16:15 準時從博多筑紫口出發！', lang)}
                     </p>
                     <p className="text-slate-100 leading-relaxed">
                       {t(
-                        'Meet at hotel 15:45 → depart together at 16:15 (JPN Taxi/Uber XL) → arrive FUK Int’l 3F by 16:40 (3h15m before BR119 & 4h15m before BR101!). Clear Post-Nov 2026 Tax-Free BEFORE bag drop, then dine together airside!',
-                        '15:45 飯店領行李整裝 → 16:15 三人搭箱型計程車出發 → 16:40 抵國際線 3F（距高雄班機 3h15m、台北 4h15m，避開 17:00 塞車！），託運前先辦 2026/11 新制退稅，再一起出關吃晚餐逛免稅店！',
+                        '10:00 FFFFFF HOTEL checkout → drop bags at Hakata Chikushi lockers or 2F Manned Storage (up Chikushi stairs, left; ¥1,000/pc until 20:00) → collect at 15:45 → depart 16:15 (JPN Taxi/Uber XL) → FUK Int’l 3F by 16:40 for Post-Nov 2026 Tax-Free BEFORE bag drop!',
+                        '10:00 FFFFFF HOTEL 退房 → 行李放博多站筑紫口置物櫃或「筑紫口樓梯上 2F 左手邊人工寄放（¥1,000/件至 20:00）」→ 15:45 領行李整裝 → 16:15 搭箱型計程車出發 → 16:40 抵國際線 3F 先辦新制退稅再託運！',
                         lang
                       )}
                     </p>

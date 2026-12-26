@@ -2051,32 +2051,32 @@
   {
     "id": "place-hakata-lockers-pharmacy",
     "name": {
-      "en": "Hakata Station Coin Lockers, Cloakroom & Tax-Free Drugstores",
-      "zh": "博多站大型置物櫃・行李寄放處與免稅藥妝（大國／松本清）",
-      "ja": "博多駅コインロッカー・手荷物預かり・ドラッグストア"
+      "en": "Hakata Station Lockers & Chikushi 2F Manned Luggage Storage (¥1,000/pc) + Drugstores",
+      "zh": "博多站大型置物櫃・筑紫口 2F 人工行李寄放（¥1,000/件至 20:00）與免稅藥妝",
+      "ja": "博多駅コインロッカー・筑紫口2F手荷物預かり・ドラッグストア"
     },
     "description": {
-      "en": "Essential logistics stop: IC-card large suitcase lockers (Chikushi & Hakata sides), Yamato luggage desk, and tax-free pharmacies.",
-      "zh": "實用旅遊補給站：博多站內外支援 IC 卡的大型行李置物櫃、宅急便寄放櫃檯與周邊免稅藥妝店（請記得 2026/11 後退稅採機場退款制）。"
+      "en": "Ultimate Day 7 hands-free stop! Aside from IC-card large suitcase lockers (¥1,000), if lockers are full head up the stairs toward Chikushi Exit to 2F — immediately on the LEFT is the manned baggage storage counter (Sagawa Cloakroom): ¥1,000 PER PIECE regardless of size (2 pieces = ¥2,000), open 10:00–20:00!",
+      "zh": "最後一天不想拖行李逛街必存！除了博多站內外大型置物櫃（¥1,000），若置物櫃滿了直接從「博多站筑紫口方向樓梯上二樓」，一上去左手邊就是人工行李寄放處（佐川急便）：以「件」計費不看體積（每件 ¥1,000、2 件 ¥2,000），開放 10:00–20:00！同區另有免稅藥妝店。"
     },
     "address": {
-      "en": "Hakata Station 1F / B1F & Chikushi Exit",
-      "zh": "博多站 1F / B1F 及筑紫口周邊",
-      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1"
+      "en": "Hakata Station Chikushi Exit 2F (Top of Stairs, Left) & 1F/B1F Lockers",
+      "zh": "JR 博多站筑紫口方向樓梯上 2F 左手邊（人工寄放）／1F・B1F 置物櫃",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1（博多駅筑紫口2F）"
     },
     "category": "essential",
     "neighborhood": "hakata",
     "nearestStationId": "st-hakata",
-    "recommendedExit": "Chikushi Exit / Hakata Exit",
+    "recommendedExit": "Chikushi Exit 2F Left (筑紫口樓梯上 2F 左手邊)",
     "walkMinutes": 1,
-    "estimatedDurationMin": 30,
+    "estimatedDurationMin": 20,
     "priceTier": "$",
     "openingHours": {
       "open": "07:00",
       "close": "22:00",
       "text": {
-        "en": "Lockers 05:00–24:00 · Pharmacies ~09:00–22:00",
-        "zh": "置物櫃 05:00–24:00 · 藥妝約 09:00–22:00"
+        "en": "Chikushi 2F Manned Counter 10:00–20:00 (¥1,000/pc) · Lockers 05:00–24:00 · Pharmacies ~09:00–22:00",
+        "zh": "筑紫口 2F 人工寄放 10:00–20:00（¥1,000/件）· 置物櫃 05:00–24:00 · 藥妝約 09:00–22:00"
       }
     },
     "closedDays": [],
@@ -2092,15 +2092,24 @@
     },
     "source": {
       "providerId": "manual",
-      "lastVerifiedAt": "2026-12-20"
+      "lastVerifiedAt": "2026-12-26"
     },
-    "isSample": true,
+    "isSample": false,
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Lockers take IC Card / ¥100 coins; drugstores accept Credit Card & Cash",
-      "zh": "置物櫃支援 IC 卡或百圓硬幣；藥妝店皆可刷卡與現金"
+      "en": "Chikushi 2F Manned Cloakroom: ¥1,000/piece (any size, 2 pcs = ¥2,000) until 20:00; Lockers take IC Card / ¥100 coins; drugstores take Card & Cash.",
+      "zh": "筑紫口 2F 人工寄放：算「件」不看體積每件 ¥1,000（2 件 ¥2,000，可放到 20:00）；置物櫃支援 IC 卡／百圓幣；藥妝可刷卡或現金。"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.jrhakatacity.com/coinlocker/",
+        "label": {
+          "en": "JR Hakata City Locker Guide",
+          "zh": "JR 博多城置物櫃官方查詢"
+        }
+      }
+    ]
   },
   {
     "id": "place-tempura-hirao",

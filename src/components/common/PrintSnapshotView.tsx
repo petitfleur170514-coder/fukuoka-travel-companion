@@ -61,7 +61,7 @@ export const PrintSnapshotView: React.FC<PrintSnapshotViewProps> = ({
             </h1>
           </div>
           <p className="text-xs text-slate-500">
-            Generated {new Date().toISOString().slice(0, 10)} · Emergency: Police 110 / Ambulance 119
+            Generated {new Date().toISOString().slice(0, 10)} · Police 110 / Ambulance 119 · JNTO 24H 中文熱線 050-3816-2787
           </p>
         </header>
 

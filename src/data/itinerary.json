@@ -545,8 +545,8 @@
           "durationMin": 60,
           "placeId": "place-fullfull-mentaiko",
           "notes": {
-            "en": "⚠️ Check out of FFFFFF HOTEL by 10:00 AM! Since it is unmanned, confirm luggage storage ahead or drop suitcases at Hakata Station Chikushi Exit large coin lockers (~09:40–10:00 while empty!). Then optional Full Full Hakata encore (open Wed!) or morning coffee.",
-            "zh": "⚠️ FFFFFF HOTEL 須於 10:00 前退房！因屬無人公寓型飯店，請先確認是否可自助寄放；否則建議 09:40 退房後直接拉去博多站「筑紫口大型置物櫃」寄放（10:00 前空位最多！），接著可趁 10:00 開門再去 Full Full 補買現烤明太子法棍或悠閒喝咖啡。"
+            "en": "⚠️ Check out of FFFFFF HOTEL by 10:00 AM! Drop bags at Hakata Station Chikushi Exit large lockers (¥1,000) — OR if lockers are full, head up the stairs toward Chikushi Exit to 2F (immediately on the LEFT = Manned Cloakroom: ¥1,000/piece regardless of size, 2 pcs = ¥2,000, open 10:00–20:00!). Then optional Full Full Hakata encore (open Wed!) or coffee.",
+            "zh": "⚠️ FFFFFF HOTEL 須於 10:00 前退房！直接拉行李去博多站筑紫口大型置物櫃（¥1,000）；若滿櫃，從「筑紫口方向樓梯上 2F，一上去左手邊」就有人工行李寄放處（10:00–20:00，算件不看體積每件 ¥1,000、2 件 ¥2,000！）超安心！放完行李再去 Full Full 補買現烤明太子法棍或喝咖啡。"
           }
         },
         {
@@ -569,8 +569,8 @@
           "durationMin": 165,
           "placeId": "place-hakata-amu-city",
           "notes": {
-            "en": "Last-minute souvenir & Hakata Hankyu (5% OFF guest coupon!) shopping right inside JR Hakata City. Collect bags at Hakata Chikushi Exit lockers (or FFFFFF HOTEL) at 15:45 & depart together at 16:15 sharp for FUK Int’l 3F!",
-            "zh": "於 JR 博多城 AMU／博多阪急（外國旅客 95 折券）做最後伴手禮採買，15:45 至博多站筑紫口置物櫃（或 FFFFFF HOTEL）領行李整裝，16:15 三人準時同出出發往福岡機場國際線 3F！"
+            "en": "Last-minute souvenir & Hakata Hankyu (5% OFF guest coupon!) shopping right inside JR Hakata City. Collect bags at Hakata Chikushi Exit lockers or 2F Manned Cloakroom (open until 20:00) at 15:45 & depart together at 16:15 sharp for FUK Int’l 3F!",
+            "zh": "於 JR 博多城 AMU／博多阪急（外國旅客 95 折券）做最後伴手禮採買，15:45 回博多站筑紫口置物櫃或「筑紫口 2F 左手邊人工寄放處（營業至 20:00）」領行李整裝，16:15 三人準時同出出發往福岡機場國際線 3F！"
           }
         },
         {
