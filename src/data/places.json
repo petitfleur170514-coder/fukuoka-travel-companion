@@ -6496,17 +6496,17 @@
   {
     "id": "place-yamato-honkan",
     "name": {
-      "en": "Yamato Honkan (Hakata Gion Izakaya — Seared Mentaiko & Mizutaki)",
-      "zh": "やまと 本館 Yamato Honkan（4.3★ 博多祇園人氣居酒屋・炙燒明太子＆水炊鍋）",
-      "ja": "やまと 本館"
+      "en": "Jidoriya Yamato Honkan (Day 1 Dinner · Hakata Mizutaki Chicken Hotpot)",
+      "zh": "地雞屋大和 やまと 本館（Day 1 晚餐・博多水炊雞＆地雞炭火燒）",
+      "ja": "ぢどり屋 大和 やまと 本館"
     },
     "description": {
-      "en": "Popular local izakaya steps from Kushida Shrine & Gion Station (open daily 17:30–24:00)! Famous for juicy Seared Mentaiko (炙り明太子), crispy fried chicken wings, and hearty Hakata Mizutaki chicken hotpot—great late-night backup on Day 1 or dinner on Day 4/5!",
-      "zh": "我們 Google Maps 清單新增！位於櫛田神社與祇園站旁的在地超人氣居酒屋（每日營業至午夜 24:00）！必點爆汁炙燒明太子、炸雞與博多水炊雞肉鍋，Day 1 宵夜備案或 Day 4／Day 5 晚餐小酌都超適合（建議事先訂位）！"
+      "en": "Official Day 1 dinner pick from Path to Liberty! Popular Hakata Gion restaurant open daily 17:30–24:00 (Food LO 23:00 — stress-free after FFFFFF HOTEL check-in!). Famous for 6-hour simmered Hakata Mizutaki chicken hotpot (HotPepper coupon ¥4,300→¥3,800!), charcoal-grilled chicken thigh & seared mentaiko. Reserve ahead!",
+      "zh": "《Path to Liberty》Day 1 指定晚餐！位於祇園冷泉町的人氣名店（每日 17:30–24:00，料理 L.O. 23:00，20:45 入住 FFFFFF HOTEL 後吃完全不趕！）。招牌為熬煮 6 小時的博多水炊雞鍋（官網／HotPepper 優惠券 ¥4,300→¥3,800）、炭火地雞與炙燒明太子，務必事先線上預約！"
     },
     "address": {
       "en": "2-12 Reisenmachi (Noah's Ark Hakata Gion), Hakata-ku, Fukuoka 812-0039",
-      "zh": "福岡市博多區冷泉町 2-12（祇園站／櫛田神社前站步行 3 分）",
+      "zh": "福岡市博多區冷泉町 2-12（祇園站／櫛田神社前站步行 3 分，離 FFFFFF HOTEL 計程車約 5 分）",
       "ja": "〒812-0039 福岡県福岡市博多区冷泉町2-12 ノアーズアーク博多祇園"
     },
     "category": "food",
@@ -6514,23 +6514,23 @@
     "nearestStationId": "st-kushida-shrine",
     "recommendedExit": "Gion Exit 2 or Kushida-Jinja-Mae Exit 4 (3 min)",
     "walkMinutes": 3,
-    "estimatedDurationMin": 80,
+    "estimatedDurationMin": 85,
     "priceTier": "$$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Open daily 17:30–24:00 (Phone: 092-283-3030); reservation recommended on weekends.",
-      "zh": "每日 17:30–24:00（電話 092-283-3030）；週末晚間建議提前訂位。"
+      "en": "Open daily 17:30–24:00 (Food LO 23:00, Phone: 092-283-3030). Online booking available!",
+      "zh": "每日 17:30–24:00（料理 L.O. 23:00，電話 092-283-3030），支援網路預約＆水炊鍋優惠券！"
     },
     "openingHours": {
       "open": "17:30",
       "close": "23:59",
       "text": {
-        "en": "17:30–24:00 daily",
-        "zh": "每日 17:30–24:00"
+        "en": "17:30–24:00 daily (Food LO 23:00)",
+        "zh": "每日 17:30–24:00（料理 L.O. 23:00）"
       }
     },
     "closedDays": [],
-    "reservationRequired": false,
+    "reservationRequired": true,
     "tags": [
       "group-wishlist",
       "local-food"
@@ -6541,13 +6541,21 @@
     },
     "source": {
       "providerId": "google-maps",
-      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "url": "https://maps.app.goo.gl/d6wTN8RcstmSiDzG7",
       "lastVerifiedAt": "2026-12-26"
     },
     "externalLinks": [
       {
+        "providerId": "official",
+        "url": "https://didoriyahonkan.owst.jp/",
+        "label": {
+          "en": "Official Online Booking & Coupon",
+          "zh": "官網線上預約＆優惠券"
+        }
+      },
+      {
         "providerId": "google-maps",
-        "url": "https://www.google.com/maps/search/?api=1&query=Yamato+Honkan+Reisenmachi+Hakata",
+        "url": "https://maps.app.goo.gl/d6wTN8RcstmSiDzG7",
         "label": {
           "en": "Google Maps",
           "zh": "開啟 Google 地圖"
@@ -7674,6 +7682,281 @@
       {
         "providerId": "google-maps",
         "url": "https://www.google.com/maps/search/?api=1&query=PRESS+BUTTER+SAND+Hakata+Station",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-shobouan-hakata",
+    "name": {
+      "en": "Mentai Ryori Hakata Shobouan (AMU Plaza 9F · Kayanoya Mentaiko Cuisine)",
+      "zh": "めんたい料理 博多 椒房庵（AMU Plaza 9F・久原本家茅乃舍明太子料理！）",
+      "ja": "めんたい料理 博多 椒房庵"
+    },
+    "description": {
+      "en": "Official Day 4 dinner pick from Path to Liberty! Located on 9F City Dining KUTEN inside JR Hakata City AMU Plaza (11:00–16:00, 17:00–22:00 LO 21:00, open daily!). Signature 'Mentai Mabushi' & freshly cooked Hagama pot rice with premium Shobouan mentaiko. Reserve ahead for dinner!",
+      "zh": "《Path to Liberty》Day 4 指定晚餐！位於 JR 博多城 AMU Plaza 9F（11:00–16:00、17:00–22:00 L.O. 21:00，無公休）。久原本家茅乃舍旗下唯一明太子料理專門店，必吃招牌「めん鯛まぶし」與羽釜現炊土鍋飯搭頂級明太子，建議事先預約！"
+    },
+    "address": {
+      "en": "1-1 Hakataekichuogai, JR Hakata City AMU Plaza 9F, Hakata-ku, Fukuoka 812-0012",
+      "zh": "福岡市博多區博多站中央街 1-1 JR 博多城 AMU Plaza 9F",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1 JR博多シティ アミュプラザ博多9F"
+    },
+    "category": "food",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "JR Hakata City AMU Plaza 9F KUTEN",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 75,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "11:00–16:00 (LO 15:30), 17:00–22:00 (LO 21:00); cards OK; online booking via EPARK/Hitosara.",
+      "zh": "11:00–16:00、17:00–22:00（L.O. 21:00）；可刷卡；建議提前預約。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "22:00",
+      "text": {
+        "en": "11:00–16:00, 17:00–22:00 (LO 21:00)",
+        "zh": "11:00–16:00、17:00–22:00（L.O. 21:00）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5898,
+      "lng": 130.4207
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/m1yRoEUngLQZgZfi7",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.kayanoya.com/shop/gohanya-syoubouan/",
+        "label": {
+          "en": "Official Site",
+          "zh": "博多椒房庵官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/m1yRoEUngLQZgZfi7",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-comico-art-yufuin",
+    "name": {
+      "en": "COMICO ART MUSEUM YUFUIN (Kengo Kuma Architecture · Nara & Kusama)",
+      "zh": "COMICO ART MUSEUM YUFUIN（隈研吾建築・草間彌生＆奈良美智美術館）",
+      "ja": "COMICO ART MUSEUM YUFUIN"
+    },
+    "description": {
+      "en": "Contemporary art museum in Yufuin designed by Kengo Kuma featuring Yoshitomo Nara ('Your Dog'), Yayoi Kusama, and Hiroshi Sugimoto! Open 09:30–17:00 (⚠️ Last entry 16:00! Closed alternating Wed → OPEN Mon!). Advance online booking recommended; bring earphones for free smartphone audio guide!",
+      "zh": "建築大師隈研吾操刀設計的由布院現代美術館，館藏奈良美智「Your Dog」、草間彌生與杉本博司作品！09:30–17:00（⚠️ 最後入場 16:00！隔週三休→週一有開），建議官網預約並自備耳機聽免費手機語音導覽！"
+    },
+    "address": {
+      "en": "2995-1 Kawakami, Yufuin-cho, Yufu, Oita 879-5102",
+      "zh": "大分縣由布市湯布院町川上 2995-1（由布院站步 12 分）",
+      "ja": "〒879-5102 大分県由布市湯布院町川上2995-1"
+    },
+    "category": "culture",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yufuin",
+    "recommendedExit": "Yufuin Station (12 min walk / near Kinrin Lake)",
+    "walkMinutes": 12,
+    "estimatedDurationMin": 50,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "09:30–17:00 (Last entry 16:00); closed alternating Wednesdays; online timed ticket via RESERVA.",
+      "zh": "09:30–17:00（最後入場 16:00）；隔週三休館；建議先至官網預約時段。"
+    },
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:00",
+      "text": {
+        "en": "09:30–17:00 (Last entry 16:00, closed alt. Wed)",
+        "zh": "09:30–17:00（最後入場 16:00・隔週三休）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": true,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "photo-spot"
+    ],
+    "coords": {
+      "lat": 33.2654,
+      "lng": 131.3611
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/5FCisREC2vivV5Ha7",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://reserva.be/comicoartmuseumyufuin",
+        "label": {
+          "en": "Online Ticket Booking",
+          "zh": "線上預約門票"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/5FCisREC2vivV5Ha7",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-komyozenji-dazaifu",
+    "name": {
+      "en": "Komyozen-ji Temple (Dazaifu 'Moss Temple' · Karesansui Rock Garden)",
+      "zh": "光明禪寺（太宰府苔寺・九州唯一枯山水石庭）",
+      "ja": "光明禅寺"
+    },
+    "description": {
+      "en": "Serene Zen temple just 5 min walk from Dazaifu Station & Tenmangu Shrine, famous as Kyushu's only dry-landscape Karesansui stone & moss garden (¥200 admission). Note: irregular closures on Buddhist ceremony days and photography inside the garden is prohibited.",
+      "zh": "距太宰府站＆天滿宮步行 5 分鐘的幽靜名剎，擁有九州唯一的枯山水石庭「一滴海之庭」（拜觀料 ¥200）。提醒：法要日不定休，且庭園內禁止拍照。"
+    },
+    "address": {
+      "en": "2-16-1 Saifu, Dazaifu, Fukuoka 818-0117",
+      "zh": "福岡縣太宰府市宰府 2-16-1（太宰府站步 5 分）",
+      "ja": "〒818-0117 福岡県太宰府市宰府2-16-1"
+    },
+    "category": "culture",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Nishitetsu Dazaifu Station (5 min walk)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 30,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "¥200 cash admission; garden photography prohibited; irregular closures on ceremony days.",
+      "zh": "拜觀料 ¥200（現金）；庭園禁止拍照；遇法要日可能不開放。"
+    },
+    "openingHours": {
+      "open": "09:30",
+      "close": "16:30",
+      "text": {
+        "en": "09:30–16:30 (Irregular closures)",
+        "zh": "09:30–16:30（不定休）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "daytrip"
+    ],
+    "coords": {
+      "lat": 33.5194,
+      "lng": 130.5349
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/NFauXd2H262bKmj28",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/NFauXd2H262bKmj28",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-lopia-hakata",
+    "name": {
+      "en": "Lopia Supermarket Hakata Yodobashi (4F · Japanese Costco · ⚠️ CASH ONLY!)",
+      "zh": "Lopia 超市 博多 Yodobashi 店（4F・日本版好市多・⚠️ 僅收現金！）",
+      "ja": "ロピア 博多ヨドバシ店"
+    },
+    "description": {
+      "en": "Kyushu's mega-popular discount supermarket on 4F of Yodobashi Hakata right outside Chikushi Exit (10:00–21:00)! Incredible deals on Japanese snacks, strawberries, Wagyu & souvenirs before Day 7 departure. ⚠️ STRICTLY CASH ONLY (no foreign credit cards)!",
+      "zh": "就在博多站筑紫口旁 Yodobashi 博多 4F（10:00–21:00）！號稱日本版好市多的超便宜大型超市，買零食、甘王草莓、伴手禮 CP 值破表！⚠️ 結帳僅收日圓現金（不收海外信用卡），記得多留點現金！"
+    },
+    "address": {
+      "en": "6-12 Hakataekichuogai, Yodobashi Hakata 4F, Hakata-ku, Fukuoka 812-0012",
+      "zh": "福岡市博多區博多站中央街 6-12 Yodobashi 博多 4F（筑紫口步 2 分）",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街6-12 ヨドバシ博多4F"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Station Chikushi Exit (2 min walk to Yodobashi 4F)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 45,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "⚠️ CASH ONLY (or Japanese Lopia app)! Bring plenty of Yen cash.",
+      "zh": "⚠️ 僅收日圓現金（不收外國信用卡），記得備妥現金！"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "21:00",
+      "text": {
+        "en": "10:00–21:00 daily (⚠️ CASH ONLY)",
+        "zh": "每日 10:00–21:00（⚠️ 僅收現金）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "budget"
+    ],
+    "coords": {
+      "lat": 33.5882,
+      "lng": 130.4220
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://lopia.jp/shops/hakatayodobashi",
+        "label": {
+          "en": "Lopia Store Info",
+          "zh": "Lopia 博多店資訊"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Lopia+Hakata+Yodobashi",
         "label": {
           "en": "Google Maps",
           "zh": "開啟 Google 地圖"

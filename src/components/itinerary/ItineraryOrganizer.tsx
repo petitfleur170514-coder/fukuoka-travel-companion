@@ -430,11 +430,11 @@ export const ItineraryOrganizer: React.FC<ItineraryOrganizerProps> = ({
                 </svg>
               </span>
               <span className="text-indigo-900">
-                {t('— Key Hyperlinks & Packing:', '— 全部重要超連結與必帶提醒：', lang)}
+                {t('— Essential Links & Packing:', '— 關鍵超連結與必帶提醒：', lang)}
               </span>
             </span>
             <span className="rounded-full bg-amber-100/95 border border-amber-300 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-950">
-              🎒 記得攜帶：調查兵團披風・拍照娃娃・資料夾（裝貼紙）・行充・行李秤（瑄）
+              🎒 必帶：護照・日圓現金・行充・兵團披風＆娃・資料夾
             </span>
           </div>
           <div className="relative flex flex-wrap gap-1.5">

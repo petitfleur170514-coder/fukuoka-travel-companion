@@ -122,12 +122,20 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         ...customFlights,
       ];
 
+      const isOfficialDocSyncUpgrade = parsed.version !== seed.version;
+
       // Merge new seed places without deleting user-added or customized places
       const seedPlaceMap = new Map(seed.places.map((p) => [p.id, p]));
       const mergedPlaces = mergeNewSeedIntoUser(parsed.places, seed.places).map((p) => {
         const sp = seedPlaceMap.get(p.id);
         if (!sp) return p;
-        // Enrich missing tags/externalLinks on built-in seed places while preserving user personalNotes
+        // On official doc sync upgrade, refresh built-in place metadata while preserving user personalNotes
+        if (isOfficialDocSyncUpgrade) {
+          return {
+            ...sp,
+            personalNotes: p.personalNotes ?? sp.personalNotes,
+          };
+        }
         return {
           ...sp,
           ...p,
@@ -136,8 +144,6 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
             p.externalLinks && p.externalLinks.length > 0 ? p.externalLinks : sp.externalLinks,
         };
       });
-
-      const isOfficialDocSyncUpgrade = parsed.version !== seed.version;
 
       // Upgrade active hotel & placeholder stay when migrating from any pre-2.4 version to FFFFFF HOTEL
       const isPreFfffffMigration =

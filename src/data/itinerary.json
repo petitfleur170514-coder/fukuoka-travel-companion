@@ -11,8 +11,8 @@
       "date": "2027-01-28",
       "dayOfWeek": 4,
       "title": {
-        "en": "Evening Arrivals (KHH 18:55 & TPE 19:55) → Check-In → Toriden / ShinShin Ramen",
-        "zh": "傍晚抵達會合（18:55／19:55）→ 入住 → 鳥田水炊鍋／ShinShin 蔥拉麵"
+        "en": "Arrivals (KHH 18:55 & TPE 19:55) → FFFFFF HOTEL Check-In → Jidoriya Yamato Mizutaki",
+        "zh": "傍晚抵達會合（18:55／19:55）→ FFFFFF HOTEL 入住 → 地雞屋大和（水炊雞）＆買隔天早餐"
       },
       "items": [
         {
@@ -24,8 +24,8 @@
           "locked": true,
           "flightId": "flight-outbound-khh",
           "notes": {
-            "en": "KHH → FUK (15:30–18:55). Clear customs (~19:40) & wait at Tully's Coffee (1F Arrival Lobby right by the single exit).",
-            "zh": "高雄 BR120（15:30–18:55）抵福岡，約 19:40 出關後在 1F 入境大廳「Tully's Coffee」等台北旅伴！"
+            "en": "KHH → FUK BR120 (15:30–18:55). Clear customs (~19:40) & wait at Tully's Coffee (1F Arrival Lobby right by exit).",
+            "zh": "高雄 → 福岡（BR120，15:30–18:55）。約 19:40 出關後在 1F 入境大廳「Tully's Coffee」等台北旅伴！"
           }
         },
         {
@@ -37,45 +37,34 @@
           "locked": true,
           "flightId": "flight-outbound-tpe",
           "notes": {
-            "en": "TPE → FUK (16:25–19:55). Meet at 1F Tully's (~20:40), then all 3 share a JPN Taxi to FFFFFF HOTEL (~12–15 min).",
-            "zh": "台北 BR102（16:25–19:55）抵福岡，約 20:40 在 1F Tully's 會合，三人共乘黑色箱型計程車直達 FFFFFF HOTEL（約 12–15 分）最快！"
+            "en": "TPE → FUK BR102 (16:25–19:55). Meet at 1F Tully's (~20:30), then share a JPN Taxi directly to FFFFFF HOTEL (~12–15 min).",
+            "zh": "台北 → 福岡（BR102，16:25–19:55）。約 20:30 在 1F Tully's 會合，三人共乘黑色箱型計程車直達 FFFFFF HOTEL（約 12–15 分）！"
           }
         },
         {
           "id": "it-d1-hotel",
           "kind": "hotel",
           "slot": "evening",
-          "startTime": "21:05",
-          "durationMin": 30,
+          "startTime": "20:45",
+          "durationMin": 25,
           "locked": true,
           "hotelId": "hotel-ffffff-hakata",
           "notes": {
-            "en": "FFFFFF HOTEL unmanned self-check-in (~21:05, cutoff 22:00!). ⚠️ Save emailed door code & pre-check-in instructions BEFORE boarding in Taiwan; notify hotel (092-753-6509) if flight delays near 22:00!",
-            "zh": "三人約 21:05 辦理 FFFFFF HOTEL 無人自助入住放行李（⚠️ 入住時段 16:00–22:00！登機前務必存好 Email 門禁密碼與自助報到教學，若班機延誤請先聯絡飯店 092-753-6509），接著出發吃第一晚大餐！"
+            "en": "20:45 FFFFFF HOTEL unmanned self-check-in (⚠️ cutoff 22:00!). Save emailed door code & check-in steps BEFORE boarding in Taiwan; call 092-753-6509 if delayed.",
+            "zh": "20:45 辦理 FFFFFF HOTEL 無人自助入住放行李（⚠️ 入住時段 16:00–22:00！登機前務必存好 Email 門禁密碼與報到教學，延誤請先聯絡 092-753-6509）。"
           }
         },
         {
-          "id": "it-d1-toriden",
+          "id": "it-d1-yamato",
           "kind": "place",
           "slot": "evening",
-          "startTime": "21:40",
-          "durationMin": 75,
-          "placeId": "place-toriden-mizutaki",
+          "startTime": "21:20",
+          "durationMin": 90,
+          "locked": true,
+          "placeId": "place-yamato-honkan",
           "notes": {
-            "en": "From Path to Liberty: Hakata Mizutaki Toriden (open until 23:00, LO 22:00 — MUST reserve ahead!). Tight if delayed → nearby late backups: Maedaya Motsunabe Sohonten (8 min walk from FFFFFF HOTEL, LO 23:00!), Yamato Honkan izakaya (till 24:00) or ShinShin (till 03:00)!",
-            "zh": "《Path to Liberty》Day 1 指定：水炊き名店鳥田博多本店（營業至 23:00、L.O. 22:00，務必先預約！）。若班機延誤可改去離 FFFFFF HOTEL 僅走 8 分鐘的「前田屋總本店」（L.O. 23:00）、祇園「やまと 本館」（至 24:00）或 ShinShin（至 03:00）！"
-          }
-        },
-        {
-          "id": "it-d1-shinshin",
-          "kind": "place",
-          "slot": "evening",
-          "startTime": "23:10",
-          "durationMin": 50,
-          "placeId": "place-shinshin-ramen",
-          "notes": {
-            "en": "From Path to Liberty: ShinShin Ramen (open 11:00–03:00! Zero rush for late-night supper!).",
-            "zh": "《Path to Liberty》Day 1 宵夜指定：ShinShin 蔥拉麵（營業 11:00–03:00，完全不怕太晚沒得吃！）"
+            "en": "Official Path to Liberty Day 1 Dinner: Jidoriya Yamato Honkan (地雞屋大和 — Hakata Mizutaki chicken hotpot & charcoal chicken! Open till 24:00, Food LO 23:00 — reserve ahead at didoriyahonkan.owst.jp!). On the walk back, stop by convenience store to buy tomorrow morning's breakfast (for 07:46 Hita bus!).",
+            "zh": "《Path to Liberty》Day 1 指定晚餐：「地雞屋大和 やまと 本館」（博多水炊雞＆地雞炭火燒！營業至 24:00、料理 L.O. 23:00，務必先至官網 didoriyahonkan.owst.jp 預約，有水炊鍋優惠券！）。回飯店前順路去超商買隔天早餐（隔天 07:46 搭高速巴士去日田）！"
           }
         }
       ]
@@ -86,92 +75,105 @@
       "date": "2027-01-29",
       "dayOfWeek": 5,
       "title": {
-        "en": "Hita Attack on Titan Pilgrimage (Levi Statue, Oyama Dam, Museums, Tree on the Hill, Mamedamachi & AoT Cafe)",
-        "zh": "日田進擊的巨人朝聖全路線（兵長像・大山大壩・雙館・山丘樹・豆田町老街・巨人咖啡・想夫戀炒麵）"
+        "en": "Hita AoT Pilgrimage (4hr Taxi + Sofuren + Mamedamachi & Cafe) → Pick Up Shinkansen Ticket → Yokomasa Beef Tongue",
+        "zh": "日田進擊的巨人朝聖（高速巴士＋4H 包車＋想夫戀＋豆田町）→ 換山陽新幹線票 → 晚餐：橫政烤牛舌"
       },
       "items": [
         {
           "id": "it-d2-info",
           "kind": "place",
           "slot": "morning",
-          "startTime": "09:15",
-          "durationMin": 35,
+          "startTime": "09:25",
+          "durationMin": 20,
+          "locked": true,
           "placeId": "place-hita-tourist-info-aot-shop",
           "notes": {
-            "en": "JR Hita Station (Levi Statue) + Hita Tourist Info Center (Stamp Rally booklet & App coupons) + meet pre-booked AoT Sightseeing Taxi (oidehita.com/shingeki21)!",
-            "zh": "JR 日田站拍里維兵長銅像 → 日田市觀光案內所領集章冊＆開手機 App 集章活動 → 搭預約好的進擊的巨人觀光計程車（oidehita.com/shingeki21）出發！"
+            "en": "07:46–09:25 Highway Bus 'Hita-go' from Hakata Bus Terminal 3F Gate 34 → Hita Bus Terminal (tap IC card; confirm timetable!). Snap Levi Statue & grab Stamp Booklet + App Stamp Rally/Coupons at Hita Tourist Info Center.",
+            "zh": "07:46–09:25 博多巴士總站 3F 34 號月台搭高速巴士「ひた号」（刷 IC 卡、確認時刻表）抵日田！拍里維兵長銅像 → 日田市觀光案內所領集章冊＆開通手機 App 集章＋優惠券活動。"
           }
         },
         {
           "id": "it-d2-dam",
           "kind": "place",
           "slot": "morning",
-          "startTime": "10:15",
-          "durationMin": 45,
+          "startTime": "09:50",
+          "durationMin": 40,
           "placeId": "place-hita-oyama-dam",
           "notes": {
-            "en": "Oyama Dam — Eren, Mikasa & Armin (EMA) childhood bronze statues looking up at the giant dam wall! Bring Survey Corps cloaks & plushies!",
-            "zh": "大山水壩（EMA 幼年三人組銅像）！記得帶「調查兵團披風」與「拍照娃娃」拍神還原照！"
+            "en": "09:30–13:30 Reserved 4-Hour AoT Sightseeing Taxi (oidehita.com/shingeki21) Stop 1: Oyama Dam — Eren, Mikasa & Armin childhood statues! Bring Survey Corps cloaks & plushies!",
+            "zh": "09:30–13:30 計程車預約（固定行程 4hrs）第 1 站：大山水壩（艾連、米卡莎、阿爾敏銅像）！記得帶調查兵團披風＆拍照娃娃！"
+          }
+        },
+        {
+          "id": "it-d2-tree",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "10:40",
+          "durationMin": 30,
+          "placeId": "place-hita-tree-on-hill",
+          "notes": {
+            "en": "4hr Taxi Stop 2: Takurabaru Beautiful Forest Park — Anime 10th Anniversary commemorative 'Tree on the Hill' (あの丘の木).",
+            "zh": "4H 包車第 2 站：田來原美麗森林造景公園（動畫 10 週年紀念植樹「あの丘の木」）。"
           }
         },
         {
           "id": "it-d2-museum",
           "kind": "place",
           "slot": "morning",
-          "startTime": "11:15",
-          "durationMin": 75,
+          "startTime": "11:20",
+          "durationMin": 55,
           "placeId": "place-hita-aot-museum",
           "notes": {
-            "en": "Attack on Titan in HITA Museum (09:30–17:00) at Michi-no-Eki Mizube-no-Sato Oyama. Tip: ¥1,000 combined ticket saves ¥200!",
-            "zh": "進擊的巨人 in HITA 博物館本館（09:30–17:00），記得帶資料夾裝貼紙與周邊！"
-          }
-        },
-        {
-          "id": "it-d2-sofuren",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "12:45",
-          "durationMin": 60,
-          "placeId": "place-hita-sofuren",
-          "notes": {
-            "en": "Hita Yakisoba lunch (Sofuren Flagship — CASH ONLY! Bring ¥1,000 bills).",
-            "zh": "日田炒麵午餐（想夫戀總本店 — 諫山創高中打工聖地，⚠️ 僅收現金！）。"
-          }
-        },
-        {
-          "id": "it-d2-tree",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "14:00",
-          "durationMin": 45,
-          "placeId": "place-hita-tree-on-hill",
-          "notes": {
-            "en": "Taira-baru Beautiful Forest Park — 'Tree on the Hill' (10th Anniversary commemorative tree).",
-            "zh": "田來原美麗森林造景公園「山丘上的樹」（動畫 10 週年紀念植樹）！"
+            "en": "4hr Taxi Stop 3: Attack on Titan in HITA Museum (Main Hall, 09:30–17:00). Bring clear file folder for stickers!",
+            "zh": "4H 包車第 3 站：進擊的巨人 in HITA 博物館本館（09:30–17:00），記得帶資料夾裝貼紙與特典！"
           }
         },
         {
           "id": "it-d2-annex",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "15:15",
-          "durationMin": 80,
+          "startTime": "12:25",
+          "durationMin": 55,
           "placeId": "place-hita-aot-annex",
           "notes": {
-            "en": "Attack on Titan in HITA Museum ANNEX (10:00–19:00) inside Sapporo Beer Kyushu Hita Brewery! Card OK!",
-            "zh": "進擊的巨人 in HITA 博物館 ANNEX（10:00–19:00，札幌啤酒九州日田工廠內），可刷卡買限定周邊！"
+            "en": "4hr Taxi Stop 4: Attack on Titan in HITA Museum ANNEX (10:00–19:00, Sapporo Beer Brewery — cards OK!). Drop off at Sofuren Flagship at 13:30!",
+            "zh": "4H 包車第 4 站：進擊的巨人 in HITA 博物館 ANNEX（10:00–19:00，可刷卡買限定周邊），13:30 結束包車直達想夫戀總本店！"
           }
         },
         {
-          "id": "it-d2-cafe",
+          "id": "it-d2-sofuren",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "16:50",
-          "durationMin": 55,
-          "placeId": "place-attack-on-hita-cafe",
+          "startTime": "13:30",
+          "durationMin": 50,
+          "placeId": "place-hita-sofuren",
           "notes": {
-            "en": "Attack on Hita Cafe (10:00–18:00, 3 min from JR Hita Station; ⚠️ CASHLESS ONLY!). Bonus Google Maps pin: if you have ~45 min earlier (10:00–17:00), stroll Mamedamachi Historic Shopping Street (豆田町商店街, 5 min taxi from station)!",
-            "zh": "進擊的日田咖啡店（10:00–18:00，日田站旁步行 3 分；⚠️ 完全無現金店！）。✨ 清單新增彩蛋：若有空檔（10:00–17:00），可順遊「豆田町商店街」九州小京都老街（距站計程車 5 分）！"
+            "en": "13:30 Lunch: Hita Yakisoba at Sofuren Flagship Store (想夫戀 本店 — ⚠️ CASH ONLY!).",
+            "zh": "13:30 午餐：日田炒麵（想夫戀 本店 — 諫山創高中打工聖地，⚠️ 僅收現金！）。"
+          }
+        },
+        {
+          "id": "it-d2-mamedamachi",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "14:30",
+          "durationMin": 120,
+          "placeId": "place-mamedamachi-hita",
+          "notes": {
+            "en": "14:30–16:30 Stroll Mamedamachi Historic Shopping Street (豆田町老街) & stop by Attack on Hita Cafe (進擊的日田咖啡店, ⚠️ Cashless only, open till 18:00) before boarding 17:15–18:50 Hita-go bus back to Hakata!",
+            "zh": "14:30–16:30 逛「豆田町老街」＋「進擊的日田咖啡店」（⚠️ 完全無現金店，營業至 18:00），接著搭 17:15–18:50 高速巴士回博多巴士總站！"
+          }
+        },
+        {
+          "id": "it-d2-yokomasa",
+          "kind": "place",
+          "slot": "evening",
+          "startTime": "19:30",
+          "durationMin": 80,
+          "placeId": "place-yokomasa-gyutan",
+          "notes": {
+            "en": "⚠️ First at Hakata Station (~18:55): pick up tomorrow's reserved Sanyo Shinkansen foreigner one-way tickets (¥1,600, BRING PASSPORT!) at JR West Green Ticket Machine! Then 19:30 Dinner: GyutanYaki Senmonten Yokomasa (烤牛舌 橫政, open Fri 17:00–22:00)!",
+            "zh": "⚠️ 18:55 抵博多先衝「JR 西日本綠色售票機」帶護照領取隔天預約好的「山陽新幹線」外國人單程實體票（¥1,600）！接著 19:30 晚餐吃《幫他吃牛舌》「牛たん焼専門店 橫政」（週五營業至 22:00）！"
           }
         }
       ]
@@ -182,92 +184,104 @@
       "date": "2027-01-30",
       "dayOfWeek": 6,
       "title": {
-        "en": "Kitakyushu Day Trip: Kokura Castle & Yasaka Shrine, Karato Market, Kanmon Tunnel & Mojiko Night View",
-        "zh": "小倉＋門司港＋下關唐戶市場一日遊（小倉城／八坂神社／資さん・關門隧道・鮪魚三昧丼・藍翼＆香蕉人・夜景）"
+        "en": "Shinkansen to Kokura (Sukesan Udon, Castle & Yasaka) → Ferry to Karato → Walk Kanmon Tunnel → Mojiko Curry & Night View",
+        "zh": "山陽新幹線快閃小倉（資さん／小倉城／八坂神社）→ 渡輪唐戶市場 → 走關門海底隧道 → 門司港燒咖哩＆展望室夜景"
       },
       "items": [
+        {
+          "id": "it-d3-sukesan",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "08:30",
+          "durationMin": 35,
+          "placeId": "place-sukesan-udon-uomachi",
+          "notes": {
+            "en": "08:10–08:26 Sanyo Shinkansen Hakata → Kokura (16 min! Use ¥1,600 JR West foreigner ticket — NOT JR Kyushu Pass!). 08:30 Breakfast at 24H Sukesan Udon Uomachi (資さんうどん 魚町店 — burdock tempura udon & botamochi!).",
+            "zh": "08:10–08:26 搭「山陽新幹線」（外國人單程票 ¥1,600，注意 JR 九州 Pass 不能搭！）16 分直抵小倉！08:30 早餐吃 24H「資さんうどん 魚町店」（必吃肉牛蒡天烏龍麵＆牡丹餅）。"
+          }
+        },
         {
           "id": "it-d3-kokura",
           "kind": "place",
           "slot": "morning",
-          "startTime": "09:00",
-          "durationMin": 65,
+          "startTime": "09:15",
+          "durationMin": 75,
           "placeId": "place-kokura-castle",
           "notes": {
-            "en": "JR Sonic Limited Express from Hakata → Kokura (~45m)! ⚠️ With JR Kyushu Pass, do NOT board Hakata–Kokura Shinkansen (JR West)! Visit Kokura Castle & right next door Yasaka Shrine (八坂神社), plus optional 24H Sukesan Udon Uomachi (資さんうどん 魚町店) for breakfast/botamochi before 13 min JR ride to Mojiko!",
-            "zh": "博多搭 JR 特急「音速號 Sonic」（約 45 分）至小倉先逛小倉城＋正旁清單新點「八坂神社」，魚町還有 24H「資さんうどん 魚町店」（必吃牛蒡天烏龍麵＆牡丹餅！）可吃早餐，再搭 JR 13 分往門司港！⚠️ 有 JR 九州 Pass 不能搭博多–小倉新幹線！"
+            "en": "09:15–10:30 Kokura Castle + adjacent Yasaka Shrine (八坂神社), then 10:45–11:00 JR Kagoshima Line to Mojiko → 11:15–11:30 Kanmon Kisen Ferry (5 min, every 20m) to Karato Pier!",
+            "zh": "09:15–10:30 參觀小倉城＆正旁八坂神社 → 10:45–11:00 搭 JR 鹿兒島本線至門司港 → 11:15–11:30 門司港碼頭搭「關門汽船」（船程 5 分、每 20 分一班）直達唐戶碼頭！"
           }
         },
         {
           "id": "it-d3-karato",
           "kind": "place",
           "slot": "morning",
-          "startTime": "10:45",
-          "durationMin": 80,
-          "placeId": "place-karato-market",
+          "startTime": "11:30",
+          "durationMin": 65,
+          "placeId": "place-maguro-to-kame",
           "notes": {
-            "en": "Kanmon Kisen Ferry (5m, ¥400 cash from Mojiko Pier 1-4-1) OR walk the FREE 780m Kanmon Tunnel Pedestrian Undersea Walkway (関門トンネル人道, 06:00–22:00, Kyushu↔Honshu)! Saturday Iki-Iki Bakangai sushi market (05:00–15:00) + Maguro to Kame Tuna Trio Donburi (07:00–14:00)!",
-            "zh": "從關門汽船門司港乘船處搭船（5 分 ¥400）或免費走 780m「關門海底人行隧道」（06:00–22:00，雙腳跨九州↔本州！）抵唐戶市場！週六限定活跳跳馬關街（05:00–15:00）＋「市場食堂 まぐろとかめ」鮪魚三昧丼（07:00–14:00，備現金！）"
+            "en": "11:30 Lunch at Karato Market (Saturday Iki-Iki Bakangai sushi stalls) + 1F 'Maguro to Kame' Tuna Trio Donburi (市場食堂 まぐろとかめ, open till 14:00 — bring JPY cash!).",
+            "zh": "11:30 午餐：唐戶市場（週六限定活跳跳馬關街）＋ 1F「市場食堂 まぐろとかめ」（營業至 14:00，必吃鮪魚三昧丼！記得備日圓現金）。"
           }
         },
         {
           "id": "it-d3-akama",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "12:15",
-          "durationMin": 65,
+          "startTime": "12:50",
+          "durationMin": 50,
           "placeId": "place-akama-shrine",
           "notes": {
-            "en": "Akama Shrine (09:00–17:00) & right across the street Nisshin Kowa Hall (1895 Treaty of Shimonoseki / 馬關條約會場, Free!). Easy walk/bus north to Kanmon Tunnel Shimonoseki entrance if crossing back on foot!",
-            "zh": "赤間神宮（09:00–17:00）＋ 旁步行 1 分鐘日清和談紀念館（簽署馬關條約現場，免費入館）！想走海底隧道回門司港可由此順路往北至下關側入口！"
+            "en": "12:50 Akama Shrine (crimson Ryugu gate) + adjacent Sino-Japanese Peace Treaty Memorial Hall (日清講和紀念館 — 1895 Treaty of Shimonoseki site, Free!).",
+            "zh": "12:50 步行參拜「赤間神宮」＋「日清講和紀念館」（1895 馬關條約歷史現場，免費入館）。"
           }
         },
         {
-          "id": "it-d3-curry",
+          "id": "it-d3-tunnel",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "13:45",
-          "durationMin": 65,
-          "placeId": "place-princess-phiphi-mojiko",
+          "startTime": "13:50",
+          "durationMin": 45,
+          "placeId": "place-kanmon-tunnel-pedestrian",
           "notes": {
-            "en": "Back in Mojiko for Baked Curry! Pick among 3 saved favorites: Princess Phi Phi (11:00–20:30, card ¥5,000+), Curry Honpo Retro (11:00–20:00), or BEAR FRUITS Main (11:00–20:30, card OK!).",
-            "zh": "回門司港吃燒咖哩！三家口袋名單任選：Princess Phi Phi（滿 ¥5,000 刷卡）／伽哩本舖 RETRO 店／BEAR FRUITS 本店（可刷卡）！"
+            "en": "13:50 Walk the FREE 780m Kanmon Tunnel Pedestrian Walkway under the sea from Honshu (Shimonoseki) back to Kyushu (Mojiko)! Snap a photo straddling the Yamaguchi/Fukuoka border!",
+            "zh": "13:50 走免費 780m「關門隧道人行步道」從本州下關一路跨海走回九州門司港，別忘了在海底縣界線拍照留念！"
           }
         },
         {
           "id": "it-d3-retro",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "15:00",
-          "durationMin": 60,
+          "startTime": "14:45",
+          "durationMin": 150,
           "placeId": "place-kanmon-straits-museum",
           "notes": {
-            "en": "Catch Blue Wing Moji Drawbridge opening at 15:00 (closes 15:20; also 16:00/16:20) & snap photos with Bananaman Statues (香蕉人雕像)! Stroll Old Moji Mitsui Club, Former Osaka Shosen, Former Moji Customs & Kanmon Straits Museum (09:00–17:00).",
-            "zh": "卡點看「藍翼門司吊橋開橋秀」（15:00 開／15:20 閉；16:00 亦有一場）＋拍「門司港香蕉人雕像」！順逛舊門司三井俱樂部、舊大阪商船、舊門司稅關＆關門海峽博物館（09:00–17:00）！"
+            "en": "14:45–17:15 Mojiko Retro District: Old Moji Mitsui Club, Former Osaka Shosen, Former Moji Customs + Blue Wing Moji Drawbridge opening (15:00 & 16:00, 20m each!) + Kyushu Railway History Museum (⚠️ last entry 16:30!) + Kanmon Strait Museum + Bananaman Statues & Yokocho arcade.",
+            "zh": "14:45–17:15 門司港懷舊區：舊門司三井俱樂部／舊大阪商船／舊門司稅關 ＋「藍翼吊橋開門秀」（15:00、16:00 每次 20 分！）＋ 九州鐵道紀念館（⚠️ 最後入館 16:30！）＋ 關門海峽博物館 ＋ 香蕉人對面橫町商店街！"
           }
         },
         {
-          "id": "it-d3-rail",
+          "id": "it-d3-curry",
           "kind": "place",
-          "slot": "afternoon",
-          "startTime": "16:05",
-          "durationMin": 55,
-          "placeId": "place-kyushu-railway-museum",
+          "slot": "evening",
+          "startTime": "17:30",
+          "durationMin": 75,
+          "placeId": "place-bear-fruits-mojiko",
           "notes": {
-            "en": "Kyushu Railway History Museum (09:00–17:00, last entry 16:30!).",
-            "zh": "九州鐵道紀念館（09:00–17:00，⚠️ 最後入館 16:30！）。"
+            "en": "17:30 Dinner: Mojiko Baked Curry — pick among BEAR FRUITS Main (card OK), Princess Phi Phi (card ¥5,000+), or Curry Honpo Mojiko Retro!",
+            "zh": "17:30 晚餐：門司港燒咖哩三家口袋名單任選 — BEAR FRUITS 本店（可刷卡）／Princess Phi Phi／伽哩本舖！"
           }
         },
         {
           "id": "it-d3-nightview",
           "kind": "place",
           "slot": "evening",
-          "startTime": "17:30",
-          "durationMin": 60,
+          "startTime": "19:00",
+          "durationMin": 50,
           "placeId": "place-mojiko-observatory",
           "notes": {
-            "en": "Mojiko Retro Observation Room 31F night view (open until 22:00) before taking JR back to Kokura (optional Kokura Yakitori 33 / 24H Sukesan Udon!) & Sonic back to Hakata!",
-            "zh": "登上門司港懷舊展望室（31F）欣賞關門海峽夕陽與夜景，搭 JR 回小倉轉音速號返博多（轉車可順吃小倉燒鳥 33 或 24H 資さん烏龍麵）！"
+            "en": "19:00 Mojiko Retro Observation Room 31F night view (open till 22:00) → 20:00–21:00 JR Kagoshima Line to Kokura (15m) → Sanyo Shinkansen (15m) back to Hakata!",
+            "zh": "19:00 門司港懷舊展望室（31F）看海峽夜景 → 20:00–21:00 搭 JR 回小倉（15 分）轉「山陽新幹線」（15 分）返博多！"
           }
         }
       ]
@@ -278,68 +292,105 @@
       "date": "2027-01-31",
       "dayOfWeek": 0,
       "title": {
-        "en": "Plan A+ · Yanagawa (Okinohata Unagi) + Dazaifu Omotesando Trail & Kamado Shrine → Hakata Dinner",
-        "zh": "方案 A+ · 柳川暖桌遊船＋沖端鰻魚飯 → 太宰府表參道美食 4 連發＆竈門神社 → 晚吃とりまぶし／ながおか"
+        "en": "Fukuoka City West-to-East Grand Slam: Ohori/Nishi Park & Imaya → Tenjin Anime → Hakata Old Town/Canal City → Shobouan & Underground Mall",
+        "zh": "福岡市區西→東全制霸：福岡城／大濠＆西公園今屋漢堡 → 天神動漫 → 博多舊市街＆運河城 → 椒房庵明太子飯＆地下街"
       },
       "items": [
         {
-          "id": "it-d4-yanagawa",
+          "id": "it-d4-nishipark",
           "kind": "place",
           "slot": "morning",
-          "startTime": "09:30",
+          "startTime": "09:45",
+          "durationMin": 65,
+          "placeId": "place-terumo-shrine",
+          "notes": {
+            "en": "⚠️ CLOSED-DAY CATCH: Official Path to Liberty doc lists 08:30 Sabataro here, but Sabataro is CLOSED ON SUNDAYS (verified on Google Maps & Tabelog)! Book Sabataro for Day 7 (Wed 07:30 AM) instead! Start west at Nishi Park: Terumo Shrine (光雲神社) & neon Nakatsukasa Magotaro Inari Shrine (中司孫太郎稻荷神社) — then walk straight to Imaya Hamburger right at 11:00 opening!",
+            "zh": "⚠️ 重大公休提醒：原表 08:30 排「Sabataro 鯖太郎」，但經查官方每週日固定公休！建議移至 Day 7（2/3 週三）07:30 場次！今天從最西邊「西公園（光雲神社＆霓虹賽博中司孫太郎稻荷神社）」順路往東下坡走零折返，11:00 剛好搶今屋漢堡第一輪免排隊！"
+          }
+        },
+        {
+          "id": "it-d4-imaya",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "11:00",
+          "durationMin": 55,
+          "placeId": "place-imaya-hamburger-nishikoen",
+          "notes": {
+            "en": "11:00 Early Lunch right at opening: Imaya Hamburger Nishi Park (今屋漢堡 西公園本店, OPEN Sun! Beat the noon queue — backup: ShinShin Ramen!).",
+            "zh": "11:00 開門搶先吃 50 年老牌「今屋漢堡（西公園本店）」（週日有開！避開正午大排隊；備案吃「ShinShin 拉麵」）。"
+          }
+        },
+        {
+          "id": "it-d4-castle",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "12:15",
+          "durationMin": 75,
+          "placeId": "place-fukuoka-castle-ruins",
+          "notes": {
+            "en": "Smooth downhill stroll east from Nishi Park through Ohori Park (大濠公園), Fukuoka Gokoku Shrine (福岡縣護國神社) & Fukuoka Castle Ruins (福岡城遺跡) toward Tenjin!",
+            "zh": "吃飽一路往東下坡散步順遊「大濠公園 → 福岡縣護國神社 → 福岡城遺跡」，零折返直進天神！"
+          }
+        },
+        {
+          "id": "it-d4-tenjin",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "13:45",
+          "durationMin": 80,
+          "placeId": "place-one-fukuoka-parco",
+          "notes": {
+            "en": "13:45 Tenjin Shopping & Anime Loop: Tenjin Underground Mall → Fukuoka PARCO (Main & New Bldg.) → animate Fukuoka ANNEX → MANDARAKE Fukuoka (Daimyo) (+ optional Buly Daimaru 1F)!",
+            "zh": "13:45 天神動漫逛街：天神地下街 → Fukuoka PARCO（本館／新館）→ Animate（天神 ANNEX）→ Mandarake 福岡店（大名），亦可順逛大丸 1F Buly！"
+          }
+        },
+        {
+          "id": "it-d4-oldtown",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "15:20",
+          "durationMin": 60,
+          "placeId": "place-tochoji-temple",
+          "notes": {
+            "en": "Hakata Old Town Walk: Tochoji Temple (⚠️ closes 16:45! Great Wooden Buddha ¥50) → Kushida Shrine → covered Kawabata Shopping Arcade (川端商店街)!",
+            "zh": "博多舊市街歷史散策：先衝「東長寺」（⚠️ 16:45 關門！2F 福岡大佛 ¥50）→ 步行 3 分「櫛田神社」→ 逛有頂棚的「川端商店街」！"
+          }
+        },
+        {
+          "id": "it-d4-canalcity",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "16:30",
           "durationMin": 70,
-          "placeId": "place-yanagawa",
+          "placeId": "place-canal-city-zone8-bandai",
           "notes": {
-            "en": "Nishitetsu Limited Express from Tenjin → Yanagawa (~50m)! Ride the winter-only heated Kotatsu River Boat (こたつ舟) all the way to Okinohata Landing!",
-            "zh": "從西鐵福岡（天神）站搭特急約 50 分抵西鐵柳川站（建議買西鐵柳川＋太宰府觀光套票），搭乘冬季限定「暖桌遊船（こたつ舟）」直抵沖端下船處！"
+            "en": "Canal City Hakata (straight out the south end of Kawabata Arcade!): East Bldg Zone8 & Bandai Namco Cross Store (Captain Levi statue!), fountain show & Alpen FUKUOKA (5% OFF coupon).",
+            "zh": "從川端商店街南口直通「博多運河城」：東館 Zone8（里維兵長複製像＆萬代扭蛋百貨）、噴泉水舞與 Alpen 運動旗艦店（95 折券）！"
           }
         },
         {
-          "id": "it-d4-motoyoshiya",
-          "kind": "place",
-          "slot": "morning",
-          "startTime": "10:55",
-          "durationMin": 65,
-          "placeId": "place-motoyoshiya-okinohata",
-          "notes": {
-            "en": "Right at Okinohata Boat Pier (Zero detour!): Ganso Motoyoshiya Okinohata (10:30–19:00, closed Mon → OPEN Sun! ⚠️ CASH ONLY!) OR 90m next door Unagi Wakamatsuya (4.4★, 11:00–14:30, closed Wed → OPEN Sun, Card OK) — pick whichever line is shorter!",
-            "zh": "下船步行 1 分鐘零繞路！二選一吃百年蒸籠鰻魚飯：「元祖本吉屋 沖端店」（❌週一休→週日開！⚠️僅收現金）或隔壁 90m「うなぎ若松屋」（4.4★ 11:00 開、可刷卡、❌週三休→週日開），哪家排較短吃哪家！"
-          }
-        },
-        {
-          "id": "it-d4-dazaifu",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "13:00",
-          "durationMin": 115,
-          "placeId": "place-dazaifu",
-          "notes": {
-            "en": "Nishitetsu north from Yanagawa → Dazaifu (~50m)! Omotesando Grazing Trail (ALL OPEN Sun!): Ichiran Gokaku Ramen (09:00–19:00) → Fukutaro Mentai Yaki-Onigiri (09:00–17:00) → Tenzan Winter Amaou Strawberry Daifuku/Monaka (10:00–17:00!) → YAMAYA BASE Mentaiko France (09:30–17:30) → Kasanoya Umegae-mochi → Dazaifu Tenmangu Shrine & Starbucks!",
-            "zh": "搭西鐵往北轉抵太宰府（約 50 分）！表參道新加美食一條龍（週日全開！）：一蘭合格拉麵 → 福太郎明太子烤飯糰 → 天山「冬季甘王草莓大福／最中」（10:00–17:00 必搶！）→ YAMAYA BASE 明太子法棍 → かさの家梅枝餅 → 太宰府天滿宮＆隈研吾星巴克！"
-          }
-        },
-        {
-          "id": "it-d4-kamado",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "15:10",
-          "durationMin": 65,
-          "placeId": "place-kamado-shrine",
-          "notes": {
-            "en": "Hop ¥100 Mahoroba-go community bus (10m) or 3-person taxi (5m, ~¥300/pax) from Dazaifu Station up to Homangu Kamado Shrine (08:30–18:00) — stunning glass amulet pavilion & Demon Slayer sacred spot, then ride Nishitetsu/Tabito Bus back to Hakata!",
-            "zh": "從太宰府站前搭 ¥100 社區巴士「まほろば号」（10 分）或三人共乘計程車（5 分、每人約 ¥300）上山參拜「寶滿宮 竈門神社」（08:30–18:00，絕美設計御守所＆鬼滅聖地），結束搭車返回福岡市區！"
-          }
-        },
-        {
-          "id": "it-d4-torimabushi",
+          "id": "it-d4-shobouan",
           "kind": "place",
           "slot": "evening",
-          "startTime": "17:45",
-          "durationMin": 80,
-          "placeId": "place-torimabushi",
+          "startTime": "18:00",
+          "durationMin": 75,
+          "locked": true,
+          "placeId": "place-shobouan-hakata",
           "notes": {
-            "en": "Back in Hakata/Sumiyoshi for Torimabushi Hakata Main Store (10:00–22:30)! Newly pinned Sunday-open alternatives: Hakata Tempura NAGAOKA (Imaizumi, 17:00–23:00, closed Tue/Wed → OPEN Sun! Book TableCheck) or Yamato Honkan izakaya (Gion, 17:30–24:00)!",
-            "zh": "回市區吃清單名店「とりまぶし 博多本店」（營業至 22:30）！✨ 週日有開的新增備選：今泉「博多天ぷら ながおか」（17:00–23:00，❌週二三休→週日有開，TableCheck 預約）或祇園「やまと 本館」炙燒明太子居酒屋（17:30–24:00）！"
+            "en": "18:00 Official Dinner: Mentai Ryori Hakata Shobouan (博多 椒房庵 — JR Hakata City AMU Plaza 9F, open daily till 22:00 LO 21:00; reserve ahead!) — signature Kayanoya Mentaiko Hagama pot rice!",
+            "zh": "18:00 晚餐：「めんたい料理 博多 椒房庵」（JR 博多城 AMU Plaza 9F，營業至 22:00，務必先預約！）吃久原本家茅乃舍頂級羽釜明太子飯！"
+          }
+        },
+        {
+          "id": "it-d4-pressbutter",
+          "kind": "place",
+          "slot": "evening",
+          "startTime": "19:30",
+          "durationMin": 60,
+          "placeId": "place-press-butter-sand-hakata",
+          "notes": {
+            "en": "19:30 Hakata Station Underground Mall & PRESS BUTTER SAND Hakata Station (09:00–21:00 — grab Kyushu-exclusive Amaou Strawberry flavor!).",
+            "zh": "19:30 逛「博多車站地下街」＋必買「PRESS BUTTER SAND 博多站店」（營業至 21:00，福岡限定甘王草莓口味！）。"
           }
         }
       ]
@@ -350,94 +401,82 @@
       "date": "2027-02-01",
       "dayOfWeek": 1,
       "title": {
-        "en": "Plan A+ · Fukuoka City Zero-Zigzag Grand Slam (Sabataro → Hakata Old Town/Tochoji/Full Full/Kawabata → Kaiboku → Tenjin Buly/PARCO/Mandarake → Yokomasa/NAGAOKA)",
-        "zh": "方案 A+ · 福岡市區零折返大滿貫（Sabataro → 博多舊市街／東長寺／Full Full／川端運河城 → 海木 → 天神 Buly／PARCO／Mandarake → 橫政／ながおか）"
+        "en": "Yufuin Day Trip (Yufu No.1 07:45 → Yufuin no Mori No.6 17:11) → Maedaya Motsunabe Sohonten",
+        "zh": "由布院一日遊（特急由布 07:45 去／由布院之森 6 號 17:11 回・1/1 09:00 搶票！）→ 晚餐：前田屋牛腸鍋"
       },
       "items": [
         {
-          "id": "it-d5-sabataro",
+          "id": "it-d5-yufumabushi",
           "kind": "place",
           "slot": "morning",
-          "startTime": "08:30",
-          "durationMin": 60,
+          "startTime": "10:30",
+          "durationMin": 90,
           "locked": true,
-          "placeId": "place-sabataro",
+          "placeId": "place-yufu-mabushi-shin",
           "notes": {
-            "en": "⚠️ 100% reservation-only via TableCheck (book 08:30 slot ahead; closed Sun → OPEN Mon!). Flame-kissed Kyushu mackerel & individual claypot rice! (Tip: for West-Loop Option B in Sasha Edition, Ohori Park is just 1 subway stop west from Akasaka!)",
-            "zh": "⚠️ 必須提前於 TableCheck 預約 08:30 場次（❌週日休 → 週一完美！），一人一鍋土鍋飯＋炙燒九州鯖魚神級早餐！（若改走「行程莎夏版・方案 B 西線」，吃完往西搭 1 站即達大濠公園！）"
+            "en": "🚂 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (reserve!). ⚠️ WINTER NOTE: Yufuin Tsuji Basha horse carriage suspends every Jan 1–Mar 1! Use 10:15 to snap Mt. Yufu & immediately pull a queue ticket at Yufu Mabushi 'Shin' Ekimae (10:30/11:00 first seating, Bungo beef/eel/chicken pot rice; backup: NaGoMi chicken rice, closed Wed → OPEN Mon!).",
+            "zh": "🚂 07:45–10:04 搭「特急由布號」抵由布院（先預約）！⚠️ 冬季實查提醒：觀光辻馬車每年 1/1–3/1 冬季運休，10:15 遠眺由布岳後直接去「由布釜飯 心」抽號碼牌卡 10:30/11:00 第一輪（備案：NaGoMi 土雞飯，週三休→週一開）！"
           }
         },
         {
-          "id": "it-d5-kushida",
+          "id": "it-d5-yunotsubo-1",
           "kind": "place",
-          "slot": "morning",
-          "startTime": "10:00",
+          "slot": "afternoon",
+          "startTime": "12:30",
+          "durationMin": 80,
+          "placeId": "place-bspeak-yufuin",
+          "notes": {
+            "en": "12:30–15:30 Yunotsubo Street Part 1: B-speak P-Roll (grab early!) → Carandonel Canelé (closed Wed/Thu → OPEN Mon!) → Milch HOT Käsekuchen & pudding → Curry Bread (Agebiyori) → CUCUCHI dorayaki → 5toku Matcha!",
+            "zh": "12:30 湯之坪街道前半段：B-speak 生乳捲 → Carandonel 可麗露（週三四休→週一開！）→ Milch 半熟起司蛋糕布丁 → 咖哩麵包 → 鞠智銅鑼燒 → 5toku 抹茶專賣店！"
+          }
+        },
+        {
+          "id": "it-d5-yunotsubo-2",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "14:00",
+          "durationMin": 70,
+          "placeId": "place-kichigo-karaage-yufuin",
+          "notes": {
+            "en": "Yunotsubo Street Part 2 & Yufuin Floral Village: Kinsho Croquette (金賞可樂餅) → Yuzu-Kosho Fried Chicken → Yufuin Shiitake Kitchen (香菇廚房) → Studio Ghibli Donguri no Mori (橡子共和國)!",
+            "zh": "湯之坪街道後半段＆湯布院花卉村：金賞可樂餅 → 柚子胡椒炸雞 → 由布院香菇廚房 → 吉卜力橡子共和國！（備日圓零錢）"
+          }
+        },
+        {
+          "id": "it-d5-comico",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "15:15",
+          "durationMin": 45,
+          "placeId": "place-comico-art-yufuin",
+          "notes": {
+            "en": "COMICO ART MUSEUM YUFUIN (Kengo Kuma architecture, Nara & Kusama — ⚠️ Last entry 16:00! Closed alt. Wed → OPEN Mon; book online & bring earphones for free audio guide!).",
+            "zh": "先逛「COMICO ART MUSEUM YUFUIN」（隈研吾建築＋奈良美智＆草間彌生！⚠️ 最後入場 16:00，隔週三休→週一有開，建議預約並自備耳機聽免費語音導覽！）。"
+          }
+        },
+        {
+          "id": "it-d5-kinrin",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "16:05",
           "durationMin": 50,
-          "placeId": "place-tochoji-temple",
+          "placeId": "place-yufuin",
           "notes": {
-            "en": "Hakata Old Town Heritage Walk (Zero Zigzag!): Gion Exit 1 → Tochoji Temple (09:00–16:45, 10.8m wooden Great Buddha ¥50 & Hell/Heaven tunnel) → Hakata Old Town & Machiya Museum → Kushida Shrine (Yamakasa float)!",
-            "zh": "博多舊市街一直線順遊：祇園站 1 號出口 → 「東長寺福岡大佛」（09:00–16:45，¥50 進 2F 大佛殿＆地獄極樂通道）→ 博多舊市街＆町家故鄉館 → 步行 3 分至「櫛田神社」拍飾山笠！"
+            "en": "16:05 Lake Kinrin (金鱗湖) & Yufuin Showa-kan Museum → head back to Yufuin Station (~16:55) to board 🚂 17:11–19:27 Yufuin no Mori No. 6 to Hakata (⏰ TICKET DROP: Jan 1, 2027 at 09:00 Taiwan time = 10:00 JST!).",
+            "zh": "16:05 散步「金鱗湖」＆「湯布院昭和館」，16:55 返車站搭 🚂「由布院之森 6 號」（17:11–19:27 抵博多）！⏰ 記得 1/1（五）台灣時間 09:00 準時搶票！"
           }
         },
         {
-          "id": "it-d5-fullfull",
-          "kind": "place",
-          "slot": "morning",
-          "startTime": "11:00",
-          "durationMin": 30,
-          "placeId": "place-fullfull-mentaiko",
-          "notes": {
-            "en": "The Full Full Hakata (2 min walk from Kushida; closed Tue → OPEN Mon!) — grab freshly baked crispy Mentai France baguette (pre-order recommended)!",
-            "zh": "從櫛田神社步行 2 分鐘搶現烤出爐「The Full Full Hakata 明太子法國麵包」（❌週二休 → 週一必吃！建議先訂購免久等！）"
-          }
-        },
-        {
-          "id": "it-d5-canalcity",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "11:45",
-          "durationMin": 95,
-          "placeId": "place-canal-city-zone8-bandai",
-          "notes": {
-            "en": "Stroll rain-proof Kawabata Shopping Arcade (川端通商店街) right into Canal City Hakata: East Bldg Zone8 & Bandai Namco Cross Store (Captain Levi replica statue & AoT merch!), fountain show & Alpen FUKUOKA (5% OFF coupon!).",
-            "zh": "穿過有頂棚的「川端通商店街」直通博多運河城：東館 Zone8（巨人里維兵長複製像＆萬代扭蛋百貨）、噴泉水舞與南館 Alpen 運動旗艦店（記得用 95 折券）！"
-          }
-        },
-        {
-          "id": "it-d5-kaiboku",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "13:45",
-          "durationMin": 30,
-          "locked": true,
-          "placeId": "place-kaiboku-inari",
-          "notes": {
-            "en": "⚠️ Closed Sun & Holidays (OPEN Mon!) — pick up pre-reserved Dashi Inari Kaiboku takeout in Watanabe-dori (4 pcs ¥1,650 / 8 pcs ¥3,300) for afternoon snack or supper!",
-            "zh": "搭七隈線 1 站至渡邊通領預約好的「だしいなり 海木」爆汁高湯豆皮壽司（❌週日休 → 週一有開！外帶限定、務必提前預約，帶回當點心或宵夜）！"
-          }
-        },
-        {
-          "id": "it-d5-parco",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "14:40",
-          "durationMin": 130,
-          "placeId": "place-one-fukuoka-parco",
-          "notes": {
-            "en": "Tenjin–Daimyo Anime & Boutique Loop: OFFICINE UNIVERSELLE BULY (Daimaru 1F, 10:00–20:00) → Tenjin Underground Mall → Fukuoka PARCO Main 8F (animate Fukuoka ANNEX!) & PARCO New Bldg. → MANDARAKE Fukuoka (Daimyo)! (See Sasha Edition Plan B for Ohori/Nishi Park swap.)",
-            "zh": "天神・大名動漫香氛一條龍：大丸 1F「BULY 香氛」→ 天神地下街 → 福岡 PARCO 本館 8F「animate Fukuoka ANNEX」（樂天卡折 ¥1,000）＆ PARCO 新館 → 大名「MANDARAKE 福岡中古動漫」！（想改走大濠／西公園今屋漢堡請看「行程莎夏版・方案 B」！）"
-          }
-        },
-        {
-          "id": "it-d5-yokomasa",
+          "id": "it-d5-maedaya",
           "kind": "place",
           "slot": "evening",
-          "startTime": "17:30",
-          "durationMin": 80,
-          "placeId": "place-yokomasa-gyutan",
+          "startTime": "20:00",
+          "durationMin": 85,
+          "locked": true,
+          "placeId": "place-maedaya-motsunabe",
           "notes": {
-            "en": "Daimyo dinner ('幫他吃牛舌'!) at Yokomasa (opens 17:00) — OR nearby Imaizumi/Tenjin picks (ALL OPEN Mon!): Hakata Tempura NAGAOKA (TableCheck, closed Tue/Wed!), Musashi Kuroge Wagyu Tenjin (closed Tue!), or Yamato Honkan izakaya (Gion, till 24:00)!",
-            "zh": "大名晚餐《幫他吃牛舌》：橫政 Yokomasa（17:00 開門），亦可選同區週一皆有開的「博多天ぷら ながおか」（今泉・TableCheck 預約）、「武藏黑毛和牛 天神店」（天神南・可預約）或續攤祇園「やまと 本館」（至 24:00）！"
+            "en": "20:00 Dinner: Hakata Motsunabe Maedaya Sohonten (前田屋牛腸鍋 總本店, 4.7★, open daily till 24:00 LO 23:00 — reserve at maedayasouhonten.owst.jp!). Only 6 min from Chikushi Exit & 8 min walk back to FFFFFF HOTEL!",
+            "zh": "20:00 晚餐：「博多牛腸鍋 前田屋 總本店」（4.7★ 無公休至 24:00，務必上官網 maedayasouhonten.owst.jp 訂位！）。由布院之森 19:27 抵博多後從筑紫口走 6 分直達，吃完散步 8 分回 FFFFFF HOTEL！"
           }
         }
       ]
@@ -448,93 +487,80 @@
       "date": "2027-02-02",
       "dayOfWeek": 2,
       "title": {
-        "en": "Plan A+ · Yufuin no Mori (09:17→11:31 / 17:17→19:28) + 12-Spot Food Trail → Maedaya Motsunabe Sohonten",
-        "zh": "方案 A+ · 由布院之森（09:17→11:31／17:17 回）＋ 12 家美食一條龍 → 回博多吃前田屋總本店牛腸鍋"
+        "en": "Yanagawa Kotatsu Boat + Okinohata Unagi → Dazaifu (Tenmangu, Komyozen-ji, 4 Snacks, Kamado Shrine & Ichiran) → Yatai",
+        "zh": "柳川冬季暖桌船＋沖端鰻魚飯 → 太宰府（天滿宮・光明禪寺・表參道點心・竈門神社・一蘭）→ 晚逛中洲／天神屋台"
       },
       "items": [
         {
-          "id": "it-d6-yufumabushi",
+          "id": "it-d6-yanagawa",
           "kind": "place",
           "slot": "morning",
-          "startTime": "11:35",
+          "startTime": "09:30",
+          "durationMin": 80,
+          "placeId": "place-yanagawa",
+          "notes": {
+            "en": "07:40–09:20 Hakata → Nishitetsu Fukuoka (Tenjin) Ticket Counter (buy Dazaifu & Yanagawa Sightseeing Ticket ¥3,620!) → Nishitetsu Yanagawa. 09:30–10:50 Winter Heated Kotatsu River Boat (冬季暖桌船) to Okinohata!",
+            "zh": "07:40–09:20 博多 → 西鐵福岡（天神）站售票窗口買「太宰府・柳川觀光套票」→ 西鐵柳川站！09:30–10:50 搭冬季限定「柳川暖桌遊船」直抵沖端下船處！"
+          }
+        },
+        {
+          "id": "it-d6-motoyoshiya",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "11:00",
+          "durationMin": 75,
+          "placeId": "place-motoyoshiya-okinohata",
+          "notes": {
+            "en": "11:00 Lunch right by pier: Ganso Motoyoshiya Okinohata (元祖本吉屋 沖端店, closed Mon → OPEN Tue! ⚠️ CASH ONLY!). ⚠️ CLOSED-DAY CATCH: Neighboring Unagi Wakamatsuya closes Wed AND 1st/3rd Tuesdays — Feb 2, 2027 is the 1st Tuesday, so Wakamatsuya is likely CLOSED! Plan on Motoyoshiya Okinohata & bring JPY cash!",
+            "zh": "11:00 下船吃蒸籠鰻魚飯：「元祖本吉屋 沖端店」（❌週一休→週二有開！⚠️僅收現金）。⚠️ 公休實查提醒：隔壁「若松屋」定休週三＋第 1、3 週二，2/2 正好是 2 月第 1 個週二極可能公休，當天請以本吉屋為主並備足現金！"
+          }
+        },
+        {
+          "id": "it-d6-dazaifu",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "14:00",
+          "durationMin": 80,
+          "placeId": "place-dazaifu",
+          "notes": {
+            "en": "13:00–14:00 Nishitetsu Yanagawa → Futsukaichi → Dazaifu! Visit Dazaifu Tenmangu Shrine + Komyozen-ji Moss Temple (光明禪寺, 5m walk, no garden photos) + Omotesando Snacks: Umegae-mochi, Tenzan Amaou Strawberry Daifuku (⚠️ closes 17:00!), YAMAYA BASE Mentaiko France (17:30) & Fukutaro Mentai Senbei/Onigiri (17:00)!",
+            "zh": "13:00–14:00 西鐵柳川 → 二日市 → 太宰府！逛「太宰府天滿宮」＋「光明禪寺」（庭園禁拍）＋表參道點心一條龍：梅枝餅、天山甘王草莓大福（⚠️17:00 關先買！）、YAMAYA BASE 明太子法國麵包、福太郎明太子仙貝／烤飯糰！"
+          }
+        },
+        {
+          "id": "it-d6-ichiran",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "15:25",
+          "durationMin": 35,
+          "placeId": "place-ichiran-dazaifu",
+          "notes": {
+            "en": "Ichiran Dazaifu Sando (五角形合格拉麵, 09:00–19:00 right outside Dazaifu Station! Eat here either right before taking the taxi/bus up to Kamado Shrine OR right after coming back down at 17:00!).",
+            "zh": "「太宰府一蘭拉麵」（五角形合格碗，09:00–19:00，就在太宰府站前！可選上竈門神社前吃，或 17:00 下山後吃完直接搭西鐵回市區！）。"
+          }
+        },
+        {
+          "id": "it-d6-kamado",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "16:15",
           "durationMin": 65,
-          "locked": true,
-          "placeId": "place-yufu-mabushi-shin",
+          "placeId": "place-kamado-shrine",
           "notes": {
-            "en": "🚂 Yufuin no Mori No. 1 (Hakata 09:17 → Yufuin 11:31; book Jan 2 at 09:00 TST!) → walk 1 min to Yufu Mabushi 'Shin' Ekimae (2F) for Bungo Beef / Eel / Chicken pot rice (⚠️ bring JPY cash; if taking Yufu 1 07:43→10:02, grab 10:30 first seating!).",
-            "zh": "🚂 搭「由布院之森 1 號」（09:17 博多發 → 11:31 抵由布院；⏰ 1/2 09:00 台灣時間開搶！）→ 出站左前方走 1 分直衝「由布まぶし 心」豐後牛／鰻魚／地雞釜飯三吃（⚠️ 備日圓現金；若搭特急由布 1 號 07:43→10:02 可 10:30 搶頭香！）。"
+            "en": "16:00 Homangu Kamado Shrine (竈門神社, 08:30–18:00) — hop ¥100 Mahoroba bus (10m) or 3-pax taxi (5m, ~¥300/pax) from Dazaifu Station! Then 18:00–19:00 Nishitetsu back to Hakata/Tenjin.",
+            "zh": "16:00 參拜「寶滿宮 竈門神社」（08:30–18:00，太宰府站前搭 ¥100 巴士或 3 人共乘計程車 5 分最省時！），結束後 18:00–19:00 搭西鐵經二日市回博多或天神。"
           }
         },
         {
-          "id": "it-d6-carandonel",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "12:45",
-          "durationMin": 20,
-          "placeId": "place-carandonel-yufuin",
-          "notes": {
-            "en": "3 min walk from station: CARANDONEL artisan canelé (11:00–17:00, closed Wed/Thu → OPEN Tue!). Grab flavors before afternoon sellout!",
-            "zh": "站前步行 3 分順買「Carandonel 可麗露」（11:00 開，❌週三四休 → 週二完美有開！趁早買齊口味）。"
-          }
-        },
-        {
-          "id": "it-d6-bspeak",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "13:10",
-          "durationMin": 20,
-          "placeId": "place-bspeak-yufuin",
-          "notes": {
-            "en": "B-speak (Yunotsubo entrance): pick up P-Roll sponge cake (⚠️ small rolls sell out fast—reserve ahead or grab full roll w/ cooler bag for hotel!).",
-            "zh": "湯之坪入口必買「B-speak P-Roll 生乳捲」（⚠️ 小條常中午前秒殺，建議事前預約留貨或買整條加保冷袋帶回飯店吃！）。"
-          }
-        },
-        {
-          "id": "it-d6-yunotsubo-sweet",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "13:40",
-          "durationMin": 55,
-          "placeId": "place-milch-yufuin",
-          "notes": {
-            "en": "Yunotsubo Street Part 1 (Sweet & Warm Trail): Agebiyori Curry Bread (揚げ日和) → Milch HOT Käsekuchen cheesecake → Nihoncha 5toku tea cleanse (日本茶5toku) → CUCUCHI dorayaki & coffee rest!",
-            "zh": "湯之坪街道前半段（鹹甜交錯！）：揚げ日和（現炸咖哩麵包）→ Milch（必吃熱半熟起司蛋糕）→ 日本茶 5toku（現沖日本茶解膩！）→ CUCUCHI（銅鑼燒＆咖啡歇腳）！"
-          }
-        },
-        {
-          "id": "it-d6-yunotsubo-savory",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "14:45",
-          "durationMin": 55,
-          "placeId": "place-kichigo-karaage-yufuin",
-          "notes": {
-            "en": "Yunotsubo Street Part 2 (Savory Trail): NaGoMi → Yufuin Kinsho Croquettes → Kichigo Nakatsu Karaage (金賞炸雞) → Shiitake Kitchen (香菇廚房) → Yufuin Floral Village & Donguri no Mori!",
-            "zh": "湯之坪街道後半段（熱食炸物！）：NaGoMi → 湯布院金賞可樂餅 → 中津炸雞 吉吾 → 由布院香菇廚房 → 順逛 Floral Village＆橡子共和國！（建議備日圓零錢！）"
-          }
-        },
-        {
-          "id": "it-d6-kinrin",
-          "kind": "place",
-          "slot": "afternoon",
-          "startTime": "15:50",
-          "durationMin": 65,
-          "placeId": "place-yufuin",
-          "notes": {
-            "en": "Stroll Lake Kinrin (金鱗湖) & COMICO Art Museum / Showa-kan, then walk back (~16:55) past Hina Shin Confectionary (ひなしん菓子店) to board 🚂 Yufuin no Mori No. 6 (17:17 → 19:28 Hakata)!",
-            "zh": "終點散步「金鱗湖」與 COMICO 美術館／昭和館，16:55 折返車站旁買「ひなしん菓子店」伴手禮，準時搭 🚂「由布院之森 6 號」（17:17 由布院發 → 19:28 抵博多）！"
-          }
-        },
-        {
-          "id": "it-d6-maedaya",
+          "id": "it-d6-yatai",
           "kind": "place",
           "slot": "evening",
-          "startTime": "19:50",
-          "durationMin": 85,
-          "placeId": "place-maedaya-motsunabe",
+          "startTime": "19:15",
+          "durationMin": 90,
+          "placeId": "place-nakasu-yatai",
           "notes": {
-            "en": "Zero-detour Tue Dinner! After Yufuin no Mori No. 6 arrives Hakata at 19:28, walk 6 min out Chikushi Exit to Hakata Motsunabe Maedaya Sohonten (4.7★, open daily till 24:00, LO 23:00 — reserve ahead!). Then walk just 8 min back to FFFFFF HOTEL!",
-            "zh": "回程零繞路神安排！由布院之森 6 號 19:28 抵博多後，從筑紫口步行 6 分鐘直衝「博多牛腸鍋 前田屋總本店」（4.7★ 無公休營業至 24:00，務必先官網訂 20:00 位！），喝熱呼呼味噌牛腸鍋暖身，吃完散步 8 分鐘回 FFFFFF HOTEL 睡覺！"
+            "en": "19:00 Dinner: Nakasu Yatai & Tenjin Yatai street food stalls (中洲屋台・天神屋台 — yakitori, oden, ramen; ⚠️ bring JPY cash!).",
+            "zh": "19:00 晚餐：體驗福岡靈魂「中洲屋台、天神屋台」（拉麵、烤串、關東煮，⚠️ 務必準備日圓現金！）。"
           }
         }
       ]
@@ -545,44 +571,69 @@
       "date": "2027-02-03",
       "dayOfWeek": 3,
       "title": {
-        "en": "Plan A+ Finale · Sumiyoshi Shrine / Full Full, Musashi Wagyu, Hakata Underground & PRESS BUTTER SAND → Airport",
-        "zh": "方案 A+ 收官日 · 住吉神社／Full Full、武藏黑毛和牛、博多站地下街＆PRESS BUTTER SAND 採買返台（BR119 / BR101）"
+        "en": "Check-Out → Sumiyoshi Shrine → Full Full → Kaiboku → Musashi Wagyu → Hakata AMU/Hankyu & Lopia → Airport",
+        "zh": "退房寄行李 → 住吉神社 → Full Full → 海木豆皮壽司 → 武藏黑毛和牛 → 博多站 AMU/阪急＋Lopia → 返台（BR119 / BR101）"
       },
       "items": [
+        {
+          "id": "it-d7-sumiyoshi",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "09:00",
+          "durationMin": 45,
+          "placeId": "place-sumiyoshi-shrine",
+          "notes": {
+            "en": "Check out of FFFFFF HOTEL (cutoff 10:00) & drop bags at Hakata Chikushi Exit lockers (or 2F top-of-stairs LEFT Manned Cloakroom ¥1,000/pc till 20:00!). 09:00 Sumiyoshi Shrine (10m walk from hotel!). ✨ TIP: To catch Sabataro (closed Sun on Day 4), book Sabataro 07:30 AM slot today (Wed OPEN!) right before 09:00 Sumiyoshi Shrine!",
+            "zh": "FFFFFF HOTEL 退房（10:00 前），行李放博多站筑紫口置物櫃（滿櫃上筑紫口樓梯 2F 左手邊人工寄放 ¥1,000/件至 20:00）！09:00 參拜「住吉神社」。✨ 神補位推薦：想補吃 Day 4 週日公休的「Sabataro 鯖太郎」，今天（週三有開！）訂 07:30 場次 08:30 吃完剛好接 09:00 住吉神社！"
+          }
+        },
         {
           "id": "it-d7-fullfull",
           "kind": "place",
           "slot": "morning",
           "startTime": "10:00",
-          "durationMin": 60,
-          "placeId": "place-sumiyoshi-shrine",
+          "durationMin": 35,
+          "placeId": "place-fullfull-mentaiko",
           "notes": {
-            "en": "⚠️ Check out of FFFFFF HOTEL by 10:00 AM! Drop bags at Hakata Chikushi Exit large lockers (¥1,000) — OR if full, go up the Chikushi stairs to 2F (immediately LEFT = Manned Cloakroom ¥1,000/pc regardless of size, 10:00–20:00!). Then serene morning stroll to Sumiyoshi Shrine (10m walk from hotel/station) or Full Full Hakata encore (open Wed!).",
-            "zh": "⚠️ FFFFFF HOTEL 須於 10:00 前退房！直接拉行李去博多站筑紫口大型置物櫃（¥1,000）；若滿櫃，從「筑紫口方向樓梯上 2F，一上去左手邊」就有人工寄放處（10:00–20:00，算件不看體積每件 ¥1,000、2 件 ¥2,000！）超安心！放完行李輕鬆散步參拜清單新點「住吉神社」（或去 Full Full 補買現烤明太子法棍）。"
+            "en": "10:00 The Full Full Hakata (opens 10:00, closed Tue → OPEN Wed!) — grab freshly baked crispy Mentai France baguette!",
+            "zh": "10:00 搶現烤出爐「The Full Full Hakata 明太子法國麵包」（10:00 開門，❌週二休→週三有開！）。"
+          }
+        },
+        {
+          "id": "it-d7-kaiboku",
+          "kind": "place",
+          "slot": "morning",
+          "startTime": "11:30",
+          "durationMin": 20,
+          "locked": true,
+          "placeId": "place-kaiboku-inari",
+          "notes": {
+            "en": "11:30 Dashi Inari Kaiboku (だしいなり 海木 — Watanabe-dori, opens 11:30, closed Sun → OPEN Wed!) — juicy broth-soaked inari sushi takeout (reserve ahead!).",
+            "zh": "11:30 買「だしいなり 海木 豆皮壽司」（渡邊通本店 11:30 開門，❌週日休→週三有開！爆汁高湯豆皮壽司外帶，建議先預約！）。"
           }
         },
         {
           "id": "it-d7-musashi",
           "kind": "place",
-          "slot": "morning",
-          "startTime": "11:30",
+          "slot": "afternoon",
+          "startTime": "12:05",
           "durationMin": 75,
-          "placeId": "place-musashi-gyumabushi",
+          "placeId": "place-musashi-tenjin",
           "notes": {
-            "en": "Grand Finale Lunch! Musashi Kuroge Wagyu Hakata Gyu Mabushi (2 min from Hakata Chikushi Exit; closed Tue → OPEN Wed!). Arrive right at 11:30 opening (bring JPY cash)!",
-            "zh": "壓軸大餐！武藏黑毛和牛 博多牛まぶし 武蔵（博多筑紫口走 2 分鐘，❌週二休 → 週三完美收官！），11:30 開門第一輪入座，記得備日圓現金！"
+            "en": "12:00 Finale Lunch: Musashi Kuroge Wagyu Gyu Mabushi (武藏黑毛和牛 — Tenjin branch is a 6 min walk from Kaiboku & takes online booking at tenjintanyamusashi.owst.jp, OR take subway back to Hakata Main Store; both closed Tue → OPEN Wed!).",
+            "zh": "12:00 壓軸午餐：「武藏黑毛和牛 博多牛まぶし 武蔵」（天神店距海木步行 6 分、支援官網預約 tenjintanyamusashi.owst.jp，或回博多筑紫口本店；兩店皆週二休→週三有開！）。"
           }
         },
         {
-          "id": "it-d7-shop",
+          "id": "it-d7-lopia",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "13:00",
+          "startTime": "13:45",
           "durationMin": 165,
-          "placeId": "place-press-butter-sand-hakata",
+          "placeId": "place-lopia-hakata",
           "notes": {
-            "en": "All-in-one Hakata Station finale haul: PRESS BUTTER SAND Hakata (Kyushu-exclusive Amaou Strawberry!), Hakata Station Underground Shopping Center, JR Hakata City AMU & Hakata Hankyu (5% OFF guest coupon!). Collect bags at Chikushi lockers or 2F Manned Cloakroom at 15:45 & depart 16:15 sharp for FUK Int’l 3F!",
-            "zh": "博多站一站式免淋雨掃貨：1F 必買「PRESS BUTTER SAND 博多站店（九州限定甘王草莓夾心餅！）」、博多站地下街、JR 博多城 AMU／博多阪急（95 折券）！15:45 回筑紫口置物櫃或「筑紫口 2F 左手邊人工寄放處」領行李，16:15 準時出發往福岡機場國際線 3F！"
+            "en": "Hakata Station Finale Haul: AMU Plaza / Hakata Hankyu (5% OFF guest coupon!) + Yodobashi Hakata 4F Lopia Supermarket (⚠️ CASH ONLY — Japanese Costco for snacks & strawberries!). Collect luggage at 16:30 & depart 17:00 for Fukuoka Airport!",
+            "zh": "博多車站周邊最後掃貨：AMU Plaza／博多阪急（外國人 95 折券）＋ Yodobashi 博多 4F「Lopia 超市」（⚠️ 僅收日圓現金！零食草莓超好買）！16:30 領行李，17:00 準時前往福岡機場！"
           }
         },
         {
@@ -594,8 +645,8 @@
           "locked": true,
           "flightId": "flight-return-khh",
           "notes": {
-            "en": "Arrive FUK 3F together at ~16:40 (3h15m buffer!). Clear Post-Nov 2026 Tax-Free verification BEFORE bag drop, then dine airside until 19:25 boarding.",
-            "zh": "16:40 一同抵國際線 3F（超充裕 3 小時 15 分緩衝！），託運前先辦 2026/11 新制退稅查驗，出關後吃晚餐逛免稅店至 19:25 登機。"
+            "en": "17:00 depart Hakata → arrive FUK Int'l 3F (~17:25). Clear Post-Nov 2026 Tax-Free check BEFORE bag drop, then dine airside until 19:25 boarding (BR119 to KHH).",
+            "zh": "17:00 出發約 17:25 抵福岡機場國際線 3F，託運前先辦 2026/11 新制退稅查驗，出關逛免稅店至 19:25 登機（BR119 返高雄）。"
           }
         },
         {
@@ -607,8 +658,8 @@
           "locked": true,
           "flightId": "flight-return-tpe",
           "notes": {
-            "en": "FUK → TPE (20:55–22:40). Arrive together with BR119 companions at 16:40, clear Tax-Free early, dine airside together & board comfortably at 20:25.",
-            "zh": "與高雄旅伴 16:15 一同出發、16:40 抵機場，從容辦退稅＆合體吃晚餐逛免稅區，20:25 輕鬆登機返台北！"
+            "en": "FUK → TPE BR101 (20:55–22:40). Arrive together with BR119 companions at 17:25, clear Tax-Free, dine airside & board at 20:25.",
+            "zh": "福岡 → 台北（BR101，20:55–22:40）。與高雄旅伴一同 17:00 前往機場辦退稅、出關合體用餐，20:25 輕鬆登機！"
           }
         }
       ]

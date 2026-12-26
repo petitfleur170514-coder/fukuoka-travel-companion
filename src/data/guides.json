@@ -1704,8 +1704,8 @@
       "id": "ptl-gmaps",
       "group": "prep",
       "label": {
-        "en": "Our Google Maps List",
-        "zh": "我們的 Google Maps 共用清單"
+        "en": "Google Maps List (97 Pins)",
+        "zh": "共用 Google Maps（97 地標）"
       },
       "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6"
     },
@@ -1713,172 +1713,64 @@
       "id": "ptl-vjw",
       "group": "prep",
       "label": {
-        "en": "Visit Japan Web (Entry Form)",
-        "zh": "入境日本填寫（Visit Japan Web）"
+        "en": "Visit Japan Web",
+        "zh": "Visit Japan Web（入境申報）"
       },
       "url": "https://www.vjw.digital.go.jp/main/#/vjwplo001"
-    },
-    {
-      "id": "ptl-cht-wificalling",
-      "group": "prep",
-      "label": {
-        "en": "CHT VoLTE & Wi-Fi Calling (Domestic Rates Abroad)",
-        "zh": "中華電信 VoLTE／Wi-Fi Calling 國內語音通信費率"
-      },
-      "url": "https://www.cht.com.tw/home/consumer/mobservice/basic/744?Source=APP"
-    },
-    {
-      "id": "ptl-jnto-hotline",
-      "group": "prep",
-      "label": {
-        "en": "JNTO 24/7 Visitor Hotline (050-3816-2787 · Chinese Medical/Emergency Help)",
-        "zh": "日本觀光局 24H 中文熱線（050-3816-2787・就醫急難支援）"
-      },
-      "url": "https://www.japan.travel/hk/plan/hotline/"
-    },
-    {
-      "id": "ptl-nhi-refund",
-      "group": "prep",
-      "label": {
-        "en": "Taiwan NHI Overseas Emergency Medical Refund (6-Month Window)",
-        "zh": "台灣健保海外緊急就醫核退說明（6 個月內・留收據正本＆診斷書）"
-      },
-      "url": "https://www.mohw.gov.tw/cp-4636-51106-1.html"
     },
     {
       "id": "ptl-yufuin-pass-book",
       "group": "prep",
       "label": {
-        "en": "Yufuin no Mori Booking (JR Kyushu Rail Pass · Jan 2 09:00 TST)",
-        "zh": "由布院之森搶票：JR 周遊券線上劃位（1/2 09:00）"
+        "en": "Yufuin Train Booking (Jan 1 09:00 TST!)",
+        "zh": "由布院之森搶票（2/1 乘車 → 1/1 09:00！）"
       },
       "url": "https://kyushurailpass.jrkyushu.co.jp/reserve/"
-    },
-    {
-      "id": "ptl-yufuin-direct-book",
-      "group": "prep",
-      "label": {
-        "en": "Yufuin no Mori Direct Ticket Booking (ZH Official)",
-        "zh": "由布院之森搶票：單買車票繁中官網（1/2 09:00）"
-      },
-      "url": "https://www.jrkyushu.co.jp/chinese/train_reservation/service/"
-    },
-    {
-      "id": "ptl-hita-info",
-      "group": "hita",
-      "label": {
-        "en": "Hita Tourist Info Center (Stamp Book)",
-        "zh": "日田市觀光案內所（集章冊）"
-      },
-      "url": "https://maps.app.goo.gl/EvwkTcp8oAGHVwKA9"
     },
     {
       "id": "ptl-hita-taxi",
       "group": "hita",
       "label": {
-        "en": "Hita AoT Sightseeing Taxi Booking",
-        "zh": "日田進擊的巨人計程車預約"
+        "en": "Day 2 Hita 4H AoT Taxi",
+        "zh": "Day 2 日田巨人 4H 包車預約"
       },
       "url": "https://oidehita.com/shingeki21"
     },
     {
-      "id": "ptl-hita-app",
-      "group": "hita",
-      "label": {
-        "en": "Hita AoT App Stamp Rally & Coupons",
-        "zh": "手機 App 集章＋優惠券活動"
-      },
-      "url": "https://shingeki-hita.com/guidance/sr/index.html#stamp-rally"
-    },
-    {
-      "id": "ptl-phiphi",
-      "group": "mojiko",
-      "label": {
-        "en": "Princess Phi Phi Baked Curry (11:00–20:30)",
-        "zh": "Princess Phi Phi 燒咖哩"
-      },
-      "url": "https://share.google/IAV0h6HYLcDe7HwMm"
-    },
-    {
-      "id": "ptl-curryhonpo",
-      "group": "mojiko",
-      "label": {
-        "en": "Curry Honpo Mojiko Retro (11:00–20:00)",
-        "zh": "伽哩本舖門司港 RETRO 店"
-      },
-      "url": "https://share.google/HI11HNi7bIq9yqfMS"
-    },
-    {
-      "id": "ptl-bearfruits",
-      "group": "mojiko",
-      "label": {
-        "en": "BEAR FRUITS Main Store (11:00–20:30)",
-        "zh": "焗烤咖哩飯 BEAR FRUITS 本店"
-      },
-      "url": "https://share.google/0UNboww0SxDvTaPp0"
-    },
-    {
-      "id": "ptl-shinshin",
+      "id": "ptl-yamato",
       "group": "food",
       "label": {
-        "en": "ShinShin Ramen (11:00–03:00)",
-        "zh": "ShinShin 蔥拉麵（至 03:00）"
+        "en": "Day 1 Jidoriya Yamato Booking",
+        "zh": "Day 1 地雞屋大和預約"
       },
-      "url": "https://share.google/D8FkfMUo1kWGkUSQy"
-    },
-    {
-      "id": "ptl-fullfull",
-      "group": "food",
-      "label": {
-        "en": "The Full Full Hakata (Pre-order! Closed Tue)",
-        "zh": "The Full Full Hakata（先訂購・週二休）"
-      },
-      "url": "https://share.google/DIdED1RZaVYSnsQG7"
-    },
-    {
-      "id": "ptl-musashi",
-      "group": "food",
-      "label": {
-        "en": "Musashi Kuroge Wagyu Hakata & Tenjin (Closed Tue)",
-        "zh": "武藏黑毛和牛 博多本店／天神店（週二休）"
-      },
-      "url": "https://tenjintanyamusashi.owst.jp/"
-    },
-    {
-      "id": "ptl-maedaya",
-      "group": "food",
-      "label": {
-        "en": "Maedaya Motsunabe Sohonten Booking (17:00–24:00 · 8m from Hotel)",
-        "zh": "博多牛腸鍋 前田屋總本店預約（離飯店走 8 分・營業至 24:00）"
-      },
-      "url": "https://maedayasouhonten.owst.jp/"
+      "url": "https://didoriyahonkan.owst.jp/"
     },
     {
       "id": "ptl-sabataro",
       "group": "food",
       "label": {
-        "en": "Sabataro Breakfast Reservation (TableCheck)",
-        "zh": "Sabataro 鯖魚早餐預約（TableCheck）"
+        "en": "Sabataro Booking (TableCheck · Closed Sun)",
+        "zh": "Sabataro 預約（TableCheck・週日休）"
       },
       "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve"
     },
     {
-      "id": "ptl-nagaoka",
+      "id": "ptl-maedaya",
       "group": "food",
       "label": {
-        "en": "Hakata Tempura NAGAOKA Reservation (TableCheck · Closed Tue/Wed)",
-        "zh": "博多天ぷら ながおか 預約（TableCheck・週二三休）"
+        "en": "Day 5 Maedaya Motsunabe Booking",
+        "zh": "Day 5 前田屋牛腸鍋預約"
       },
-      "url": "https://www.tablecheck.com/en/shops/tempura-nagaoka/reserve"
+      "url": "https://maedayasouhonten.owst.jp/"
     },
     {
-      "id": "ptl-gyutan",
-      "group": "food",
+      "id": "ptl-jnto-hotline",
+      "group": "prep",
       "label": {
-        "en": "Yokomasa Beef Tongue (11:00–14:00, 17:00–23:00)",
-        "zh": "幫他吃牛舌（牛舌燒橫政）"
+        "en": "JNTO 24/7 Chinese Hotline (050-3816-2787)",
+        "zh": "24H 中文急難就醫（050-3816-2787）"
       },
-      "url": "https://maps.app.goo.gl/zZer5dxf4Mdi6QuN7?g_st=ic"
+      "url": "https://www.japan.travel/hk/plan/hotline/"
     }
   ]
 }
