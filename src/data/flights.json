@@ -95,11 +95,11 @@
     "bookingReference": "ADD-REF-BR102",
     "seatNote": "Arrives 19:55 JST — Direct Bus or Free Shuttle + Kuko Line runs smoothly past 23:00.",
     "alternativeCarriersNote": {
-      "en": "Late-evening arrival (~20:30–21:00 at hotel): notify hotel reception if checking in after 21:00 using the EN+JP template in the Hotels tab.",
-      "zh": "晚間抵達飯店可能接近 21:00，建議使用「飯店訂房」分頁的英日文晚入住信範本提前通知飯店。"
+      "en": "Late-evening arrival (~21:05 at FFFFFF HOTEL, self-check-in cutoff 22:00!): save emailed door code & pre-check-in instructions BEFORE boarding and contact 092-753-6509 if delayed.",
+      "zh": "晚間抵 FFFFFF HOTEL 約 21:05（⚠️ 無人自助入住最晚 22:00！）：登機前務必存好 Email 門禁密碼與報到教學，班機延誤請先聯絡 092-753-6509。"
     },
     "isSample": false,
-    "lastVerifiedAt": "2026-12-20"
+    "lastVerifiedAt": "2026-12-26"
   },
   {
     "id": "flight-return-khh",

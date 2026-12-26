@@ -6015,5 +6015,833 @@
         }
       }
     ]
+  },
+  {
+    "id": "place-imaya-hamburger-nishikoen",
+    "name": {
+      "en": "Imaya Hamburger | Nishi Park (50-Year Hot-Dog-Style Charcoal Burger)",
+      "zh": "今屋のハンバーガー 西公園本店（4.5★ 傳奇 50 年炭烤熱狗麵包漢堡）",
+      "ja": "今屋のハンバーガー 西公園本店"
+    },
+    "description": {
+      "en": "Legendary 50-year Fukuoka soul food created at Nishi Park! Crispy toasted hot-dog-style bun stuffed with juicy minced-meat patty, frankfurter, egg & cheese. Temporarily relocated from Central Observatory to Nishi Park East Parking (西公園 東側駐車場). ⚠️ Famously irregular closed days ('宇宙人の気まぐれ')—check Instagram before going (backup: Ropponmatsu branch, closed Tue!).",
+      "zh": "我們 Google Maps 清單新增！福岡西公園傳奇 50 年老牌漢堡，現烤酥脆熱狗長麵包夾入多汁漢堡肉、德式香腸、蛋與起司！因公園整修目前暫移至「西公園東側駐車場」。⚠️ 本店為超不定休（宇宙人の気まぐれ），出發前務必先看官方 IG 確認當日有營業（備案：六本松店 11:00–15:00／17:00–23:00，週二休）！"
+    },
+    "address": {
+      "en": "3-9-5 Minato (Nishi Park East Parking), Chuo-ku, Fukuoka 810-0061",
+      "zh": "福岡市中央區港 3-9-5（西公園 東側駐車場・大濠公園站步行約 14 分）",
+      "ja": "〒810-0061 福岡県福岡市中央区港3-9-5 西公園 東側駐車場"
+    },
+    "category": "food",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ohorikoen Exit 1 (步行約 14 分，經西公園上坡)",
+    "walkMinutes": 14,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Bring JPY cash; sells out early (11:00–sold out, typically afternoon) & irregular holidays—verify Instagram that morning!",
+      "zh": "建議備日圓現金；11:00 起賣完即提早打烊，且本店為不定休，出發前務必先看 IG！"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "16:30",
+      "text": {
+        "en": "11:00–Evening (Until sold out · Irregular closures — check IG)",
+        "zh": "11:00–傍晚（賣完即收・不定休，請先查 IG）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5999,
+      "lng": 130.3766
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://imayahamburger.com/",
+        "label": {
+          "en": "Official Site",
+          "zh": "官方網站（查營業公告）"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Imaya+Hamburger+Nishi+Park+Fukuoka",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-terumo-shrine",
+    "name": {
+      "en": "Terumo Shrine (Nishi Park Hilltop Kuroda Clan Shrine)",
+      "zh": "光雲神社（4.3★ 西公園山頂・黑田官兵衛＆長政公神社）",
+      "ja": "光雲神社"
+    },
+    "description": {
+      "en": "Historic hilltop shrine atop Nishi Park dedicated to Fukuoka feudal lords Kuroda Josui (Kanbei) & Nagamasa. Famous for the crane-call chime when you drop a coin into the offering box and panoramic Hakata Bay views. Pair directly with Nakatsukasa Magotaro Inari Shrine (1 min walk) & Imaya Hamburger!",
+      "zh": "位於西公園山頂的歷史神社，祭祀福岡藩祖黑田官兵衛與初代藩主黑田長政，投香油錢時會響起傳奇鶴鳴聲！可眺望博多灣，與相鄰的中司孫太郎稻荷神社（步行 1 分）及今屋漢堡一次順遊。"
+    },
+    "address": {
+      "en": "13-1 Nishikoen, Chuo-ku, Fukuoka 810-0061",
+      "zh": "福岡市中央區西公園 13-1（大濠公園站步行約 15 分）",
+      "ja": "〒810-0061 福岡県福岡市中央区西公園13-1"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ohorikoen Exit 1 (步行約 15 分)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "08:00",
+      "close": "17:00",
+      "text": {
+        "en": "08:00–17:00 daily (Free entry)",
+        "zh": "每日 08:00–17:00（免費參拜）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.5994,
+      "lng": 130.3755
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%89%E9%9B%B2%E7%A5%9E%E7%A4%BE+%E7%A6%8F%E5%B2%A1",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-nakatsukasa-inari-shrine",
+    "name": {
+      "en": "Nakatsukasa Magotaro Inari Shrine (Nishi Park 'Cyber Shrine')",
+      "zh": "中司孫太郎稻荷神社（4.5★ 西公園・話題霓虹點燈賽博神社）",
+      "ja": "中司孫太郎稲荷神社"
+    },
+    "description": {
+      "en": "Atmospheric vermilion-torii Inari shrine right beside Terumo Shrine in Nishi Park, famous locally as Fukuoka's 'Cyber Shrine' with modern evening LED illumination (17:00–24:00) and unique goshuin!",
+      "zh": "就在光雲神社旁步行 1 分鐘的朱紅千鳥居稻荷神社，因結合現代光影被稱為福岡「賽博神社（Cyber Shrine）」，夜間 17:00–24:00 點燈超夢幻！"
+    },
+    "address": {
+      "en": "13-10 Nishikoen, Chuo-ku, Fukuoka 810-0061",
+      "zh": "福岡市中央區西公園 13-10（光雲神社旁）",
+      "ja": "〒810-0061 福岡県福岡市中央区西公園13-10"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ohorikoen Exit 1 (步行約 15 分)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 25,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "08:00",
+      "close": "17:00",
+      "text": {
+        "en": "08:00–17:00 (Sat–Sun until 18:00 · Night illumination 17:00–24:00)",
+        "zh": "08:00–17:00（六日至 18:00・每日 17:00–24:00 夜間點燈）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "hidden-gem",
+      "night-view"
+    ],
+    "coords": {
+      "lat": 33.5998,
+      "lng": 130.3761
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://cyber-shrine.jp/",
+        "label": {
+          "en": "Official Site",
+          "zh": "賽博神社官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%8F%B8%E5%AD%AB%E5%A4%AA%E9%83%8E%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-fukuoka-castle-ruins",
+    "name": {
+      "en": "Fukuoka Castle Ruins (Maizuru Park)",
+      "zh": "福岡城跡・舞鶴公園（4.1★ 黑田家天守台展望＆歷史石垣）",
+      "ja": "福岡城跡（舞鶴公園）"
+    },
+    "description": {
+      "en": "Expansive Edo-era stone ramparts and Tenshudai lookout right beside Ohori Park! Free to stroll with open city views toward Fukuoka Tower and Tenjin.",
+      "zh": "緊鄰大濠公園的江戶名城遺址（舞鶴公園），免費登天守台展望台可 360 度遠眺福岡市景、大濠公園與福岡塔！"
+    },
+    "address": {
+      "en": "1-1 Jonai, Chuo-ku, Fukuoka 810-0043",
+      "zh": "福岡市中央區城內 1-1（大濠公園站步行 8 分）",
+      "ja": "〒810-0043 福岡県福岡市中央区城内1-1"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ohorikoen Exit 3 / 6 (步行 8 分)",
+    "walkMinutes": 8,
+    "estimatedDurationMin": 45,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "Park grounds open 24h · Visitor center / museum 09:00–17:00",
+        "zh": "公園城跡全日開放・展示館 09:00–17:00（免費）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5847,
+      "lng": 130.3831
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Fukuoka+Castle+Ruins",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-fukuoka-gokoku-shrine",
+    "name": {
+      "en": "Fukuoka Prefecture Gokoku Shrine (Giant Cypress Torii)",
+      "zh": "福岡縣護國神社（4.3★ 大濠公園南側・壯觀原木巨型大鳥居）",
+      "ja": "福岡県護国神社"
+    },
+    "description": {
+      "en": "Tranquil forested shrine right across from Ohori Park & Ropponmatsu, famous for Japan's largest unpainted hinoki cypress torii gate (13m tall) and spacious tree-lined approach.",
+      "zh": "緊鄰大濠公園南側與六本松的靜謐大神社，以高 13 公尺的日本最大級無塗裝檜木巨型大鳥居聞名，參道寬闊綠意盎然。"
+    },
+    "address": {
+      "en": "1-1-1 Ropponmatsu, Chuo-ku, Fukuoka 810-0044",
+      "zh": "福岡市中央區六本松 1-1-1（六本松站或大濠公園南側步行 7 分）",
+      "ja": "〒810-0044 福岡県福岡市中央区六本松1-1-1"
+    },
+    "category": "landmark",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ropponmatsu Exit 2 (Nanakuma) or Ohorikoen Exit 3",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily (Free entry)",
+        "zh": "每日 09:00–17:00（免費參拜）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5806,
+      "lng": 130.3802
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Fukuoka+Prefecture+Gokoku+Shrine",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-hakata-tempura-nagaoka",
+    "name": {
+      "en": "Hakata Tempura NAGAOKA (Imaizumi Modern Counter Tempura Bar)",
+      "zh": "博多天ぷら ながおか（4.5★ 今泉大人系吧台現炸天婦羅名店・⚠️週二三休）",
+      "ja": "博多天ぷら ながおか"
+    },
+    "description": {
+      "en": "Trendy counter-only tempura dining bar in Imaizumi (between Tenjin & Yakuin) serving seasonal Kyushu seafood & veggie tempura fried piece-by-piece (~¥5,000–¥7,500/pax). ⚠️ CLOSED Tuesdays & Wednesdays (Open Day 3 Sat, Day 4 Sun, Day 5 Mon!). Book via TableCheck; age 12+ only, 2-hr seating.",
+      "zh": "我們 Google Maps 清單新增！位於今泉（天神／藥院交界）的超人氣全吧台現炸天婦羅餐酒館，職人逐道現炸九州旬味海鮮蔬食（約 ¥5,000–¥7,500／人）。⚠️ 每週二、三公休（Day 3 週六／Day 4 週日／Day 5 週一皆有開！），須提前於 TableCheck 預約（限 12 歲以上入店、用餐限 2 小時）。"
+    },
+    "address": {
+      "en": "2-4-11 Imaizumi, Chuo-ku, Fukuoka 810-0021",
+      "zh": "福岡市中央區今泉 2-4-11（藥院大通站步行 5 分／西鐵天神站步行 8 分）",
+      "ja": "〒810-0021 福岡県福岡市中央区今泉2-4-11"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-yakuin",
+    "recommendedExit": "Yakuin-odori (5 min) / Nishitetsu Tenjin South (8 min)",
+    "walkMinutes": 7,
+    "estimatedDurationMin": 100,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards (Visa/Master/JCB/Amex) & PayPay OK; TableCheck booking required (¥550 appetizer fee; 24h cancel fee ¥3,000+/pax).",
+      "zh": "可刷卡／PayPay；須提前於 TableCheck 預約（お通し ¥550，24 小時內取消有取消費）。"
+    },
+    "openingHours": {
+      "open": "17:00",
+      "close": "23:00",
+      "text": {
+        "en": "17:00–23:00 (LO 22:30 · Closed Tue & Wed)",
+        "zh": "17:00–23:00（L.O. 22:30・❌每週二、三公休）"
+      }
+    },
+    "closedDays": [
+      2,
+      3
+    ],
+    "reservationRequired": true,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.5835,
+      "lng": 130.3974
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.tablecheck.com/en/shops/tempura-nagaoka/reserve",
+        "label": {
+          "en": "Reserve on TableCheck",
+          "zh": "TableCheck 線上預約"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hakata+Tempura+NAGAOKA+Imaizumi",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-buly-fukuoka-daimaru",
+    "name": {
+      "en": "OFFICINE UNIVERSELLE BULY FUKUOKA (Daimaru Tenjin 1F)",
+      "zh": "OFFICINE UNIVERSELLE BULY 福岡店（大丸福岡天神店 1F・巴黎百年香氛選物）",
+      "ja": "オフィシーヌ・ユニヴェルセル・ビュリー 福岡大丸店"
+    },
+    "description": {
+      "en": "Kyushu's boutique for Parisian heritage apothecary Officine Universelle Buly 1803 inside Daimaru Fukuoka Tenjin 1F (north of Passage Plaza)! Famous for water-based perfumes, hand creams, engraved combs & custom calligraphy gift wrapping (Tax-Free inside Daimaru!).",
+      "zh": "九州代表性巴黎百年香氛保養精品「Buly 1803」大丸福岡天神店 1F 專櫃（帕薩奇廣場北側入口旁）！必買三倍水香水、護手霜、客製刻字梳子與手寫西洋書法包裝，大丸百貨內可辦免稅。"
+    },
+    "address": {
+      "en": "Daimaru Fukuoka Tenjin 1F, 1-4-1 Tenjin, Chuo-ku, Fukuoka 810-8717",
+      "zh": "福岡市中央區天神 1-4-1 大丸福岡天神店 1F（天神南站步行 1 分）",
+      "ja": "〒810-8717 福岡県福岡市中央区天神1-4-1 大丸 福岡天神店 1F"
+    },
+    "category": "shopping",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Tenjin-Minami Exit 3 / Nishitetsu Tenjin South (1 min)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 35,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Cards OK & Daimaru Tax-Free eligible (bring original passport! Allow extra time if requesting custom comb engraving).",
+      "zh": "可刷卡並適用大丸百貨免稅（帶護照正本；若要客製梳子刻字建議預留等候時間）。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:00",
+      "text": {
+        "en": "10:00–20:00 daily (Follows Daimaru Fukuoka Tenjin hours)",
+        "zh": "每日 10:00–20:00（依大丸福岡天神店營業時間）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "tax-free",
+      "rainy-day"
+    ],
+    "coords": {
+      "lat": 33.5889,
+      "lng": 130.4017
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=OFFICINE+UNIVERSELLE+BULY+FUKUOKA+Daimaru",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-yamato-honkan",
+    "name": {
+      "en": "Yamato Honkan (Hakata Gion Izakaya — Seared Mentaiko & Mizutaki)",
+      "zh": "やまと 本館 Yamato Honkan（4.3★ 博多祇園人氣居酒屋・炙燒明太子＆水炊鍋）",
+      "ja": "やまと 本館"
+    },
+    "description": {
+      "en": "Popular local izakaya steps from Kushida Shrine & Gion Station (open daily 17:30–24:00)! Famous for juicy Seared Mentaiko (炙り明太子), crispy fried chicken wings, and hearty Hakata Mizutaki chicken hotpot—great late-night backup on Day 1 or dinner on Day 4/5!",
+      "zh": "我們 Google Maps 清單新增！位於櫛田神社與祇園站旁的在地超人氣居酒屋（每日營業至午夜 24:00）！必點爆汁炙燒明太子、炸雞與博多水炊雞肉鍋，Day 1 宵夜備案或 Day 4／Day 5 晚餐小酌都超適合（建議事先訂位）！"
+    },
+    "address": {
+      "en": "2-12 Reisenmachi (Noah's Ark Hakata Gion), Hakata-ku, Fukuoka 812-0039",
+      "zh": "福岡市博多區冷泉町 2-12（祇園站／櫛田神社前站步行 3 分）",
+      "ja": "〒812-0039 福岡県福岡市博多区冷泉町2-12 ノアーズアーク博多祇園"
+    },
+    "category": "food",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Gion Exit 2 or Kushida-Jinja-Mae Exit 4 (3 min)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 80,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Open daily 17:30–24:00 (Phone: 092-283-3030); reservation recommended on weekends.",
+      "zh": "每日 17:30–24:00（電話 092-283-3030）；週末晚間建議提前訂位。"
+    },
+    "openingHours": {
+      "open": "17:30",
+      "close": "23:59",
+      "text": {
+        "en": "17:30–24:00 daily",
+        "zh": "每日 17:30–24:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.5931,
+      "lng": 130.4117
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Yamato+Honkan+Reisenmachi+Hakata",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-sukesan-udon-uomachi",
+    "name": {
+      "en": "Sukesan Udon Uomachi (Kitakyushu 24H Soul Food — Goboten Udon & Botamochi)",
+      "zh": "資さんうどん 魚町店（4.1★ 北九州靈魂 24H 烏龍麵・必吃肉牛蒡天＆牡丹餅！）",
+      "ja": "資さんうどん 魚町店"
+    },
+    "description": {
+      "en": "Kitakyushu's beloved 24-hour soul food udon chain right in Kokura's Uomachi shopping arcade (5 min walk from JR Kokura Station)! Signature order: Niku Goboten Udon (beef + crispy burdock tempura), oden skewers, and handmade Botamochi (sweet red bean rice cake)!",
+      "zh": "我們 Google Maps 清單新增！發源於北九州的 24 小時國民烏龍麵名店（JR 小倉站魚町銀天街步行 5 分）！必點招牌「肉牛蒡天婦羅烏龍麵（肉ごぼ天うどん）」、關東煮與超人氣手工「牡丹餅（ぼたもち）」！"
+    },
+    "address": {
+      "en": "2-6-1 Uomachi, Kokurakita-ku, Kitakyushu, Fukuoka 802-0006",
+      "zh": "福岡縣北九州市小倉北區魚町 2-6-1（JR 小倉站南口步行 5 分）",
+      "ja": "〒802-0006 福岡県北九州市小倉北区魚町2-6-1"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Kokura South Exit (步行 5 分)",
+    "walkMinutes": 5,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Open 24 hours daily! Great quick breakfast or late-evening meal in Kokura on Day 3.",
+      "zh": "24 小時全年無休！Day 3 抵達小倉吃早午餐或回程前墊胃都超方便。"
+    },
+    "openingHours": {
+      "open": "00:00",
+      "close": "23:59",
+      "text": {
+        "en": "Open 24 hours daily",
+        "zh": "每日 24 小時營業"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.8834,
+      "lng": 130.8794
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%B3%87%E3%81%95%E3%82%93%E3%81%86%E3%81%A9%E3%82%93+%E9%AD%9A%E7%94%BA%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-yasaka-shrine-kokura",
+    "name": {
+      "en": "Yasaka Shrine Kokura (Right Beside Kokura Castle)",
+      "zh": "八坂神社（4.2★ 小倉城正旁・紅鳥居＆小倉祇園總鎮守）",
+      "ja": "八坂神社（小倉）"
+    },
+    "description": {
+      "en": "Historic 1617 guardian shrine standing immediately next to Kokura Castle's keep—walk right through its vermilion torii gates when visiting Kokura Castle on Day 3!",
+      "zh": "緊鄰小倉城天守閣正旁邊的百年總鎮守神社（小倉祇園祭主場），Day 3 逛小倉城時步行 1 分鐘順遊拍照超順路！"
+    },
+    "address": {
+      "en": "2-2 Jonai, Kokurakita-ku, Kitakyushu, Fukuoka 803-0813",
+      "zh": "福岡縣北九州市小倉北區城內 2-2（小倉城正旁）",
+      "ja": "〒803-0813 福岡県北九州市小倉北区城内2-2"
+    },
+    "category": "landmark",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Kokura South Exit (步行 15 分，與小倉城同區)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 20,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily (Free entry)",
+        "zh": "每日 09:00–17:00（免費參拜）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.8842,
+      "lng": 130.8736
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE+%E5%B0%8F%E5%80%89",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kanmon-tunnel-pedestrian",
+    "name": {
+      "en": "Kanmon Tunnel Pedestrian Undersea Walkway (Kyushu ↔ Honshu on Foot!)",
+      "zh": "關門海峽海底人行隧道（4.7★ 免費徒步 780m 跨海從九州走到本州！）",
+      "ja": "関門トンネル人道"
+    },
+    "description": {
+      "en": "Iconic 780m undersea pedestrian tunnel (~15 min walk, FREE for pedestrians!) crossing beneath Kanmon Strait between Moji (Fukuoka/Kyushu) and Shimonoseki (Yamaguchi/Honshu). Snap a classic photo straddling the Fukuoka–Yamaguchi prefectural border line underground!",
+      "zh": "超酷體驗！長 780 公尺的海底人行步道（行人免費！步行約 15 分鐘），可雙腳橫跨關門海峽從九州（福岡縣門司）走到本州（山口縣下關），必拍海底「福岡縣｜山口縣」縣界打卡線！（建議去程搭關門汽船、回程走海底隧道或相反，兩種體驗一次解鎖！）"
+    },
+    "address": {
+      "en": "22-34 Mimosusogawacho, Shimonoseki, Yamaguchi 751-0813 (↔ Moji Side)",
+      "zh": "山口縣下關市みもすそ川町 22-34（下關側入口）↔ 門司側入口",
+      "ja": "〒751-0813 山口県下関市みもすそ川町22-34"
+    },
+    "category": "landmark",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "Bus from Mojiko / Karato to Mimosusogawa or Mekari",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "FREE for pedestrians (¥20 for bicycles); elevator open 06:00–22:00 (last entry 21:40).",
+      "zh": "行人完全免費（腳踏車 ¥20）；電梯開放 06:00–22:00（最後入場 21:40）。"
+    },
+    "openingHours": {
+      "open": "06:00",
+      "close": "22:00",
+      "text": {
+        "en": "06:00–22:00 daily (Last entry 21:40 · Free)",
+        "zh": "每日 06:00–22:00（最後入場 21:40・行人免費）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.9631,
+      "lng": 130.9557
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kanmon+Tunnel+Pedestrian+Shimonoseki",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kanmon-ferry-bananaman",
+    "name": {
+      "en": "Kanmon Kisen Ferry Ticket Office & Mojiko Bananaman Statues",
+      "zh": "關門汽船 門司港乘船處 ＆ 門司港香蕉人雕像（5 分渡輪直達唐戶市場！）",
+      "ja": "関門汽船 門司港桟橋・バナナの叩き売り発祥の地（バナナマン）"
+    },
+    "description": {
+      "en": "5-minute cross-strait ferry pier connecting Mojiko Retro to Shimonoseki Karato Market (~every 20 min, ¥400 one-way / ¥800 round-trip), plus Mojiko's beloved yellow & black Bananaman photo statues right along the harbor promenade!",
+      "zh": "門司港往返下關唐戶市場的「關門汽船」售票乘船處（航程僅 5 分鐘、約每 20 分一班，單程 ¥400），以及海峽廣場旁必拍打卡的「門司港香蕉人雕像」（日本香蕉叫賣發源地）！"
+    },
+    "address": {
+      "en": "1-4-1 Nishikaigan (Pier) / 9 Minatomachi (Bananaman), Moji-ku, Kitakyushu",
+      "zh": "福岡縣北九州市門司區西海岸 1-4-1（乘船處）／港町 9（香蕉人雕像）",
+      "ja": "〒801-0841 福岡県北九州市門司区西海岸1-4-1"
+    },
+    "category": "landmark",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-mojiko",
+    "recommendedExit": "JR Mojiko Station (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Ferry ticket ¥400 one-way (bring JPY cash / coins for ticket machines).",
+      "zh": "關門汽船單程 ¥400（建議備日圓現金於售票機購票）。"
+    },
+    "openingHours": {
+      "open": "06:30",
+      "close": "21:30",
+      "text": {
+        "en": "Ferries ~06:30–21:30 (Every ~20 min) · Bananaman Statues 24h",
+        "zh": "汽船約 06:30–21:30（約 20 分一班）・香蕉人雕像全日可拍"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.9465,
+      "lng": 130.9616
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kanmon+Kisen+Ticket+Office+Mojiko",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-mamedamachi-hita",
+    "name": {
+      "en": "Mamedamachi Historic Shopping Street (Hita's 'Little Kyoto')",
+      "zh": "日田 豆田町商店街（4.2★ 九州小京都江戶老街・百年醬油／酒造／伴手禮）",
+      "ja": "豆田町商店街"
+    },
+    "description": {
+      "en": "Preserved Edo-period merchant district in Hita (~15 min walk or 5 min taxi from JR Hita Station) lined with white-walled kura storehouses, Kuncho Sake Brewery, Hita Soy Sauce, geta clog craft shops & sweets! Easy Day 2 add-on before or after Attack on Hita Cafe.",
+      "zh": "我們 Google Maps 清單新增！被譽為「九州小京都」的江戶時代天領老街（距 JR 日田站步行約 15–20 分或計程車 5 分），必逛薰長酒造、日田醬油與特色和菓子伴手禮！Day 2 日田巨人朝聖空檔可順遊散步。"
+    },
+    "address": {
+      "en": "9 Mamedamachi, Hita, Oita 877-0005",
+      "zh": "大分縣日田市豆田町 9（JR 日田站步行約 15–20 分／計程車 5 分）",
+      "ja": "〒877-0005 大分県日田市豆田町9"
+    },
+    "category": "landmark",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-hita",
+    "recommendedExit": "JR Hita Station (步行 15–20 分或計程車 5 分)",
+    "walkMinutes": 15,
+    "estimatedDurationMin": 60,
+    "priceTier": "Free",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Street free to stroll; individual heritage shops mostly open 10:00–17:00 (bring JPY cash for snacks/crafts).",
+      "zh": "老街免費散步，各店多為 10:00–17:00 營業（小吃與老店建議備日圓現金）。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "Most shops 10:00–17:00 (Best between 10:00–15:30)",
+        "zh": "多數店家 10:00–17:00（10:00–15:30 最熱鬧）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly",
+      "hidden-gem"
+    ],
+    "coords": {
+      "lat": 33.3292,
+      "lng": 130.9355
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.hita-mameda.jp/",
+        "label": {
+          "en": "Mamedamachi Official",
+          "zh": "豆田町商店街官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mamedamachi+Shopping+Street+Hita",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
   }
 ]

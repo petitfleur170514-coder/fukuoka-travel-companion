@@ -515,8 +515,8 @@
         "zh": "大型置物櫃、垃圾與在地禮儀小提醒"
       },
       "summary": {
-        "en": "Large 29\" suitcase lockers at Hakata fill up fast after 10:00 AM—drop bags at your hotel reception for free before check-in/after check-out!",
-        "zh": "博多站可放 29 吋大箱的置物櫃上午 10 點後常滿櫃，優先免費寄放飯店櫃檯最穩！"
+        "en": "Large 29\" suitcase lockers at Hakata Chikushi Exit fill up fast after 10:00 AM — since FFFFFF HOTEL checks out at 10:00 (unmanned), drop bags at Hakata lockers around 09:40–10:00 on Day 7!",
+        "zh": "博多站筑紫口可放 29 吋大箱的置物櫃上午 10 點後常滿櫃！因 FFFFFF HOTEL 屬無人飯店且 10:00 退房，Day 7 建議 09:40–10:00 直接拉去博多站筑紫口大型置物櫃最穩！"
       },
       "details": {
         "en": "Public trash cans are rare in Japan (carry a small plastic bag for snack wrappers). At Nanzoin Temple, wear modest attire (avoid tank tops/short shorts) and follow quiet-zone photo signs.",
@@ -751,8 +751,8 @@
       "zh": "福岡市・福岡縣住宿稅（宿泊税）"
     },
     "effectiveNote": {
-      "en": "Paid per person, per night directly at hotel check-in (separate from OTA room total). Includes ¥50 Fukuoka Prefecture tax; no minimum exempt threshold.",
-      "zh": "依每人每晚計算，多數於飯店櫃檯辦理入住時另行支付（皆含福岡縣住宿稅 ¥50，無免稅門檻）。"
+      "en": "Paid per person, per night (separate from OTA room total; unmanned hotels like FFFFFF HOTEL email online/cash instructions). Includes ¥50 Fukuoka Prefecture tax; no minimum exempt threshold.",
+      "zh": "依每人每晚計算（多數另行支付；如 FFFFFF HOTEL 等無人飯店請依 Email 通知方式繳納，皆含福岡縣住宿稅 ¥50，無免稅門檻）。"
     },
     "editableNotice": {
       "en": "Configurable in guides.json — verify official Fukuoka City notices before travel in case 2027+ municipal tax tier adjustments take effect.",
@@ -1807,6 +1807,15 @@
         "zh": "Sabataro 鯖魚早餐預約（TableCheck）"
       },
       "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve"
+    },
+    {
+      "id": "ptl-nagaoka",
+      "group": "food",
+      "label": {
+        "en": "Hakata Tempura NAGAOKA Reservation (TableCheck · Closed Tue/Wed)",
+        "zh": "博多天ぷら ながおか 預約（TableCheck・週二三休）"
+      },
+      "url": "https://www.tablecheck.com/en/shops/tempura-nagaoka/reserve"
     },
     {
       "id": "ptl-gyutan",

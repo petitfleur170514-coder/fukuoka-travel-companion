@@ -108,14 +108,19 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         return sl ? { ...ln, stationIds: sl.stationIds } : ln;
       });
 
-      // Preserve user's flight booking references while keeping latest seed flight schedules
+      // Preserve user's flight booking references while keeping latest seed flight schedules & notes
       const savedFlightRefMap = new Map(
         (parsed.flights ?? []).map((f) => [f.id, f.bookingReference])
       );
-      const mergedFlights = mergeNewSeedIntoUser(parsed.flights, seed.flights).map((f) => ({
-        ...f,
-        bookingReference: savedFlightRefMap.get(f.id) || f.bookingReference,
-      }));
+      const seedFlightIds = new Set(seed.flights.map((f) => f.id));
+      const customFlights = (parsed.flights ?? []).filter((f) => !seedFlightIds.has(f.id));
+      const mergedFlights = [
+        ...seed.flights.map((f) => ({
+          ...f,
+          bookingReference: savedFlightRefMap.get(f.id) || f.bookingReference,
+        })),
+        ...customFlights,
+      ];
 
       // Merge new seed places without deleting user-added or customized places
       const seedPlaceMap = new Map(seed.places.map((p) => [p.id, p]));
@@ -134,20 +139,81 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
 
       const isOfficialDocSyncUpgrade = parsed.version !== seed.version;
 
-      const shouldUpgradeDefaultHotel =
+      // Upgrade active hotel & placeholder stay when migrating from any pre-2.4 version to FFFFFF HOTEL
+      const isPreFfffffMigration =
         isOfficialDocSyncUpgrade &&
-        parsed.hotelsData?.activeHotelId === 'hotel-blossom-hakata-central';
+        typeof parsed.version === 'string' &&
+        !parsed.version.startsWith('2.3.') &&
+        !parsed.version.startsWith('2.4.');
+      const shouldUpgradeDefaultHotel =
+        isPreFfffffMigration ||
+        (isOfficialDocSyncUpgrade &&
+          parsed.hotelsData?.activeHotelId === 'hotel-blossom-hakata-central');
       const resolvedActiveHotelId = shouldUpgradeDefaultHotel
         ? seed.hotelsData.activeHotelId
         : parsed.hotelsData?.activeHotelId ?? seed.hotelsData.activeHotelId;
+
+      // Keep seed hotel ordering (FFFFFF HOTEL first) and refresh built-in hotel metadata, while preserving custom user hotels
+      const seedHotelIds = new Set(seed.hotelsData.hotels.map((h) => h.id));
+      const customHotels = (parsed.hotelsData?.hotels ?? []).filter(
+        (h) => !seedHotelIds.has(h.id)
+      );
+      const mergedHotels = [...seed.hotelsData.hotels, ...customHotels];
+
       const resolvedStays = (parsed.hotelsData?.stays ?? seed.hotelsData.stays).map((s) =>
         shouldUpgradeDefaultHotel &&
         s.id === 'stay-sample-1' &&
-        s.hotelId === 'hotel-blossom-hakata-central' &&
-        s.confirmationCode === 'PENDING-ADD-HOTEL'
+        (!s.confirmationCode ||
+          s.confirmationCode === 'PENDING-ADD-HOTEL' ||
+          s.confirmationCode === 'PENDING')
           ? seed.hotelsData.stays[0] ?? s
           : s
       );
+
+      // Refresh built-in external items (Yufuin no Mori alarm, eSIM tips, cashless bus) while keeping user bookings/custom items
+      const parsedExtMap = new Map((parsed.externalItems ?? []).map((e) => [e.id, e]));
+      const seedExtIds = new Set(seed.externalItems.map((e) => e.id));
+      const customExtItems = (parsed.externalItems ?? []).filter((e) => !seedExtIds.has(e.id));
+      const mergedExternalItems = isOfficialDocSyncUpgrade
+        ? [
+            ...seed.externalItems.map((se) => {
+              const ue = parsedExtMap.get(se.id);
+              if (!ue) return se;
+              const hasRealCode =
+                ue.confirmationCode &&
+                ue.confirmationCode !== 'PENDING-ADD-ESIM' &&
+                ue.confirmationCode !== 'PENDING';
+              return {
+                ...se,
+                status: ue.status === 'booked' ? 'booked' : se.status,
+                confirmationCode: hasRealCode ? ue.confirmationCode : se.confirmationCode,
+              };
+            }),
+            ...customExtItems,
+          ]
+        : parsed.externalItems ?? seed.externalItems;
+
+      // Keep all user journal entries, refreshing only the built-in welcome card on version upgrade
+      const seedWelcome = seed.journalEntries?.find((j) => j.id === 'journal-welcome');
+      const mergedJournalEntries = Array.isArray(parsed.journalEntries)
+        ? parsed.journalEntries.map((j) =>
+            isOfficialDocSyncUpgrade && j.id === 'journal-welcome' && seedWelcome
+              ? seedWelcome
+              : j
+          )
+        : seed.journalEntries ?? [];
+
+      // Refresh default sharedMemo only if it still has an unmodified older seed memo
+      const parsedMemoTrimmed = typeof parsed.sharedMemo === 'string' ? parsed.sharedMemo.trim() : '';
+      const isUntouchedOlderSeedMemo =
+        isOfficialDocSyncUpgrade &&
+        parsedMemoTrimmed.startsWith('【《The Paths to Liberty》') &&
+        (parsedMemoTrimmed.endsWith('Full Full 明太子麵包！') ||
+          parsedMemoTrimmed.endsWith('行李秤（瑄）'));
+      const resolvedSharedMemo =
+        !parsedMemoTrimmed || isUntouchedOlderSeedMemo
+          ? seed.sharedMemo ?? ''
+          : parsed.sharedMemo ?? '';
 
       const merged: AppDataset = {
         ...seed,
@@ -158,12 +224,12 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         transitLines: mergedLines,
         places: mergedPlaces,
         providers: mergeNewSeedIntoUser(parsed.providers, seed.providers),
-        externalItems: parsed.externalItems ?? seed.externalItems,
+        externalItems: mergedExternalItems,
         hotelsData: {
           ...seed.hotelsData,
           ...(parsed.hotelsData ?? {}),
           activeHotelId: resolvedActiveHotelId,
-          hotels: mergeNewSeedIntoUser(parsed.hotelsData?.hotels, seed.hotelsData.hotels),
+          hotels: mergedHotels,
           stays: resolvedStays,
         },
         // Keep user's customized itinerary on normal refreshes; refresh from Path to Liberty only when official doc version upgrades
@@ -189,12 +255,8 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         checklistState: {
           ...(parsed.checklistState ?? {}),
         },
-        journalEntries:
-          Array.isArray(parsed.journalEntries) ? parsed.journalEntries : seed.journalEntries ?? [],
-        sharedMemo:
-          typeof parsed.sharedMemo === 'string' && parsed.sharedMemo.trim()
-            ? parsed.sharedMemo
-            : seed.sharedMemo ?? '',
+        journalEntries: mergedJournalEntries,
+        sharedMemo: resolvedSharedMemo,
       };
 
       if (migratedFromLegacy || isOfficialDocSyncUpgrade) {

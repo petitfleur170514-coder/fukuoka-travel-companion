@@ -70,27 +70,42 @@ export const HotelHub: React.FC<HotelHubProps> = ({
   // New Stay Tracker Form
   const [showAddStay, setShowAddStay] = useState(false);
   const [stayHotelId, setStayHotelId] = useState(dataset.hotelsData.activeHotelId);
-  const [stayStatus, setStayStatus] = useState<'shortlist' | 'booked'>('shortlist');
-  const [stayCheckIn, setStayCheckIn] = useState('2027-04-02');
-  const [stayCheckOut, setStayCheckOut] = useState('2027-04-05');
-  const [stayGuests, setStayGuests] = useState(2);
-  const [stayRoomType, setStayRoomType] = useState('Standard Twin (20m², Non-smoking)');
-  const [stayNightlyYen, setStayNightlyYen] = useState(22000);
+  const [stayStatus, setStayStatus] = useState<'shortlist' | 'booked'>('booked');
+  const [stayCheckIn, setStayCheckIn] = useState('2027-01-28');
+  const [stayCheckOut, setStayCheckOut] = useState('2027-02-03');
+  const [stayGuests, setStayGuests] = useState(3);
+  const [stayRoomType, setStayRoomType] = useState('FFFFFF HOTEL（確認房型・3人入住）');
+  const [stayNightlyYen, setStayNightlyYen] = useState(18000);
   const [stayPlatform, setStayPlatform] = useState('booking');
-  const [stayCancelDate, setStayCancelDate] = useState('2027-03-30');
+  const [stayCancelDate, setStayCancelDate] = useState('2027-01-24');
   const [stayConfCode, setStayConfCode] = useState('');
 
   const filteredHotels = useMemo(() => {
-    return dataset.hotelsData.hotels.filter((h) => {
-      if (areaFilter !== 'all' && h.neighborhood !== areaFilter) return false;
-      if (budgetFilter !== 'all' && h.budgetTier !== budgetFilter) return false;
-      if (profileFilter !== 'all' && !h.travelerProfiles.includes(profileFilter)) return false;
-      if (selectedPerks.length > 0 && !selectedPerks.every((p) => h.perks.includes(p))) {
-        return false;
-      }
-      return true;
-    });
-  }, [dataset.hotelsData.hotels, areaFilter, budgetFilter, profileFilter, selectedPerks]);
+    return dataset.hotelsData.hotels
+      .filter((h) => {
+        if (areaFilter !== 'all' && h.neighborhood !== areaFilter) return false;
+        if (budgetFilter !== 'all' && h.budgetTier !== budgetFilter) return false;
+        if (profileFilter !== 'all' && !h.travelerProfiles.includes(profileFilter)) return false;
+        if (selectedPerks.length > 0 && !selectedPerks.every((p) => h.perks.includes(p))) {
+          return false;
+        }
+        return true;
+      })
+      .sort((a, b) =>
+        a.id === dataset.hotelsData.activeHotelId
+          ? -1
+          : b.id === dataset.hotelsData.activeHotelId
+            ? 1
+            : 0
+      );
+  }, [
+    dataset.hotelsData.hotels,
+    dataset.hotelsData.activeHotelId,
+    areaFilter,
+    budgetFilter,
+    profileFilter,
+    selectedPerks,
+  ]);
 
   const taxEstimate = useMemo(
     () =>
