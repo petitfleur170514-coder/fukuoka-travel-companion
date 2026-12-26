@@ -74,8 +74,8 @@ const PLAN_VARIANTS: PlanVariantMeta[] = [
     taglineEn: 'Re-ordered for minimal backtracking & uphill walks, with zero closed-day traps!',
     bestForZh: '少走路、省排隊、不走回頭路，一次吃逛完所有《Path to Liberty》必去名店',
     bestForEn: 'Less walking, shorter queues, smooth one-way loops & zero closed-day conflicts',
-    diffHighlightZh: 'Day 2 日田改順時針環線少繞 5–6km；Day 4 改「最西西公園→11:00 今屋→下坡大濠福岡城→天神→東長寺」省 1.5km＋免爬回頭坡；Day 5 先進 COMICO；Day 7 07:30 補 Sabataro＋11:30 海木→步 6 分武藏天神',
-    diffHighlightEn: 'Day 2 Hita clockwise loop (-5km); Day 4 West→East downhill (-1.5km, beat Imaya queue); Day 5 COMICO before 16:00; Day 7 07:30 Sabataro + 11:30 Kaiboku → 6m walk Musashi',
+    diffHighlightZh: 'Day 2 日田改順時針環線少繞 5–6km；Day 4 改「最西西公園→11:00 今屋→下坡大濠福岡城→天神→東長寺」省 1.5km＋免爬回頭坡；Day 5 先進 COMICO；Day 7 07:30 補 Sabataro＋11:00 海木開門即取→步 6 分接 11:45 武藏天神',
+    diffHighlightEn: 'Day 2 Hita clockwise loop (-5km); Day 4 West→East downhill (-1.5km, beat Imaya queue); Day 5 COMICO before 16:00; Day 7 07:30 Sabataro + 11:00 Kaiboku → 6m walk 11:45 Musashi',
   },
   {
     id: 'ptl-official',
@@ -378,8 +378,8 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
               time: '09:45',
               titleZh: '🚀【西→東下坡一直線】西公園（光雲神社＆中司孫太郎稻荷神社）',
               titleEn: '🚀 West→East Downhill: Nishi Park (Terumo & Neon Cyber Inari Shrines)',
-              noteZh: '✅ Sabataro 週日公休已移至 Day 7 週三 07:30！直接搭車到最西邊西公園，一路往東下坡走零折返（比原表「福岡城→大濠→爬回西公園→天神」省 1.5km＋免爬回頭坡！）。',
-              noteEn: '✅ Sabataro moved to Day 7 Wed! Start west at Nishi Park and walk downhill east — saves 1.5km & skips uphill backtracking!',
+              noteZh: '✅ Sabataro（Google Maps／Tabelog 目前標示週日休，舊文章寫週二休）已移至雙保險有開的 Day 7 週三 07:30！直接搭車到最西邊西公園，一路往東下坡走零折返（比原表省 1.5km＋免爬回頭坡！）。',
+              noteEn: '✅ Sabataro moved to guaranteed-open Day 7 Wed 07:30! Start west at Nishi Park and walk downhill east — saves 1.5km & skips uphill backtracking!',
               badge: '🚀 省 1.5km 下坡',
               badgeTone: 'emerald' as const,
               mapsUrl: 'https://maps.app.goo.gl/ngfY8NM7cQe1cje39',
@@ -388,9 +388,9 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
               time: '11:00',
               titleZh: '🚀 午餐：今屋漢堡（西公園本店）開門第一輪搶先吃！',
               titleEn: '🚀 Early Lunch: Imaya Hamburger Nishi Park (Right at 11:00 Opening!)',
-              noteZh: '11:00 開門立刻吃避開正午 30–40 分大排隊（週日有開！備案：ShinShin 拉麵）。',
-              noteEn: 'Eat right at 11:00 opening to skip the 30–40 min noon queue (open Sun! Backup: ShinShin).',
-              badge: '免正午排隊',
+              noteZh: '11:00 開門立刻吃避開正午大排隊。⚠️ 官網標示西公園本店為「不定休（宇宙人の気まぐれ）」，出發前務必看官方 IG！若遇公休或排太長可改去六本松分店（週二休）或 ShinShin 拉麵！',
+              noteEn: 'Eat right at 11:00 opening to beat the noon queue. ⚠️ Official site lists irregular closures — check IG that morning (backup: Ropponmatsu branch or ShinShin).',
+              badge: '⚠️ 本店不定休',
               badgeTone: 'amber' as const,
               mapsUrl: 'https://maps.app.goo.gl/EftbKgXHdjcGPzJv5',
             },
@@ -427,8 +427,8 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
                 time: '10:30',
                 titleZh: '博多舊市街（東長寺／櫛田神社）→ 全有頂棚「川端通商店街」',
                 titleEn: 'Hakata Old Town (Tochoji & Kushida) → Rain-Proof Kawabata Arcade',
-                noteZh: '⚠️ Sabataro 週日公休！雨天改早上從祇園出站逛東長寺大佛（¥50）＆櫛田神社，接著全程走 400m 有頂川端商店街完全免淋雨！',
-                noteEn: '⚠️ Sabataro closed Sun! Rainy start: Tochoji Buddha → Kushida → 400m covered Kawabata Arcade.',
+                noteZh: '⚠️ Sabataro（Google／Tabelog 標示週日休）移至 Day 7 週三！雨天早上從祇園出站逛東長寺大佛（¥50）＆櫛田神社，接著全程走 400m 有頂川端商店街免淋雨！',
+                noteEn: '⚠️ Sabataro moved to Day 7 Wed! Rainy start: Tochoji Buddha → Kushida → 400m covered Kawabata Arcade.',
                 badge: '有頂棚免淋雨',
                 badgeTone: 'indigo' as const,
                 mapsUrl: 'https://maps.app.goo.gl/pAvisCtpuWVABdn1A',
@@ -453,15 +453,15 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
           : [
               {
                 time: '08:30',
-                titleZh: '早餐：Sabataro（鯖太郎）⚠️ 經查週日固定公休！',
-                titleEn: 'Breakfast: Sabataro ⚠️ CLOSED ON SUNDAYS!',
-                noteZh: '⚠️ 實查 Google Maps ＆ Tabelog 官方資訊：Sabataro 每週日固定公休！強烈建議改約 Day 7（2/3 週三）07:30 場次（切換上方「行程優化省路程版」即可看到完整銜接！）。',
-                noteEn: '⚠️ Verified CLOSED on Sundays! Switch to Route-Optimized plan above to move Sabataro to Day 7 Wed 07:30.',
-                badge: '⚠️ 週日公休！',
+                titleZh: '早餐：Sabataro（鯖太郎）⚠️ Google／Tabelog 標示週日公休！',
+                titleEn: 'Breakfast: Sabataro ⚠️ Listed CLOSED Sundays on Google/Tabelog!',
+                noteZh: '⚠️ 實查 Google Maps ＆ Tabelog 目前標示每週日公休（早年舊文章寫週二休，實際以 TableCheck 開放日曆為準）！強烈建議改約雙保險有開的 Day 7（2/3 週三）07:30 場次！',
+                noteEn: '⚠️ Google Maps & Tabelog currently list Sundays closed (older blogs say Tue—check TableCheck!). Switch to Route-Optimized plan to book guaranteed-open Day 7 Wed 07:30.',
+                badge: '⚠️ 週日恐休！',
                 badgeTone: 'rose' as const,
                 mapsUrl: 'https://maps.app.goo.gl/mLPyAhJnvfgUrZBD8',
                 bookingUrl: 'https://www.tablecheck.com/zh-TW/shops/sabataro/reserve',
-                bookingLabelZh: 'TableCheck 預約',
+                bookingLabelZh: 'TableCheck 確認',
               },
               {
                 time: '09:45',
@@ -475,8 +475,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
                 time: '11:45',
                 titleZh: '西公園（光雲神社＆中司孫太郎稻荷神社）＋ 午餐：今屋漢堡（西公園本店）',
                 titleEn: 'Nishi Park (Terumo & Neon Inari Shrines) + Lunch: Imaya Hamburger',
-                noteZh: '參拜光雲神社＆霓虹賽博神社，吃今屋漢堡（週日有開；備案：ShinShin 拉麵）。',
-                noteEn: 'Terumo Shrine & neon cyber Inari Shrine + Imaya Hamburger (open Sun! Backup: ShinShin).',
+                noteZh: '參拜光雲神社＆霓虹賽博神社，吃今屋漢堡（⚠️ 官網標示西公園本店為不定休，出發前看官方 IG；備案：六本松店或 ShinShin 拉麵）。',
+                noteEn: 'Terumo Shrine & neon cyber Inari Shrine + Imaya Hamburger (⚠️ irregular closures per official site — check IG; backup: Ropponmatsu or ShinShin).',
+                badge: '⚠️ 本店不定休',
+                badgeTone: 'amber' as const,
                 mapsUrl: 'https://maps.app.goo.gl/EftbKgXHdjcGPzJv5',
               },
               {
@@ -649,10 +651,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       },
       {
         time: '11:00',
-        titleZh: '午餐：元祖本吉屋 沖端店（⚠️ 僅現金；隔壁若松屋 2/2 恐公休！）',
-        titleEn: 'Lunch: Ganso Motoyoshiya Okinohata (⚠️ Cash Only; Wakamatsuya likely closed 1st Tue!)',
-        noteZh: '下船走 1 分吃百年蒸籠鰻魚飯！本吉屋週一休→週二有開（⚠️ 僅收現金）。⚠️ 實查隔壁「うなぎ若松屋」定休每週三＋第 1、3 週二，2/2 正好是第 1 個週二極可能公休，請以本吉屋為主！',
-        noteEn: 'Steps from pier! Motoyoshiya is OPEN Tue (⚠️ CASH ONLY). Wakamatsuya closes 1st/3rd Tuesdays (Feb 2 = 1st Tue!).',
+        titleZh: '午餐：元祖本吉屋 沖端店（11:00–15:00 ⚠️ 僅現金；隔壁若松屋 2/2 恐休）',
+        titleEn: 'Lunch: Ganso Motoyoshiya Okinohata (11:00–15:00 ⚠️ Cash Only; Wakamatsuya likely closed 1st Tue!)',
+        noteZh: '下船走 1 分剛好 11:00 開門吃百年蒸籠鰻魚飯！本吉屋沖端店官網 11:00–15:00（L.O. 14:30，週一休→週二開，⚠️ 僅收現金）。⚠️ 實查隔壁「若松屋」官網定休每週三＋第 1、3 週二（Google Maps 漏標週二！），2/2 為第 1 個週二高機率公休，出發前請看 wakamatuya.com 月曆並以本吉屋為主！',
+        noteEn: 'Right at 11:00 opening (official 11:00–15:00 LO 14:30, closed Mon → OPEN Tue, ⚠️ CASH ONLY). Official wakamatuya.com lists 1st/3rd Tuesdays closed (Google Maps omits Tuesdays!).',
         badge: '⚠️ 僅現金／若松屋恐休',
         badgeTone: 'rose',
         mapsUrl: 'https://maps.app.goo.gl/iiVZ5gfTHnJr5udY8',
@@ -724,10 +726,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         ? [
             {
               time: '07:30',
-              titleZh: '✨ 補位早餐：Sabataro（鯖太郎・週三有開！）',
-              titleEn: '✨ Catch-Up Breakfast: Sabataro (OPEN Wed!)',
-              noteZh: '補吃 Day 4 週日公休的夢幻土鍋鯖魚早餐！預約 07:30 場次（60 分鐘）08:30 吃完搭車剛剛好接 09:00 退房寄行李＆住吉神社！',
-              noteEn: 'Catch up on Sunday-closed Sabataro! 07:30 slot finishes 08:30, right in time for check-out & Sumiyoshi Shrine!',
+              titleZh: '✨ 補位早餐：Sabataro（鯖太郎・週三雙保險有開！）',
+              titleEn: '✨ Catch-Up Breakfast: Sabataro (Guaranteed OPEN Wed!)',
+              noteZh: '避開 Day 4 週日公休爭議！不論現行（週日休）或舊資料（週二休），週三皆正常營業！預約 07:30 場次（60 分鐘）08:30 吃完搭車剛好接 09:00 退房寄行李＆住吉神社！',
+              noteEn: 'Avoids Sunday-closed conflict! 07:30 slot finishes 08:30, right in time for check-out & Sumiyoshi Shrine!',
               badge: 'TableCheck 預約',
               badgeTone: 'emerald' as const,
               mapsUrl: 'https://maps.app.goo.gl/mLPyAhJnvfgUrZBD8',
@@ -755,19 +757,19 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         mapsUrl: 'https://maps.app.goo.gl/BwnZ8eap2V1u5h9AA',
       },
       {
-        time: '11:30',
+        time: '11:00',
         titleZh: 'だしいなり 海木（渡邊通爆汁高湯豆皮壽司）',
         titleEn: 'Dashi Inari Kaiboku (Broth-Soaked Inari Sushi)',
-        noteZh: '11:30 開門（❌週日休→週三有開！），外帶限定超人氣豆皮壽司，建議事前預約！',
-        noteEn: 'Opens 11:30 (closed Sun → OPEN Wed!). Takeout specialty — pre-order recommended!',
+        noteZh: '官網 kaiboku.jp 營業 11:00–15:00（當日預約 10:00 起受理、售完即收；❌週日＆假日休→週三有開！），11:00 開門直接取餐免久候！',
+        noteEn: 'Official hours 11:00–15:00 (same-day booking from 10:00, closed Sun & holidays → OPEN Wed!). Pick up right at 11:00 opening!',
         mapsUrl: 'https://maps.app.goo.gl/o7zwn4TgWcPzfY829',
       },
       {
-        time: '12:05',
+        time: '11:45',
         titleZh: '壓軸午餐：武藏黑毛和牛（天神店／博多店）',
         titleEn: 'Finale Lunch: Musashi Kuroge Wagyu (Tenjin or Hakata)',
-        noteZh: '兩店皆週二休→週三有開！天神店離海木步行僅 6 分且支援官網預約，吃完搭地鐵回博多站血拚最順！',
-        noteEn: 'Both open Wed! Tenjin branch is 6m walk from Kaiboku & takes online booking!',
+        noteZh: '11:30 開門（兩店皆週二休→週三有開！），天神店離海木步行僅 6 分且支援官網預約，吃完搭七隈線直返博多血拚最順！',
+        noteEn: 'Opens 11:30 (both open Wed!). Tenjin branch is a 6m walk from Kaiboku & takes online booking!',
         badge: '可官網預約',
         badgeTone: 'amber',
         mapsUrl: 'https://maps.app.goo.gl/wTJZ78vbfkuHNzNC9',
@@ -993,20 +995,20 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
           <div className="font-black flex items-center gap-1.5 text-rose-800">
             <AlertCircle className="h-4 w-4 shrink-0" />
             {t(
-              '3 Verified Real-World Catches in Your Latest Sheet:',
-              '同步《Path to Liberty》實查抓出 3 個關鍵公休／冬季雷點（已於「防雷微調版」自動解掉！）：',
+              'Primary-Source Verified Catches in Your Latest Sheet:',
+              '逐店官網雙重核對後的關鍵防雷提醒（已於「行程優化省路程版」解掉！）：',
               lang
             )}
           </div>
           <ul className="list-disc pl-5 space-y-0.5 text-[11px] sm:text-xs leading-relaxed">
             <li>
-              <strong>Day 4（1/31 日）Sabataro 鯖太郎：</strong>官方每週日固定公休 → 建議改約 <strong>Day 7（2/3 三）07:30 早餐</strong>，08:30 吃完剛好接 09:00 住吉神社！
+              <strong>Day 4（1/31 日）Sabataro 鯖太郎：</strong>Google Maps 與 Tabelog 目前標示<strong>每週日公休</strong>（早年舊文章寫週二休，實際以 TableCheck 開放日為準）→ 改約 <strong>Day 7（2/3 三）07:30</strong> 雙保險必開！另<strong>今屋漢堡西公園本店</strong>官網為<strong>不定休</strong>，出發前先看 IG（備案：六本松店／ShinShin）。
             </li>
             <li>
-              <strong>Day 5（2/1 一）由布院 觀光辻馬車：</strong>每年 <strong>1/1～3/1 冬季運休</strong> → 10:15 改直接去「由布釜飯 心」抽第一輪號碼牌；另 2/1 乘車之由布院之森搶票日為 <strong>1/1（五）09:00</strong>！
+              <strong>Day 5（2/1 一）由布院 觀光辻馬車：</strong>由布院觀光協會公告每年 <strong>1/1～3/1 冬季運休</strong>（3/1 復駛）→ 10:15 改直接去「由布釜飯 心」抽第一輪號碼牌；另 2/1 乘車之由布院之森搶票日為 <strong>1/1（五）09:00</strong>！
             </li>
             <li>
-              <strong>Day 6（2/2 二）柳川 うなぎ若松屋：</strong>定休週三＋<strong>第 1、3 週二</strong>（2/2 為第 1 個週二恐休）→ 鎖定隔壁週二有開的 <strong>元祖本吉屋 沖端店（⚠️ 僅現金）</strong>！
+              <strong>Day 6（2/2 二）柳川 うなぎ若松屋：</strong>官網標示定休週三＋<strong>第 1、3 週二</strong>（⚠️ Google Maps 漏寫週二！2/2 為第 1 個週二恐休，出發前看官網月曆）→ 鎖定隔壁週二有開的 <strong>元祖本吉屋 沖端店（11:00–15:00 ⚠️ 僅現金）</strong>！
             </li>
           </ul>
         </div>

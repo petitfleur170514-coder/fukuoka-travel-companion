@@ -4882,8 +4882,8 @@
       "ja": "さばたろう（Sabataro）"
     },
     "description": {
-      "en": "From The Paths to Liberty 'Must-Eat' list! Cult-favorite Akasaka breakfast spot serving freshly cooked individual claypot rice & flame-kissed Kyushu mackerel. 100% online reservation via TableCheck (no walk-ins; closed Sundays!).",
-      "zh": "《The Paths to Liberty》吃吃必訪！福岡超夯一人一鍋現煮土鍋釜飯＋極鮮炙燒九州鯖魚早餐名店！⚠️ 採 100% TableCheck 線上預約制（不收現場候位，週日公休！）。"
+      "en": "From The Paths to Liberty 'Must-Eat' list! Cult-favorite Akasaka breakfast spot serving freshly cooked individual claypot rice & flame-kissed Kyushu mackerel. 100% online reservation via TableCheck (no walk-ins; Google Maps & Tabelog currently list Sundays closed—older blogs list Tuesdays, so verify live TableCheck dates!).",
+      "zh": "《The Paths to Liberty》吃吃必訪！福岡超夯一人一鍋現煮土鍋釜飯＋極鮮炙燒九州鯖魚早餐名店！⚠️ 採 100% TableCheck 線上預約制（不收現場候位；Google Maps／Tabelog 目前標示週日公休，早年舊文章寫週二休，實際以 TableCheck 開放日曆為準，週三最保險！）。"
     },
     "address": {
       "en": "1-5-11 Akasaka, Chuo-ku, Fukuoka 810-0042 (Abundant 89 1F)",
@@ -4899,15 +4899,15 @@
     "priceTier": "$$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Credit cards & PayPay accepted (NO IC/e-money); MUST book via TableCheck ahead! Closed Sundays.",
-      "zh": "可刷信用卡與 PayPay（不收 IC 卡）；⚠️ 必須提前上 TableCheck 預約，週日公休！"
+      "en": "Credit cards & PayPay accepted (NO IC/e-money); MUST book via TableCheck ahead! Google Maps/Tabelog list Sunday closed (check TableCheck live calendar).",
+      "zh": "可刷信用卡與 PayPay（不收 IC 卡）；⚠️ 必須提前上 TableCheck 預約，Google Maps／Tabelog 目前標示週日公休（以 TableCheck 即時開放日曆為準）。"
     },
     "openingHours": {
       "open": "07:30",
       "close": "14:30",
       "text": {
-        "en": "Breakfast 07:30/08:30/09:30 · Lunch 11:30/12:30/13:30 (Closed Sun)",
-        "zh": "早餐 07:30／08:30／09:30、午餐 11:30／12:30／13:30（週日公休）"
+        "en": "Breakfast 07:30/08:30/09:30 · Lunch 11:30/12:30/13:30 (Closed Sun per Google/Tabelog)",
+        "zh": "早餐 07:30／08:30／09:30、午餐 11:30／12:30／13:30（Google／Tabelog 標示週日公休）"
       }
     },
     "closedDays": [
@@ -5100,15 +5100,15 @@
     "priceTier": "$$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Takeout only (4 pcs ¥1,650 / 8 pcs ¥3,300). Closed Sundays & holidays; reserve ahead by phone/store visit as daily batches sell out fast!",
-      "zh": "外帶限定（4 入 ¥1,650／8 入 ¥3,300），週日＆國定假日公休！每日限量售完即打烊，建議提前預約取貨（可當下午茶或宵夜）。"
+      "en": "Takeout only (4 pcs ¥1,650 / 8 pcs ¥3,300). Closed Sundays & holidays; same-day phone reservation starts at 10:00, open 11:00–15:00 until sold out!",
+      "zh": "外帶限定（4 入 ¥1,650／8 入 ¥3,300），週日＆國定假日公休！當日預約 10:00 起受理，11:00–15:00 售完即打烊，建議提前預約取貨。"
     },
     "openingHours": {
-      "open": "11:30",
-      "close": "17:30",
+      "open": "11:00",
+      "close": "15:00",
       "text": {
-        "en": "11:30–17:30 until sold out (Closed Sun & Holidays · Reserve ahead!)",
-        "zh": "11:30–17:30 售完為止（週日＆國定假日公休・強烈建議預約！）"
+        "en": "11:00–15:00 until sold out (Same-day booking from 10:00 · Closed Sun & Holidays)",
+        "zh": "11:00–15:00 售完為止（當日預約 10:00 起受理・週日＆國定假日公休）"
       }
     },
     "closedDays": [
@@ -5125,9 +5125,9 @@
       "lng": 130.4048
     },
     "source": {
-      "providerId": "google-maps",
-      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
-      "lastVerifiedAt": "2026-12-23"
+      "providerId": "official",
+      "url": "https://kaiboku.jp/store/",
+      "lastVerifiedAt": "2026-12-26"
     },
     "externalLinks": [
       {
@@ -7323,8 +7323,8 @@
       "ja": "元祖 本吉屋 沖端店"
     },
     "description": {
-      "en": "Convenient riverside branch of 1681 Yanagawa steamed-unagi originator Ganso Motoyoshiya standing right beside the Okinohata canal-boat disembarkation pier! Tatami seating overlooking the canal. ⚠️ Closed Mondays (Open Sun Day 4!) & CASH ONLY (unlike the Main Store which takes cards!).",
-      "zh": "百年鰻魚飯名店元祖本吉屋的「沖端分店」，就在柳川遊船終點下船處旁！塌塌米座席還能欣賞運河遊船。⚠️ 每週一公休（Day 4 週日有開！）且「沖端店僅收現金」（本店才可刷卡）！"
+      "en": "Convenient riverside branch of 1681 Yanagawa steamed-unagi originator Ganso Motoyoshiya standing right beside the Okinohata canal-boat disembarkation pier! Tatami seating overlooking the canal. Official motoyoshiya.jp/access/: 11:00–15:00 (LO 14:30), closed Mondays (OPEN Tue Day 6!) & CASH ONLY (unlike the Main Store which takes cards!).",
+      "zh": "百年鰻魚飯名店元祖本吉屋的「沖端分店」，就在柳川遊船終點下船處旁！塌塌米座席還能欣賞運河遊船。官網 motoyoshiya.jp 標示：11:00–15:00（L.O. 14:30），每週一公休（Day 6 週二有開！）且「沖端店僅收現金」（本店才可刷卡）！"
     },
     "address": {
       "en": "12 Okinohatamachi, Yanagawa, Fukuoka 832-0065",
@@ -7340,15 +7340,15 @@
     "priceTier": "$$$",
     "paymentMethod": "cash-only",
     "paymentNote": {
-      "en": "⚠️ CASH ONLY at Okinohata branch (Main Store accepts cards); closed Mondays!",
-      "zh": "⚠️ 沖端店僅收日圓現金（本店才可刷卡）；每週一公休！"
+      "en": "⚠️ CASH ONLY at Okinohata branch (Main Store accepts cards); 11:00–15:00 (LO 14:30), closed Mondays!",
+      "zh": "⚠️ 沖端店僅收日圓現金（本店才可刷卡）；官網營業 11:00–15:00（L.O. 14:30），每週一公休！"
     },
     "openingHours": {
-      "open": "10:30",
-      "close": "19:00",
+      "open": "11:00",
+      "close": "15:00",
       "text": {
-        "en": "10:30–19:00 (Closed Mon)",
-        "zh": "10:30–19:00（❌每週一公休）"
+        "en": "11:00–15:00 (LO 14:30 · Closed Mon · Cash Only)",
+        "zh": "11:00–15:00（L.O. 14:30｜❌每週一公休・⚠️僅現金）"
       }
     },
     "closedDays": [
@@ -7364,8 +7364,8 @@
       "lng": 130.3999
     },
     "source": {
-      "providerId": "google-maps",
-      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "providerId": "official",
+      "url": "https://www.motoyoshiya.jp/access/",
       "lastVerifiedAt": "2026-12-26"
     },
     "externalLinks": [
@@ -7383,12 +7383,12 @@
     "id": "place-wakamatsuya-yanagawa",
     "name": {
       "en": "Unagi Wakamatsuya (1859 Yanagawa Steamed Eel — 90m from Okinohata Pier!)",
-      "zh": "うなぎ 若松屋（4.4★ 1859 百年柳川蒸籠鰻魚名店・下船走 1 分・❌週三休）",
+      "zh": "うなぎ 若松屋（4.4★ 1859 百年柳川蒸籠鰻魚名店・下船走 1 分・❌週三＆第 1、3 週二休）",
       "ja": "うなぎ料理 若松屋"
     },
     "description": {
-      "en": "Founded in 1859 just 90 meters from Motoyoshiya Okinohata at the boat landing (4.4★, 3,855 reviews)! Beloved for slightly sweeter, deeply aromatic secret eel sauce & garden views—great instant backup if Motoyoshiya's line is long (closed Wednesdays & 1st/3rd Tuesdays → OPEN Sunday Day 4!).",
-      "zh": "創立於安政年間（1859 年）的柳川兩大蒸籠鰻魚名店之一（4.4★ 3,855 則好評），就在本吉屋沖端店旁 90 公尺！秘傳醬汁焦香微甜，若本吉屋排太長可無縫改吃這家！（❌週三及每月第 1、3 週二休 → Day 4 週日有開！）"
+      "en": "Founded in 1859 just 90 meters from Motoyoshiya Okinohata at the boat landing (4.4★, 3,855 reviews)! Official wakamatuya.com lists closed days as Wednesdays & 1st/3rd Tuesdays (note: Google Maps only shows Wednesday!). Since Feb 2, 2027 (Day 6) is the 1st Tuesday, check their official Feb calendar ahead!",
+      "zh": "創立於安政年間（1859 年）的柳川兩大蒸籠鰻魚名店之一（4.4★ 3,855 則好評），就在本吉屋沖端店旁 90 公尺！⚠️ 官網 wakamatuya.com 標示定休「每週三＋第 1、3 週二」（Google Maps 漏標週二！），2027/2/2（Day 6）恰為 2 月第 1 個週二高機率公休，出發前請看官網月曆！"
     },
     "address": {
       "en": "26 Okinohatamachi, Yanagawa, Fukuoka 832-0065",
@@ -7404,15 +7404,15 @@
     "priceTier": "$$$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "11:00–14:30 / 17:00–19:45; closed Wednesdays & 1st/3rd Tuesdays (Open Sun Day 4!).",
-      "zh": "11:00–14:30／17:00–19:45，週三及第 1、3 週二公休（Day 4 週日有開！）。"
+      "en": "Official wakamatuya.com: 11:00–15:30 (last reception 14:30) / 17:00–19:45 (LO 19:00); closed Wednesdays & 1st/3rd Tuesdays (verify Feb calendar!).",
+      "zh": "官網標示 11:00–15:30（14:30 受理結束）／17:00–19:45（LO 19:00），定休每週三＋第 1、3 週二（出發前請確認官網 2 月月曆）。"
     },
     "openingHours": {
       "open": "11:00",
       "close": "19:45",
       "text": {
-        "en": "11:00–14:30 / 17:00–19:45 (Closed Wed & 1st/3rd Tue)",
-        "zh": "11:00–14:30／17:00–19:45（❌週三＆第 1、3 週二休）"
+        "en": "11:00–15:30 (14:30 last entry) / 17:00–19:45 (Closed Wed & 1st/3rd Tue)",
+        "zh": "11:00–15:30（14:30 截止）／17:00–19:45（❌週三＆第 1、3 週二休）"
       }
     },
     "closedDays": [
@@ -7428,8 +7428,8 @@
       "lng": 130.3991
     },
     "source": {
-      "providerId": "google-maps",
-      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "providerId": "official",
+      "url": "https://wakamatuya.com/access/",
       "lastVerifiedAt": "2026-12-26"
     },
     "externalLinks": [

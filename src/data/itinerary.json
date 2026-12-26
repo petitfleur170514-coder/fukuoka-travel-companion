@@ -304,8 +304,8 @@
           "durationMin": 65,
           "placeId": "place-terumo-shrine",
           "notes": {
-            "en": "⚠️ CLOSED-DAY CATCH: Official Path to Liberty doc lists 08:30 Sabataro here, but Sabataro is CLOSED ON SUNDAYS (verified on Google Maps & Tabelog)! Book Sabataro for Day 7 (Wed 07:30 AM) instead! Start west at Nishi Park: Terumo Shrine (光雲神社) & neon Nakatsukasa Magotaro Inari Shrine (中司孫太郎稻荷神社) — then walk straight to Imaya Hamburger right at 11:00 opening!",
-            "zh": "⚠️ 重大公休提醒：原表 08:30 排「Sabataro 鯖太郎」，但經查官方每週日固定公休！建議移至 Day 7（2/3 週三）07:30 場次！今天從最西邊「西公園（光雲神社＆霓虹賽博中司孫太郎稻荷神社）」順路往東下坡走零折返，11:00 剛好搶今屋漢堡第一輪免排隊！"
+            "en": "⚠️ CLOSED-DAY CATCH: Official Path to Liberty doc lists 08:30 Sabataro here, and Google Maps & Tabelog currently list Sabataro CLOSED ON SUNDAYS (older blogs say Tuesdays—confirm on TableCheck; Day 7 Wed 07:30 is open under both rules!). Start west at Nishi Park: Terumo Shrine (光雲神社) & neon Nakatsukasa Magotaro Inari Shrine (中司孫太郎稻荷神社) — then walk straight to Imaya Hamburger right at 11:00 opening!",
+            "zh": "⚠️ 公休實查提醒：原表 08:30 排「Sabataro 鯖太郎」，Google Maps 與 Tabelog 目前標示「每週日公休」（舊文章寫週二休，實際以 TableCheck 開放日為準；移至 Day 7 週三 07:30 雙保險有開！）。今天直接從最西邊「西公園（光雲神社＆霓虹賽博稻荷神社）」往東下坡走零折返！"
           }
         },
         {
@@ -316,8 +316,8 @@
           "durationMin": 55,
           "placeId": "place-imaya-hamburger-nishikoen",
           "notes": {
-            "en": "11:00 Early Lunch right at opening: Imaya Hamburger Nishi Park (今屋漢堡 西公園本店, OPEN Sun! Beat the noon queue — backup: ShinShin Ramen!).",
-            "zh": "11:00 開門搶先吃 50 年老牌「今屋漢堡（西公園本店）」（週日有開！避開正午大排隊；備案吃「ShinShin 拉麵」）。"
+            "en": "11:00 Early Lunch right at opening: Imaya Hamburger Nishi Park (⚠️ Official site lists irregular closures 'owner's whim' — check IG that morning! Backups: Ropponmatsu branch or ShinShin Ramen).",
+            "zh": "11:00 開門搶先吃 50 年老牌「今屋漢堡（西公園本店）」（⚠️ 官網標示「不定休／宇宙人の気まぐれ」，出發前先看 IG；遇公休或排太長可改去六本松分店或吃 ShinShin 拉麵！）。"
           }
         },
         {
@@ -511,8 +511,8 @@
           "durationMin": 75,
           "placeId": "place-motoyoshiya-okinohata",
           "notes": {
-            "en": "11:00 Lunch right by pier: Ganso Motoyoshiya Okinohata (元祖本吉屋 沖端店, closed Mon → OPEN Tue! ⚠️ CASH ONLY!). ⚠️ CLOSED-DAY CATCH: Neighboring Unagi Wakamatsuya closes Wed AND 1st/3rd Tuesdays — Feb 2, 2027 is the 1st Tuesday, so Wakamatsuya is likely CLOSED! Plan on Motoyoshiya Okinohata & bring JPY cash!",
-            "zh": "11:00 下船吃蒸籠鰻魚飯：「元祖本吉屋 沖端店」（❌週一休→週二有開！⚠️僅收現金）。⚠️ 公休實查提醒：隔壁「若松屋」定休週三＋第 1、3 週二，2/2 正好是 2 月第 1 個週二極可能公休，當天請以本吉屋為主並備足現金！"
+            "en": "11:00 Lunch right by pier: Ganso Motoyoshiya Okinohata (元祖本吉屋 沖端店, official 11:00–15:00 LO 14:30, closed Mon → OPEN Tue! ⚠️ CASH ONLY!). ⚠️ CLOSED-DAY CATCH: Official wakamatuya.com lists Unagi Wakamatsuya closed Wed AND 1st/3rd Tuesdays (note: Google Maps omits Tuesdays!) — Feb 2, 2027 is the 1st Tuesday, so check Wakamatsuya's Feb calendar or plan on Motoyoshiya Okinohata with JPY cash!",
+            "zh": "11:00 下船吃蒸籠鰻魚飯：「元祖本吉屋 沖端店」（官網 11:00–15:00 L.O. 14:30，❌週一休→週二有開！⚠️沖端店僅收現金）。⚠️ 實查提醒：隔壁「若松屋」官網定休每週三＋第 1、3 週二（Google Maps 漏寫週二！），2/2 為 2 月第 1 個週二高機率公休，建議出發前看 wakamatuya.com 2 月月曆，並優先鎖定本吉屋備足現金！"
           }
         },
         {
@@ -583,8 +583,8 @@
           "durationMin": 45,
           "placeId": "place-sumiyoshi-shrine",
           "notes": {
-            "en": "Check out of FFFFFF HOTEL (cutoff 10:00) & drop bags at Hakata Chikushi Exit lockers (or 2F top-of-stairs LEFT Manned Cloakroom ¥1,000/pc till 20:00!). 09:00 Sumiyoshi Shrine (10m walk from hotel!). ✨ TIP: To catch Sabataro (closed Sun on Day 4), book Sabataro 07:30 AM slot today (Wed OPEN!) right before 09:00 Sumiyoshi Shrine!",
-            "zh": "FFFFFF HOTEL 退房（10:00 前），行李放博多站筑紫口置物櫃（滿櫃上筑紫口樓梯 2F 左手邊人工寄放 ¥1,000/件至 20:00）！09:00 參拜「住吉神社」。✨ 神補位推薦：想補吃 Day 4 週日公休的「Sabataro 鯖太郎」，今天（週三有開！）訂 07:30 場次 08:30 吃完剛好接 09:00 住吉神社！"
+            "en": "Check out of FFFFFF HOTEL (cutoff 10:00) & drop bags at Hakata Chikushi Exit lockers (or 2F top-of-stairs LEFT Manned Cloakroom ¥1,000/pc till 20:00!). 09:00 Sumiyoshi Shrine (10m walk from hotel!). ✨ TIP: To catch Sabataro (Google/Tabelog list Sunday closed), book Sabataro 07:30 AM slot today (Wed OPEN!) right before 09:00 Sumiyoshi Shrine!",
+            "zh": "FFFFFF HOTEL 退房（10:00 前），行李放博多站筑紫口置物櫃（滿櫃上筑紫口樓梯 2F 左手邊人工寄放 ¥1,000/件至 20:00）！09:00 參拜「住吉神社」。✨ 補位神招：想避開 Day 4 週日休爭議，訂今天（2/3 週三雙保險有開！）07:30 Sabataro 場次，08:30 吃完剛好接 09:00 住吉神社！"
           }
         },
         {
@@ -603,25 +603,25 @@
           "id": "it-d7-kaiboku",
           "kind": "place",
           "slot": "morning",
-          "startTime": "11:30",
-          "durationMin": 20,
+          "startTime": "11:00",
+          "durationMin": 25,
           "locked": true,
           "placeId": "place-kaiboku-inari",
           "notes": {
-            "en": "11:30 Dashi Inari Kaiboku (だしいなり 海木 — Watanabe-dori, opens 11:30, closed Sun → OPEN Wed!) — juicy broth-soaked inari sushi takeout (reserve ahead!).",
-            "zh": "11:30 買「だしいなり 海木 豆皮壽司」（渡邊通本店 11:30 開門，❌週日休→週三有開！爆汁高湯豆皮壽司外帶，建議先預約！）。"
+            "en": "11:00 Dashi Inari Kaiboku (だしいなり 海木 — Watanabe-dori, official kaiboku.jp/store/ hours 11:00–15:00, same-day booking from 10:00, closed Sun & holidays → OPEN Wed!) — juicy broth-soaked inari sushi takeout!",
+            "zh": "11:00 準點買「だしいなり 海木 豆皮壽司」（渡邊通本店官網 11:00–15:00，當日預約 10:00 起受理、售完即收，❌週日＆假日休→週三有開！）。"
           }
         },
         {
           "id": "it-d7-musashi",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "12:05",
+          "startTime": "11:45",
           "durationMin": 75,
           "placeId": "place-musashi-tenjin",
           "notes": {
-            "en": "12:00 Finale Lunch: Musashi Kuroge Wagyu Gyu Mabushi (武藏黑毛和牛 — Tenjin branch is a 6 min walk from Kaiboku & takes online booking at tenjintanyamusashi.owst.jp, OR take subway back to Hakata Main Store; both closed Tue → OPEN Wed!).",
-            "zh": "12:00 壓軸午餐：「武藏黑毛和牛 博多牛まぶし 武蔵」（天神店距海木步行 6 分、支援官網預約 tenjintanyamusashi.owst.jp，或回博多筑紫口本店；兩店皆週二休→週三有開！）。"
+            "en": "11:45 Finale Lunch: Musashi Kuroge Wagyu Gyu Mabushi (opens 11:30–15:00 LO 14:30; Tenjin branch is a 6 min walk from Kaiboku & takes online booking at tenjintanyamusashi.owst.jp, OR take subway back to Hakata Main Store; both closed Tue → OPEN Wed!).",
+            "zh": "11:45 壓軸午餐：「武藏黑毛和牛 博多牛まぶし 武蔵」（11:30–15:00 L.O. 14:30；天神店距海木步行 6 分、支援官網預約 tenjintanyamusashi.owst.jp，或回博多筑紫口本店；兩店皆週二休→週三有開！）。"
           }
         },
         {
