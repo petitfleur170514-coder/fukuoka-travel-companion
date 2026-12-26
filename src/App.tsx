@@ -66,7 +66,7 @@ type TabId =
 
 const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>; en: string; zh: string }[] = [
   { id: 'itinerary', icon: Calendar, en: 'Itinerary', zh: '行程規劃' },
-  { id: 'sasha', icon: Utensils, en: 'Sasha Doc', zh: '行程莎夏版' },
+  { id: 'sasha', icon: Utensils, en: 'Sasha Eats', zh: '莎夏吃吃行程' },
   { id: 'flights', icon: Plane, en: 'Flights', zh: '航班退稅' },
   { id: 'transit', icon: Train, en: 'Smart Transit', zh: '智能交通' },
   { id: 'hotels', icon: Building2, en: 'Hotels', zh: '飯店訂房' },
@@ -833,7 +833,7 @@ export default function App() {
                         ? 'Sasha'
                         : en.split(' ')[0]
                     : isSasha
-                      ? '莎夏版'
+                      ? '莎夏吃吃'
                       : zh.slice(0, 2)}
                 </span>
               </button>

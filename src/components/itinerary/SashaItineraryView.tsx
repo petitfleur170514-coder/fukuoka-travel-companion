@@ -757,7 +757,7 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
 
 function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): string {
   const lines: string[] = [
-    `《The Paths to Liberty》福岡・日田 7 天 6 夜 — 行程莎夏版（${variant.nameZh}）`,
+    `《The Paths to Liberty》福岡・日田 7 天 6 夜 — 莎夏吃吃行程（${variant.nameZh}）`,
     `📅 2027/1/28（四）– 2/3（三）｜🏨 FFFFFF HOTEL（博多站南 2-13-1，入住 16:00–22:00／退房 10:00）`,
     `🗺️ Google Maps 97 地標清單：${GROUP_GOOGLE_MAPS_LIST_URL}`,
     '',
@@ -839,12 +839,12 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-100/90 border border-amber-300 px-3 py-0.5 text-[11px] font-extrabold text-amber-900 tracking-wide">
               <Utensils className="h-3.5 w-3.5" />
-              {t('SASHA EDITION · SYNCED WITH PATH TO LIBERTY', '行程莎夏版 · 同步最新版《Path to Liberty》精簡手冊', lang)}
+              {t('SASHA EATS · SYNCED WITH PATH TO LIBERTY', '🥔 莎夏吃吃行程 · 同步最新版《Path to Liberty》精簡手冊', lang)}
             </div>
             <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-stone-900">
               {t(
-                'The Paths to Liberty — Fukuoka & Hita',
-                '《The Paths to Liberty》福岡・日田 7 天 6 夜精華版',
+                'Sasha Eats — The Paths to Liberty',
+                '《莎夏吃吃行程》福岡・日田 7 天 6 夜精華版',
                 lang
               )}
             </h2>

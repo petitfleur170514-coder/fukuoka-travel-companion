@@ -43,7 +43,7 @@ export function getSeedDataset(): AppDataset {
         author: '朝聖三人組',
         title: '2027 福岡・日田《The Paths to Liberty》行前與心得板',
         content:
-          '已 100% 同步最新《The Paths to Liberty》官方表單行程（Day 1 地雞屋大和、Day 2 日田＋換山陽新幹線票＋橫政烤牛舌、Day 3 山陽新幹線小倉門司港唐戶、Day 4 福岡市區大濠西公園＆椒房庵、Day 5 2/1 由布院＆前田屋牛腸鍋、Day 6 2/2 柳川太宰府＆屋台、Day 7 住吉＋Full Full＋海木＋武藏＋Lopia），並加上 3 大實查公休避雷提醒與「行程莎夏版」！\n本機修改會自動保存不會消失；要分享給旅伴請點右上角「同步旅伴」複製連結貼到 LINE！',
+          '已 100% 同步最新《The Paths to Liberty》官方表單行程（Day 1 地雞屋大和、Day 2 日田＋換山陽新幹線票＋橫政烤牛舌、Day 3 山陽新幹線小倉門司港唐戶、Day 4 福岡市區大濠西公園＆椒房庵、Day 5 2/1 由布院＆前田屋牛腸鍋、Day 6 2/2 柳川太宰府＆屋台、Day 7 住吉＋Full Full＋海木＋武藏＋Lopia），並加上 3 大實查公休避雷提醒與「莎夏吃吃行程」！\n本機修改會自動保存不會消失；要分享給旅伴請點右上角「同步旅伴」複製連結貼到 LINE！',
         rating: 5,
         createdAt: '2026-12-26T16:35:00.000Z',
         updatedAt: '2026-12-26T16:35:00.000Z',
