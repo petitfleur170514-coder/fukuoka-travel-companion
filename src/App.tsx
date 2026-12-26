@@ -14,6 +14,7 @@ import {
   NotebookPen,
   RefreshCw,
   Check,
+  Utensils,
 } from 'lucide-react';
 import type {
   AppDataset,
@@ -39,6 +40,7 @@ import { TransitHub } from './components/transit/TransitHub';
 import { HotelHub } from './components/hotels/HotelHub';
 import { PlacesDirectory } from './components/places/PlacesDirectory';
 import { ItineraryOrganizer } from './components/itinerary/ItineraryOrganizer';
+import { SashaItineraryView } from './components/itinerary/SashaItineraryView';
 import { ExternalHub } from './components/external/ExternalHub';
 import { QuickCaptureDrawer } from './components/external/QuickCaptureDrawer';
 import { DataManager } from './components/data-manager/DataManager';
@@ -51,6 +53,7 @@ import { PrintSnapshotView } from './components/common/PrintSnapshotView';
 
 type TabId =
   | 'itinerary'
+  | 'sasha'
   | 'flights'
   | 'transit'
   | 'hotels'
@@ -63,6 +66,7 @@ type TabId =
 
 const NAV_ITEMS: { id: TabId; icon: React.ComponentType<{ className?: string }>; en: string; zh: string }[] = [
   { id: 'itinerary', icon: Calendar, en: 'Itinerary', zh: '行程規劃' },
+  { id: 'sasha', icon: Utensils, en: 'Sasha Doc', zh: '行程莎夏版' },
   { id: 'flights', icon: Plane, en: 'Flights', zh: '航班退稅' },
   { id: 'transit', icon: Train, en: 'Smart Transit', zh: '智能交通' },
   { id: 'hotels', icon: Building2, en: 'Hotels', zh: '飯店訂房' },
@@ -581,6 +585,7 @@ export default function App() {
             {NAV_ITEMS.map(({ id, icon: Icon, en, zh }) => {
               const active = activeTab === id;
               const isAot = id === 'pilgrimage';
+              const isSasha = id === 'sasha';
               return (
                 <button
                   key={id}
@@ -589,10 +594,14 @@ export default function App() {
                     active
                       ? isAot
                         ? 'border-emerald-700 text-emerald-950 bg-emerald-50/70'
-                        : 'border-orange-600 text-slate-950 bg-white'
+                        : isSasha
+                          ? 'border-amber-600 text-amber-950 bg-amber-50/80'
+                          : 'border-orange-600 text-slate-950 bg-white'
                       : isAot
                         ? 'border-transparent text-emerald-800 hover:text-emerald-950 hover:bg-emerald-50/50'
-                        : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-white/60'
+                        : isSasha
+                          ? 'border-transparent text-amber-800 hover:text-amber-950 hover:bg-amber-50/60'
+                          : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-white/60'
                   }`}
                 >
                   <Icon
@@ -600,10 +609,14 @@ export default function App() {
                       active
                         ? isAot
                           ? 'text-emerald-700'
-                          : 'text-orange-600'
+                          : isSasha
+                            ? 'text-amber-700'
+                            : 'text-orange-600'
                         : isAot
                           ? 'text-emerald-600'
-                          : 'text-slate-400'
+                          : isSasha
+                            ? 'text-amber-600'
+                            : 'text-slate-400'
                     }`}
                   />
                   <span>{t(en, zh, lang)}</span>
@@ -685,6 +698,14 @@ export default function App() {
             onAddJournalEntry={handleAddJournalEntry}
             onOpenJournalTab={() => setActiveTab('journal')}
             navigationIntent={itineraryIntent}
+          />
+        )}
+        {activeTab === 'sasha' && (
+          <SashaItineraryView
+            dataset={dataset}
+            lang={lang}
+            onNavigateToItinerary={navigateToItinerary}
+            onOpenPrintView={() => setPrintOpen(true)}
           />
         )}
         {activeTab === 'flights' && (
@@ -784,6 +805,7 @@ export default function App() {
           {NAV_ITEMS.map(({ id, icon: Icon, en, zh }) => {
             const active = activeTab === id;
             const isAot = id === 'pilgrimage';
+            const isSasha = id === 'sasha';
             return (
               <button
                 key={id}
@@ -792,15 +814,27 @@ export default function App() {
                   active
                     ? isAot
                       ? 'text-emerald-700'
-                      : 'text-orange-600'
+                      : isSasha
+                        ? 'text-amber-700'
+                        : 'text-orange-600'
                     : isAot
                       ? 'text-emerald-700/80'
-                      : 'text-slate-500'
+                      : isSasha
+                        ? 'text-amber-700/80'
+                        : 'text-slate-500'
                 }`}
               >
                 <Icon className="h-4 w-4 mb-0.5" />
                 <span className="truncate max-w-full px-0.5">
-                  {lang === 'en' ? (isAot ? 'AoT' : en.split(' ')[0]) : zh.slice(0, 2)}
+                  {lang === 'en'
+                    ? isAot
+                      ? 'AoT'
+                      : isSasha
+                        ? 'Sasha'
+                        : en.split(' ')[0]
+                    : isSasha
+                      ? '莎夏版'
+                      : zh.slice(0, 2)}
                 </span>
               </button>
             );

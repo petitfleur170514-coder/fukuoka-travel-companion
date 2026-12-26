@@ -697,37 +697,38 @@
   {
     "id": "place-maedaya-motsunabe",
     "name": {
-      "en": "Hakata Motsunabe Maedaya (BTS & Local Favorite Miso Hotpot)",
-      "zh": "博多牛腸鍋 前田屋（總本店／博多店 — 網友評選必吃味噌牛腸鍋）",
-      "ja": "博多もつ鍋 前田屋 総本店・博多店"
+      "en": "Hakata Motsunabe Maedaya Sohonten (4.7★ Flagship — 8 Min from FFFFFF HOTEL!)",
+      "zh": "博多牛腸鍋 前田屋 總本店（4.7★ 博多站東・離 FFFFFF HOTEL 僅走 8 分！）",
+      "ja": "博多もつ鍋 前田屋 総本店"
     },
     "description": {
-      "en": "Acclaimed miso motsunabe loved by celebrities and locals alike—ultra-clean plump beef offal with zero gaminess, rich garlic-miso soup, and fresh Hakata sesame mackerel (goma-saba).",
-      "zh": "連名人都朝聖的超高分牛腸鍋！牛腸處理得乾淨 Q 彈完全無腥味，大推濃郁味噌湯底配胡麻鯖魚，最後加拉麵或煮雜炊必點（建議提前預約）。"
+      "en": "On our Google Maps list (4.7★, 2,465 reviews)! Acclaimed garlic-miso motsunabe right on the Hakata Chikushi side (6 min from Chikushi Exit, ~8 min walk from FFFFFF HOTEL!). Open daily until 24:00 (LO 23:00, no regular closed day) — ideal for Day 6 after Yufuin no Mori returns at 19:28, or Day 1/Day 4 dinner!",
+      "zh": "我們 Google Maps 清單必吃名店（4.7★ 2,465 則評論）！總本店就在博多站筑紫口側（走 6 分，離 FFFFFF HOTEL 步行僅約 8 分鐘！），招牌濃郁味噌和牛牛腸鍋零腥味＋胡麻鯖魚，每日營業至 24:00（L.O. 23:00、無公休），Day 6 搭由布院之森 19:28 回到博多站直接走去吃最順路（務必提前官網預約）！"
     },
     "address": {
-      "en": "2-9-20 Hakataeki Higashi, Hakata-ku, Fukuoka",
-      "zh": "福岡市博多區博多站東 2-9-20（另有中洲／大名店）",
-      "ja": "〒812-0013 福岡県福岡市博多区博多駅東2-9-20 博多もつ鍋前田屋"
+      "en": "2-9-20 Hakataeki Higashi, Hakata-ku, Fukuoka 812-0013",
+      "zh": "福岡市博多區博多站東 2-9-20（筑紫口走 6 分／離飯店 8 分）",
+      "ja": "〒812-0013 福岡県福岡市博多区博多駅東2-9-20"
     },
     "category": "food",
     "neighborhood": "hakata",
     "nearestStationId": "st-hakata",
-    "recommendedExit": "Chikushi Exit",
+    "recommendedExit": "Chikushi Exit (步行 6 分)",
     "walkMinutes": 6,
     "estimatedDurationMin": 90,
     "priceTier": "$$",
     "openingHours": {
-      "open": "11:00",
-      "close": "23:00",
+      "open": "17:00",
+      "close": "23:59",
       "text": {
-        "en": "11:00–14:30 / 17:00–23:00 (Reserve online)",
-        "zh": "11:00–14:30 / 17:00–23:00（建議線上預約）"
+        "en": "17:00–24:00 (LO 23:00 · Sat/Sun lunch 11:00–14:30 · Open daily)",
+        "zh": "17:00–24:00（L.O. 23:00・六日加開午餐 11:00–14:30・無公休）"
       }
     },
     "closedDays": [],
     "reservationRequired": true,
     "tags": [
+      "group-wishlist",
       "local-food",
       "rainy-day"
     ],
@@ -736,16 +737,34 @@
       "lng": 130.4264
     },
     "source": {
-      "providerId": "chictrip",
-      "lastVerifiedAt": "2026-12-20"
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
     },
     "isSample": false,
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Major Credit Cards & Cash accepted (some e-wallets unsupported)",
-      "zh": "可刷主流信用卡與現金（部分電子錢包不支援）"
+      "en": "Major Credit Cards, QUICPay, Apple Pay, PayPay & Cash accepted (dinner otoshi ¥429).",
+      "zh": "可刷主流信用卡、Apple Pay、PayPay 與現金（晚餐收お通し ¥429，務必先預約）。"
     },
-    "externalLinks": []
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://maedayasouhonten.owst.jp/",
+        "label": {
+          "en": "Official Online Booking",
+          "zh": "前田屋總本店官網預約"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hakatamotsunabemaedaya+Sohonten",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
   },
   {
     "id": "place-amam-dacotan",
@@ -6846,6 +6865,815 @@
       {
         "providerId": "google-maps",
         "url": "https://www.google.com/maps/search/?api=1&query=Mamedamachi+Shopping+Street+Hita",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-musashi-tenjin",
+    "name": {
+      "en": "Musashi Kuroge Wagyu Hakata Gyu Mabushi — Tenjin Branch",
+      "zh": "黒毛和牛 博多牛まぶし 武蔵 天神店（天神南站 3 分・可網路預約・❌週二休）",
+      "ja": "黒毛和牛 博多牛まぶし 武蔵 天神店"
+    },
+    "description": {
+      "en": "Tenjin branch of Fukuoka's famed Kuroge Wagyu steak-rice 3-ways (steps from Tenjin-Minami, Daimaru Buly & Kaiboku!). Supports online reservation via official site / Hot Pepper! ⚠️ Closed Tuesdays (Open Mon Day 5 & Wed Day 7!).",
+      "zh": "我們 Google Maps 清單新增！武藏黑毛和牛天神分店（天神南站步行 3 分，緊鄰大丸 Buly 與海木！），招牌黑毛和牛牛排三吃＆厚切牛舌且支援線上預約！⚠️ 每週二公休（Day 5 週一／Day 7 週三皆有開）。"
+    },
+    "address": {
+      "en": "5-24-30 Watanabedori B1F, Chuo-ku, Fukuoka 810-0004",
+      "zh": "福岡市中央區渡邊通 5-24-30 東カン福岡第一ビル B1F（天神南站步行 3 分）",
+      "ja": "〒810-0004 福岡県福岡市中央区渡辺通5-24-30 東カン福岡第一ビル B1F"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin-minami",
+    "recommendedExit": "Tenjin-Minami Exit 6 (步行 3 分)",
+    "walkMinutes": 3,
+    "estimatedDurationMin": 70,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Lunch 11:30–15:00 (LO 14:30) / Dinner 17:30–21:00; closed Tuesdays. Online booking supported!",
+      "zh": "午餐 11:30–15:00（L.O. 14:30）／晚餐 17:30–21:00，週二休，支援線上預約！"
+    },
+    "openingHours": {
+      "open": "11:30",
+      "close": "21:00",
+      "text": {
+        "en": "11:30–15:00 (LO 14:30) / 17:30–21:00 · Closed Tue",
+        "zh": "11:30–15:00／17:30–21:00（❌每週二公休）"
+      }
+    },
+    "closedDays": [
+      2
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.5880,
+      "lng": 130.4027
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://tenjintanyamusashi.owst.jp/",
+        "label": {
+          "en": "Official Online Booking",
+          "zh": "天神店官網預約"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E7%89%9B%E3%81%BE%E3%81%B6%E3%81%97+%E6%AD%A6%E8%94%B5+%E5%A4%A9%E7%A5%9E%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-sumiyoshi-shrine",
+    "name": {
+      "en": "Sumiyoshi Shrine (Chikuzen Ichinomiya — 10 Min Walk from FFFFFF HOTEL!)",
+      "zh": "筑前國一之宮 住吉神社（4.4★ 日本三大住吉・離 FFFFFF HOTEL 步行 10 分！）",
+      "ja": "筑前國一之宮 住吉神社"
+    },
+    "description": {
+      "en": "One of Japan's three great Sumiyoshi Shrines (over 1,800 years old) set in a serene cedar grove just a 10-minute flat walk from both FFFFFF HOTEL and Hakata Station! Famous for its historic Sumiyoshi-zukuri main hall, sumo-wrestler bronze statue (touch its hand for strength/luck) & quiet morning stroll.",
+      "zh": "日本三大住吉神社之一，擁有 1,800 年以上歷史的靜謐森系神社，從 FFFFFF HOTEL 或博多站平路步行約 10 分鐘即達！境內必摸「古代力士像」祈求力量與好運，非常適合 Day 5 或 Day 7 早晨順遊。"
+    },
+    "address": {
+      "en": "3-1-51 Sumiyoshi, Hakata-ku, Fukuoka 812-0018",
+      "zh": "福岡市博多區住吉 3-1-51（離 FFFFFF HOTEL／博多站步行約 10 分）",
+      "ja": "〒812-0018 福岡県福岡市博多区住吉3-1-51"
+    },
+    "category": "landmark",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "Hakata Exit / Walk from FFFFFF HOTEL (~10 min)",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "Grounds open early (~06:00–17:00) · Office/Amulets 09:00–17:00",
+        "zh": "境內清晨開放・社務所／御守 09:00–17:00（免費參拜）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5860,
+      "lng": 130.4136
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Sumiyoshi+Shrine+Hakata+Fukuoka",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kamado-shrine",
+    "name": {
+      "en": "Homangu Kamado Shrine (Dazaifu Matchmaking & Demon Slayer Sacred Shrine)",
+      "zh": "寶滿宮 竈門神社（4.4★ 太宰府結緣名社＆鬼滅之刃聖地・超美設計御守所）",
+      "ja": "宝満宮 竈門神社"
+    },
+    "description": {
+      "en": "Mountain-foot matchmaking shrine behind Dazaifu Tenmangu famed for its minimalist glass-and-marble amulet pavilion designed by Wonderwall (Masamichi Katayama) and its connection to 'Demon Slayer' (Kamado Tanjiro)! Reach from Dazaifu Station in 10 min via ¥100 Mahoroba-go community bus or 5 min taxi (~¥900 split 3 ways!).",
+      "zh": "太宰府超人氣結緣神社兼《鬼滅之刃》朝聖聖地！由名建築師片山正通打造的現代感透明御守授與所絕美必拍。從西鐵太宰府站前搭 ¥100 社區巴士「まほろば号」（約 10 分），或三人共乘計程車 5 分鐘（車資平分每人約 ¥300）最省時！"
+    },
+    "address": {
+      "en": "883 Uchiyama, Dazaifu, Fukuoka 818-0115",
+      "zh": "福岡縣太宰府市內山 883（太宰府站搭 ¥100 巴士 10 分／計程車 5 分）",
+      "ja": "〒818-0115 福岡県太宰府市内山883"
+    },
+    "category": "landmark",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Dazaifu Station → ¥100 Mahoroba-go Bus (10m) or Taxi (5m)",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 50,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "paymentNote": {
+      "en": "Free shrine entry; Mahoroba-go community bus is ¥100 cash/IC (runs ~every 30 min) or 3-person taxi ~5 min.",
+      "zh": "免費參拜；社區巴士まほろば号每趟 ¥100（約 30 分一班），3 人搭計程車更省候車時間！"
+    },
+    "openingHours": {
+      "open": "08:30",
+      "close": "18:00",
+      "text": {
+        "en": "08:30–18:00 daily (Free entry)",
+        "zh": "每日 08:30–18:00（免費參拜）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5295,
+      "lng": 130.5484
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kamado+Shrine+Dazaifu",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-ichiran-dazaifu",
+    "name": {
+      "en": "Ichiran Dazaifu Sando (Exclusive Pentagonal 'Gokaku' Pass-Exam Ramen!)",
+      "zh": "一蘭 太宰府參道店（4.3★ 全球唯一五角形「合格拉麵」碗＆59cm 合格麵！）",
+      "ja": "一蘭 太宰府参道店（合格ラーメン）"
+    },
+    "description": {
+      "en": "The ONLY Ichiran shop in the world serving 'Gokaku (Exam-Pass) Ramen' in lucky pentagonal bowls with extra-long 59cm ('go-kaku') noodles and 'Kettei' good-luck cheers! Right next to Nishitetsu Dazaifu Station (1 min walk).",
+      "zh": "全世界僅此一家的一蘭限定店！以象徵合格的「五角形（Go-kaku）拉麵碗」盛裝 59 公分超長「合格麵」，就在西鐵太宰府站旁步行 1 分鐘！"
+    },
+    "address": {
+      "en": "2-6-2 Saifu, Dazaifu, Fukuoka 818-0117",
+      "zh": "福岡縣太宰府市宰府 2-6-2（西鐵太宰府站步行 1 分）",
+      "ja": "〒818-0117 福岡県太宰府市宰府2-6-2"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Nishitetsu Dazaifu Station (出站步行 1 分)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 35,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Open daily 09:00–19:00 (LO 18:45); ticket machine accepts cash & IC/cards (16 solo booths).",
+      "zh": "每日 09:00–19:00（L.O. 18:45）；僅 16 個味集中座位，尖峰時段小排。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "19:00",
+      "text": {
+        "en": "09:00–19:00 daily (LO 18:45)",
+        "zh": "每日 09:00–19:00（L.O. 18:45）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.5191,
+      "lng": 130.5312
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ichiran+Dazaifu+Sando",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-fukutaro-dazaifu",
+    "name": {
+      "en": "Fukutaro Dazaifu (Warm Mentai Yaki-Onigiri & Menbei Crackers)",
+      "zh": "福太郎 太宰府店（4.0★ 表參道必吃現烤明太子烤飯糰＆名產 MENBEI 仙貝）",
+      "ja": "福太郎 太宰府店"
+    },
+    "description": {
+      "en": "Famous Hakata Menbei cracker maker's Dazaifu Omotesando shop—must-try piping-hot 'Mentai Yaki-Onigiri' (grilled rice ball topped with spicy mentaiko & shiso/cheese) right along the shrine approach!",
+      "zh": "博多明太子仙貝 MENBEI 名店福太郎的太宰府分店！表參道散步必吃現烤熱騰騰「明太子烤飯糰（めんたい焼きおにぎり）」，還能加起司或紫蘇，順便買限定口味仙貝伴手禮！"
+    },
+    "address": {
+      "en": "1-14-28 Saifu, Dazaifu, Fukuoka 818-0117",
+      "zh": "福岡縣太宰府市宰府 1-14-28（太宰府站步行 2 分）",
+      "ja": "〒818-0117 福岡県太宰府市宰府1-14-28"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Nishitetsu Dazaifu Station (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 daily (Closed Dec 31)",
+        "zh": "每日 09:00–17:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.5186,
+      "lng": 130.5311
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Fukutaro+Dazaifu",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-yamaya-base-dazaifu",
+    "name": {
+      "en": "YAMAYA BASE DAZAIFU (Warm Mentaiko France Baguette on Omotesando)",
+      "zh": "YAMAYA BASE DAZAIFU（4.4★ 太宰府表參道現烤明太子法國麵包專賣）",
+      "ja": "YAMAYA BASE DAZAIFU"
+    },
+    "description": {
+      "en": "Trendy Omotesando bakery stand by renowned mentaiko house Yamaya—serving freshly baked crispy Mentaiko France baguettes and seasonal Amaou strawberry treats right on the walk to Dazaifu Tenmangu!",
+      "zh": "明太子名門 Yamaya 在太宰府表參道打造的超人氣烘焙小店！現烤酥香爆漿「明太子法國麵包」外帶邊走邊吃超邪惡，也有甘王草莓甜點飲品。"
+    },
+    "address": {
+      "en": "3-1-1 Saifu, Dazaifu, Fukuoka 818-0117",
+      "zh": "福岡縣太宰府市宰府 3-1-1（太宰府表參道沿線）",
+      "ja": "〒818-0117 福岡県太宰府市宰府3-1-1"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Nishitetsu Dazaifu Station (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "openingHours": {
+      "open": "09:30",
+      "close": "17:30",
+      "text": {
+        "en": "09:30–17:30 daily",
+        "zh": "每日 09:30–17:30（無公休）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.5193,
+      "lng": 130.5317
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=YAMAYA+BASE+DAZAIFU",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-tenzan-dazaifu",
+    "name": {
+      "en": "Tenzan Dazaifu Main Store (Winter Peak Amaou Strawberry Daifuku & Monaka!)",
+      "zh": "太宰府參道 天山 本店（4.4★ 冬季必吃！爆汁甘王草莓大福＆鬼瓦最中）",
+      "ja": "太宰府参道 天山 本店"
+    },
+    "description": {
+      "en": "Jan–Feb is PEAK Amaou strawberry season! Tenzan on Dazaifu Omotesando is famous across Japan for its giant juicy Fukuoka Amaou Strawberry Monaka & Strawberry Daifuku (10:00–17:00—go before late afternoon sell-outs!).",
+      "zh": "1–2 月正好是福岡「甘王草莓」最甜盛產季！表參道排隊名店天山本店の超大顆「甘王草莓最中（あまおう苺最中）」與草莓大福必吃（10:00–17:00，建議下午 4 點前買以免完售）！"
+    },
+    "address": {
+      "en": "2-7-12 Saifu, Dazaifu, Fukuoka 818-0117",
+      "zh": "福岡縣太宰府市宰府 2-7-12（太宰府表參道）",
+      "ja": "〒818-0117 福岡県太宰府市宰府2-7-12"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-dazaifu",
+    "recommendedExit": "Nishitetsu Dazaifu Station (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 20,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Bring JPY cash for quick street-food checkout; winter Amaou strawberry items can sell out by late afternoon.",
+      "zh": "建議備日圓現金方便快買；冬季甘王草莓大福／最中傍晚易完售。"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "17:00",
+      "text": {
+        "en": "10:00–17:00 daily (Irregular closures)",
+        "zh": "每日 10:00–17:00（不定休）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "coffee-dessert",
+      "viral-hit"
+    ],
+    "coords": {
+      "lat": 33.5194,
+      "lng": 130.5319
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%8F%82%E9%81%93+%E5%A4%A9%E5%B1%B1",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-motoyoshiya-okinohata",
+    "name": {
+      "en": "Ganso Motoyoshiya Okinohata Branch (Right at Yanagawa Boat Pier! · Cash Only)",
+      "zh": "元祖 本吉屋 沖端店（4.1★ 柳川遊船下船處正旁！❌週一休・⚠️僅收現金）",
+      "ja": "元祖 本吉屋 沖端店"
+    },
+    "description": {
+      "en": "Convenient riverside branch of 1681 Yanagawa steamed-unagi originator Ganso Motoyoshiya standing right beside the Okinohata canal-boat disembarkation pier! Tatami seating overlooking the canal. ⚠️ Closed Mondays (Open Sun Day 4!) & CASH ONLY (unlike the Main Store which takes cards!).",
+      "zh": "百年鰻魚飯名店元祖本吉屋的「沖端分店」，就在柳川遊船終點下船處旁！塌塌米座席還能欣賞運河遊船。⚠️ 每週一公休（Day 4 週日有開！）且「沖端店僅收現金」（本店才可刷卡）！"
+    },
+    "address": {
+      "en": "12 Okinohatamachi, Yanagawa, Fukuoka 832-0065",
+      "zh": "福岡縣柳川市沖端町 12（柳川遊船「沖端」下船處旁）",
+      "ja": "〒832-0065 福岡県柳川市沖端町12"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yanagawa",
+    "recommendedExit": "Okinohata Boat Landing (遊船下船處步行 1 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 65,
+    "priceTier": "$$$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "⚠️ CASH ONLY at Okinohata branch (Main Store accepts cards); closed Mondays!",
+      "zh": "⚠️ 沖端店僅收日圓現金（本店才可刷卡）；每週一公休！"
+    },
+    "openingHours": {
+      "open": "10:30",
+      "close": "19:00",
+      "text": {
+        "en": "10:30–19:00 (Closed Mon)",
+        "zh": "10:30–19:00（❌每週一公休）"
+      }
+    },
+    "closedDays": [
+      1
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.1597,
+      "lng": 130.3999
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96+%E6%9C%AC%E5%90%89%E5%B1%8B+%E6%B2%96%E7%AB%AF%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-wakamatsuya-yanagawa",
+    "name": {
+      "en": "Unagi Wakamatsuya (1859 Yanagawa Steamed Eel — 90m from Okinohata Pier!)",
+      "zh": "うなぎ 若松屋（4.4★ 1859 百年柳川蒸籠鰻魚名店・下船走 1 分・❌週三休）",
+      "ja": "うなぎ料理 若松屋"
+    },
+    "description": {
+      "en": "Founded in 1859 just 90 meters from Motoyoshiya Okinohata at the boat landing (4.4★, 3,855 reviews)! Beloved for slightly sweeter, deeply aromatic secret eel sauce & garden views—great instant backup if Motoyoshiya's line is long (closed Wednesdays & 1st/3rd Tuesdays → OPEN Sunday Day 4!).",
+      "zh": "創立於安政年間（1859 年）的柳川兩大蒸籠鰻魚名店之一（4.4★ 3,855 則好評），就在本吉屋沖端店旁 90 公尺！秘傳醬汁焦香微甜，若本吉屋排太長可無縫改吃這家！（❌週三及每月第 1、3 週二休 → Day 4 週日有開！）"
+    },
+    "address": {
+      "en": "26 Okinohatamachi, Yanagawa, Fukuoka 832-0065",
+      "zh": "福岡縣柳川市沖端町 26（本吉屋沖端店旁 90m）",
+      "ja": "〒832-0065 福岡県柳川市沖端町26"
+    },
+    "category": "food",
+    "neighborhood": "daytrip",
+    "nearestStationId": "st-yanagawa",
+    "recommendedExit": "Okinohata Boat Landing (遊船下船處步行 1 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 65,
+    "priceTier": "$$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "11:00–14:30 / 17:00–19:45; closed Wednesdays & 1st/3rd Tuesdays (Open Sun Day 4!).",
+      "zh": "11:00–14:30／17:00–19:45，週三及第 1、3 週二公休（Day 4 週日有開！）。"
+    },
+    "openingHours": {
+      "open": "11:00",
+      "close": "19:45",
+      "text": {
+        "en": "11:00–14:30 / 17:00–19:45 (Closed Wed & 1st/3rd Tue)",
+        "zh": "11:00–14:30／17:00–19:45（❌週三＆第 1、3 週二休）"
+      }
+    },
+    "closedDays": [
+      3
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.1592,
+      "lng": 130.3991
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%AA%E3%81%8E+%E8%8B%A5%E6%9D%BE%E5%B1%8B+%E6%9F%B3%E5%B7%9D",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-tochoji-temple",
+    "name": {
+      "en": "Tochoji Temple (Fukuoka Great Wooden Buddha & Hell/Heaven Tunnel)",
+      "zh": "東長寺（4.4★ 博多舊市街・日本最大木造坐像福岡大佛＆五重塔）",
+      "ja": "東長寺（福岡大仏）"
+    },
+    "description": {
+      "en": "Founded in 806 AD by Kobo Daishi right by Gion Station (Exit 1, 1 min walk)! Houses Japan's largest wooden seated Buddha (10.8m tall, ¥50 entry for 2F Buddha hall + pitch-black 'Hell & Paradise' tunnel!) and a striking vermilion five-story pagoda. Connects directly to Hakata Old Town & Kushida Shrine!",
+      "zh": "西元 806 年由空海大師創建的古剎，地鐵祇園站 1 號出口步行 1 分即達！2F 供奉日本最大木造坐像「福岡大佛」（入殿 ¥50，含超特別全黑「地獄・極樂巡禮」通道）與朱紅五重塔，順遊博多舊市街與櫛田神社零折返！"
+    },
+    "address": {
+      "en": "2-4 Gokushomachi, Hakata-ku, Fukuoka 812-0037",
+      "zh": "福岡市博多區御供所町 2-4（地鐵祇園站 1 號出口步行 1 分）",
+      "ja": "〒812-0037 福岡県福岡市博多区御供所町2-4"
+    },
+    "category": "landmark",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-gion",
+    "recommendedExit": "Gion Exit 1 (步行 1 分)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 30,
+    "priceTier": "Free",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Temple grounds free; 2F Fukuoka Great Buddha Hall ¥50 coin (no photography inside Buddha hall).",
+      "zh": "境內免費；2F 福岡大佛殿參拜費 ¥50 硬幣（殿內禁止拍照）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "16:45",
+      "text": {
+        "en": "09:00–16:45 daily",
+        "zh": "每日 09:00–16:45"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5952,
+      "lng": 130.4143
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Tochoji+Temple+Fukuoka",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-hakata-old-town",
+    "name": {
+      "en": "Hakata Old Town Area (Sennen-mon Gate, Jotenji & Machiya Museum)",
+      "zh": "博多舊市街歷史散步區（4.3★ 博多千年門・承天寺・博多町家故鄉館）",
+      "ja": "博多旧市街エリア"
+    },
+    "description": {
+      "en": "Atmospheric heritage temple-and-merchant district between Hakata Station and Gion: walk through Hakata Sennen-mon wooden gate past Jotenji Temple (birthplace of udon & soba in Japan!), Tochoji Temple, and Hakata Machiya Folk Museum straight into Kushida Shrine!",
+      "zh": "串聯博多站與祇園的歷史文化散步帶：穿過「博多千年門」，沿途經日本烏龍麵＆蕎麥麵發祥地「承天寺」、東長寺與博多町家故鄉館，一條直線直達櫛田神社＆Full Full！"
+    },
+    "address": {
+      "en": "1-7 Hakata Ekimae (Gokushomachi–Reisenmachi), Hakata-ku, Fukuoka 812-0011",
+      "zh": "福岡市博多區博多站前 1-7～御供所町一帶（祇園站／博多站步行圈）",
+      "ja": "〒812-0011 福岡県福岡市博多区博多駅前1-7"
+    },
+    "category": "landmark",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-gion",
+    "recommendedExit": "Gion Exit 1 or Hakata Exit (步行 5–7 分)",
+    "walkMinutes": 6,
+    "estimatedDurationMin": 40,
+    "priceTier": "Free",
+    "paymentMethod": "free",
+    "openingHours": {
+      "open": "09:00",
+      "close": "18:00",
+      "text": {
+        "en": "Streets open 24h · Jotenji 08:30–16:30 · Machiya Museum 10:00–18:00",
+        "zh": "街區全日開放・承天寺 08:30–16:30・町家故鄉館 10:00–18:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "family-friendly"
+    ],
+    "coords": {
+      "lat": 33.5936,
+      "lng": 130.4171
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hakata+Old+Town+Area+Fukuoka",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-kawabata-arcade",
+    "name": {
+      "en": "Kawabata Shopping Arcade (400m Covered Retro Arcade by Kushida Shrine)",
+      "zh": "川端通商店街（4.1★ 博多最古 400m 有頂復古商店街・雨天逛街＆善哉紅豆湯）",
+      "ja": "川端通商店街"
+    },
+    "description": {
+      "en": "Fukuoka's oldest 400-meter covered shopping arcade linking Kushida Shrine & Canal City straight to Nakasu-Kawabata Station! Rain-proof stroll packed with local snacks (Kawabata Zenzai sweet red bean soup on Fri–Sun!), ramen shops, craft stores & Yamakasa float displays.",
+      "zh": "博多歷史最悠久的 400 公尺全有頂棚復古商店街，直接串連櫛田神社、運河城與中洲川端站！完全不怕下雨，必逛在地美食、雜貨、人氣善哉紅豆湯（五六日限定）與常設飾山笠。"
+    },
+    "address": {
+      "en": "6-135 Kamikawabatamachi, Hakata-ku, Fukuoka 812-0026",
+      "zh": "福岡市博多區上川端町 6-135（櫛田神社前站／中洲川端站步行 1 分）",
+      "ja": "〒812-0026 福岡県福岡市博多区上川端町6-135"
+    },
+    "category": "shopping",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-kushida-shrine",
+    "recommendedExit": "Kushida-Jinja-Mae Exit 2 or Nakasu-Kawabata Exit 5",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "openingHours": {
+      "open": "10:00",
+      "close": "20:00",
+      "text": {
+        "en": "Most shops 10:00–20:00 (Covered arcade open 24h)",
+        "zh": "多數店家 10:00–20:00（商店街雨天無阻）"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "local-food"
+    ],
+    "coords": {
+      "lat": 33.5936,
+      "lng": 130.4084
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kawabata+Shopping+Arcade+Fukuoka",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-press-butter-sand-hakata",
+    "name": {
+      "en": "PRESS BUTTER SAND Hakata Station (Amaou Strawberry Exclusive!) & Hakata Underground Mall",
+      "zh": "PRESS BUTTER SAND 博多站店（九州限定甘王草莓夾心餅！）＆ 博多站地下街",
+      "ja": "PRESS BUTTER SAND 博多駅店・博多駅地下街"
+    },
+    "description": {
+      "en": "Must-buy Hakata Station souvenir right inside JR Hakata Station (09:00–21:00): grab Kyushu-exclusive Amaou Strawberry (あまおう苺) Press Butter Sand boxes, plus explore the connected Hakata Station Underground Shopping Center (10:00–20:00) for rainy-day shopping & snacks before heading to FUK Airport on Day 7!",
+      "zh": "JR 博多站 1F 必買伴手禮！必搶九州限定「甘王草莓（あまおう苺）」焦糖奶油夾心餅（09:00–21:00），順逛直結的「博多站地下街（10:00–20:00）」做最後一天免淋雨掃貨＆吃甜點！"
+    },
+    "address": {
+      "en": "1-1 Hakataekichuogai (JR Hakata Station 1F / B1F), Hakata-ku, Fukuoka 812-0012",
+      "zh": "福岡市博多區博多站中央街 1-1（JR 博多站 1F 構內／B1F 地下街）",
+      "ja": "〒812-0012 福岡県福岡市博多区博多駅中央街1-1 JR九州博多駅構内"
+    },
+    "category": "shopping",
+    "neighborhood": "hakata",
+    "nearestStationId": "st-hakata",
+    "recommendedExit": "JR Hakata Station 1F Central Concourse / B1F",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 30,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "openingHours": {
+      "open": "09:00",
+      "close": "21:00",
+      "text": {
+        "en": "PRESS BUTTER SAND 09:00–21:00 · Hakata Underground Mall ~10:00–20:00",
+        "zh": "PRESS BUTTER SAND 09:00–21:00 · 博多站地下街約 10:00–20:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "rainy-day",
+      "coffee-dessert"
+    ],
+    "coords": {
+      "lat": 33.5900,
+      "lng": 130.4202
+    },
+    "source": {
+      "providerId": "google-maps",
+      "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://buttersand.com/",
+        "label": {
+          "en": "Official Site",
+          "zh": "PRESS BUTTER SAND 官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=PRESS+BUTTER+SAND+Hakata+Station",
         "label": {
           "en": "Google Maps",
           "zh": "開啟 Google 地圖"

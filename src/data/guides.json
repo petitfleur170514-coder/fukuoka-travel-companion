@@ -1839,10 +1839,19 @@
       "id": "ptl-musashi",
       "group": "food",
       "label": {
-        "en": "Musashi Kuroge Wagyu (Closed Tue)",
-        "zh": "武藏黑毛和牛（週二休）"
+        "en": "Musashi Kuroge Wagyu Hakata & Tenjin (Closed Tue)",
+        "zh": "武藏黑毛和牛 博多本店／天神店（週二休）"
       },
-      "url": "https://share.google/ciJwz5RE2AQjcJBYv"
+      "url": "https://tenjintanyamusashi.owst.jp/"
+    },
+    {
+      "id": "ptl-maedaya",
+      "group": "food",
+      "label": {
+        "en": "Maedaya Motsunabe Sohonten Booking (17:00–24:00 · 8m from Hotel)",
+        "zh": "博多牛腸鍋 前田屋總本店預約（離飯店走 8 分・營業至 24:00）"
+      },
+      "url": "https://maedayasouhonten.owst.jp/"
     },
     {
       "id": "ptl-sabataro",
