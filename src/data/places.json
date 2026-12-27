@@ -7963,5 +7963,221 @@
         }
       }
     ]
+  },
+  {
+    "id": "place-andlocals-ohori",
+    "name": {
+      "en": "&LOCALS Ohori Park Shop (Yame Tea & Kyushu Local Breakfast Cafe)",
+      "zh": "&LOCALS 大濠公園店（4.3★ 大濠テラス湖景八女茶＆玉子燒三明治早餐！）",
+      "ja": "＆LOCALS 大濠公園"
+    },
+    "description": {
+      "en": "Newly added to our 100-pin Maps list & Day 4 breakfast! Scenic lakeside cafe inside Ohori Terrace serving fluffy dashi-tamago egg sandwiches, Yame matcha latte, hojicha, monaka sweets & shiitake inari! ⚠️ Official andlocals.jp opens at 09:00 (09:00–18:30 LO 18:00, closed Mondays → OPEN Sun Day 4!).",
+      "zh": "Google Maps 100 地標清單＆Day 4 早餐新增！位於大濠公園南側「大濠テラス」的絕美湖景和風咖啡廳，必吃玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅與香菇豆皮壽司！⚠️ 官網確認 09:00 開門（09:00–18:30 L.O. 18:00，週一休→Day 4 週日有開，請 09:00 到免空等 1 小時！）。"
+    },
+    "address": {
+      "en": "1-1-9 Ohorikoen, Chuo-ku, Fukuoka 810-0051 (Ohori Terrace 1F)",
+      "zh": "福岡市中央區大濠公園 1-1-9（大濠テラス 1F，就在大濠日本庭園旁！）",
+      "ja": "〒810-0051 福岡県福岡市中央区大濠公園1-1-9 大濠テラス"
+    },
+    "category": "cafe",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ohorikoen Exit 3 / 6 (大濠公園站步行約 7 分)",
+    "walkMinutes": 7,
+    "estimatedDurationMin": 50,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Card & IC accepted; official hours 09:00–18:30 (LO 18:00), closed Mondays (Open Sun Day 4!).",
+      "zh": "可刷卡與電子支付；官網營業 09:00–18:30（L.O. 18:00），每週一公休（Day 4 週日有開！）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "18:30",
+      "text": {
+        "en": "09:00–18:30 (LO 18:00 · Closed Mon)",
+        "zh": "09:00–18:30（L.O. 18:00｜❌每週一公休）"
+      }
+    },
+    "closedDays": [
+      1
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "cafe"
+    ],
+    "coords": {
+      "lat": 33.5835,
+      "lng": 130.3775
+    },
+    "source": {
+      "providerId": "official",
+      "url": "https://andlocals.jp/",
+      "lastVerifiedAt": "2026-12-27"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://andlocals.jp/",
+        "label": {
+          "en": "&LOCALS Official",
+          "zh": "&LOCALS 官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/XQQHcJcE5k1mLtB26",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-ohori-japanese-garden",
+    "name": {
+      "en": "Ohori Park Japanese Garden (Traditional Strolling & Karesansui Garden)",
+      "zh": "大濠公園日本庭園（4.5★ 池泉迴遊式名園＆枯山水・就在 &LOCALS 旁 2 分！）",
+      "ja": "大濠公園日本庭園"
+    },
+    "description": {
+      "en": "Newly added to our 100-pin Maps list & Day 4! Serene 12,000 m² classical Japanese strolling garden with koi ponds, waterfalls, karesansui dry rock garden & sukiya teahouse right next to &LOCALS (2m walk!). Official hours: 09:00–17:00 (last entry 16:45), closed Mondays (OPEN Sun Day 4! Admission ¥250).",
+      "zh": "Google Maps 100 地標清單＆Day 4 新增！緊鄰 &LOCALS 大濠公園店步行 2 分鐘的絕美傳統日本庭園，結合大池泉庭、枯山水與數寄屋茶室！官網營業 09:00–17:00（最終入園 16:45），每週一休園（Day 4 週日有開，門票 ¥250）。"
+    },
+    "address": {
+      "en": "1-7 Ohorikoen, Chuo-ku, Fukuoka 810-0051",
+      "zh": "福岡市中央區大濠公園 1-7（&LOCALS 旁步行 2 分）",
+      "ja": "〒810-0051 福岡県福岡市中央区大濠公園1-7"
+    },
+    "category": "sightseeing",
+    "neighborhood": "ohori-momochi",
+    "nearestStationId": "st-ohorikoen",
+    "recommendedExit": "Ohorikoen Exit 3 / 6 (經大濠南側步行約 10 分)",
+    "walkMinutes": 10,
+    "estimatedDurationMin": 40,
+    "priceTier": "$",
+    "paymentMethod": "cash-only",
+    "paymentNote": {
+      "en": "Admission ¥250 (adults); 09:00–17:00 (last entry 16:45), closed Mondays (OPEN Sun Day 4!).",
+      "zh": "入園費成人 ¥250；09:00–17:00（最終入園 16:45），每週一休園（Day 4 週日有開！）。"
+    },
+    "openingHours": {
+      "open": "09:00",
+      "close": "17:00",
+      "text": {
+        "en": "09:00–17:00 (Last entry 16:45 · Closed Mon · ¥250)",
+        "zh": "09:00–17:00（最終入園 16:45｜❌每週一休・¥250）"
+      }
+    },
+    "closedDays": [
+      1
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "sightseeing"
+    ],
+    "coords": {
+      "lat": 33.5825,
+      "lng": 130.3767
+    },
+    "source": {
+      "providerId": "official",
+      "url": "https://ohoriteien.jp/",
+      "lastVerifiedAt": "2026-12-27"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://ohoriteien.jp/",
+        "label": {
+          "en": "Japanese Garden Official",
+          "zh": "大濠日本庭園官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/H2nJG1RFTicEKKgP6",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-naruto-taiyaki-tenjin",
+    "name": {
+      "en": "Naruto Taiyaki Honpo Fukuoka Tenjin (Natural Single-Mold Crispy Taiyaki)",
+      "zh": "鳴門鯛燒本舖 福岡天神店（4.2★ 天然一丁燒現烤薄脆鯛魚燒・天神必吃散步點心！）",
+      "ja": "鳴門鯛焼本舗 福岡天神店"
+    },
+    "description": {
+      "en": "Newly added to our 100-pin Maps list! Famous 'natural' single-mold (一丁焼き) crispy thin-crust taiyaki right in central Tenjin (Tokachi red bean, Naruto Kintoki sweet potato & premium custard). Official taiyaki.co.jp: open daily 10:00–23:00!",
+      "zh": "Google Maps 100 地標清單新增！就在天神逛街核心區的「天然一丁燒」單模直火炭烤薄脆鯛魚燒，必吃十勝紅豆、鳴門金時地瓜與卡士達口味！官網確認每日 10:00–23:00 營業，Day 4 逛天神隨手買一隻超幸福！"
+    },
+    "address": {
+      "en": "2-9-101 Tenjin, Chuo-ku, Fukuoka 810-0001",
+      "zh": "福岡市中央區天神 2-9-101（天神站／PARCO 步行 2 分）",
+      "ja": "〒810-0001 福岡県福岡市中央区天神2-9-101"
+    },
+    "category": "food",
+    "neighborhood": "tenjin",
+    "nearestStationId": "st-tenjin",
+    "recommendedExit": "Tenjin Station / PARCO (步行 2 分)",
+    "walkMinutes": 2,
+    "estimatedDurationMin": 15,
+    "priceTier": "$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Open daily 10:00–23:00 right in central Tenjin — great walking snack between PARCO & Animate!",
+      "zh": "每日 10:00–23:00 營業，逛天神 PARCO／Animate 順手必買熱呼呼現烤鯛魚燒！"
+    },
+    "openingHours": {
+      "open": "10:00",
+      "close": "23:00",
+      "text": {
+        "en": "10:00–23:00 daily",
+        "zh": "每日 10:00–23:00"
+      }
+    },
+    "closedDays": [],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "local-food",
+      "budget"
+    ],
+    "coords": {
+      "lat": 33.5896,
+      "lng": 130.3983
+    },
+    "source": {
+      "providerId": "official",
+      "url": "https://www.taiyaki.co.jp/shop/",
+      "lastVerifiedAt": "2026-12-27"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://www.taiyaki.co.jp/shop/",
+        "label": {
+          "en": "Naruto Taiyaki Official",
+          "zh": "鳴門鯛燒本舖官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%B3%B4%E9%96%80%E9%AF%9B%E7%84%BC%E6%9C%AC%E8%88%97+%E7%A6%8F%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
   }
 ]

@@ -92,8 +92,8 @@ const PLAN_VARIANTS: PlanVariantMeta[] = [
     taglineEn: 'All flagship eats kept! Cuts heavy walking & rushed hops so every meal and coffee break is truly relaxed.',
     bestForZh: '美食為王、想睡飽、絕不鐵腿、每站至少停留 90–120 分鐘',
     bestForEn: 'Food-first travelers who want sleep-ins, cafe breaks, and zero rushing',
-    diffHighlightZh: 'Day 3 搭船來回唐戶（免小倉城＆走海底隧道）；Day 4 睡飽吃漢堡＋大濠咖啡＋PARCO（免衝舊市街運河城）；Day 5 湯之坪慢吃免奔金鱗湖；Day 6 免爬竈門山坡；Day 7 睡飽免衝 07:30 早場',
-    diffHighlightEn: 'Day 3 ferry round-trip (skip castle & tunnel walk); Day 4 Ohori cafe + PARCO; Day 5 relaxed Yunotsubo; Day 6 flat Dazaifu; Day 7 sleep-in before Full Full → Kaiboku → Musashi',
+    diffHighlightZh: 'Day 3 搭船來回唐戶（免小倉城＆走海底隧道）；Day 4 09:15 &LOCALS＋大濠日本庭園＋今屋（或 ShinShin）＋天神鳴門鯛燒＆Buly＋回飯店躺平；Day 5 湯之坪慢吃免奔金鱗湖；Day 6 免爬竈門山坡；Day 7 睡飽免衝 08:30 早場',
+    diffHighlightEn: 'Day 3 ferry round-trip (skip castle & tunnel walk); Day 4 09:15 &LOCALS + Ohori Garden + Imaya + Tenjin/Taiyaki + hotel rest; Day 5 relaxed Yunotsubo; Day 6 flat Dazaifu; Day 7 sleep-in before Full Full → Kaiboku → Musashi',
   },
   {
     id: 'erwin-susume',
@@ -105,12 +105,12 @@ const PLAN_VARIANTS: PlanVariantMeta[] = [
     emoji: '⚔️',
     nameZh: '艾爾文速速咩版',
     nameEn: 'Erwin "Susume!" Edition',
-    taglineZh: '精準戰術推進！保留全部必吃美食＋最高價值名景（小倉城／COMICO／東長寺／竈門神社），砍掉重複繞路留足喘息！',
+    taglineZh: '精準戰術推進！保留全部必吃美食＋最高價值名景（小倉城／大濠日本庭園／COMICO／東長寺／竈門神社），砍掉重複繞路留足喘息！',
     taglineEn: 'Tactical balance: keeps every flagship meal AND top landmarks while trimming low-value detours for breathing room.',
     bestForZh: '想兼顧「經典名景＋必吃名店」又不想每天走到虛脫，每站穩留 60–90 分鐘',
     bestForEn: 'Best all-around balance of iconic sights, flagship meals, and comfortable 60–90 min stops',
-    diffHighlightZh: 'Day 3 門司港來回搭 5 分渡輪省 1 小時（保留小倉城＋鐵道館＋吊橋）；Day 4 砍福岡城爬坡＆運河城，大濠喝咖啡＋天神留 2H＋東長寺；Day 5 湯之坪精選 5 攤＋COMICO＋金鱗湖（跳昭和館）',
-    diffHighlightEn: 'Day 3 ferry saves 1hr (keeps Kokura Castle + Railway Museum); Day 4 Ohori cafe + 2hr Tenjin + Tochoji; Day 5 curated Yunotsubo + COMICO + Lake Kinrin',
+    diffHighlightZh: 'Day 3 門司港來回搭 5 分渡輪省 1 小時（保留小倉城＋鐵道館＋吊橋）；Day 4 09:00 &LOCALS＋大濠日本庭園＋今屋/ShinShin 擇一＋天神 2H（鳴門鯛燒＆Buly）＋東長寺；Day 5 COMICO＋金鱗湖；Day 7 07:50 寄行李→08:30 Sabataro（跳住吉神社）',
+    diffHighlightEn: 'Day 3 ferry saves 1hr (keeps Kokura Castle + Railway Museum); Day 4 09:00 &LOCALS + Ohori Garden + 2hr Tenjin + Tochoji; Day 5 COMICO + Lake Kinrin; Day 7 07:50 bag drop → 08:30 Sabataro',
   },
   {
     id: 'eren-rumbling',
@@ -126,8 +126,8 @@ const PLAN_VARIANTS: PlanVariantMeta[] = [
     taglineEn: 'Conquer every single landmark & foodie spot with zero-backtrack routing and zero closed-day traps!',
     bestForZh: '體力滿格、一個聖地與名店都不願放過，用最順動線省腳力走完全部清單',
     bestForEn: 'High-energy travelers who want 100% of the bucket list via optimal one-way routing',
-    diffHighlightZh: 'Day 2 日田順時針省 5–6km；Day 3 走 780m 關門海底隧道大環線；Day 4 西→東下坡省 1.5km 全踏遍；Day 5 先進 COMICO 再金鱗湖＆昭和館；Day 7 07:30 Sabataro＋住吉＋海木＋武藏全收！',
-    diffHighlightEn: 'Day 2 clockwise loop (-5km); Day 3 full tunnel walk; Day 4 West→East downhill grand slam; Day 5 COMICO + Kinrin + Showa-kan; Day 7 07:30 Sabataro + full finale',
+    diffHighlightZh: 'Day 2 日田順時針省 5–6km；Day 3 走 780m 海底隧道大環線；Day 4 09:00 &LOCALS→大濠日本庭園→西公園今屋→ShinShin→天神＆鳴門鯛燒＆Buly（15:30 離開）→東長寺/櫛田/川端（已移除運河城）；Day 7 07:50 寄行李→08:30 Sabataro 全收！',
+    diffHighlightEn: 'Day 2 clockwise loop (-5km); Day 3 full tunnel walk; Day 4 09:00 &LOCALS → Ohori Garden → Imaya → ShinShin → Tenjin/Taiyaki → Old Town (no Canal City); Day 7 07:50 bag drop → 08:30 Sabataro grand finale!',
   },
   {
     id: 'ptl-official',
@@ -135,12 +135,12 @@ const PLAN_VARIANTS: PlanVariantMeta[] = [
     emoji: '📋',
     nameZh: 'Path to Liberty 原始對照版',
     nameEn: 'Original Sheet Mirror',
-    taglineZh: '100% 呈現原表單時間與順序，並在實查有公休／運休處標註紅標警示',
-    taglineEn: 'Exact mirror of your spreadsheet with verified caveat badges inline',
-    bestForZh: '直接核對原 Google Sheet 差異',
-    bestForEn: 'Direct 1-to-1 reference against the original sheet',
-    diffHighlightZh: '保留原表 Day 4 Sabataro、Day 5 辻馬車、Day 6 若松屋等項目並附官網核對註記',
-    diffHighlightEn: 'Exact sheet order with inline official-source warnings',
+    taglineZh: '100% 呈現最新表單時間與順序，並在實查有開門時間差／公休處標註紅標警示',
+    taglineEn: 'Exact mirror of your latest spreadsheet with verified caveat badges inline',
+    bestForZh: '直接核對最新 Google Sheet 差異',
+    bestForEn: 'Direct 1-to-1 reference against your latest sheet',
+    diffHighlightZh: '同步最新表單：Day 4 08:00 &LOCALS（🚨 官網 09:00 才開！）、ShinShin、移除運河城；Day 5 移除馬車＆COMICO 提前；Day 7 08:30 Sabataro＋預約外帶',
+    diffHighlightEn: 'Latest sheet mirror: Day 4 08:00 &LOCALS (🚨 opens 09:00!), ShinShin, Canal City removed; Day 5 COMICO earlier; Day 7 08:30 Sabataro',
   },
   {
     id: 'ptl-rain-relaxed',
@@ -148,12 +148,12 @@ const PLAN_VARIANTS: PlanVariantMeta[] = [
     emoji: '☔',
     nameZh: '雨天室內備案版',
     nameEn: 'Rainy-Day Indoor Plan',
-    taglineZh: '遇雨或寒流直接切換：渡輪、有頂商店街、地下街與百貨無縫銜接',
-    taglineEn: 'Swap outdoor walks for ferries, covered arcades, and underground malls',
+    taglineZh: '遇雨或寒流直接切換：渡輪、室內湖景早餐、有頂商店街、地下街與百貨無縫銜接',
+    taglineEn: 'Swap outdoor walks for ferries, indoor lakeside breakfast, covered arcades, and underground malls',
     bestForZh: '下雨天、強風或低溫備用',
     bestForEn: 'Rainy or freezing weather fallback',
-    diffHighlightZh: 'Day 3 渡輪往返唐戶；Day 4 全走川端有頂棚＋運河城＋天神地下街；Day 6 免上竈門山坡',
-    diffHighlightEn: 'Day 3 ferry; Day 4 covered Kawabata + Canal City + Tenjin Underground; Day 6 flat Dazaifu',
+    diffHighlightZh: 'Day 3 渡輪往返唐戶；Day 4 09:00 &LOCALS 室內湖景早餐→全有頂棚川端商店街→天神地下街＆PARCO＆鳴門鯛燒（雨備可選運河城）；Day 6 免上竈門山坡',
+    diffHighlightEn: 'Day 3 ferry; Day 4 09:00 &LOCALS indoor cafe → covered Kawabata → Tenjin Underground/PARCO; Day 6 flat Dazaifu',
   },
 ];
 
@@ -237,19 +237,19 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
     themeEn: isSasha
       ? '🍖 Hita 4hr Seated Taxi → Sofuren Yakisoba & 1.5hr Cafe Rest → Yokomasa Grilled Beef Tongue'
       : 'Hita Attack on Titan Pilgrimage (Clockwise 4hr Taxi + Sofuren + Mamedamachi/Cafe) → Shinkansen Pickup → Yokomasa',
-    transitPillZh: '高速巴士「ひた号」（博多巴士總站 3F 34 號月台 07:46 去／17:15 回・刷 IC 卡）＋ 4H 預約包車',
-    transitPillEn: 'Hita-go Bus (Hakata Bus Terminal 3F Gate 34, 07:46 out / 17:15 back) + 4hr Reserved Taxi',
+    transitPillZh: '高速巴士「ひた号」（博多巴士總站 3F 34 號月台・出發前確認 06:31／07:46 時刻表・17:15 回・刷 IC 卡）＋ 4H 預約包車',
+    transitPillEn: 'Hita-go Bus (Hakata Bus Terminal 3F Gate 34, verify 06:31/07:46 out / 17:15 back) + 4hr Reserved Taxi',
     stops: [
       {
-        time: '07:46–09:25',
-        titleZh: '博多巴士總站 3F 34 號月台 → 日田巴士總站（車上補眠 1.5H！）',
-        titleEn: 'Hakata Bus Terminal 3F Gate 34 → Hita Bus Terminal (Nap on Bus!)',
-        noteZh: '刷交通 IC 卡（Suica / Nimoca）上車直接補眠！09:25 抵站拍里維兵長銅像＋案內所領集章冊。',
-        noteEn: 'Tap IC card & nap 95m; at 09:25 snap Levi statue & grab Stamp Booklet at Hita Tourist Info.',
+        time: '07:46–09:30',
+        titleZh: '博多巴士總站 3F 34 號月台 → 日田巴士總站（確認 06:31／07:46 時刻表・車上補眠！）',
+        titleEn: 'Hakata Bus Terminal 3F Gate 34 → Hita Bus Terminal (Confirm 06:31/07:46 Schedule)',
+        noteZh: '出發前先確認時刻表（06:31、07:46），刷交通 IC 卡（Suica / Nimoca）上車補眠！09:30 抵站拍里維兵長銅像＋案內所領集章冊。',
+        noteEn: 'Confirm 06:31/07:46 schedule, tap IC card & nap; at 09:30 snap Levi statue & grab Stamp Booklet at Hita Tourist Info.',
         mapsUrl: 'https://maps.app.goo.gl/UpXp9Q94EcvAkpBE8',
       },
       {
-        time: '09:30–13:30',
+        time: '09:40–13:30',
         titleZh:
           variant === 'ptl-official'
             ? '進擊的巨人 4 小時預約計程車（固定行程 4 大聖地）'
@@ -553,57 +553,67 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
     dayLabel: 'Day 4',
     dateLabel: '1/31（日）Sun',
     themeZh: isSasha
-      ? '🍖 睡飽吃今屋漢堡（或 ShinShin）→ 大濠湖畔咖啡放空 1.5H → 天神單點逛 → 回飯店喘口氣 → 椒房庵'
+      ? '🍖 09:15 &LOCALS 慢吃玉子燒三明治 → 大濠日本庭園 → 今屋（或 ShinShin）→ 天神鯛魚燒＆PARCO → 回飯店充電 → 椒房庵'
       : isErwin
-        ? '⚔️ 西公園＆今屋漢堡 → 大濠湖畔休 1H → 天神動漫 2H → 祇園東長寺＆櫛田 → 博多椒房庵'
+        ? '⚔️ 09:00 &LOCALS → 大濠日本庭園 → 西公園＆今屋（或 ShinShin 擇一）→ 天神 2H（鳴門鯛燒＆Buly）→ 東長寺＆櫛田 → 椒房庵'
         : isRain
-          ? '☔ 福岡雨天室內全制霸：博多舊市街＆川端有頂棚 → 運河城 → 天神地下街／PARCO → 椒房庵'
-          : '🔥 福岡市區西→東下坡全制霸：西公園今屋 → 大濠＆護國＆福岡城 → 天神動漫 → 舊市街運河城 → 椒房庵',
+          ? '☔ 09:00 &LOCALS 室內湖景早餐 → 有頂棚川端商店街 → ShinShin（雨備可選運河城）→ 天神地下街＆鳴門鯛燒 → 椒房庵'
+          : '🔥 09:00 &LOCALS → 大濠日本庭園／福岡城 → 西公園今屋 → ShinShin → 天神 4 店＆鳴門鯛燒（15:30 離）→ 舊市街 → 椒房庵',
     themeEn: isSasha
-      ? '🍖 Sleep-In Imaya Burger (or ShinShin) → 1.5hr Ohori Lake Cafe → Easy Tenjin → Hotel Rest → Shobouan'
+      ? '🍖 09:15 &LOCALS → Ohori Japanese Garden → Imaya/ShinShin → Tenjin & Taiyaki → Hotel Rest → Shobouan'
       : isErwin
-        ? '⚔️ Nishi Park & Imaya → Ohori Coffee Break → 2hr Tenjin Anime → Tochoji & Kushida → Shobouan'
+        ? '⚔️ 09:00 &LOCALS → Ohori Garden → Nishi Park & Imaya/ShinShin → 2hr Tenjin & Taiyaki → Tochoji & Kushida → Shobouan'
         : isRain
-          ? '☔ Rain-Friendly Fukuoka City: Covered Kawabata & Canal City → Tenjin Underground/PARCO → Shobouan'
-          : '🔥 West→East Downhill Grand Slam: Nishi Park/Imaya → Ohori/Castle → Tenjin Anime → Old Town/Canal City → Shobouan',
-    transitPillZh: '福岡地下鐵空港線＋七隈線（西→東一直線零折返！刷信用卡感應／IC 卡）',
-    transitPillEn: 'Fukuoka Subway Kuko & Nanakuma Lines (Straight West→East, zero zigzag!)',
+          ? '☔ Rain-Friendly Fukuoka: 09:00 &LOCALS → Covered Kawabata → ShinShin/Canal City → Tenjin Underground → Shobouan'
+          : '🔥 09:00 &LOCALS → Ohori Japanese Garden → Nishi Park/Imaya → ShinShin → Tenjin/Taiyaki (15:30 exit) → Old Town → Shobouan',
+    transitPillZh: '福岡地下鐵空港線＋七隈線（🚨 &LOCALS 與大濠日本庭園皆為 09:00 開門！已同步移除運河城）',
+    transitPillEn: 'Fukuoka Subway Kuko & Nanakuma Lines (🚨 &LOCALS & Ohori Garden both open 09:00! Canal City removed)',
     stops: [
       ...(isSasha
         ? [
             {
-              time: '10:30',
-              titleZh: '🍖【睡飽出門！】11:00 今屋漢堡（西公園本店）開門搶吃！（不定休→備案 ShinShin）',
-              titleEn: '🍖 Sleep-In Start! 11:00 Imaya Hamburger Nishi Park (Backup: ShinShin)',
-              noteZh: '✅ Sabataro（Google／Tabelog 標示週日休）先跳過！睡到自然醒 10:30 出門吃 11:00 今屋漢堡。⚠️ 官網標示西公園本店為「不定休（宇宙人の気まぐれ）」，出門前先看官方 IG；若公休直接轉戰六本松分店或天神 ShinShin 拉麵！',
-              noteEn: 'Sleep in & eat right at 11:00! ⚠️ Imaya Nishi Park has irregular closures — check IG that morning (backups: Ropponmatsu or ShinShin Ramen).',
-              badge: '⚠️ 本店不定休・睡飽出發',
+              time: '09:15–10:15',
+              titleZh: '🍖【🚨 官網 09:00 開！】&LOCALS 大濠公園店（玉子燒三明治＆八女抹茶拿鐵慢吃 1H！）',
+              titleEn: '🍖 &LOCALS Ohori Park (Opens 09:00! Tamagoyaki Sandwich & Yame Matcha Latte)',
+              noteZh: '🚨 官網確認 09:00–18:30（LO 18:00，週一休→週日有開！別照原表 08:00 去會白等 1H）。臨湖吃玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅或香菇豆皮壽司超療癒！',
+              noteEn: '🚨 Official hours 09:00–18:30 (closed Mon → OPEN Sun! Don’t go at 08:00). Relax 1hr by the lake with Tamagoyaki sandwich & Yame tea!',
+              badge: '🚨 09:00 才開・週日開',
+              badgeTone: 'amber' as const,
+              mapsUrl: 'https://maps.app.goo.gl/XQQHcJcE5k1mLtB26',
+            },
+            {
+              time: '10:20–10:55',
+              titleZh: '🍖 大濠公園日本庭園（步 2 分！09:00 開園・平地好走 ¥250）',
+              titleEn: '🍖 Ohori Park Japanese Garden (2m walk! Opens 09:00 · ¥250)',
+              noteZh: '就在 &LOCALS 旁走 2 分鐘！官網 09:00–17:00（最終入園 16:45，週一休→週日有開！），欣賞枯山水＆池泉迴遊庭園（砍掉福岡城爬坡！）。',
+              noteEn: '2m walk from &LOCALS! Official 09:00–17:00 (last entry 16:45, closed Mon → OPEN Sun!). Flat scenic garden stroll (skip castle hill!).',
+              badge: '步 2 分・¥250',
+              badgeTone: 'emerald' as const,
+              mapsUrl: 'https://maps.app.goo.gl/H2nJG1RFTicEKKgP6',
+            },
+            {
+              time: '11:00–12:15',
+              titleZh: '🍖 今屋漢堡（西公園本店）開門搶吃！（⚠️ 不定休→備案 12:00 ShinShin 拉麵）',
+              titleEn: '🍖 11:00 Imaya Hamburger Nishi Park (Backup: 12:00 ShinShin Ramen)',
+              noteZh: '11:00 開門第一輪搶先吃免排隊！⚠️ 官網標示西公園本店為「不定休（宇宙人の気まぐれ）」，出門前先看官方 IG；若公休直接去天神吃 ShinShin 拉麵！',
+              noteEn: 'Eat right at 11:00 opening! ⚠️ Imaya Nishi Park has irregular closures — check IG that morning (backup: ShinShin Ramen).',
+              badge: '⚠️ 本店不定休',
               badgeTone: 'amber' as const,
               mapsUrl: 'https://maps.app.goo.gl/EftbKgXHdjcGPzJv5',
             },
             {
-              time: '12:15–14:00',
-              titleZh: '🍖 大濠公園湖畔散步 ＆ &LOCALS／星巴克喝茶放空 1.5 小時！',
-              titleEn: '🍖 Ohori Park Lakeside Stroll & 1.5hr Cafe Chill (&LOCALS / Starbucks)',
-              noteZh: '吃飽慢慢散步到大濠公園，挑間湖景咖啡（如 &LOCALS 大濠公園喝八女茶或湖畔星巴克）坐下來聊天看水鳥，徹底充電！（砍掉福岡城爬坡！）',
-              noteEn: 'Post-lunch lakeside stroll & 1.5hr tea/coffee break at &LOCALS or lakeside Starbucks (skip castle hill climb!).',
-              badge: '放空 1.5H',
-              badgeTone: 'emerald' as const,
-              mapsUrl: 'https://maps.app.goo.gl/jHR8Xs9HSRNbvrTA8',
-            },
-            {
-              time: '14:15–16:15',
-              titleZh: '天神輕鬆逛：Fukuoka PARCO ＆ Animate（天神 ANNEX）＆ 天神地下街',
-              titleEn: 'Easy Tenjin Loop: Fukuoka PARCO, Animate ANNEX & Underground Mall',
-              noteZh: '整整 2 小時專心逛天神動漫＆大丸 1F Buly 香氛，不趕場去博多舊市街與運河城！',
-              noteEn: '2 unhurried hours for PARCO, Animate ANNEX & Tenjin Underground Mall (skip Old Town & Canal City rush).',
+              time: '13:30–15:30',
+              titleZh: '天神輕鬆逛 2H：PARCO・Animate ANNEX・大丸 1F Buly ＋ 鳴門鯛燒本舖',
+              titleEn: 'Easy 2hr Tenjin: PARCO, Animate ANNEX, Buly Daimaru 1F + Naruto Taiyaki',
+              noteZh: '專心逛天神動漫＆大丸 1F Buly 香氛，順手吃新收進地圖的「鳴門鯛燒本舖 福岡天神店」（10:00–23:00，現烤天然地瓜／紅豆鯛魚燒），不趕場去博多舊市街！',
+              noteEn: '2 unhurried hours for PARCO, Animate ANNEX, Buly & newly pinned Naruto Taiyaki Tenjin (10:00–23:00), skipping Old Town rush.',
               mapsUrl: 'https://maps.app.goo.gl/cAjjFiyD5aJFZNqu5',
             },
             {
-              time: '16:30–17:45',
+              time: '15:45–17:45',
               titleZh: '🍖 回 FFFFFF HOTEL 放戰利品＆床上躺平充飽電！',
-              titleEn: '🍖 Back to FFFFFF HOTEL — Drop Bags & Recharge 1hr!',
-              noteZh: '先回飯店放滿手戰利品、洗把臉歇腿 1 小時，17:45 空手輕鬆散步去博多站吃大餐！',
+              titleEn: '🍖 Back to FFFFFF HOTEL — Drop Bags & Recharge!',
+              noteZh: '先回飯店放滿手戰利品、洗把臉歇腿充電，17:45 空手輕鬆散步去博多站吃大餐！',
               noteEn: 'Drop shopping bags at hotel & rest your feet before walking hands-free to dinner.',
               badge: '回飯店休息',
               badgeTone: 'indigo' as const,
@@ -613,49 +623,51 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         : isErwin
           ? [
               {
-                time: '09:45',
-                titleZh: '⚔️【西→東下坡】西公園（光雲神社＆中司孫太郎稻荷神社）',
-                titleEn: '⚔️ West→East Start: Nishi Park (Terumo & Neon Inari Shrines)',
-                noteZh: '✅ Sabataro 週日恐休已調至 Day 7 週三 07:30！直接搭車到最西邊西公園，順路下坡免走回頭路。',
-                noteEn: '✅ Sabataro moved to Day 7 Wed! Start west at Nishi Park so everything flows smoothly east.',
-                badge: '零折返起點',
-                badgeTone: 'emerald' as const,
-                mapsUrl: 'https://maps.app.goo.gl/ngfY8NM7cQe1cje39',
+                time: '09:00–09:45',
+                titleZh: '⚔️【🚨 修正 08:00→09:00】&LOCALS 大濠公園店（玉子燒三明治＆八女抹茶）',
+                titleEn: '⚔️ 09:00 &LOCALS Ohori Park (Fixed from 08:00 — Opens 09:00!)',
+                noteZh: '🚨 官網確認 09:00–18:30（LO 18:00，週一休→週日有開！），別 08:00 去白等 1H！品嚐玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅或香菇豆皮壽司。',
+                noteEn: '🚨 Official opening is 09:00 (closed Mon → OPEN Sun!). Enjoy Tamagoyaki sandwich, Yame matcha/hojicha & monaka by the lake.',
+                badge: '🚨 官網 09:00 開',
+                badgeTone: 'amber' as const,
+                mapsUrl: 'https://maps.app.goo.gl/XQQHcJcE5k1mLtB26',
               },
               {
-                time: '11:00',
-                titleZh: '午餐：今屋漢堡（西公園本店）開門第一輪！（⚠️ 本店不定休）',
-                titleEn: 'Lunch: Imaya Hamburger Nishi Park (⚠️ Irregular Closures)',
-                noteZh: '11:00 開門搶先吃免排正午隊！⚠️ 官網標示西公園本店為「不定休（宇宙人の気まぐれ）」，出發前看官方 IG；遇公休改去六本松店或 ShinShin！',
-                noteEn: '⚠️ Official site lists irregular closures — check IG that morning (backup: Ropponmatsu branch or ShinShin).',
-                badge: '⚠️ 本店不定休',
+                time: '09:50–10:30',
+                titleZh: '⚔️ 大濠公園日本庭園（步 2 分！09:00 開園・¥250・跳過福岡城爬坡）',
+                titleEn: '⚔️ Ohori Park Japanese Garden (2m Walk · ¥250 · Skip Castle Climb)',
+                noteZh: '從 &LOCALS 步 2 分直進日本庭園（09:00–17:00，週日開），砍掉福岡城＆護國神社爬坡把腳力留給西公園與天神！',
+                noteEn: '2m walk to Ohori Japanese Garden (09:00–17:00, open Sun); skip Fukuoka Castle climb to save legs!',
+                badge: '步 2 分省腳力',
+                badgeTone: 'emerald' as const,
+                mapsUrl: 'https://maps.app.goo.gl/H2nJG1RFTicEKKgP6',
+              },
+              {
+                time: '10:35–12:15',
+                titleZh: '⚔️ 西公園（光雲／稻荷神社）→ 11:00 今屋漢堡（或 12:30 ShinShin 擇一不撐爆！）',
+                titleEn: '⚔️ Nishi Park Shrines → 11:00 Imaya Hamburger (or 12:30 ShinShin — Pick One!)',
+                noteZh: '今屋西公園本店官網標示「不定休（宇宙人の気まぐれ）」，出門前看 IG；若今屋有開吃今屋、若公休或想吃熱湯麵就直接 12:00 轉戰天神 ShinShin 拉麵，吃一份剛剛好不會太撐！',
+                noteEn: '⚠️ Imaya Nishi Park has irregular closures — check IG! Eat either Imaya (11:00) OR ShinShin Ramen (12:00) so you aren’t stuffed.',
+                badge: '⚠️ 今屋不定休',
                 badgeTone: 'amber' as const,
                 mapsUrl: 'https://maps.app.goo.gl/EftbKgXHdjcGPzJv5',
               },
               {
-                time: '12:15–13:30',
-                titleZh: '⚔️ 大濠公園湖畔散策 ＋ 咖啡休息（砍掉福岡城爬坡省腳力！）',
-                titleEn: '⚔️ Ohori Park Lakeside Stroll & Coffee Break (Skip Castle Climb)',
-                noteZh: '吃飽在大濠公園散步＋坐下喝杯咖啡喘口氣 75 分鐘，養足體力進天神！（跳過福岡城＆護國神社爬坡）',
-                noteEn: 'Enjoy 75m of flat lakeside walking + coffee before Tenjin (skipping Fukuoka Castle uphill).',
-                badge: '休 75 分',
+                time: '13:30–15:30',
+                titleZh: '天神動漫＆香氛 2H：地下街・PARCO・Animate・Mandarake・大丸 1F Buly ＋ 鳴門鯛燒本舖',
+                titleEn: '2hr Tenjin: Underground Mall, PARCO, Animate, Mandarake, Buly + Naruto Taiyaki',
+                noteZh: '整整 2 小時專心逛動漫與大丸 1F Buly，順手買新地標「鳴門鯛燒本舖」（10:00–23:00）當下午茶！⏰ 15:30 準時搭地鐵往祇園！',
+                noteEn: 'Full 2 hours for Tenjin anime, Buly Daimaru 1F & Naruto Taiyaki (10:00–23:00). ⏰ Leave at 15:30 sharp for Gion!',
+                badge: '15:30 準時離開',
                 badgeTone: 'indigo' as const,
-                mapsUrl: 'https://maps.app.goo.gl/jHR8Xs9HSRNbvrTA8',
-              },
-              {
-                time: '13:45–15:40',
-                titleZh: '逛街 2H：天神地下街・Fukuoka PARCO・Animate ANNEX・Mandarake',
-                titleEn: '2hr Shopping: Tenjin Underground Mall, PARCO, Animate & Mandarake',
-                noteZh: '整整 2 小時專心逛動漫與天神百貨（亦可順逛大丸 1F Buly 香氛）！',
-                noteEn: 'Full 2 hours for Tenjin anime & shopping (+ optional Buly Daimaru 1F).',
                 mapsUrl: 'https://maps.app.goo.gl/cAjjFiyD5aJFZNqu5',
               },
               {
-                time: '15:55–17:20',
-                titleZh: '⚔️ 博多舊市街精華：先衝東長寺（⚠️ 16:45 關！）→ 櫛田神社（跳過運河城）',
+                time: '15:45–17:20',
+                titleZh: '⚔️ 博多舊市街精華：先衝東長寺（⚠️ 16:45 關！）→ 櫛田神社（已同步移除運河城！）',
                 titleEn: '⚔️ Hakata Old Town Core: Tochoji (⚠️ 16:45 close!) → Kushida Shrine',
-                noteZh: '天神搭地鐵 2 站到祇園，穩看 2F 木造大佛（¥50，16:45 閉館）→ 步 3 分櫛田神社，逛完直接搭一站地鐵回博多站歇息等 18:00 晚餐！（砍掉運河城繞路，省下 40 分鐘！）',
-                noteEn: '2 stops to Gion: Tochoji before 16:45 close → Kushida Shrine → straight to Hakata Station (skips Canal City detour!).',
+                noteZh: '天神搭地鐵 2 站到祇園，15:55 穩看 2F 木造大佛（¥50，16:45 閉館）→ 步 3 分櫛田神社，已配合表單移除運河城，逛完直接回博多站歇息等 18:00 椒房庵！',
+                noteEn: '2 stops to Gion: Tochoji before 16:45 close → Kushida Shrine → straight to Hakata Station for 18:00 dinner (Canal City removed!).',
                 badge: '東長寺 16:45 關',
                 badgeTone: 'amber' as const,
                 mapsUrl: 'https://maps.app.goo.gl/pAvisCtpuWVABdn1A',
@@ -664,47 +676,59 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
           : isEren
             ? [
                 {
-                  time: '09:45',
-                  titleZh: '🔥【西→東下坡一直線】西公園（光雲神社＆中司孫太郎稻荷神社）',
-                  titleEn: '🔥 West→East Downhill: Nishi Park (Terumo & Neon Cyber Inari Shrines)',
-                  noteZh: '✅ Sabataro（Google Maps／Tabelog 目前標示週日休，舊文章寫週二休）已移至雙保險有開的 Day 7 週三 07:30！直接搭車到最西邊西公園，一路往東下坡走零折返（比原表省 1.5km＋免爬回頭坡！）。',
-                  noteEn: '✅ Sabataro moved to guaranteed-open Day 7 Wed 07:30! Start west at Nishi Park and walk downhill east — saves 1.5km!',
-                  badge: '🚀 省 1.5km 下坡',
-                  badgeTone: 'emerald' as const,
-                  mapsUrl: 'https://maps.app.goo.gl/ngfY8NM7cQe1cje39',
+                  time: '09:00–09:45',
+                  titleZh: '🔥【🚨 修正 08:00→09:00】&LOCALS 大濠公園店（玉子燒三明治・八女抹茶＆焙茶）',
+                  titleEn: '🔥 09:00 &LOCALS Ohori Park (Fixed from 08:00 — Opens 09:00!)',
+                  noteZh: '🚨 官網確認 09:00–18:30（LO 18:00，週一休→週日有開！），別 08:00 去白等 1H！必點玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅或香菇豆皮壽司。',
+                  noteEn: '🚨 Official opening is 09:00 (closed Mon → OPEN Sun!). Grab Tamagoyaki sandwich, Yame matcha/hojicha & monaka right at opening.',
+                  badge: '🚨 官網 09:00 開',
+                  badgeTone: 'rose' as const,
+                  mapsUrl: 'https://maps.app.goo.gl/XQQHcJcE5k1mLtB26',
                 },
                 {
-                  time: '11:00',
-                  titleZh: '午餐：今屋漢堡（西公園本店）開門第一輪搶先吃！',
-                  titleEn: 'Early Lunch: Imaya Hamburger Nishi Park (Right at 11:00 Opening!)',
-                  noteZh: '11:00 開門立刻吃避開正午大排隊。⚠️ 官網標示西公園本店為「不定休（宇宙人の気まぐれ）」，出發前務必看官方 IG！若遇公休或排太長可改去六本松分店（週二休）或 ShinShin 拉麵！',
-                  noteEn: 'Eat right at 11:00 opening! ⚠️ Official site lists irregular closures — check IG that morning (backup: Ropponmatsu or ShinShin).',
+                  time: '09:50–10:30',
+                  titleZh: '大濠公園日本庭園（¥250）＆ 大濠公園／福岡城遺跡／護國神社',
+                  titleEn: 'Ohori Park Japanese Garden (¥250) + Ohori Park / Castle Ruins / Gokoku Shrine',
+                  noteZh: '從 &LOCALS 步 2 分直進日本庭園（官網 09:00–17:00，週日開），順逛湖畔、護國神社大鳥居與福岡城跡！',
+                  noteEn: '2m walk into Ohori Japanese Garden (09:00–17:00), plus Ohori lakeside, Gokoku Shrine & Fukuoka Castle ruins!',
+                  badge: '步 2 分順逛',
+                  badgeTone: 'emerald' as const,
+                  mapsUrl: 'https://maps.app.goo.gl/H2nJG1RFTicEKKgP6',
+                },
+                {
+                  time: '10:35–11:55',
+                  titleZh: '西公園（光雲神社＆中司孫太郎稻荷神社）＋ 11:00 今屋漢堡（西公園本店）',
+                  titleEn: 'Nishi Park (Terumo & Neon Inari Shrines) + 11:00 Imaya Hamburger',
+                  noteZh: '11:00 開門第一輪搶先吃今屋漢堡！⚠️ 官網標示西公園本店為「不定休（宇宙人の気まぐれ）」，出發前務必看官方 IG（若公休可提早去 ShinShin 或六本松分店）！',
+                  noteEn: 'Eat right at 11:00 opening! ⚠️ Official site lists irregular closures — check IG that morning.',
                   badge: '⚠️ 本店不定休',
                   badgeTone: 'amber' as const,
                   mapsUrl: 'https://maps.app.goo.gl/EftbKgXHdjcGPzJv5',
                 },
                 {
-                  time: '12:15',
-                  titleZh: '大濠公園 → 福岡縣護國神社 → 福岡城遺跡（下坡散步往天神！）',
-                  titleEn: 'Ohori Park → Gokoku Shrine → Fukuoka Castle Ruins (Downhill East)',
-                  noteZh: '吃飽順路向東走大濠湖畔、護國神社大鳥居與天守台，自然銜接天神零回頭路！',
-                  noteEn: 'Post-lunch downhill stroll east through Ohori, Gokoku Shrine & Castle Ruins straight toward Tenjin!',
-                  mapsUrl: 'https://maps.app.goo.gl/jHR8Xs9HSRNbvrTA8',
+                  time: '12:30',
+                  titleZh: '午餐第二輪：ShinShin 拉麵（博多純情拉麵・天神本店）',
+                  titleEn: 'Lunch Round 2: Hakata Ramen ShinShin (Tenjin)',
+                  noteZh: '從大濠／西公園搭地鐵進天神吃超人氣細麵豚骨拉麵！若今屋當日不定休則 11:30 直接來吃免排隊！',
+                  noteEn: 'Hop subway east to Tenjin for silky Hakata tonkotsu ramen (also instant backup if Imaya is unexpectedly closed!).',
+                  mapsUrl: 'https://maps.app.goo.gl/afS2UeiG7GcKgEyQ6',
                 },
                 {
-                  time: '13:45',
-                  titleZh: '逛街：天神地下街 ＆ Fukuoka PARCO ＆ Animate（天神 ANNEX）＆ Mandarake',
-                  titleEn: 'Shopping: Tenjin Underground Mall, PARCO, Animate ANNEX & Mandarake',
-                  noteZh: '天神動漫逛街一條龍，亦可順逛大丸 1F Buly 香氛！',
-                  noteEn: 'Tenjin Underground Mall, PARCO, Animate ANNEX & Mandarake (+ optional Buly Daimaru 1F).',
+                  time: '13:30–15:30',
+                  titleZh: '🔥 天神地下街・PARCO・Animate ANNEX・Mandarake・大丸 1F Buly ＋ 鳴門鯛燒本舖',
+                  titleEn: '🔥 Tenjin Underground Mall, PARCO, Animate, Mandarake, Buly + Naruto Taiyaki',
+                  noteZh: '天神動漫逛街一條龍＋大丸 1F Buly 香氛＋新地標「鳴門鯛燒本舖」（10:00–23:00）！⏰ 務必 15:30 準時離開才能趕上東長寺！',
+                  noteEn: 'Full Tenjin shopping + Buly Daimaru 1F + Naruto Taiyaki Tenjin! ⏰ Depart at 15:30 sharp to beat Tochoji’s 16:45 close!',
+                  badge: '15:30 準時離開',
+                  badgeTone: 'indigo' as const,
                   mapsUrl: 'https://maps.app.goo.gl/cAjjFiyD5aJFZNqu5',
                 },
                 {
-                  time: '15:20',
-                  titleZh: '🔥 博多舊市街（先衝東長寺 ⚠️ 16:45 關！）→ 櫛田神社 → 川端 → 運河城 Zone8',
-                  titleEn: '🔥 Hakata Old Town (Tochoji before 16:45!) → Kushida → Kawabata → Canal City Zone8',
-                  noteZh: '從天神搭地鐵 2 站到祇園，優先看東長寺 2F 木造大佛（¥50，16:45 關！）→ 櫛田神社 → 有頂棚川端商店街 → 直通運河城快閃 Zone8 兵長複製像！',
-                  noteEn: '2 stops east to Gion: Tochoji before 16:45 close → Kushida → Kawabata Arcade → Canal City Zone8!',
+                  time: '15:45–17:30',
+                  titleZh: '🔥 博多舊市街區：先衝東長寺（⚠️ 16:45 關！）→ 櫛田神社 → 川端商店街（已移除運河城）',
+                  titleEn: '🔥 Hakata Old Town: Tochoji (⚠️ 16:45 close!) → Kushida → Kawabata Arcade',
+                  noteZh: '從天神搭地鐵 2 站到祇園，優先看東長寺 2F 木造大佛（¥50，16:45 關！）→ 櫛田神社 → 川端有頂棚商店街（已同步表單移除運河城，從容接 18:00 椒房庵！）。',
+                  noteEn: '2 stops east to Gion: Tochoji before 16:45 close → Kushida → Kawabata Arcade (Canal City removed per updated sheet!).',
                   badge: '東長寺 16:45 關',
                   badgeTone: 'amber' as const,
                   mapsUrl: 'https://maps.app.goo.gl/pAvisCtpuWVABdn1A',
@@ -713,77 +737,95 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
             : isRain
               ? [
                   {
+                    time: '09:00',
+                    titleZh: '☔ &LOCALS 大濠公園店（室內湖景吃玉子燒三明治＆八女抹茶躲雨！🚨 09:00 開）',
+                    titleEn: '☔ &LOCALS Ohori Park (Cozy Indoor Lakefront Breakfast — Opens 09:00!)',
+                    noteZh: '🚨 官網確認 09:00–18:30（週一休→週日有開！），在室內落地窗賞雨中大濠湖景、配熱呼呼八女抹茶拿鐵與玉子燒三明治！',
+                    noteEn: '🚨 Official opening 09:00! Enjoy rainy lake views indoors with warm Yame matcha latte & Tamagoyaki sandwich.',
+                    badge: '🚨 09:00 開・室內',
+                    badgeTone: 'indigo' as const,
+                    mapsUrl: 'https://maps.app.goo.gl/XQQHcJcE5k1mLtB26',
+                  },
+                  {
                     time: '10:30',
                     titleZh: '博多舊市街（東長寺／櫛田神社）→ 全有頂棚「川端通商店街」',
                     titleEn: 'Hakata Old Town (Tochoji & Kushida) → Rain-Proof Kawabata Arcade',
-                    noteZh: '⚠️ Sabataro（Google／Tabelog 標示週日休）移至 Day 7 週三！雨天早上從祇園出站逛東長寺大佛（¥50）＆櫛田神社，接著全程走 400m 有頂川端商店街免淋雨！',
-                    noteEn: '⚠️ Sabataro moved to Day 7 Wed! Rainy start: Tochoji Buddha → Kushida → 400m covered Kawabata Arcade.',
+                    noteZh: '地鐵祇園站出站看東長寺木造大佛（¥50）＆櫛田神社，接著全程走 400m 有頂川端商店街免淋雨！',
+                    noteEn: 'Gion Station → Tochoji Buddha → Kushida → 400m covered Kawabata Arcade completely rain-free.',
                     badge: '有頂棚免淋雨',
                     badgeTone: 'indigo' as const,
                     mapsUrl: 'https://maps.app.goo.gl/pAvisCtpuWVABdn1A',
                   },
                   {
                     time: '12:00',
-                    titleZh: '博多運河城（午餐 ShinShin 拉麵 ＋ 東館 Zone8 兵長像＆萬代）',
-                    titleEn: 'Canal City Hakata (ShinShin Lunch + East Bldg Zone8 Levi Statue)',
-                    noteZh: '全室內吹暖氣吃拉麵、看噴泉水舞、逛 Zone8 兵長複製像與 Alpen（95 折券）！',
-                    noteEn: '100% indoor: ShinShin lunch, fountain show, Zone8 Captain Levi statue & Alpen.',
-                    mapsUrl: 'https://maps.app.goo.gl/DoPk5uQu8hbWKZMJ8',
+                    titleZh: '午餐：ShinShin 拉麵（若豪大雨可改進博多運河城全室內吃 ShinShin＋看兵長像！）',
+                    titleEn: 'Lunch: ShinShin Ramen (Or Indoor Canal City Rain Shelter)',
+                    noteZh: '正常雨天進天神吃 ShinShin；若豪雨想多逛室內商場，也可改走川端南口進運河城吃 ShinShin 兼吹暖氣！',
+                    noteEn: 'Grab warm ShinShin tonkotsu ramen in Tenjin (or duck into indoor Canal City right off Kawabata if pouring).',
+                    mapsUrl: 'https://maps.app.goo.gl/afS2UeiG7GcKgEyQ6',
                   },
                   {
-                    time: '14:30',
-                    titleZh: '天神地下街 ＋ Fukuoka PARCO ＋ Animate（天神 ANNEX）＋ Mandarake',
-                    titleEn: 'Tenjin Underground Mall + PARCO + Animate ANNEX + Mandarake',
-                    noteZh: '地鐵直達天神地下街免撐傘，順逛大丸 1F Buly、PARCO 8F Animate 與大名 Mandarake！',
-                    noteEn: 'Underground mall straight into PARCO, Animate ANNEX, Buly Daimaru & Mandarake.',
+                    time: '13:30–15:30',
+                    titleZh: '天神地下街 ＋ PARCO ＋ Animate（天神 ANNEX）＋ 大丸 1F Buly ＋ 鳴門鯛燒本舖',
+                    titleEn: 'Tenjin Underground Mall + PARCO + Animate ANNEX + Buly + Naruto Taiyaki',
+                    noteZh: '地鐵直達天神地下街免撐傘，順逛大丸 1F Buly、PARCO 8F Animate、Mandarake 與鳴門鯛燒本舖！',
+                    noteEn: 'Underground mall straight into PARCO, Animate ANNEX, Buly Daimaru, Mandarake & Naruto Taiyaki.',
                     mapsUrl: 'https://maps.app.goo.gl/cAjjFiyD5aJFZNqu5',
                   },
                 ]
               : [
                   {
-                    time: '08:30',
-                    titleZh: '早餐：Sabataro（鯖太郎）⚠️ Google／Tabelog 標示週日公休！',
-                    titleEn: 'Breakfast: Sabataro ⚠️ Listed CLOSED Sundays on Google/Tabelog!',
-                    noteZh: '⚠️ 實查 Google Maps ＆ Tabelog 目前標示每週日公休（早年舊文章寫週二休，實際以 TableCheck 開放日曆為準）！強烈建議改約雙保險有開的 Day 7（2/3 週三）07:30 場次！',
-                    noteEn: '⚠️ Google Maps & Tabelog currently list Sundays closed (older blogs say Tue—check TableCheck!). Book Day 7 Wed 07:30 instead.',
-                    badge: '⚠️ 週日恐休！',
+                    time: '08:00',
+                    titleZh: '早餐：&LOCALS 大濠公園店 🚨 實查官網 09:00 才開門！',
+                    titleEn: 'Breakfast: &LOCALS Ohori Park 🚨 Official Hours Open at 09:00!',
+                    noteZh: '🚨 最新表單填 08:00，但官網（andlocals.jp / ohori-terrace.jp）實查營業時間為 09:00–18:30（LO 18:00，週一休→週日有開），08:00 到會空等 1 小時！建議改 09:00 再出發（玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅或香菇豆皮壽司）。',
+                    noteEn: '🚨 Your sheet lists 08:00, but official site confirms 09:00–18:30 (closed Mon → OPEN Sun!). Shift to 09:00 so you don’t wait 1hr in the cold!',
+                    badge: '🚨 官網 09:00 才開！',
                     badgeTone: 'rose' as const,
-                    mapsUrl: 'https://maps.app.goo.gl/mLPyAhJnvfgUrZBD8',
-                    bookingUrl: 'https://www.tablecheck.com/zh-TW/shops/sabataro/reserve',
-                    bookingLabelZh: 'TableCheck 確認',
+                    mapsUrl: 'https://maps.app.goo.gl/XQQHcJcE5k1mLtB26',
                   },
                   {
-                    time: '09:45',
-                    titleZh: '福岡城遺跡 ＆ 福岡縣護國神社 ＆ 大濠公園',
-                    titleEn: 'Fukuoka Castle Ruins, Gokoku Shrine & Ohori Park',
-                    noteZh: '原表順序（會先在東側再折返西公園爬坡；想省 1.5km 步行請切上方 3 種巨人版！）。',
-                    noteEn: 'Original sheet order (backtracks east→west→east).',
-                    mapsUrl: 'https://maps.app.goo.gl/jHR8Xs9HSRNbvrTA8',
+                    time: '09:00',
+                    titleZh: '大濠公園 / 大濠公園日本庭園（09:00 開・¥250）/ 福岡城遺跡 / 福岡縣護國神社',
+                    titleEn: 'Ohori Park / Ohori Japanese Garden (09:00 · ¥250) / Fukuoka Castle / Gokoku Shrine',
+                    noteZh: '官網確認大濠公園日本庭園 09:00–17:00（最終入園 16:45，週一休→週日有開，¥250），就在 &LOCALS 步 2 分鐘處！',
+                    noteEn: 'Ohori Japanese Garden opens 09:00–17:00 (last entry 16:45, closed Mon → OPEN Sun, ¥250), 2m walk from &LOCALS!',
+                    mapsUrl: 'https://maps.app.goo.gl/H2nJG1RFTicEKKgP6',
                   },
                   {
-                    time: '11:45',
-                    titleZh: '西公園（光雲神社＆中司孫太郎稻荷神社）＋ 午餐：今屋漢堡（西公園本店）',
-                    titleEn: 'Nishi Park (Terumo & Neon Inari Shrines) + Lunch: Imaya Hamburger',
-                    noteZh: '參拜光雲神社＆霓虹賽博神社，吃今屋漢堡（⚠️ 官網標示西公園本店為不定休，出發前看官方 IG；備案：六本松店或 ShinShin 拉麵）。',
-                    noteEn: 'Terumo & Inari Shrines + Imaya Hamburger (⚠️ irregular closures — check IG; backup: Ropponmatsu or ShinShin).',
+                    time: '10:00',
+                    titleZh: '西公園 / 光雲神社 / 中司孫太郎稻荷神社 → 11:00 今屋漢堡（西公園本店）',
+                    titleEn: 'Nishi Park / Terumo & Neon Inari Shrines → 11:00 Imaya Hamburger',
+                    noteZh: '參拜光雲神社＆霓虹賽博神社，吃 11:00 今屋漢堡（⚠️ 官網標示西公園本店為不定休，出發前看官方 IG；備案：六本松店或提早吃 ShinShin）。',
+                    noteEn: 'Terumo & Inari Shrines + 11:00 Imaya Hamburger (⚠️ irregular closures — check IG!).',
                     badge: '⚠️ 本店不定休',
                     badgeTone: 'amber' as const,
                     mapsUrl: 'https://maps.app.goo.gl/EftbKgXHdjcGPzJv5',
                   },
                   {
-                    time: '13:30',
-                    titleZh: '逛街：天神地下街 ＆ Fukuoka PARCO ＆ Animate（天神 ANNEX）＆ Mandarake',
-                    titleEn: 'Shopping: Tenjin Underground Mall, PARCO, Animate ANNEX & Mandarake',
-                    noteZh: '從西公園往東進天神動漫逛街一條龍，也可順逛大丸 1F Buly 香氛！',
-                    noteEn: 'Head east into Tenjin for Underground Mall, PARCO, Animate ANNEX & Mandarake (+ optional Buly).',
+                    time: '12:30',
+                    titleZh: '午餐：ShinShin 拉麵',
+                    titleEn: 'Lunch: Hakata Ramen ShinShin',
+                    noteZh: '依最新表單接續吃天神人氣 ShinShin 博多純情拉麵！',
+                    noteEn: 'Per latest sheet: head to Tenjin for Hakata Ramen ShinShin!',
+                    mapsUrl: 'https://maps.app.goo.gl/afS2UeiG7GcKgEyQ6',
+                  },
+                  {
+                    time: '13:30–15:30',
+                    titleZh: '天神地下街 / PARCO / Animate / Mandarake / 大丸 1F Buly（⏰ 15:30 離開！）',
+                    titleEn: 'Tenjin Underground / PARCO / Animate / Mandarake / Buly Daimaru (Leave 15:30)',
+                    noteZh: '最新表單註明「大丸 1F Buly、15:30 離開」，順路還可買地圖新增的「鳴門鯛燒本舖 福岡天神店」（10:00–23:00）！',
+                    noteEn: 'Sheet note: Buly Daimaru 1F, depart 15:30 sharp (+ newly pinned Naruto Taiyaki Tenjin nearby!).',
+                    badge: '15:30 離開',
+                    badgeTone: 'indigo' as const,
                     mapsUrl: 'https://maps.app.goo.gl/cAjjFiyD5aJFZNqu5',
                   },
                   {
-                    time: '15:20',
-                    titleZh: '博多舊市街區（東長寺・櫛田神社・川端商店街）→ 博多運河城',
-                    titleEn: 'Hakata Old Town (Tochoji, Kushida, Kawabata Arcade) → Canal City',
-                    noteZh: '⚠️ 東長寺 16:45 關門請優先走！看完 2F 木造大佛（¥50）→ 櫛田神社 → 川端有頂棚商店街 → 直通運河城看兵長複製像！',
-                    noteEn: '⚠️ Hit Tochoji before 16:45 close! Then Kushida Shrine → Kawabata Arcade → Canal City.',
+                    time: '15:45',
+                    titleZh: '博多舊市街區（東長寺 ⚠️ 16:45 關 / 櫛田神社 / 川端商店街）',
+                    titleEn: 'Hakata Old Town (Tochoji ⚠️ 16:45 close / Kushida Shrine / Kawabata Arcade)',
+                    noteZh: '⚠️ 東長寺 16:45 關門請優先走！最新表單已移除博多運河城，逛完川端從容銜接 18:00 椒房庵！',
+                    noteEn: '⚠️ Hit Tochoji before 16:45 close! Canal City removed per latest sheet, leaving clean buffer for 18:00 Shobouan.',
                     badge: '東長寺 16:45 關',
                     badgeTone: 'amber' as const,
                     mapsUrl: 'https://maps.app.goo.gl/pAvisCtpuWVABdn1A',
@@ -811,10 +853,12 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       },
     ],
     optionsZh: [
-      'ShinShin 拉麵／今屋六本松店：今屋西公園本店為官網標示「不定休」，出門前看 IG 若遇休可無縫切換這兩家。',
+      '🚨 &LOCALS 大濠公園店（09:00–18:30）與大濠公園日本庭園（09:00–17:00）官網皆為 09:00 開門且週一休（週日有開），切勿 08:00 就去吹冷風！',
+      '今屋漢堡西公園本店官網標示「不定休」，出門前看 IG；若遇公休可直接順吃六本松分店或 11:30 提早進天神 ShinShin 拉麵。',
     ],
     optionsEn: [
-      'Imaya Nishi Park has irregular closures — check IG before going; Ropponmatsu branch or ShinShin Ramen are instant backups.',
+      '🚨 Both &LOCALS Ohori Park (09:00–18:30) and Ohori Japanese Garden (09:00–17:00) open at 09:00 (closed Mon → OPEN Sun) — do not arrive at 08:00!',
+      'Imaya Nishi Park has irregular closures — check IG before going; Ropponmatsu branch or earlier ShinShin Ramen are instant backups.',
     ],
   };
 
@@ -853,15 +897,15 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         time: '10:15–12:15',
         titleZh:
           variant === 'ptl-official'
-            ? '觀光辻馬車（⚠️ 1/1–3/1 冬季運休！）→ 11:00 由布釜飯「心」／NaGoMi'
-            : '🍖 10:15 搶抽「由布釜飯 心」頭香＋買 B-speak → 10:45 豐後牛釜飯三吃！',
+            ? '10:15 由布釜飯心抽號碼牌、拍由布岳 → 11:00 由布釜飯「心」／NaGoMi'
+            : '🍖 10:15 搶抽「由布釜飯 心」頭香＋拍由布岳＆買 B-speak → 10:45 豐後牛釜飯三吃！',
         titleEn:
           variant === 'ptl-official'
-            ? 'Tsuji Basha Carriage (⚠️ Winter Break Jan 1–Mar 1!) → 11:00 Yufu Mabushi Shin'
-            : '🍖 10:15 Pull 1st Ticket at Yufu Mabushi Shin + B-speak → 10:45 Bungo Beef Lunch!',
-        noteZh: '免白等停駛馬車！10:15 抽完第一輪號碼牌、順手買站前 B-speak＆Carandonel 可麗露，10:45 免排 1 小時舒服吃大分豐後牛／鰻魚／地雞釜飯三吃（⚠️ 僅收現金）。',
-        noteEn: 'Skip the suspended carriage! Pull 1st-seating ticket, grab B-speak & enjoy Bungo beef claypot rice (⚠️ CASH ONLY).',
-        badge: variant === 'ptl-official' ? '⚠️ 馬車冬季運休' : '免排隊・僅現金',
+            ? '10:15 Pull Ticket at Yufu Mabushi Shin & Mt. Yufu → 11:00 Yufu Mabushi Shin / NaGoMi'
+            : '🍖 10:15 Pull 1st Ticket at Yufu Mabushi Shin + Mt. Yufu & B-speak → 10:45 Bungo Beef Lunch!',
+        noteZh: '已同步移除冬季運休馬車！10:15 抽完第一輪號碼牌、拍由布岳並順買站前 B-speak＆Carandonel 可麗露，10:45 免排 1 小時舒服吃大分豐後牛／鰻魚／地雞釜飯三吃（⚠️ 僅收現金）。',
+        noteEn: 'Winter-suspended carriage removed! Pull 1st-seating ticket, snap Mt. Yufu, grab B-speak & enjoy Bungo beef claypot rice (⚠️ CASH ONLY).',
+        badge: '免排隊・僅現金',
         badgeTone: 'amber',
         mapsUrl: 'https://maps.app.goo.gl/7MGD4p9sW5SZRpau9',
       },
@@ -943,8 +987,8 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         badge: '務必預約',
         badgeTone: 'amber',
         mapsUrl: 'https://maps.app.goo.gl/cdH7nsrmsiLyRrnv8',
-        bookingUrl: 'https://maedayasouhonten.owst.jp/',
-        bookingLabelZh: '前田屋預約',
+        bookingUrl: 'https://motsunabe-maedaya.com/',
+        bookingLabelZh: '前田屋官網預約',
       },
     ],
     optionsZh: [
@@ -1051,7 +1095,7 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         titleEn: isErwin
           ? '⚔️ Optional Dinner: Nakasu/Tenjin Yatai (Or Early Hotel Rest!)'
           : 'Dinner: Nakasu Yatai & Tenjin Yatai',
-        noteZh: '吹著河風吃博多屋台烤串、關東煮、炒拉麵（⚠️ 務必準備日圓現金！若明天要衝 07:30 Sabataro 記得別逛太晚）。',
+        noteZh: '吹著河風吃博多屋台烤串、關東煮、炒拉麵（⚠️ 務必準備日圓現金！若明天要 07:50 退房衝 08:30 Sabataro 記得別逛太晚）。',
         noteEn: 'Iconic Fukuoka street stalls (⚠️ bring JPY cash!).',
         badge: '⚠️ 備現金',
         badgeTone: 'amber',
@@ -1073,28 +1117,41 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
     dayLabel: 'Day 7',
     dateLabel: '2/3（三）Wed',
     themeZh: isSasha
-      ? '🍖 睡飽退房 → 10:15 Full Full → 11:00 海木 → 11:45 武藏黑毛和牛（吃爆和牛！）→ Lopia 掃貨＆咖啡等飛機'
+      ? '🍖 睡飽退房 → 10:00 Full Full 預約外帶 → 11:00 海木預約外帶 → 12:00 武藏黑毛和牛 → Lopia 掃貨＆咖啡'
       : isErwin
-        ? '⚔️ 07:30 補吃 Sabataro → 退房寄行李（跳住吉神社）→ Full Full → 海木 → 武藏和牛 → 3H 博多掃貨'
-        : isEren
-          ? '🔥 07:30 Sabataro → 退房＆住吉神社 → Full Full → 11:00 海木 → 11:45 武藏和牛 → AMU/阪急＋Lopia 全收！'
-          : '退房寄行李 → 住吉神社 → Full Full → 11:00 海木豆皮壽司 → 武藏黑毛和牛 → 博多 AMU/阪急＋Lopia → 機場',
+        ? '⚔️ 07:50 先退房寄行李 → 08:30 Sabataro → 10:00 Full Full 預約外帶（跳住吉）→ 11:00 海木 → 12:00 武藏 → 3H 掃貨'
+        : '🔥 07:50 先退房寄行李 → 08:30 Sabataro → 10:00 Full Full → 10:30 住吉神社 → 11:00 海木 → 12:00 武藏 → AMU/阪急＋Lopia',
     themeEn: isSasha
-      ? '🍖 Sleep-In Check-Out → Full Full → 11:00 Kaiboku → 11:45 Musashi Wagyu → Lopia & Cafe → Airport'
+      ? '🍖 Sleep-In Check-Out → 10:00 Full Full → 11:00 Kaiboku → 12:00 Musashi Wagyu → Lopia & Cafe → Airport'
       : isErwin
-        ? '⚔️ 07:30 Sabataro → Check-Out & Bag Drop → Full Full → Kaiboku → Musashi → 3hr Shopping → Airport'
-        : '07:30 Sabataro → Check-Out & Sumiyoshi → Full Full → 11:00 Kaiboku → 11:45 Musashi Wagyu → Lopia → Airport',
-    transitPillZh: '退房 10:00 → 博多站筑紫口置物櫃／2F 左手邊人工寄放（¥1,000/件至 20:00）→ 17:00 往機場',
-    transitPillEn: '10:00 Check-Out → Chikushi Lockers / 2F Manned Storage (¥1,000/pc till 20:00) → 17:00 Airport',
+        ? '⚔️ 07:50 Check-Out & Bag Drop → 08:30 Sabataro → 10:00 Full Full → 11:00 Kaiboku → 12:00 Musashi → 3hr Shopping'
+        : '🔥 07:50 Check-Out & Bag Drop → 08:30 Sabataro → 10:00 Full Full → 10:30 Sumiyoshi → 11:00 Kaiboku → 12:00 Musashi → Lopia',
+    transitPillZh: '⏰ 07:50 先退房＋筑紫口 2F 寄行李（¥1,000/件至 20:00）→ 08:30 Sabataro 吃完無縫接 10:00 Full Full！→ 17:00 往機場',
+    transitPillEn: '⏰ 07:50 Check-Out & Chikushi 2F Bag Drop (¥1,000/pc till 20:00) → 08:30 Sabataro → 10:00 Full Full → 17:00 Airport',
     stops: [
-      ...(isErwin || isEren
+      {
+        time: isSasha ? '09:15' : '07:50',
+        titleZh: isSasha
+          ? '🍖 睡飽退房 → 博多站筑紫口 2F 寄行李（免早起衝 08:30＆跳住吉神社！）'
+          : '退房整理行李 → 博多站筑紫口 2F 寄放行李（⏰ 務必先寄再去吃 08:30 Sabataro！）',
+        titleEn: isSasha
+          ? '🍖 Sleep-In Check-Out & Bag Drop at Hakata Chikushi 2F'
+          : '07:50 Check-Out & Bag Drop at Hakata Chikushi 2F (Before 08:30 Sabataro!)',
+        noteZh: isSasha
+          ? '睡到自然醒慢慢收行李，10:00 前退房！行李放博多站筑紫口置物櫃（滿櫃上筑紫口樓梯 2F 左手邊人工寄放，¥1,000/件不看體積至 20:00！）。'
+          : '⚠️ Sabataro 08:30 場次吃 60 分到 09:30，必須 07:50 先退房寄放行李再出發，吃完才能無縫搭地鐵接 10:00 Full Full！滿櫃直接上「筑紫口樓梯 2F 左手邊人工寄放 ¥1,000/件至 20:00」！',
+        noteEn: 'Drop bags at Chikushi lockers or 2F top-of-stairs LEFT manned storage (¥1,000/pc till 20:00) BEFORE 08:30 Sabataro so you hit 10:00 Full Full seamlessly!',
+        badge: isSasha ? '筑紫口 2F 寄行李' : '先寄行李不折返',
+        badgeTone: 'indigo',
+      },
+      ...(!isSasha
         ? [
             {
-              time: '07:30–08:30',
-              titleZh: '✨ 補位早餐：Sabataro（鯖太郎・週三雙保險有開！）',
-              titleEn: '✨ Catch-Up Breakfast: Sabataro (Guaranteed OPEN Wed!)',
-              noteZh: '避開 Day 4 週日公休爭議！不論現行（週日休）或舊資料（週二休），週三皆 100% 營業！預約 07:30 場次（60 分）08:30 吃完搭車回飯店退房完全不趕！',
-              noteEn: 'Avoids Sunday-closed conflict! 07:30 slot finishes 08:30, right in time for check-out!',
+              time: '08:30–09:30',
+              titleZh: '✨ 早餐：Sabataro（鯖太郎・週三雙保險必開！）',
+              titleEn: '✨ Breakfast: Sabataro (Guaranteed OPEN Wed!)',
+              noteZh: '已同步最新表單從 Day 4 移至週三 08:30（週三 100% 營業！）。TableCheck 預約 08:30 場次（60 分至 09:30），吃完搭地鐵 15 分剛好 09:50 抵祇園取 10:00 Full Full！',
+              noteEn: 'Moved from Sun to guaranteed-open Wed 08:30! 60m seating finishes 09:30 → 15m subway arrives ~09:50 right at Full Full!',
               badge: 'TableCheck 預約',
               badgeTone: 'emerald' as const,
               mapsUrl: 'https://maps.app.goo.gl/mLPyAhJnvfgUrZBD8',
@@ -1104,57 +1161,53 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
           ]
         : []),
       {
-        time: isSasha ? '09:30' : '08:50',
-        titleZh:
-          isSasha || isErwin
-            ? '退房整理行李 → 博多站筑紫口寄放行李（跳過住吉神社省來回！）'
-            : '退房寄行李 ＆ 參拜「住吉神社」',
-        titleEn:
-          isSasha || isErwin
-            ? 'Check-Out & Drop Luggage at Hakata Chikushi Exit (Skip Sumiyoshi Detour)'
-            : 'Check-Out, Luggage Drop & Sumiyoshi Shrine',
-        noteZh: isSasha
-          ? '睡到自然醒慢慢收行李，10:00 前退房！行李放博多站筑紫口置物櫃（滿櫃上筑紫口樓梯 2F 左手邊人工寄放，¥1,000/件不看體積至 20:00！）。'
-          : isErwin
-            ? '吃完 Sabataro 從容回飯店整理行李退房（10:00 前），寄放筑紫口置物櫃／2F 左手邊人工寄放（¥1,000/件至 20:00），不繞去住吉神社把腿留給採買！'
-            : 'FFFFFF HOTEL 10:00 前退房；行李放博多站筑紫口置物櫃（滿櫃上筑紫口樓梯 2F 左手邊人工寄放 ¥1,000/件至 20:00！），順遊住吉神社。',
-        noteEn: 'Check out before 10:00; drop bags at Chikushi lockers or 2F top-of-stairs LEFT manned cloakroom (¥1,000/pc till 20:00).',
-        badge: '筑紫口 2F 寄行李',
-        badgeTone: 'indigo',
-        mapsUrl: 'https://maps.app.goo.gl/SaTtVKoJKyNZeDMY9',
-      },
-      {
-        time: isSasha ? '10:15' : '10:00',
-        titleZh: 'The Full Full Hakata（現烤明太子法國麵包）',
-        titleEn: 'The Full Full Hakata (Fresh Mentai France)',
-        noteZh: '官網確認 10:00–19:00（❌週二休→週三有開！），買完現吃熱騰騰香脆明太子法棍！',
-        noteEn: 'Opens 10:00 (closed Tue → OPEN Wed!). Grab fresh crispy Mentai France!',
+        time: '10:00',
+        titleZh: 'The Full Full Hakata（預約外帶！現烤明太子法國麵包）',
+        titleEn: 'The Full Full Hakata (Pre-Order Takeout · Fresh Mentai France)',
+        noteZh: '官網確認 10:00–19:00（❌週二休→週三有開！），先預約外帶 10:00 準時領取熱騰騰明太子法棍免現場苦排！',
+        noteEn: 'Opens 10:00 (closed Tue → OPEN Wed!). Pre-order takeout so you grab crispy Mentai France right at 10:00 without waiting!',
+        badge: '預約外帶',
+        badgeTone: 'emerald',
         mapsUrl: 'https://maps.app.goo.gl/BwnZ8eap2V1u5h9AA',
       },
+      ...(!isSasha && !isErwin
+        ? [
+            {
+              time: '10:30',
+              titleZh: '住吉神社（日本三大住吉・買限量相撲御守）',
+              titleEn: 'Sumiyoshi Shrine (Historic Shrine & Sumo Charms)',
+              noteZh: '取完 Full Full 順路散步 10 分參拜千年住吉神社，逛完直接往渡邊通海木（11:00 取餐）一路向西不走回頭路！',
+              noteEn: '10m stroll from Full Full to Sumiyoshi Shrine, then continue west straight to Kaiboku for 11:00 pickup!',
+              mapsUrl: 'https://maps.app.goo.gl/SaTtVKoJKyNZeDMY9',
+            },
+          ]
+        : []),
       {
         time: '11:00',
-        titleZh: 'だしいなり 海木（渡邊通爆汁高湯豆皮壽司）',
-        titleEn: 'Dashi Inari Kaiboku (Broth-Soaked Inari Sushi)',
-        noteZh: '官網 kaiboku.jp 營業 11:00–15:00（當日預約 10:00 起受理、售完即收；❌週日＆假日休→週三有開！），11:00 開門直接取餐！',
-        noteEn: 'Official hours 11:00–15:00 (same-day booking from 10:00, closed Sun & holidays → OPEN Wed!). Pick up right at 11:00!',
+        titleZh: 'だしいなり 海木（預約外帶！渡邊通爆汁高湯豆皮壽司）',
+        titleEn: 'Dashi Inari Kaiboku (Pre-Order Takeout · Broth-Soaked Inari Sushi)',
+        noteZh: '官網 kaiboku.jp 營業 11:00–15:00（當日預約 10:00 起受理、售完即收；❌週日＆假日休→週三有開！），11:00 準時預約外帶取餐！',
+        noteEn: 'Official hours 11:00–15:00 (same-day pre-order from 10:00, closed Sun & holidays → OPEN Wed!). Pick up pre-order right at 11:00!',
+        badge: '預約外帶',
+        badgeTone: 'emerald',
         mapsUrl: 'https://maps.app.goo.gl/o7zwn4TgWcPzfY829',
       },
       {
-        time: '11:45',
+        time: '12:00',
         titleZh: isSasha
-          ? '🍖 壓軸吃肉肉：武藏黑毛和牛（天神店・步 6 分直達！）'
-          : '壓軸午餐：武藏黑毛和牛（天神店／博多店）',
-        titleEn: 'Finale Lunch: Musashi Kuroge Wagyu (Tenjin or Hakata)',
+          ? '🍖 壓軸吃肉肉：武藏黑毛和牛（天神店・距海木僅步 6 分！）'
+          : '壓軸午餐：武藏黑毛和牛（天神店・官網預約）',
+        titleEn: 'Finale Lunch: Musashi Kuroge Wagyu (Tenjin · Reserve Online)',
         noteZh: '11:30–15:00（L.O. 14:30，兩店皆週二休→週三有開！），天神店離海木步行僅 6 分且支援官網預約，吃完搭七隈線直返博多最順！',
-        noteEn: 'Opens 11:30 (both open Wed!). Tenjin branch is a 6m walk from Kaiboku & takes online booking!',
-        badge: '可官網預約',
+        noteEn: 'Opens 11:30 (open Wed!). Tenjin branch is a 6m walk from Kaiboku & takes online booking!',
+        badge: '務必預約',
         badgeTone: 'amber',
         mapsUrl: 'https://maps.app.goo.gl/wTJZ78vbfkuHNzNC9',
         bookingUrl: 'https://tenjintanyamusashi.owst.jp/',
         bookingLabelZh: '武藏天神預約',
       },
       {
-        time: '13:30–16:30',
+        time: isSasha || isErwin ? '13:30–16:30' : '13:45–16:30',
         titleZh: isSasha
           ? '🍖【整整 3H 不趕】博多阪急＆Lopia 輕鬆採買 ＋ 咖啡廳坐著整理行李！'
           : '博多車站周邊（AMU Plaza / 阪急 95 折）＋ Yodobashi 4F Lopia 超市掃貨',
@@ -1176,11 +1229,11 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
     ],
     optionsZh: [
       isSasha
-        ? '🍖 莎夏版最後提醒：若真的超想吃 Sabataro，也可以改成早上 08:30 場次吃 Sabataro、跳過 Full Full，直接接 11:00 海木＋11:45 武藏和牛！'
-        : '⚠️ 最後一天現金提醒：Lopia 超市不收海外信用卡，記得留足日圓現金把最後伴手禮掃光光！',
+        ? '🍖 莎夏版最後提醒：若真的超想吃 Sabataro，記得 07:50 先退房寄行李再去吃 08:30 場次，09:30 吃完剛好接 10:00 Full Full 預約外帶！'
+        : '⚠️ 最後一天提醒：① 務必 07:50 先退房寄行李再出發吃 08:30 Sabataro，才不會折返飯店趕不上 10:00 Full Full；② Lopia 超市不收海外信用卡，記得留足日圓現金！',
     ],
     optionsEn: [
-      '⚠️ Final-day cash reminder: Lopia Hakata does not accept foreign credit cards — save Yen cash for snacks & strawberries!',
+      '⚠️ Final-day tips: Check out & drop bags at 07:50 BEFORE 08:30 Sabataro so you reach 10:00 Full Full on time; Lopia Hakata is CASH ONLY!',
     ],
   };
 
@@ -1189,9 +1242,9 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
 
 function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): string {
   const lines: string[] = [
-    `《The Paths to Liberty》福岡・日田 7 天 6 夜 — ${variant.emoji} ${variant.nameZh}`,
+    `《無垢巨人遊福岡之旅》福岡・日田 7 天 6 夜 — ${variant.emoji} ${variant.nameZh}`,
     `📅 2027/1/28（四）– 2/3（三）｜🏨 FFFFFF HOTEL（博多站南 2-13-1，入住 16:00–22:00／退房 10:00）`,
-    `🗺️ Google Maps 97 地標清單：${GROUP_GOOGLE_MAPS_LIST_URL}`,
+    `🗺️ Google Maps 100 地標清單：${GROUP_GOOGLE_MAPS_LIST_URL}`,
     '',
   ];
   for (const d of days) {
@@ -1208,10 +1261,11 @@ function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): s
     lines.push('');
   }
   lines.push('【超精簡核心備忘】');
+  lines.push('• Day 4 🚨 &LOCALS 大濠公園店＆大濠日本庭園皆為官網 09:00 開門（別 08:00 去白等 1H！）');
   lines.push('• 搶票：1/1（五）09:00 台灣時間搶 2/1 由布院之森 6 號＆特急由布 1 號');
   lines.push('• Day 2 晚：帶護照去博多站 JR 西日本售票機領隔天山陽新幹線外國人單程票（¥1,600）');
   lines.push('• 現金店家：想夫戀、唐戶市場、由布釜飯心、元祖本吉屋沖端店（11:00–15:00）、屋台、Lopia 超市');
-  lines.push('• Day 7 行李：博多站筑紫口樓梯上 2F 左手邊人工寄放（¥1,000/件至 20:00）');
+  lines.push('• Day 7 行李：07:50 先退房放筑紫口樓梯上 2F 左手邊人工寄放（¥1,000/件至 20:00），再出發吃 08:30 Sabataro！');
   lines.push('• 急難就醫：JNTO 24H 中文熱線 050-3816-2787（帶護照＋現金，留正本收據＆診斷書 6 個月內健保核退）');
   return lines.join('\n');
 }
@@ -1366,7 +1420,7 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
               className="inline-flex items-center gap-1 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-xs font-extrabold text-amber-900 hover:bg-amber-100 transition"
             >
               <MapPin className="h-3.5 w-3.5" />
-              {t('97-Pin Maps', '97 地標地圖', lang)}
+              {t('100-Pin Maps', '100 地標地圖', lang)}
               <ExternalLink className="h-3 w-3" />
             </a>
           </div>
@@ -1408,19 +1462,19 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
             <AlertCircle className="h-4 w-4 shrink-0" />
             {t(
               'Primary-Source Verified Catches (Already Fixed in All 3 Pacing Editions!):',
-              '逐店官網雙重核對後的關鍵防雷提醒（下方 3 大節奏版本皆已避開！）：',
+              '最新同步＋官網雙重核對後的關鍵防雷提醒（下方 3 大節奏版本皆已避開！）：',
               lang
             )}
           </div>
           <ul className="list-disc pl-5 space-y-0.5 text-[11px] sm:text-xs leading-relaxed">
             <li>
-              <strong>Day 4（1/31 日）Sabataro ＆ 今屋漢堡：</strong>Sabataro Google／Tabelog 現行標示<strong>週日休</strong>（舊文寫週二休，以 TableCheck 為準→改 <strong>Day 7 週三 07:30</strong> 雙保險必開）；<strong>今屋西公園本店</strong>為<strong>不定休</strong>，出發前看 IG（備案：六本松店／ShinShin）。
+              <strong>🚨 最新抓到！Day 4（1/31 日）&LOCALS 大濠公園店：</strong>最新表單寫 08:00，但官網實查 <strong>09:00–18:30（週一休→週日開）</strong>，隔壁大濠日本庭園也是 <strong>09:00 開園</strong>，千萬別 08:00 去白等 1 小時！另<strong>今屋西公園本店</strong>為<strong>不定休</strong>，出發前看 IG（備案：六本松店／ShinShin）。
             </li>
             <li>
-              <strong>Day 5（2/1 一）由布院：</strong>觀光辻馬車官網公告 <strong>1/1～3/1 冬季運休</strong> → 改 10:15 直抽由布釜飯心頭香；2/1 乘車之由布院之森搶票日為 <strong>1/1（五）09:00</strong>！
+              <strong>Day 5（2/1 一）由布院：</strong>表單已移除冬季運休馬車並提前 COMICO（最終入場 16:00），超順！提醒 2/1 乘車之由布院之森搶票日為 <strong>2027/1/1（五）09:00 台灣時間</strong>！
             </li>
             <li>
-              <strong>Day 6（2/2 二）柳川：</strong>若松屋官網定休週三＋<strong>第 1、3 週二</strong>（Google Maps 漏標週二！2/2 恐休）→ 鎖定隔壁 <strong>元祖本吉屋 沖端店（11:00–15:00 ⚠️ 僅現金）</strong>；Day 7 海木官網確認為 <strong>11:00–15:00</strong>！
+              <strong>Day 6 柳川 ＆ Day 7 動線銜接：</strong>若松屋第 1/3 週二恐休 → 鎖定隔壁 <strong>元祖本吉屋 沖端店（11:00–15:00 ⚠️ 僅現金）</strong>；Day 7 既已改排 <strong>08:30 Sabataro</strong>（週三必開！），務必 <strong>07:50 先退房寄行李再去吃</strong>，09:30 吃完才能無縫銜接 <strong>10:00 Full Full 預約外帶 → 11:00 海木預約外帶 → 12:00 武藏天神</strong>！
             </li>
           </ul>
         </div>
