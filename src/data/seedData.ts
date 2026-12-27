@@ -20,7 +20,7 @@ import type {
   TransitLine,
 } from '../types';
 
-export const SEED_VERSION = '2.6.1-factcheck-verified';
+export const SEED_VERSION = '2.7.0-aot-three-tiers';
 
 export function getSeedDataset(): AppDataset {
   return structuredClone({
