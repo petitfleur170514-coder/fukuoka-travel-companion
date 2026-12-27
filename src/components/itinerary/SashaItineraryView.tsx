@@ -1299,15 +1299,15 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
             <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-100/90 border border-amber-300 px-3 py-0.5 text-[11px] font-extrabold text-amber-900 tracking-wide">
               <Utensils className="h-3.5 w-3.5" />
               {t(
-                'SASHA EATS · 3 ATTACK ON TITAN PACING TIERS',
-                '🥔 莎夏吃吃行程 · 優化動線＋三種緊湊度版本任你切！',
+                'PURE TITAN FUKUOKA TRIP · 3 ATTACK ON TITAN PACING TIERS',
+                '無垢巨人遊福岡之旅 · 優化動線＋三種緊湊度版本任你切！',
                 lang
               )}
             </div>
             <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-stone-900">
               {t(
-                'Sasha Eats — The Paths to Liberty',
-                '《莎夏吃吃行程》福岡・日田 7 天 6 夜精華版',
+                'Pure Titan Fukuoka Trip — The Paths to Liberty',
+                '《無垢巨人遊福岡之旅》福岡・日田 7 天 6 夜精華版',
                 lang
               )}
             </h2>
