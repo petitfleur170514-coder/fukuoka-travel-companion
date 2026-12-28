@@ -1728,11 +1728,20 @@
       "url": "https://kyushurailpass.jrkyushu.co.jp/reserve/"
     },
     {
+      "id": "ptl-jr-kyushu-zh",
+      "group": "prep",
+      "label": {
+        "en": "JR Kyushu Official Site (Traditional Chinese)",
+        "zh": "JR 九州官方中文網站（特急由布預約）"
+      },
+      "url": "https://www.jrkyushu.co.jp/chinese/"
+    },
+    {
       "id": "ptl-hita-taxi",
       "group": "hita",
       "label": {
-        "en": "Day 2 Hita 4H AoT Taxi",
-        "zh": "Day 2 日田巨人 4H 包車預約"
+        "en": "⏳ Day 2 Hita 4H AoT Taxi (Course ② 10:00 Submitted)",
+        "zh": "⏳ Day 2 日田巨人包車已送出申請（方案②・10:00）"
       },
       "url": "https://oidehita.com/shingeki21"
     },

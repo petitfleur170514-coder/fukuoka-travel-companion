@@ -84,31 +84,31 @@
           "kind": "place",
           "slot": "morning",
           "startTime": "09:30",
-          "durationMin": 15,
+          "durationMin": 25,
           "locked": true,
           "placeId": "place-hita-tourist-info-aot-shop",
           "notes": {
-            "en": "07:46–09:25 Highway Bus 'Hita-go' from Hakata Bus Terminal 3F Gate 34 → Hita Bus Terminal (tap IC card; verify timetable 06:31 / 07:46!). 09:30 Snap Levi Statue & grab Stamp Booklet + App Stamp Rally/Coupons at Hita Tourist Info Center.",
-            "zh": "07:46–09:25 博多巴士總站 3F 34 號月台搭高速巴士「ひた号」（刷 IC 卡、確認時刻表 06:31／07:46）抵日田！09:30 拍里維兵長銅像 → 日田市觀光案內所領集章冊＆開通手機 App 集章＋優惠券活動。"
+            "en": "07:46–09:25 Highway Bus 'Hita-go' from Hakata Bus Terminal 3F Gate 34 → Hita Bus Terminal (tap IC card; verify timetable 06:31 / 07:46!). 09:30 Snap Levi Statue & grab Stamp Booklet + App Stamp Rally/Coupons at Hita Tourist Info Center before 10:00 taxi!",
+            "zh": "07:46–09:25 博多巴士總站 3F 34 號月台搭高速巴士「ひた号」（刷 IC 卡、確認時刻表 06:31／07:46）抵日田！09:30 從容拍里維兵長銅像 → 日田市觀光案內所領集章冊＆開通手機 App 集章＋優惠券活動，準備 10:00 上包車！"
           }
         },
         {
           "id": "it-d2-dam",
           "kind": "place",
           "slot": "morning",
-          "startTime": "09:40",
+          "startTime": "10:00",
           "durationMin": 45,
           "placeId": "place-hita-oyama-dam",
           "notes": {
-            "en": "09:40–13:30 Reserved 4-Hour AoT Sightseeing Taxi (oidehita.com/shingeki21) Stop 1: Oyama Dam — Eren, Mikasa & Armin childhood statues! Bring Survey Corps cloaks & plushies!",
-            "zh": "09:40–13:30 計程車預約（固定行程 4hrs，oidehita.com/shingeki21）第 1 站：大山水壩（艾連、米卡莎、阿爾敏銅像）！記得帶調查兵團披風＆拍照娃娃！"
+            "en": "⏳ 10:00–14:00 AoT 4H Sightseeing Taxi Course ② (Submitted via oidehita.com/shingeki21 · 3 pax ¥22,800 · awaiting email confirmation) Stop 1: Oyama Dam — Eren, Mikasa & Armin childhood statues! Bring Survey Corps cloaks & plushies!",
+            "zh": "⏳ 10:00–14:00 進擊的巨人 4H 預約包車方案 ②（已送出申請・3 人 ¥22,800・待觀光協會回信確認！）第 1 站：大山水壩（艾連、米卡莎、阿爾敏銅像）！記得帶調查兵團披風＆拍照娃娃！"
           }
         },
         {
           "id": "it-d2-tree",
           "kind": "place",
           "slot": "morning",
-          "startTime": "10:40",
+          "startTime": "10:55",
           "durationMin": 30,
           "placeId": "place-hita-tree-on-hill",
           "notes": {
@@ -120,60 +120,60 @@
           "id": "it-d2-museum",
           "kind": "place",
           "slot": "morning",
-          "startTime": "11:20",
-          "durationMin": 55,
+          "startTime": "11:40",
+          "durationMin": 60,
           "placeId": "place-hita-aot-museum",
           "notes": {
-            "en": "4hr Taxi Stop 3: Attack on Titan in HITA Museum (Main Hall, 09:30–17:00). Bring clear file folder for stickers!",
-            "zh": "4H 包車第 3 站：進擊的巨人 in HITA 博物館本館（09:30–17:00），記得帶資料夾裝貼紙與特典！"
+            "en": "4hr Taxi Stop 3: Attack on Titan in HITA Museum (Main Hall, 09:30–17:00, admission ¥500 separate). Bring clear file folder for stickers!",
+            "zh": "4H 包車第 3 站：進擊的巨人 in HITA 博物館本館（09:30–17:00，門票 ¥500 另付），記得帶資料夾裝貼紙與特典！"
           }
         },
         {
           "id": "it-d2-annex",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "12:25",
-          "durationMin": 55,
+          "startTime": "12:55",
+          "durationMin": 65,
           "placeId": "place-hita-aot-annex",
           "notes": {
-            "en": "4hr Taxi Stop 4: Attack on Titan in HITA Museum ANNEX (10:00–19:00, Sapporo Beer Brewery — cards OK!). Drop off at Sofuren Flagship at 13:30!",
-            "zh": "4H 包車第 4 站：進擊的巨人 in HITA 博物館 ANNEX（10:00–19:00，可刷卡買限定周邊），13:30 結束包車直達想夫戀總本店！"
+            "en": "4hr Taxi Stop 4: Attack on Titan in HITA Museum ANNEX (10:00–19:00, admission ¥700 separate, cards OK!). Finish 14:00 at ANNEX (only 0.6 km to Sofuren Flagship)!",
+            "zh": "4H 包車第 4 站：進擊的巨人 in HITA 博物館 ANNEX（10:00–19:00，門票 ¥700 另付，可刷卡買限定周邊），14:00 於 ANNEX 下車前往 0.6km 外的想夫戀總本店！"
           }
         },
         {
           "id": "it-d2-sofuren",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "13:30",
-          "durationMin": 50,
+          "startTime": "14:15",
+          "durationMin": 55,
           "placeId": "place-hita-sofuren",
           "notes": {
-            "en": "13:30 Lunch: Hita Yakisoba at Sofuren Flagship Store (想夫戀 本店 — ⚠️ CASH ONLY!).",
-            "zh": "13:30 午餐：日田炒麵（想夫戀 本店 — 諫山創高中打工聖地，⚠️ 僅收現金！）。"
+            "en": "14:15 Lunch: Hita Yakisoba at Sofuren Flagship Store (想夫戀 本店 — open continuously 11:00–21:00, ⚠️ CASH ONLY!).",
+            "zh": "14:15 午餐：日田炒麵（想夫戀 本店 — 全日營業無午休 11:00–21:00，諫山創高中打工聖地，⚠️ 僅收現金！）。"
           }
         },
         {
           "id": "it-d2-mamedamachi",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "14:30",
-          "durationMin": 120,
+          "startTime": "15:30",
+          "durationMin": 95,
           "placeId": "place-mamedamachi-hita",
           "notes": {
-            "en": "14:30–16:30 Stroll Mamedamachi Historic Shopping Street (豆田町老街) & stop by Attack on Hita Cafe (進擊的日田咖啡店, ⚠️ Cashless only, open till 18:00) before boarding 17:15–18:50 Hita-go bus back to Hakata!",
-            "zh": "14:30–16:30 逛「豆田町老街」＋「進擊的日田咖啡店」（⚠️ 完全無現金店，營業至 18:00），接著搭 17:15–18:50 高速巴士回博多巴士總站！"
+            "en": "15:30 Stroll Mamedamachi Historic Shopping Street (豆田町老街) & Attack on Hita Cafe (進擊的日田咖啡店, ⚠️ Cashless only, open till 18:00), then board 17:20–19:00 Hita-go bus back to Hakata (timetable options: 17:20 / 18:00)!",
+            "zh": "15:30 逛「豆田町老街」＋站旁「進擊的日田咖啡店」（⚠️ 完全無現金店，營業至 18:00），接著搭 17:20–19:00 高速巴士返博多（時刻表班次：17:20、18:00）！"
           }
         },
         {
           "id": "it-d2-yokomasa",
           "kind": "place",
           "slot": "evening",
-          "startTime": "19:30",
+          "startTime": "19:40",
           "durationMin": 80,
           "placeId": "place-yokomasa-gyutan",
           "notes": {
-            "en": "⚠️ First at Hakata Station (~18:55): pick up tomorrow's reserved Sanyo Shinkansen foreigner one-way tickets (¥1,600, BRING PASSPORT!) at JR West Green Ticket Machine! Then 19:30 Dinner: GyutanYaki Senmonten Yokomasa (烤牛舌 橫政, open Fri 17:00–22:00)!",
-            "zh": "⚠️ 18:55 抵博多先衝「JR 西日本綠色售票機」帶護照領取隔天預約好的「山陽新幹線」外國人單程實體票（¥1,600）！接著 19:30 晚餐吃《幫他吃牛舌》「牛たん焼専門店 橫政」（週五營業至 22:00）！"
+            "en": "⚠️ First at Hakata Station (~19:05): pick up tomorrow's reserved Sanyo Shinkansen foreigner one-way tickets (¥1,600, BRING PASSPORT!) at JR West Green Ticket Machine! Then 19:40 Dinner: GyutanYaki Senmonten Yokomasa (橫政烤牛舌, open Fri 17:00–22:00)!",
+            "zh": "⚠️ 19:05 抵博多先衝「JR 西日本綠色售票機」帶護照領取隔天預約好的「山陽新幹線」外國人單程實體票（¥1,600）！接著 19:40 晚餐吃「橫政烤牛舌」（週五營業至 22:00）！"
           }
         }
       ]

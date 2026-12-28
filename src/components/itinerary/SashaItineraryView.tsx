@@ -237,47 +237,35 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
     themeEn: isSasha
       ? '🍖 Hita 4hr Seated Taxi → Sofuren Yakisoba & 1.5hr Cafe Rest → Yokomasa Grilled Beef Tongue'
       : 'Hita Attack on Titan Pilgrimage (Clockwise 4hr Taxi + Sofuren + Mamedamachi/Cafe) → Shinkansen Pickup → Yokomasa',
-    transitPillZh: '高速巴士「ひた号」（博多巴士總站 3F 34 號月台・出發前確認 06:31／07:46 時刻表・17:15 回・刷 IC 卡）＋ 4H 預約包車',
-    transitPillEn: 'Hita-go Bus (Hakata Bus Terminal 3F Gate 34, verify 06:31/07:46 out / 17:15 back) + 4hr Reserved Taxi',
+    transitPillZh: '高速巴士「ひた号」（去程確認 06:31／07:46・回程時刻表 17:20／18:00・刷 IC 卡）＋ ⏳ 10:00–14:00 方案 ② 包車（已送出申請）',
+    transitPillEn: 'Hita-go Bus (Out 06:31/07:46 · Back 17:20/18:00) + ⏳ 10:00–14:00 Course ② Taxi (Submitted)',
     stops: [
       {
         time: '07:46–09:30',
         titleZh: '博多巴士總站 3F 34 號月台 → 日田巴士總站（確認 06:31／07:46 時刻表・車上補眠！）',
         titleEn: 'Hakata Bus Terminal 3F Gate 34 → Hita Bus Terminal (Confirm 06:31/07:46 Schedule)',
-        noteZh: '出發前先確認時刻表（06:31、07:46），刷交通 IC 卡（Suica / Nimoca）上車補眠！09:30 抵站拍里維兵長銅像＋案內所領集章冊。',
-        noteEn: 'Confirm 06:31/07:46 schedule, tap IC card & nap; at 09:30 snap Levi statue & grab Stamp Booklet at Hita Tourist Info.',
+        noteZh: '出發前先確認時刻表（06:31、07:46），刷交通 IC 卡（Suica / Nimoca）上車補眠！09:30 抵站從容拍里維兵長銅像＋案內所領集章冊，準備 10:00 上包車！',
+        noteEn: 'Confirm 06:31/07:46 schedule, tap IC card & nap; at 09:30 snap Levi statue & grab Stamp Booklet before 10:00 taxi.',
         mapsUrl: 'https://maps.app.goo.gl/UpXp9Q94EcvAkpBE8',
       },
       {
-        time: '09:40–13:30',
-        titleZh:
-          variant === 'ptl-official'
-            ? '進擊的巨人 4 小時預約計程車（固定行程 4 大聖地）'
-            : '🚀 進擊的巨人 4H 包車（優化順時針單向環線・少繞 5–6km！）',
-        titleEn:
-          variant === 'ptl-official'
-            ? 'Pre-Booked 4-Hour AoT Sightseeing Taxi (4 Core Sites)'
-            : '🚀 4-Hour AoT Taxi (Optimized Clockwise Loop — Saves 5–6 km!)',
-        noteZh:
-          variant === 'ptl-official'
-            ? '① 大山水壩（EMA 銅像）→ ② 田來原美麗森林（「あの丘の木」）→ ③ HITA 博物館本館 → ④ HITA 博物館 ANNEX（可刷卡）！'
-            : '全程司機接送零走路負担！順時針省 5–6km 山路：① 田來原山丘樹(西南) → ② 大山水壩 EMA 像(東南) → ③ HITA 博物館本館(距大壩僅 1.3km!) → ④ HITA 博物館 ANNEX(返站路上，距想夫戀僅 0.6km!)，每館多 15 分慢慢拍！',
-        noteEn:
-          variant === 'ptl-official'
-            ? 'Oyama Dam → Tree on the Hill → HITA Museum Main → HITA Museum ANNEX!'
-            : 'Clockwise loop saves 5–6km: Tree on the Hill (SW) → Oyama Dam (SE) → HITA Museum Main → ANNEX (right by Sofuren)!',
-        badge: variant === 'ptl-official' ? '需預約包車' : '省 5–6km 山路',
-        badgeTone: 'emerald',
+        time: '10:00–14:00',
+        titleZh: '⏳ 已送出申請：進擊的巨人 4H 包車方案 ②（3 人 ¥22,800・終點 ANNEX）',
+        titleEn: '⏳ Submitted: 4-Hour AoT Sightseeing Taxi Course ② (3 pax ¥22,800 · Drop-off ANNEX)',
+        noteZh: '已送出日田市觀光協會方案 ② 預約申請（待協會回信確認！）：① 大山水壩（EMA 銅像）→ ② 田來原美麗森林（「あの丘の木」）→ ③ HITA 博物館本館（門票 ¥500 另付）→ ④ 14:00 於 HITA 博物館 ANNEX（門票 ¥700 另付・可刷卡）下車，距想夫戀僅 0.6km！',
+        noteEn: 'Course ② submitted via Hita Tourist Association (awaiting email confirmation): Oyama Dam → Tree on the Hill → HITA Museum Main (¥500) → finish 14:00 at ANNEX (¥700, 0.6km to Sofuren)!',
+        badge: '⏳ 已送申請・待確認',
+        badgeTone: 'indigo',
         mapsUrl: 'https://maps.app.goo.gl/6wxzmSp2SsCnDq25A',
         bookingUrl: 'https://oidehita.com/shingeki21',
-        bookingLabelZh: '日田包車預約',
+        bookingLabelZh: '日田包車頁面',
       },
       {
-        time: '13:30',
+        time: '14:15',
         titleZh: '午餐：日田炒麵（想夫戀 總本店）',
         titleEn: 'Lunch: Hita Yakisoba (Sofuren Flagship)',
-        noteZh: '包車直達下車！諫山創高中打工聖地，酥脆焦香鐵板炒麵配冰水超爽，留足 75 分慢慢吃（⚠️ 官網確認僅收現金）。',
-        noteEn: 'Crispy iron-griddle yakisoba where Hajime Isayama worked (⚠️ official site confirms CASH ONLY).',
+        noteZh: '全日營業無午休（11:00–21:00）！諫山創高中打工聖地，酥脆焦香鐵板炒麵配冰水超爽，留足 70 分慢慢吃（⚠️ 官網確認僅收現金）。',
+        noteEn: 'Open continuously 11:00–21:00! Crispy iron-griddle yakisoba where Hajime Isayama worked (⚠️ CASH ONLY).',
         badge: '⚠️ 僅現金',
         badgeTone: 'rose',
         mapsUrl: 'https://maps.app.goo.gl/L94j16mHXd8ynRAu6',
@@ -285,11 +273,11 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       ...(isSasha
         ? [
             {
-              time: '15:00–16:50',
+              time: '15:30–17:10',
               titleZh: '🍖【悠閒放空 1.5H】進擊的日田咖啡店吹暖氣喝咖啡（豆田町自由選逛）',
               titleEn: '🍖 Relaxed 1.5hr Cafe Break: Attack on Hita Cafe (Mamedamachi Optional)',
-              noteZh: '不趕著逛整個豆田町！吃完炒麵慢慢散步或搭短程計程車直進「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店）吃披薩／義式冰淇淋、整理剛買的巨人戰利品，17:00 步 3 分從容上 17:15 返程巴士！',
-              noteEn: 'Skip rushing through Mamedamachi! Relax 1.5hr at Attack on Hita Cafe (⚠️ cashless only, closes 18:00), then stroll 3m to the 17:15 bus!',
+              noteZh: '不趕著逛整個豆田町！吃完炒麵慢慢進站旁「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店）吃披薩／義式冰淇淋、整理巨人戰利品，從容搭 17:20–19:00（或備用 18:00）返程巴士！',
+              noteEn: 'Skip rushing through Mamedamachi! Relax 1.5hr at Attack on Hita Cafe (⚠️ cashless only, closes 18:00), then catch the 17:20 (or 18:00) bus!',
               badge: '放空 1.5H・無現金',
               badgeTone: 'indigo' as const,
               mapsUrl: 'https://maps.app.goo.gl/no7TgMvg1yrwVHfK7',
@@ -298,52 +286,52 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         : isErwin
           ? [
               {
-                time: '14:45–15:50',
-                titleZh: '⚔️ 豆田町老街（精選主街 60 分散策）',
-                titleEn: '⚔️ Mamedamachi Historic Street (Curated 60m Stroll)',
-                noteZh: '只逛最精華的江戶白牆老街主幹道買伴手禮，不貪多走深巷，15:50 輕鬆轉進咖啡廳！',
-                noteEn: 'Focus on the scenic Edo main street for souvenirs, then head to the cafe at 15:50.',
+                time: '15:30–16:25',
+                titleZh: '⚔️ 豆田町老街（精選主街 55 分散策）',
+                titleEn: '⚔️ Mamedamachi Historic Street (Curated 55m Stroll)',
+                noteZh: '只逛最精華的江戶白牆老街主幹道買伴手禮，不貪多走深巷，16:25 輕鬆轉進咖啡廳！',
+                noteEn: 'Focus on the scenic Edo main street for souvenirs, then head to the cafe at 16:25.',
                 mapsUrl: 'https://maps.app.goo.gl/yjjDCmr5C1f8RGBb9',
               },
               {
-                time: '16:00–16:55',
-                titleZh: '進擊的日田咖啡店（坐下喘氣 55 分！）→ 17:15 巴士返博多',
-                titleEn: 'Attack on Hita Cafe (55m Rest!) → 17:15 Bus Back',
-                noteZh: '就在日田站旁（營業至 18:00，⚠️ 完全無現金店），喝飲料整理集章戰利品，零折返直去搭 17:15 巴士！',
-                noteEn: 'Right by Hita Station (⚠️ cashless only, closes 18:00) — rest 55m before the 17:15 bus!',
-                badge: '無現金・休 55 分',
+                time: '16:30–17:10',
+                titleZh: '進擊的日田咖啡店（坐下喘氣！）→ 17:20–19:00 巴士返博多（備用 18:00）',
+                titleEn: 'Attack on Hita Cafe (Rest!) → 17:20–19:00 Bus Back (Alt 18:00)',
+                noteZh: '就在日田站旁（營業至 18:00，⚠️ 完全無現金店），喝飲料整理集章戰利品，零折返搭 17:20 巴士（想多留 40 分也可改搭 18:00 班次！）！',
+                noteEn: 'Right by Hita Station (⚠️ cashless only, closes 18:00) — rest before the 17:20 (or 18:00) bus back!',
+                badge: '時刻表 17:20／18:00',
                 badgeTone: 'indigo' as const,
                 mapsUrl: 'https://maps.app.goo.gl/no7TgMvg1yrwVHfK7',
               },
             ]
           : [
               {
-                time: '14:30–16:55',
-                titleZh: '豆田町老街 ＆ 進擊的日田咖啡店 → 17:15 返博多',
-                titleEn: 'Mamedamachi Historic Street & Attack on Hita Cafe → 17:15 Bus Back',
-                noteZh: '深度漫步九州小京都江戶老街＋站旁「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店），接著搭 17:15–18:50 巴士返博多！',
-                noteEn: 'Full Mamedamachi stroll + Attack on Hita Cafe (⚠️ cashless only, closes 18:00) → 17:15 bus back.',
-                badge: '咖啡無現金',
+                time: '15:30–17:10',
+                titleZh: '豆田町老街 ＆ 進擊的日田咖啡店 → 17:20–19:00 返博多（時刻表 17:20、18:00）',
+                titleEn: 'Mamedamachi Historic Street & Attack on Hita Cafe → 17:20–19:00 Bus Back',
+                noteZh: '漫步九州小京都江戶老街＋站旁「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店），接著搭 17:20–19:00（備用 18:00）高速巴士返博多！',
+                noteEn: 'Mamedamachi stroll + Attack on Hita Cafe (⚠️ cashless only, closes 18:00) → 17:20–19:00 (or 18:00) bus back.',
+                badge: '時刻表 17:20／18:00',
                 badgeTone: 'indigo' as const,
                 mapsUrl: 'https://maps.app.goo.gl/yjjDCmr5C1f8RGBb9',
               },
             ]),
       {
-        time: '18:55',
+        time: '19:05',
         titleZh: '博多車站一次領好明天「山陽新幹線」來回實體票',
         titleEn: 'Pick Up Tomorrow’s Round-Trip Sanyo Shinkansen Tickets',
-        noteZh: '博多站「JR 西日本綠色售票機」領外國人單程車票（¥1,600，⚠️ 務必攜帶護照！來回一次領好免隔天排隊）。',
+        noteZh: '19:00 抵博多站後立刻去「JR 西日本綠色售票機」領外國人單程車票（¥1,600，⚠️ 務必攜帶護照！來回一次領好免隔天排隊）。',
         noteEn: 'JR West Green Machine at Hakata Station — ¥1,600 foreigner one-way ticket (⚠️ BRING PASSPORT!).',
         badge: '⚠️ 帶護照領票',
         badgeTone: 'amber',
       },
       {
-        time: '19:30',
+        time: '19:40',
         titleZh: isSasha
-          ? '🍖 肉肉晚餐：牛たん焼専門店 橫政（厚切炭烤牛舌！）'
-          : '晚餐：烤牛舌（牛たん焼専門店 橫政 Yokomasa）',
+          ? '🍖 肉肉晚餐：橫政烤牛舌（大名厚切炭烤牛舌！）'
+          : '晚餐：橫政烤牛舌（牛たん焼専門店 橫政 Yokomasa）',
         titleEn: 'Dinner: GyutanYaki Senmonten Yokomasa (Thick-Cut Beef Tongue)',
-        noteZh: '大名區人氣厚切烤牛舌（週五營業至 22:00），圓滿結束熱血巨人日！',
+        noteZh: '大名區人氣厚切烤牛舌（週五營業至 22:00，即使搭 18:00 巴士 19:40 抵博多也完全吃得到！），圓滿結束熱血巨人日！',
         noteEn: 'Thick-cut charcoal beef tongue in Daimyo (open Fri till 22:00)!',
         mapsUrl: 'https://maps.app.goo.gl/yHdxxKfXeKfnwH586',
       },
