@@ -531,6 +531,56 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
         </form>
       )}
 
+      {/* NEW: MAPPA 15TH ANNIVERSARY EXHIBITION (FUKUOKA — DAY 6 TUE 2/2) */}
+      <section className="rounded-3xl border-2 border-amber-400/80 bg-gradient-to-r from-slate-950 via-rose-950 to-slate-900 text-white p-5 sm:p-6 shadow-lg space-y-3">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="space-y-1">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 border border-amber-300/60 px-3 py-0.5 text-[11px] font-black text-amber-200">
+              <Sparkles className="h-3.5 w-3.5" />
+              {t(
+                'NEW DAY 6 (2/2 TUE) CENTERPIECE · 101-PIN MAP ADDED',
+                '🆕 Day 6（2/2 週二）13:00–16:00 重頭戲・101 地標新加！',
+                lang
+              )}
+            </div>
+            <h3 className="text-lg sm:text-xl font-black tracking-tight">
+              {t(
+                'MAPPA 15th Anniversary Exhibition — Fukuoka Asian Art Museum (7–8F)',
+                '🎨 MAPPA 15 週年展（福岡亞洲美術館 7–8F・進擊的巨人「地鳴」！）',
+                lang
+              )}
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-3xl">
+              {t(
+                'Direct from Subway Nakasu-Kawabata Exit 6! Features Attack on Titan "The Rumbling" 3D installation, watercolor background art, visitor postcard & FREE Mikasa (Yui Ishikawa) voice guide (bring earphones!). Closed Wed → OPEN Tue 2/2 (09:30–18:00, last entry 17:30) with Open-Date Period Tickets (no timed slot needed)!',
+                '地鐵中洲川端站 6 號出口直結！展出《進擊的巨人 The Final Season》「地鳴」3D 影像裝置、水彩美術原畫、免費入場特典明信片，以及三笠聲優石川由依「免費語音導覽」（🎧 務必自備耳機！）。❌每週三休館 → Day 6 週二 09:30–18:00 開館（最終 17:30），且 2/1 起免搶日時指定券！',
+                lang
+              )}
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="https://exhibition06.ticket.artne.jp/#/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-black text-slate-950 hover:bg-amber-300 transition shadow"
+            >
+              {t('ARTNE e-Ticket (¥2,000 · Guest OK)', 'ARTNE 購票（¥2,000・免註冊）', lang)}
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+            <a
+              href="https://maps.app.goo.gl/8B3aoh9xrm2qb47Q8"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-white/30 bg-white/10 px-3 py-2 text-xs font-bold text-white hover:bg-white/20 transition"
+            >
+              <MapPin className="h-3.5 w-3.5" />
+              {t('Museum Map', '美術館地圖', lang)}
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* HERO ROTATING 13-CHARACTER & FREEDOM CLOUDS SHOWCASE */}
       <section
         className={`relative overflow-hidden rounded-3xl border-2 border-slate-900 bg-gradient-to-br ${current.accentGradient} text-white shadow-xl`}

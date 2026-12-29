@@ -20,7 +20,7 @@ import type {
   TransitLine,
 } from '../types';
 
-export const SEED_VERSION = '2.9.0-mappa-swap-sync';
+export const SEED_VERSION = '2.9.1-mappa-cache-fix';
 
 export function getSeedDataset(): AppDataset {
   return structuredClone({

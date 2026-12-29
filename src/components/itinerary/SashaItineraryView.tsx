@@ -13,7 +13,6 @@ import {
   ExternalLink,
   Calendar,
   Download,
-  FileSpreadsheet,
   Flame,
   Coffee,
   Shield,
@@ -22,9 +21,7 @@ import type { AppDataset, LanguageMode } from '../../types';
 import { t } from '../../logic/i18n';
 import { GROUP_GOOGLE_MAPS_LIST_URL } from '../../logic/maps';
 
-const HEALTH_CHECK_SHEET_URL =
-  'https://docs.google.com/spreadsheets/d/166hM9Ej51j-MNvmrEWK_Ipe2BjR-dqB9Ur42MF_KuEg/edit';
-const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx`;
+const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.1-mappa`;
 
 type PlanVariantId =
   | 'sasha-meat'
@@ -1374,22 +1371,12 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
               {t('Print', '列印', lang)}
             </button>
             <a
-              href={HEALTH_CHECK_SHEET_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-2 text-xs font-extrabold text-emerald-900 hover:bg-emerald-100 transition"
-            >
-              <FileSpreadsheet className="h-3.5 w-3.5" />
-              {t('Health Check Sheet', '行程健檢表 (Sheet)', lang)}
-              <ExternalLink className="h-3 w-3" />
-            </a>
-            <a
               href={HEALTH_CHECK_XLSX_URL}
-              download="The_Paths_to_Liberty_行程健檢與優化版.xlsx"
+              download="The_Paths_to_Liberty_行程健檢與優化版_1229.xlsx"
               className="inline-flex items-center gap-1 rounded-xl border border-indigo-300 bg-indigo-50 px-3 py-2 text-xs font-extrabold text-indigo-900 hover:bg-indigo-100 transition"
             >
               <Download className="h-3.5 w-3.5" />
-              {t('Download .xlsx', '下載健檢 Excel', lang)}
+              {t('Download 12/29 .xlsx', '下載 12/29 最新健檢 Excel', lang)}
             </a>
             <a
               href={GROUP_GOOGLE_MAPS_LIST_URL}

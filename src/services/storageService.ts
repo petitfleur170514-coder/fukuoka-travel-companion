@@ -215,7 +215,8 @@ export class LocalStorageTravelRepository implements TravelStorageRepository {
         isOfficialDocSyncUpgrade &&
         parsedMemoTrimmed.startsWith('【《The Paths to Liberty》') &&
         (parsedMemoTrimmed.endsWith('Full Full 明太子麵包！') ||
-          parsedMemoTrimmed.endsWith('行李秤（瑄）'));
+          parsedMemoTrimmed.endsWith('行李秤（瑄）') ||
+          parsedMemoTrimmed.endsWith('健保核退）。'));
       const resolvedSharedMemo =
         !parsedMemoTrimmed || isUntouchedOlderSeedMemo
           ? seed.sharedMemo ?? ''
