@@ -6888,8 +6888,8 @@
       "ja": "黒毛和牛 博多牛まぶし 武蔵 天神店"
     },
     "description": {
-      "en": "Tenjin branch of Fukuoka's famed Kuroge Wagyu steak-rice 3-ways (steps from Tenjin-Minami, Daimaru Buly & Kaiboku!). Supports online reservation via official site / Hot Pepper! ⚠️ Closed Tuesdays (Open Mon Day 5 & Wed Day 7!).",
-      "zh": "我們 Google Maps 清單新增！武藏黑毛和牛天神分店（天神南站步行 3 分，緊鄰大丸 Buly 與海木！），招牌黑毛和牛牛排三吃＆厚切牛舌且支援線上預約！⚠️ 每週二公休（Day 5 週一／Day 7 週三皆有開）。"
+      "en": "Tenjin branch of Fukuoka's famed Kuroge Wagyu steak-rice 3-ways (steps from Tenjin-Minami, Daimaru Buly & Kaiboku!). Supports online reservation via official site / Hot Pepper! 🚨 CLOSED TUESDAYS (Feb 2 Day 6 is CLOSED — swap to Day 7 Wed lunch 11:30–15:00 LO 14:30!).",
+      "zh": "我們 Google Maps 101 地標清單名店！武藏黑毛和牛天神分店（天神南站步行 3 分，緊鄰大丸 Buly 與海木！），招牌黑毛和牛三吃＆天神限定厚切牛舌且支援線上預約！🚨 官網確認「每週二公休」（Day 6 2/2 週二公休！請改排 Day 7 週三午餐 11:30–15:00）。"
     },
     "address": {
       "en": "5-24-30 Watanabedori B1F, Chuo-ku, Fukuoka 810-0004",
@@ -6905,14 +6905,14 @@
     "priceTier": "$$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Lunch 11:30–15:00 (LO 14:30) / Dinner 17:30–21:00; closed Tuesdays. Online booking supported!",
-      "zh": "午餐 11:30–15:00（L.O. 14:30）／晚餐 17:30–21:00，週二休，支援線上預約！"
+      "en": "Lunch 11:30–15:00 (LO 14:30) / Dinner 17:30–21:00; 🚨 CLOSED Tuesdays (Feb 2 Day 6 closed → eat Day 7 Wed!).",
+      "zh": "午餐 11:30–15:00（L.O. 14:30）／晚餐 17:30–21:00，🚨 每週二公休（Day 6 2/2 休→請排 Day 7 週三！），支援線上預約！"
     },
     "openingHours": {
       "open": "11:30",
       "close": "21:00",
       "text": {
-        "en": "11:30–15:00 (LO 14:30) / 17:30–21:00 · Closed Tue",
+        "en": "11:30–15:00 (LO 14:30) / 17:30–21:00 · ❌ Closed Tue",
         "zh": "11:30–15:00／17:30–21:00（❌每週二公休）"
       }
     },
@@ -7697,8 +7697,8 @@
       "ja": "めんたい料理 博多 椒房庵"
     },
     "description": {
-      "en": "Official Day 4 dinner pick from Path to Liberty! Located on 9F City Dining KUTEN inside JR Hakata City AMU Plaza (11:00–16:00, 17:00–22:00 LO 21:00, open daily!). Signature 'Mentai Mabushi' & freshly cooked Hagama pot rice with premium Shobouan mentaiko. Reserve ahead for dinner!",
-      "zh": "《Path to Liberty》Day 4 指定晚餐！位於 JR 博多城 AMU Plaza 9F（11:00–16:00、17:00–22:00 L.O. 21:00，無公休）。久原本家茅乃舍旗下唯一明太子料理專門店，必吃招牌「めん鯛まぶし」與羽釜現炊土鍋飯搭頂級明太子，建議事先預約！"
+      "en": "Located on 9F City Dining KUTEN inside JR Hakata City AMU Plaza (Lunch 11:00–16:00 LO 15:30 · Break 16:00–17:00 · Dinner 17:00–22:00 LO 21:00, open daily!). 🚨 Do NOT arrive at 15:30 (exact lunch L.O.!). Best placed on Day 6 (2/2 Tue) 19:45 dinner (swapped with Tue-closed Musashi Wagyu!).",
+      "zh": "位於 JR 博多城 AMU Plaza 9F（午餐 11:00–16:00 L.O. 15:30｜16:00–17:00 中休｜晚餐 17:00–22:00 L.O. 21:00，無公休）。久原本家茅乃舍旗下唯一明太子料理專門店！🚨 原表 Day 7 排 15:30 剛好撞上午餐最後點餐 L.O. 15:30，建議與週二公休的武藏和牛對調，改排 Day 6 晚餐最穩！"
     },
     "address": {
       "en": "1-1 Hakataekichuogai, JR Hakata City AMU Plaza 9F, Hakata-ku, Fukuoka 812-0012",
@@ -7714,15 +7714,15 @@
     "priceTier": "$$$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "11:00–16:00 (LO 15:30), 17:00–22:00 (LO 21:00); cards OK; online booking via EPARK/Hitosara.",
-      "zh": "11:00–16:00、17:00–22:00（L.O. 21:00）；可刷卡；建議提前預約。"
+      "en": "Lunch 11:00–16:00 (LO 15:30!), Break 16:00–17:00, Dinner 17:00–22:00 (LO 21:00); open daily; cards OK.",
+      "zh": "午餐 11:00–16:00（L.O. 15:30！）、16:00–17:00 中休、晚餐 17:00–22:00（L.O. 21:00）；無公休可刷卡。"
     },
     "openingHours": {
       "open": "11:00",
       "close": "22:00",
       "text": {
-        "en": "11:00–16:00, 17:00–22:00 (LO 21:00)",
-        "zh": "11:00–16:00、17:00–22:00（L.O. 21:00）"
+        "en": "11:00–16:00 (LO 15:30) / 17:00–22:00 (LO 21:00)",
+        "zh": "11:00–16:00 (LO 15:30)／17:00–22:00 (LO 21:00)"
       }
     },
     "closedDays": [],
@@ -7972,8 +7972,8 @@
       "ja": "＆LOCALS 大濠公園"
     },
     "description": {
-      "en": "Newly added to our 100-pin Maps list & Day 4 breakfast! Scenic lakeside cafe inside Ohori Terrace serving fluffy dashi-tamago egg sandwiches, Yame matcha latte, hojicha, monaka sweets & shiitake inari! ⚠️ Official andlocals.jp opens at 09:00 (09:00–18:30 LO 18:00, closed Mondays → OPEN Sun Day 4!).",
-      "zh": "Google Maps 100 地標清單＆Day 4 早餐新增！位於大濠公園南側「大濠テラス」的絕美湖景和風咖啡廳，必吃玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅與香菇豆皮壽司！⚠️ 官網確認 09:00 開門（09:00–18:30 L.O. 18:00，週一休→Day 4 週日有開，請 09:00 到免空等 1 小時！）。"
+      "en": "In our 101-pin Maps list & Day 6 breakfast (optional)! Scenic lakeside cafe inside Ohori Terrace serving fluffy dashi-tamago egg sandwiches, Yame matcha latte, hojicha, monaka sweets & shiitake inari! ⚠️ Official andlocals.jp opens at 09:00 (09:00–18:30 LO 18:00, closed Mondays → OPEN Tue Day 6!).",
+      "zh": "Google Maps 101 地標清單＆Day 6 早餐（選配）！位於大濠公園南側「大濠テラス」的絕美湖景和風咖啡廳，必吃玉子燒三明治、八女抹茶拿鐵、八女焙茶、最中餅與香菇豆皮壽司！⚠️ 官網確認 09:00 開門（09:00–18:30 L.O. 18:00，週一休→Day 6 週二有開，請 09:00 到免空等 1 小時！）。"
     },
     "address": {
       "en": "1-1-9 Ohorikoen, Chuo-ku, Fukuoka 810-0051 (Ohori Terrace 1F)",
@@ -7989,8 +7989,8 @@
     "priceTier": "$",
     "paymentMethod": "card-ok",
     "paymentNote": {
-      "en": "Card & IC accepted; official hours 09:00–18:30 (LO 18:00), closed Mondays (Open Sun Day 4!).",
-      "zh": "可刷卡與電子支付；官網營業 09:00–18:30（L.O. 18:00），每週一公休（Day 4 週日有開！）。"
+      "en": "Card & IC accepted; official hours 09:00–18:30 (LO 18:00), closed Mondays (Open Tue Day 6!).",
+      "zh": "可刷卡與電子支付；官網營業 09:00–18:30（L.O. 18:00），每週一公休（Day 6 週二有開！）。"
     },
     "openingHours": {
       "open": "09:00",
@@ -8045,8 +8045,8 @@
       "ja": "大濠公園日本庭園"
     },
     "description": {
-      "en": "Newly added to our 100-pin Maps list & Day 4! Serene 12,000 m² classical Japanese strolling garden with koi ponds, waterfalls, karesansui dry rock garden & sukiya teahouse right next to &LOCALS (2m walk!). Official hours: 09:00–17:00 (last entry 16:45), closed Mondays (OPEN Sun Day 4! Admission ¥250).",
-      "zh": "Google Maps 100 地標清單＆Day 4 新增！緊鄰 &LOCALS 大濠公園店步行 2 分鐘的絕美傳統日本庭園，結合大池泉庭、枯山水與數寄屋茶室！官網營業 09:00–17:00（最終入園 16:45），每週一休園（Day 4 週日有開，門票 ¥250）。"
+      "en": "In our 101-pin Maps list & Day 6 (optional)! Serene 12,000 m² classical Japanese strolling garden with koi ponds, waterfalls, karesansui dry rock garden & sukiya teahouse right next to &LOCALS (2m walk!). Official hours: 09:00–17:00 (last entry 16:45), closed Mondays (OPEN Tue Day 6! Admission ¥250).",
+      "zh": "Google Maps 101 地標清單＆Day 6（選配）！緊鄰 &LOCALS 大濠公園店步行 2 分鐘的絕美傳統日本庭園，結合大池泉庭、枯山水與數寄屋茶室！官網營業 09:00–17:00（最終入園 16:45），每週一休園（Day 6 週二有開，門票 ¥250）。"
     },
     "address": {
       "en": "1-7 Ohorikoen, Chuo-ku, Fukuoka 810-0051",
@@ -8062,8 +8062,8 @@
     "priceTier": "$",
     "paymentMethod": "cash-only",
     "paymentNote": {
-      "en": "Admission ¥250 (adults); 09:00–17:00 (last entry 16:45), closed Mondays (OPEN Sun Day 4!).",
-      "zh": "入園費成人 ¥250；09:00–17:00（最終入園 16:45），每週一休園（Day 4 週日有開！）。"
+      "en": "Admission ¥250 (adults); 09:00–17:00 (last entry 16:45), closed Mondays (OPEN Tue Day 6!).",
+      "zh": "入園費成人 ¥250；09:00–17:00（最終入園 16:45），每週一休園（Day 6 週二有開！）。"
     },
     "openingHours": {
       "open": "09:00",
@@ -8117,8 +8117,8 @@
       "ja": "鳴門鯛焼本舗 福岡天神店"
     },
     "description": {
-      "en": "Newly added to our 100-pin Maps list! Famous 'natural' single-mold (一丁焼き) crispy thin-crust taiyaki right in central Tenjin (Tokachi red bean, Naruto Kintoki sweet potato & premium custard). Official taiyaki.co.jp: open daily 10:00–23:00!",
-      "zh": "Google Maps 100 地標清單新增！就在天神逛街核心區的「天然一丁燒」單模直火炭烤薄脆鯛魚燒，必吃十勝紅豆、鳴門金時地瓜與卡士達口味！官網確認每日 10:00–23:00 營業，Day 4 逛天神隨手買一隻超幸福！"
+      "en": "In our 101-pin Maps list! Famous 'natural' single-mold (一丁焼き) crispy thin-crust taiyaki right in central Tenjin (Tokachi red bean, Naruto Kintoki sweet potato & premium custard). Official taiyaki.co.jp: open daily 10:00–23:00!",
+      "zh": "Google Maps 101 地標清單！就在天神逛街核心區的「天然一丁燒」單模直火炭烤薄脆鯛魚燒，必吃十勝紅豆、鳴門金時地瓜與卡士達口味！官網確認每日 10:00–23:00 營業，Day 6 逛天神隨手買一隻超幸福！"
     },
     "address": {
       "en": "2-9-101 Tenjin, Chuo-ku, Fukuoka 810-0001",
@@ -8173,6 +8173,88 @@
       {
         "providerId": "google-maps",
         "url": "https://www.google.com/maps/search/?api=1&query=%E9%B3%B4%E9%96%80%E9%AF%9B%E7%84%BC%E6%9C%AC%E8%88%97+%E7%A6%8F%E5%B2%A1%E5%A4%A9%E7%A5%9E%E5%BA%97",
+        "label": {
+          "en": "Google Maps",
+          "zh": "開啟 Google 地圖"
+        }
+      }
+    ]
+  },
+  {
+    "id": "place-mappa-expo-faam",
+    "name": {
+      "en": "Fukuoka Asian Art Museum — MAPPA 15th Anniversary Exhibition (AoT Rumbling!)",
+      "zh": "福岡亞洲美術館 — MAPPA 15 週年展（進擊的巨人「地鳴」＆免費三笠語音導覽！）",
+      "ja": "福岡アジア美術館（MAPPA 15th ANNIVERSARY EXHIBITION）"
+    },
+    "description": {
+      "en": "NEW #101 pin in our Maps list & Day 6 (2/2 Tue) centerpiece! MAPPA 15th Anniversary Exhibition (Jan 30 – Mar 28, 2027) at Hakata Riverain 7–8F (Nakasu-Kawabata Exit 6 direct). Features Attack on Titan 'The Rumbling' 3D installation, watercolor background art & FREE Mikasa (Yui Ishikawa) voice guide (bring earphones!). Closed Wed (OPEN Tue 09:30–18:00, last entry 17:30!). Feb 1–Mar 28 uses Open-Date Period Tickets — buy ¥2,000 advance e-ticket via ARTNE (English UI, Guest Checkout, overseas card, ¥0 fee)!",
+      "zh": "Google Maps 101 地標清單新加＆Day 6（2/2 週二）重頭戲！MAPPA 15 週年展（2027/1/30–3/28）於博多 Riverain 7–8F（中洲川端站 6 號出口直結）舉辦，含《進擊的巨人》「地鳴」3D 影像裝置、水彩背景美術與三笠聲優石川由依「免費語音導覽」（務必自備耳機！）＋免費入場特典明信片！❌每週三休館→Day 6 週二 09:30–18:00 正常開館（最終入場 17:30）！2/1 起免日時指定券，直接上 ARTNE Ticket Online（英文介面＋免註冊 Guest Checkout＋海外信用卡＋¥0 手續費）買 ¥2,000 預售 QR 票（1/29 前）最划算！"
+    },
+    "address": {
+      "en": "3-1 Shimokawabatamachi, Hakata-ku, Fukuoka 812-0027 (Hakata Riverain Center Bldg 7–8F)",
+      "zh": "福岡市博多區下川端町 3-1（博多 Riverain 7–8F｜中洲川端站 6 號出口直結）",
+      "ja": "〒812-0027 福岡県福岡市博多区下川端町3-1 リバレインセンタービル 7・8階"
+    },
+    "category": "sightseeing",
+    "neighborhood": "nakasu",
+    "nearestStationId": "st-nakasu-kawabata",
+    "recommendedExit": "Nakasu-Kawabata Exit 6 (6 號出口直結博多 Riverain 7–8F)",
+    "walkMinutes": 1,
+    "estimatedDurationMin": 150,
+    "priceTier": "$$",
+    "paymentMethod": "card-ok",
+    "paymentNote": {
+      "en": "Feb 1–Mar 28 Open-Date Ticket: ¥2,000 advance (until Jan 29 23:59) via ARTNE Guest Checkout (overseas cards OK, ¥0 fee) or ¥2,200 at venue. Bring earphones for free Mikasa voice guide!",
+      "zh": "2/1–3/28 期間券（免時段指定）：ARTNE 預售 ¥2,000（至 1/29 23:59・免註冊・海外刷卡・¥0 手續費）或現場 ¥2,200；自備耳機聽免費三笠語音導覽！"
+    },
+    "openingHours": {
+      "open": "09:30",
+      "close": "18:00",
+      "text": {
+        "en": "Sun–Thu 09:30–18:00 (LO 17:30) · Fri–Sat till 20:00 · ❌ Closed Wed",
+        "zh": "週日–四 09:30–18:00（最終 17:30）｜週五六至 20:00｜❌每週三休館"
+      }
+    },
+    "closedDays": [
+      3
+    ],
+    "reservationRequired": false,
+    "tags": [
+      "group-wishlist",
+      "aot",
+      "rainy-day",
+      "sightseeing"
+    ],
+    "coords": {
+      "lat": 33.595182,
+      "lng": 130.4058401
+    },
+    "source": {
+      "providerId": "official",
+      "url": "https://faam.city.fukuoka.lg.jp/",
+      "lastVerifiedAt": "2026-12-29"
+    },
+    "externalLinks": [
+      {
+        "providerId": "official",
+        "url": "https://exhibition06.ticket.artne.jp/#/",
+        "label": {
+          "en": "ARTNE Ticket Online (Open-Date ¥2,000)",
+          "zh": "ARTNE 線上購票（免註冊・期間券 ¥2,000）"
+        }
+      },
+      {
+        "providerId": "official",
+        "url": "https://faam.city.fukuoka.lg.jp/",
+        "label": {
+          "en": "Fukuoka Asian Art Museum",
+          "zh": "福岡亞洲美術館官網"
+        }
+      },
+      {
+        "providerId": "google-maps",
+        "url": "https://maps.app.goo.gl/8B3aoh9xrm2qb47Q8",
         "label": {
           "en": "Google Maps",
           "zh": "開啟 Google 地圖"

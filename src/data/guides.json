@@ -577,16 +577,16 @@
       "icon": "🚂",
       "severity": "critical",
       "title": {
-        "en": "Yufuin no Mori Ticket Release Alarm: Jan 2 (Sat) 09:00 TST / 10:00 JST!",
-        "zh": "由布院之森搶票鬧鐘：2027/1/2（六）台灣時間 09:00 準時開搶！"
+        "en": "Yufuin Train Ticket Release Alarm: Jan 1 (Fri) 09:00 TST / 10:00 JST!",
+        "zh": "由布院之森搶票鬧鐘：2027/1/1（五）台灣時間 09:00 準時開搶！"
       },
       "summary": {
-        "en": "✅ Verified: All 6 Yufuin no Mori trains operate normally on Day 6 (Feb 2)! Best pair: No. 1 (09:17→11:31) & No. 6 (17:17→19:28). (Day 2 Hita Jan 29 opens Dec 29 09:00 TST!)",
-        "zh": "✅ 官方已確認 2/2 全 6 班次正常行駛（檢修日 1/13–15、1/18–21 在出發前）！首選去程 1 號（09:17→11:31）＋ 回程 6 號（17:17→19:28）。（Day 2 日田 1/29 為 12/29 09:00 開搶！）"
+        "en": "✅ Verified for Day 5 (Feb 1 Mon): Book Ltd Exp Yufu No. 1 (07:45→10:04) & Return Yufuin no Mori No. 6 (17:11→19:27) on Jan 1 at 09:00 Taiwan time via JR Kyushu!",
+        "zh": "✅ Day 5（2/1 週一）由布院一日遊：乘車日前 1 個月＝2027/1/1（五）台灣時間 09:00 準時開搶去程「特急由布 1 號（07:45→10:04）」＆回程「由布院之森 6 號（17:11→19:27）」！"
       },
       "details": {
-        "en": "Best value for our 1/29–2/2 route: JR Northern Kyushu 5-Day Pass (¥16,000 official) + ¥1,500×2 online seat fee = ¥19,000/pax (saves ¥6,000+ vs single tickets ~¥25,080!). Split duties at 08:50 TST: one grabs Outbound No. 1, another grabs Return No. 6 (prioritize 3 seats together over Car 1 Row 1). Sold-out backups: Ltd Exp Yufu 1 (07:43→10:02, has non-reserved seats!) or Yufuin-go highway bus (¥2,880–¥3,250).",
-        "zh": "🏆 最省買法：1/29 日田＋1/30 門司港＋2/2 由布院跨 5 天，買「JR 北九州 5 日券（官網 ¥16,000）＋ 線上劃位 ¥1,500×2 ＝ ¥19,000」，每人現省 ¥6,000+！建議 08:50 登入、兩人分工搶去程 1 號與回程 6 號（先求 3 人有位，別執著 1 號車第 1 排）。備案：特急由布 1 號（07:43→10:02）或高速巴士ゆふいん号（¥2,880–¥3,250）。"
+        "en": "Log into JR Kyushu Online Booking (kyushurailpass.jrkyushu.co.jp/reserve/ or jrkyushu.co.jp/chinese/) at 08:50 TST on Jan 1! Split duties so one person grabs Yufuin no Mori No. 6 (all reserved seats!) first while another grabs Yufu No. 1. Backup if sold out: Yufuin-go highway bus (¥2,880–¥3,250).",
+        "zh": "建議 2027/1/1 08:50 先登入 JR 九州線上系統（支援繁中官網 jrkyushu.co.jp/chinese/），分工優先搶全車指定席的回程「由布院之森 6 號（17:11→19:27）」（先求 3 人有位，勿執著 1 車 1 排）與去程「特急由布 1 號」。備案：高速巴士ゆふいん号（¥2,880–¥3,250）。"
       },
       "linkUrl": "https://kyushurailpass.jrkyushu.co.jp/reserve/",
       "linkLabel": {
@@ -1704,8 +1704,8 @@
       "id": "ptl-gmaps",
       "group": "prep",
       "label": {
-        "en": "Google Maps List (100 Pins)",
-        "zh": "共用 Google Maps（100 地標）"
+        "en": "Google Maps List (101 Pins · +Fukuoka Asian Art Museum!)",
+        "zh": "共用 Google Maps（101 地標・新增福岡亞洲美術館！）"
       },
       "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6"
     },
@@ -1722,7 +1722,7 @@
       "id": "ptl-yufuin-pass-book",
       "group": "prep",
       "label": {
-        "en": "Yufuin Train Booking (Jan 1 09:00 TST!)",
+        "en": "Yufuin Train Booking (Feb 1 Ride → Jan 1 09:00 TST!)",
         "zh": "由布院之森搶票（2/1 乘車 → 1/1 09:00！）"
       },
       "url": "https://kyushurailpass.jrkyushu.co.jp/reserve/"
@@ -1737,6 +1737,15 @@
       "url": "https://www.jrkyushu.co.jp/chinese/"
     },
     {
+      "id": "ptl-mappa-artne",
+      "group": "hita",
+      "label": {
+        "en": "🎨 Day 6 MAPPA EXPO 15th Ticket (ARTNE · Open-Date · Guest Checkout ¥2,000)",
+        "zh": "🎨 Day 6 MAPPA 15 週年展 ARTNE 購票（2/2 免指定時段・免註冊 ¥2,000）"
+      },
+      "url": "https://exhibition06.ticket.artne.jp/#/"
+    },
+    {
       "id": "ptl-hita-taxi",
       "group": "hita",
       "label": {
@@ -1744,6 +1753,15 @@
         "zh": "⏳ Day 2 日田巨人包車已送出申請（方案②・10:00）"
       },
       "url": "https://oidehita.com/shingeki21"
+    },
+    {
+      "id": "ptl-yanagawa-ninja",
+      "group": "prep",
+      "label": {
+        "en": "🥷 Day 4 Yanagawa Ninja Boatman (Hakushu Kanko · Separate from Nishitetsu Pass)",
+        "zh": "🥷 Day 4 柳川忍者船夫：伯舟観光官網（⚠️ 不含在西鐵套票）"
+      },
+      "url": "https://hakusyukankou.com/zh-tw/top_zh_tw/"
     },
     {
       "id": "ptl-yamato",
@@ -1755,15 +1773,6 @@
       "url": "https://didoriyahonkan.owst.jp/"
     },
     {
-      "id": "ptl-sabataro",
-      "group": "food",
-      "label": {
-        "en": "Sabataro Booking (TableCheck · Closed Sun)",
-        "zh": "Sabataro 預約（TableCheck・週日休）"
-      },
-      "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve"
-    },
-    {
       "id": "ptl-maedaya",
       "group": "food",
       "label": {
@@ -1771,6 +1780,33 @@
         "zh": "Day 5 前田屋牛腸鍋預約"
       },
       "url": "https://maedayasouhonten.owst.jp/"
+    },
+    {
+      "id": "ptl-shobouan",
+      "group": "food",
+      "label": {
+        "en": "Day 6 Dinner Pick: Hakata Shobouan (Open Daily · Avoid 15:30 Lunch L.O.!)",
+        "zh": "Day 6 晚餐推薦：博多 椒房庵官網（無公休・避開 15:30 午間 L.O.！）"
+      },
+      "url": "https://www.kayanoya.com/shop/gohanya-syoubouan/"
+    },
+    {
+      "id": "ptl-sabataro",
+      "group": "food",
+      "label": {
+        "en": "Day 7 Sabataro Booking (TableCheck · Wed 08:30)",
+        "zh": "Day 7 Sabataro 預約（TableCheck・週三 08:30）"
+      },
+      "url": "https://www.tablecheck.com/zh-TW/shops/sabataro/reserve"
+    },
+    {
+      "id": "ptl-musashi-tenjin",
+      "group": "food",
+      "label": {
+        "en": "Day 7 Lunch Pick: Musashi Wagyu Tenjin (🚨 Closed Tue → Book Wed!)",
+        "zh": "Day 7 午餐推薦：武藏黑毛和牛 天神店（🚨 週二公休→改訂週三！）"
+      },
+      "url": "https://tenjintanyamusashi.owst.jp/"
     },
     {
       "id": "ptl-jnto-hotline",
