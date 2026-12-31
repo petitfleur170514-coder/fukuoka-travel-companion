@@ -75,8 +75,8 @@
       "date": "2027-01-29",
       "dayOfWeek": 5,
       "title": {
-        "en": "Hita AoT Pilgrimage (4hr Taxi + Sofuren + Mamedamachi & Cafe) → Pick Up Shinkansen Ticket → Yokomasa Beef Tongue",
-        "zh": "日田進擊的巨人朝聖（高速巴士＋4H 包車＋想夫戀＋豆田町）→ 換山陽新幹線票 → 晚餐：橫政烤牛舌"
+        "en": "Hita AoT Pilgrimage (4hr Taxi + Sofuren + Ohara Omamori + Mamedamachi) → Shinkansen Ticket → Yokomasa",
+        "zh": "日田進擊的巨人朝聖（4H 包車＋想夫戀＋大原八幡宮巨人御守＋豆田町）→ 領新幹線票 → 晚餐：橫政烤牛舌"
       },
       "items": [
         {
@@ -145,7 +145,7 @@
           "kind": "place",
           "slot": "afternoon",
           "startTime": "14:15",
-          "durationMin": 55,
+          "durationMin": 45,
           "placeId": "place-hita-sofuren",
           "notes": {
             "en": "14:15 Lunch: Hita Yakisoba at Sofuren Flagship Store (想夫戀 本店 — open continuously 11:00–21:00, ⚠️ CASH ONLY!).",
@@ -153,27 +153,39 @@
           }
         },
         {
+          "id": "it-d2-ohara",
+          "kind": "place",
+          "slot": "afternoon",
+          "startTime": "15:10",
+          "durationMin": 20,
+          "placeId": "place-hita-ohara-hachimangu",
+          "notes": {
+            "en": "[Optional / 灰底選配] 15:10–15:30 Ohara Hachimangu (only 7–8m walk east of Sofuren!) for Attack on Titan Collab Omamori (5 designs: Attack on Hita, Eren, Levi, Erwin, Mikasa · ¥2,000 each · ⚠️ CASH ONLY!). 🚨 Amulet office (授与所) closes at 16:00 sharp (and breaks 12:00–13:00), so visiting right after Sofuren is ideal!",
+            "zh": "【灰底選配】15:10–15:30 參拜「大原八幡宮」（距想夫戀本店步 7–8 分超順路！）求《進擊的巨人》聯名御守（全 5 款・各 ¥2,000・⚠️ 僅收現金）！🚨 買御守的「授与所」16:00 準時關窗（12:00–13:00 午休），吃完想夫戀順路先去最保險！"
+          }
+        },
+        {
           "id": "it-d2-mamedamachi",
           "kind": "place",
           "slot": "afternoon",
-          "startTime": "15:30",
-          "durationMin": 95,
+          "startTime": "15:40",
+          "durationMin": 90,
           "placeId": "place-mamedamachi-hita",
           "notes": {
-            "en": "15:30 Stroll Mamedamachi Historic Shopping Street (豆田町老街) & Attack on Hita Cafe (進擊的日田咖啡店, ⚠️ Cashless only, open till 18:00), then board 17:20–19:00 Hita-go bus back to Hakata (timetable options: 17:20 / 18:00)!",
-            "zh": "15:30 逛「豆田町老街」＋站旁「進擊的日田咖啡店」（⚠️ 完全無現金店，營業至 18:00），接著搭 17:20–19:00 高速巴士返博多（時刻表班次：17:20、18:00）！"
+            "en": "[Optional / 灰底選配] 15:40 Stroll Mamedamachi Historic Shopping Street (豆田町老街) & Attack on Hita Cafe (進擊的日田咖啡店, ⚠️ Cashless only, open till 18:00), then board 17:20–19:00 Hita-go bus back to Hakata (timetable options: 17:20 / 18:00)!",
+            "zh": "【灰底選配】15:40 逛「豆田町老街」＋站旁「進擊的日田咖啡店」（⚠️ 完全無現金店，營業至 18:00），接著搭 17:20–19:00 高速巴士返博多（時刻表班次：17:20、18:00）！"
           }
         },
         {
           "id": "it-d2-yokomasa",
           "kind": "place",
           "slot": "evening",
-          "startTime": "19:40",
+          "startTime": "19:30",
           "durationMin": 80,
           "placeId": "place-yokomasa-gyutan",
           "notes": {
-            "en": "⚠️ First at Hakata Station (~19:05): pick up tomorrow's reserved Sanyo Shinkansen foreigner one-way tickets (¥1,600, BRING PASSPORT!) at JR West Green Ticket Machine! Then 19:40 Dinner: GyutanYaki Senmonten Yokomasa (橫政烤牛舌, open Fri 17:00–22:00)!",
-            "zh": "⚠️ 19:05 抵博多先衝「JR 西日本綠色售票機」帶護照領取隔天預約好的「山陽新幹線」外國人單程實體票（¥1,600）！接著 19:40 晚餐吃「橫政烤牛舌」（週五營業至 22:00）！"
+            "en": "⚠️ First at Hakata Station (~19:05): pick up tomorrow's reserved Sanyo Shinkansen foreigner one-way tickets (¥1,600, BRING PASSPORT!) at JR West Green Ticket Machine! Then 19:30 Dinner: GyutanYaki Senmonten Yokomasa (橫政烤牛舌, open Fri 17:00–22:00)!",
+            "zh": "⚠️ 19:05 抵博多先衝「JR 西日本綠色售票機」帶護照領取隔天預約好的「山陽新幹線」外國人單程實體票（¥1,600）！接著 19:30 晚餐吃「橫政烤牛舌」（週五營業至 22:00）！"
           }
         }
       ]
@@ -389,8 +401,8 @@
           "locked": true,
           "placeId": "place-yufu-mabushi-shin",
           "notes": {
-            "en": "🚂 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (reserve at jrkyushu.co.jp/chinese/!). 10:15 snap Mt. Yufu & immediately pull a queue ticket at Yufu Mabushi 'Shin' Ekimae (11:00–12:30 lunch, Bungo beef/eel/chicken pot rice, ⚠️ CASH ONLY; backup: NaGoMi chicken rice, closed Wed → OPEN Mon!).",
-            "zh": "🚂 07:45–10:04 搭「特急由布號」抵由布院（先預約 jrkyushu.co.jp/chinese/）！10:15 遠眺由布岳＋立刻衝「由布釜飯 心」抽號碼牌卡第一輪午餐（⚠️ 僅現金；備案：NaGoMi 土雞飯，週三休→週一開）！"
+            "en": "🚂 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (book on single-ticket portal jrkyushu.co.jp/chinese/train_reservation/service/ — no registration, email OTP + physical credit card for Hakata JR Kyushu machine; do NOT use Pass-only portal!). 10:15 snap Mt. Yufu & immediately pull a queue ticket at Yufu Mabushi 'Shin' Ekimae (11:00–12:30 lunch, Bungo beef/eel/chicken pot rice, ⚠️ CASH ONLY; backup: NaGoMi chicken rice, closed Wed → OPEN Mon!).",
+            "zh": "🚂 07:45–10:04 搭「特急由布 1 號」抵由布院（免買 Pass 請用繁中單買網 jrkyushu.co.jp/chinese/train_reservation/service/ — 免註冊、收 Email 驗證碼＋必刷會帶去福岡的本人實體卡，別點錯 JR Pass 網！）！10:15 遠眺由布岳＋立刻衝「由布釜飯 心」抽號碼牌卡第一輪午餐（⚠️ 僅現金；備案：NaGoMi 土雞飯，週三休→週一開）！"
           }
         },
         {
@@ -523,8 +535,8 @@
           "locked": true,
           "placeId": "place-mappa-expo-faam",
           "notes": {
-            "en": "🎨 NEW #101 PIN CENTERPIECE! MAPPA 15th Anniversary Exhibition at Fukuoka Asian Art Museum 7–8F (Nakasu-Kawabata Exit 6 direct!). Brilliant placement on Tue 2/2: OPEN 09:30–18:00 (closed Wed!), NO timed-entry slot needed (Feb 1–Mar 28 Open-Date Ticket — buy ¥2,000 advance QR via ARTNE Guest Checkout, English UI, overseas card, ¥0 fee before Jan 29 23:59!). 🎧 BRING EARPHONES for FREE Mikasa (Yui Ishikawa) voice guide + grab AoT Rumbling 3D installation & visitor postcard!",
-            "zh": "🎨 101 地標新重頭戲！MAPPA 15 週年展（福岡亞洲美術館 7–8F・中洲川端 6 號出口直結）！排在 2/2 週二超級神：① 週三休館→週二 09:30–18:00 正常開館（最終入場 17:30）；② 2/1 起免日時指定券，直接上 ARTNE Ticket Online（英文介面＋免註冊 Guest Checkout＋海外刷卡＋¥0 手續費）買 ¥2,000 預售 QR 票（1/29 前）！③ 🎧 務必自備耳機聽三笠聲優石川由依「免費語音導覽」，看巨人「地鳴」裝置＆領入場特典明信片！"
+            "en": "🎨 103-PIN CENTERPIECE! MAPPA 15th Anniversary Exhibition at Fukuoka Asian Art Museum 7–8F (Nakasu-Kawabata Exit 6 direct!). Brilliant placement on Tue 2/2: OPEN 09:30–18:00 (closed Wed!), NO timed-entry slot needed (Feb 1–Mar 28 Open-Date Ticket — buy ¥2,000 advance QR via ARTNE Guest Checkout, English UI, overseas card, ¥0 fee before Jan 29 23:59!). 🎧 BRING EARPHONES for FREE Mikasa (Yui Ishikawa) voice guide + grab AoT Rumbling 3D installation & visitor postcard!",
+            "zh": "🎨 103 地標重頭戲！MAPPA 15 週年展（福岡亞洲美術館 7–8F・中洲川端 6 號出口直結）！排在 2/2 週二超級神：① 週三休館→週二 09:30–18:00 正常開館（最終入場 17:30）；② 2/1 起免日時指定券，直接上 ARTNE Ticket Online（英文介面＋免註冊 Guest Checkout＋海外刷卡＋¥0 手續費）買 ¥2,000 預售 QR 票（1/29 前）！③ 🎧 務必自備耳機聽三笠聲優石川由依「免費語音導覽」，看巨人「地鳴」裝置＆領入場特典明信片！"
           }
         },
         {
@@ -547,8 +559,8 @@
           "durationMin": 105,
           "placeId": "place-one-fukuoka-parco",
           "notes": {
-            "en": "[Optional / 灰底選配] 17:30–19:15 Tenjin Shopping & Anime Loop: Tenjin Underground Mall → Fukuoka PARCO → Animate → MANDARAKE → Daimaru 1F Buly (closes 20:00) + Naruto Taiyaki Honpo Tenjin (10:00–23:00)!",
-            "zh": "【灰底選配】17:30–19:15 天神逛街＆動漫：天神地下街 → Fukuoka PARCO → Animate → Mandarake → 大丸 1F Buly（20:00 關）＋ 順買「鳴門鯛燒本舖」（10:00–23:00）！"
+            "en": "[Optional / 灰底選配] 17:30–19:15 Tenjin Shopping & Anime Loop: Tenjin Underground Mall (NEW #103 PIN: Imoya Kinjiro East 11 — freshly fried olive-oil imo-kenpi & sweet potato soft serve, ⚠️ closes 20:00!) → Fukuoka PARCO → Animate → MANDARAKE → Daimaru 1F Buly (closes 20:00) + Naruto Taiyaki Honpo Tenjin (10:00–23:00)!",
+            "zh": "【灰底選配】17:30–19:15 天神逛街＆動漫：天神地下街（🆕 103 地標「芋屋金次郎」東 11 番街・現炸地瓜條＆紫薯霜淇淋，⚠️ 20:00 打烊！）→ Fukuoka PARCO → Animate → Mandarake → 大丸 1F Buly（20:00 關）＋ 順買「鳴門鯛燒本舖」（10:00–23:00）！"
           }
         },
         {
@@ -659,8 +671,8 @@
           "durationMin": 55,
           "placeId": "place-lopia-hakata",
           "notes": {
-            "en": "Hakata Station Final Haul: AMU Plaza / Hakata Hankyu (5% OFF!) + Yodobashi Hakata 4F Lopia Supermarket (⚠️ CASH ONLY!). Collect luggage at Chikushi 2F at 16:35 & depart 17:00 for Fukuoka Airport!",
-            "zh": "博多站最後補貨：AMU／博多阪急（95 折）＋ Yodobashi 4F「Lopia 超市」（⚠️ 僅收現金！）！16:35 領行李，17:00 準時出發往福岡機場！"
+            "en": "Hakata Station Final Haul: PRESS BUTTER SAND Hakata Station (Fukuoka Amaou Strawberry, 09:00–21:00) + AMU Plaza / Hakata Hankyu (5% OFF!) + Yodobashi Hakata 4F Lopia Supermarket (⚠️ CASH ONLY!). Collect luggage at Chikushi 2F at 16:35 & depart 17:00 for Fukuoka Airport!",
+            "zh": "博多站最後補貨：PRESS BUTTER SAND（福岡限定甘王草莓口味，09:00–21:00）＋ AMU／博多阪急（95 折）＋ Yodobashi 4F「Lopia 超市」（⚠️ 僅收現金！）！16:35 領行李，17:00 準時出發往福岡機場！"
           }
         },
         {

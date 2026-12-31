@@ -21,7 +21,7 @@ import type { AppDataset, LanguageMode } from '../../types';
 import { t } from '../../logic/i18n';
 import { GROUP_GOOGLE_MAPS_LIST_URL } from '../../logic/maps';
 
-const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.1-mappa`;
+const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.2-ohara-imokin-yufu`;
 
 type PlanVariantId =
   | 'sasha-meat'
@@ -273,7 +273,7 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
               time: '15:30–17:10',
               titleZh: '🍖【悠閒放空 1.5H】進擊的日田咖啡店吹暖氣喝咖啡（豆田町自由選逛）',
               titleEn: '🍖 Relaxed 1.5hr Cafe Break: Attack on Hita Cafe (Mamedamachi Optional)',
-              noteZh: '不趕著逛整個豆田町！吃完炒麵慢慢進站旁「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店）吃披薩／義式冰淇淋、整理巨人戰利品，從容搭 17:20–19:00（或備用 18:00）返程巴士！',
+              noteZh: '不趕著逛豆田町＆大原八幡宮（需爬石階），吃完炒麵直接進站旁「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店）整理戰利品！💡 若想買巨人聯名御守（全 5 款 ¥2,000 現金），吃完想夫戀步 7 分先順去大原八幡宮（🚨 授与所 16:00 關窗）！',
               noteEn: 'Skip rushing through Mamedamachi! Relax 1.5hr at Attack on Hita Cafe (⚠️ cashless only, closes 18:00), then catch the 17:20 (or 18:00) bus!',
               badge: '放空 1.5H・無現金',
               badgeTone: 'indigo' as const,
@@ -283,7 +283,17 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         : isErwin
           ? [
               {
-                time: '15:30–16:25',
+                time: '15:10–15:30',
+                titleZh: '⛩️【灰底選配】大原八幡宮（進擊的巨人聯名御守・全 5 款 ¥2,000！）',
+                titleEn: '⛩️ [Optional] Ohara Hachimangu (AoT Collab Omamori · 5 Designs ¥2,000!)',
+                noteZh: '距想夫戀本店步 7–8 分超順路！全 5 款巨人聯名御守（進擊的日田／艾連／里維／艾爾文／米卡莎，各 ¥2,000・⚠️ 僅收現金）。🚨 授与所 16:00 準時關窗（12:00–13:00 午休），吃完炒麵順去最穩！（參道需爬石階）',
+                noteEn: '7–8m walk east of Sofuren! 5 AoT omamori designs (¥2,000 each, ⚠️ CASH ONLY). 🚨 Amulet office (授与所) closes 16:00 sharp (12–13 break)!',
+                badge: '🚨 16:00 關・僅現金',
+                badgeTone: 'rose' as const,
+                mapsUrl: 'https://www.google.com/maps/place/Ohara+Hachimangu/@33.3203861,130.9453282,17z/data=!3m1!4b1!4m6!3m5!1s0x35416a1b809fa3a7:0x7e5a79bc5c8ad78c!8m2!3d33.3203861!4d130.9453282!16s%2Fg%2F120x0td1',
+              },
+              {
+                time: '15:35–16:25',
                 titleZh: '⚔️ 豆田町老街（精選主街 55 分散策）',
                 titleEn: '⚔️ Mamedamachi Historic Street (Curated 55m Stroll)',
                 noteZh: '只逛最精華的江戶白牆老街主幹道買伴手禮，不貪多走深巷，16:25 輕鬆轉進咖啡廳！',
@@ -303,7 +313,17 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
             ]
           : [
               {
-                time: '15:30–17:10',
+                time: '15:10–15:30',
+                titleZh: '⛩️【灰底選配】大原八幡宮（進擊的巨人聯名御守・全 5 款 ¥2,000！）',
+                titleEn: '⛩️ [Optional] Ohara Hachimangu (AoT Collab Omamori · 5 Designs ¥2,000!)',
+                noteZh: '12/30 新表灰底選配！距想夫戀本店步 7–8 分超順路！全 5 款巨人聯名御守（各 ¥2,000・⚠️ 僅收現金）。🚨 社務所／授与所 16:00 準時關窗（12:00–13:00 午休），排 15:10 最保險！',
+                noteEn: 'NEW 12/30 Sheet gray optional! 7–8m walk from Sofuren; 5 AoT omamori (¥2,000 each, ⚠️ CASH ONLY). 🚨 Amulet office closes 16:00 sharp (12–13 break)!',
+                badge: '🚨 16:00 關・僅現金',
+                badgeTone: 'rose' as const,
+                mapsUrl: 'https://www.google.com/maps/place/Ohara+Hachimangu/@33.3203861,130.9453282,17z/data=!3m1!4b1!4m6!3m5!1s0x35416a1b809fa3a7:0x7e5a79bc5c8ad78c!8m2!3d33.3203861!4d130.9453282!16s%2Fg%2F120x0td1',
+              },
+              {
+                time: '15:35–17:10',
                 titleZh: '豆田町老街 ＆ 進擊的日田咖啡店 → 17:20–19:00 返博多（時刻表 17:20、18:00）',
                 titleEn: 'Mamedamachi Historic Street & Attack on Hita Cafe → 17:20–19:00 Bus Back',
                 noteZh: '漫步九州小京都江戶老街＋站旁「進擊的日田咖啡店」（營業至 18:00，⚠️ 完全無現金店），接著搭 17:20–19:00（備用 18:00）高速巴士返博多！',
@@ -323,7 +343,7 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         badgeTone: 'amber',
       },
       {
-        time: '19:40',
+        time: '19:30',
         titleZh: isSasha
           ? '🍖 肉肉晚餐：橫政烤牛舌（大名厚切炭烤牛舌！）'
           : '晚餐：橫政烤牛舌（牛たん焼専門店 橫政 Yokomasa）',
@@ -334,7 +354,7 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       },
     ],
     optionsZh: [
-      '必帶裝備：調查兵團披風、拍照娃娃、L 型資料夾（裝貼紙／明信片）、日圓現金（想夫戀）＋ 信用卡（ANNEX／巨人咖啡）＋ 護照（晚上領山陽新幹線票）。',
+      '必帶裝備：調查兵團披風、拍照娃娃、L 型資料夾（裝貼紙／明信片）、日圓現金（想夫戀／大原八幡宮巨人御守 ¥2,000）＋ 信用卡（ANNEX／巨人咖啡）＋ 護照（晚上領山陽新幹線票）。',
     ],
     optionsEn: [
       'Day 2 essentials: Survey Corps cloaks, plushies, clear folder, JPY cash (Sofuren), card (ANNEX/Cafe), and Passport (Shinkansen pickup).',
@@ -681,12 +701,12 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         titleZh: '博多 → 由布院（特急由布 1 號，車上看風景補眠 2hr19）',
         titleEn: 'Hakata → Yufuin (Limited Express Yufu No.1)',
         noteZh:
-          '提前上 JR 九州繁中官網預約指定席；10:04 抵達避開由布院之森 1 號人潮！（⚠️ 觀光辻馬車每年 1/1–3/1 冬季運休，已移除）',
-        noteEn: 'Arrives 10:04 ahead of midday crowds (reserve via jrkyushu.co.jp/chinese/).',
-        badge: '1/1 09:00 搶票',
+          '⚠️ 沒買 Pass 請進「繁中單買車票網」（免註冊、收 Email 驗證碼＋必刷會帶去福岡的本人實體卡，切勿誤進 JR Pass 網！）；10:04 抵達避開人潮！（⚠️ 觀光辻馬車 1/1–3/1 冬季運休已移除）',
+        noteEn: 'Arrives 10:04 ahead of crowds. Single-ticket buyers: use JR-KYUSHU Train Reservation (no registration, email OTP + physical credit card for pickup!).',
+        badge: '1/1 09:00 單買搶票',
         badgeTone: 'rose',
-        bookingUrl: 'https://kyushurailpass.jrkyushu.co.jp/reserve/',
-        bookingLabelZh: 'JR 搶票入口',
+        bookingUrl: 'https://www.jrkyushu.co.jp/chinese/train_reservation/service/',
+        bookingLabelZh: 'JR 繁中單買官網',
       },
       {
         time: '10:15–12:15',
@@ -944,8 +964,8 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
               ]),
       {
         time: '13:00–16:00',
-        titleZh: '🎨【NEW 101 地標重頭戲！】MAPPA 15 週年展（福岡亞洲美術館 7–8F・進擊的巨人「地鳴」！）',
-        titleEn: '🎨 NEW #101 PIN: MAPPA 15th Anniversary Exhibition (Fukuoka Asian Art Museum 7–8F!)',
+        titleZh: '🎨【103 地標重頭戲！】MAPPA 15 週年展（福岡亞洲美術館 7–8F・進擊的巨人「地鳴」！）',
+        titleEn: '🎨 #103-PIN CENTERPIECE: MAPPA 15th Anniversary Exhibition (Fukuoka Asian Art Museum 7–8F!)',
         noteZh:
           '排在 Day 6 週二超神！① ❌每週三休館→2/2 週二 09:30–18:00 正常開館（最終入場 17:30），平日人潮少；② 2/1 起為「期間中有効券」免搶日時指定券！直接上 ARTNE Ticket Online 切英文→Guest Checkout 免註冊刷海外卡買 ¥2,000 預售 QR 票（1/29 23:59 前，¥0 手續費），或現場 ¥2,200；③ 🎧 務必自備耳機聽三笠聲優石川由依「免費語音導覽」，看巨人地鳴 3D 裝置＆領入場特典明信片！（中洲川端站 6 號出口直結！）',
         noteEn:
@@ -972,10 +992,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         ? [
             {
               time: '17:30–19:15',
-              titleZh: '🍖【跳過天神灰底選配】順買鳴門鯛燒 → 回 FFFFFF HOTEL 放 MAPPA 戰利品躺平充電！',
+              titleZh: '🍖【跳過天神逛街】順買芋屋金次郎地瓜條＆鳴門鯛燒 → 回飯店放戰利品休息！',
               titleEn: '🍖 Skip Optional Tenjin Rush → Naruto Taiyaki → Hotel Rest & Drop MAPPA Merch!',
               noteZh:
-                '把買爆的 MAPPA 巨人周邊先拿回飯店放好、洗把臉歇腳充電，19:20 空手散步 8 分去博多站 AMU 9F 吃大餐！（若想逛大丸 1F Buly 也可逛 40 分再回站！）',
+                '天神地下街東 11 番街順買 103 地標「芋屋金次郎」現炸地瓜條（⚠️ 20:00 打烊）＆鳴門鯛燒，回飯店放 MAPPA 周邊歇腳，19:20 空手去博多站吃大餐！',
               noteEn:
                 'Drop heavy MAPPA merch at hotel & recharge before walking hands-free to Hakata AMU 9F dinner!',
               badge: '放戰利品休息',
@@ -986,10 +1006,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         : [
             {
               time: '17:30–19:15',
-              titleZh: '【灰底選配】天神地下街・PARCO・Animate・Mandarake・大丸 1F Buly ＋ 鳴門鯛燒本舖',
-              titleEn: '[Optional] Tenjin Underground, PARCO, Animate, Mandarake, Buly (closes 20:00) + Naruto Taiyaki',
+              titleZh: '【灰底選配】天神地下街（🆕 芋屋金次郎）・PARCO・Animate・Mandarake・大丸 Buly ＋ 鳴門鯛燒',
+              titleEn: '[Optional] Tenjin Chikagai (Imoya Kinjiro · 20:00!), PARCO, Animate, Mandarake, Buly + Naruto Taiyaki',
               noteZh:
-                '表單標為灰底選配！大丸 1F Buly 營業至 20:00，順手買地圖 101 地標的「鳴門鯛燒本舖」（10:00–23:00）；逛完搭地鐵 5 分直達博多站吃晚餐！',
+                '🆕 103 地標「芋屋金次郎 天神地下街店（東 11 番街）」現炸橄欖油地瓜條＆紫薯霜淇淋（⚠️ 10:00–20:00 打烊！）＋ 大丸 1F Buly（20:00 關）＋ 鳴門鯛燒本舖（10:00–23:00），逛完搭地鐵 5 分直返博多！',
               noteEn:
                 'Marked gray optional! Daimaru 1F Buly closes 20:00; grab Naruto Taiyaki (10:00–23:00), then 5m subway to Hakata!',
               badge: '灰底選配・Buly 20:00 關',
@@ -1146,6 +1166,16 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
               bookingUrl: 'https://www.kayanoya.com/shop/gohanya-syoubouan/',
               bookingLabelZh: '椒房庵官網',
             },
+            {
+              time: '16:15–16:45',
+              titleZh: '博多車站周邊（PRESS BUTTER SAND 福岡限定甘王草莓口味）＋ 取行李',
+              titleEn: 'Hakata Station Area (PRESS BUTTER SAND Amaou Strawberry) + Bag Pickup',
+              noteZh: '對應原表第 78 列：順買福岡限定甘王草莓焦糖奶油夾心餅（09:00–21:00），筑紫口取行李往機場！',
+              noteEn: 'Matches Sheet Row 78: grab Amaou Strawberry PRESS BUTTER SAND (09:00–21:00) & pick up bags!',
+              badge: '原表第 78 列',
+              badgeTone: 'slate' as const,
+              mapsUrl: 'https://maps.app.goo.gl/qjGFFnAhiei4PNRx9',
+            },
           ]
         : [
             {
@@ -1181,11 +1211,11 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
             {
               time: isSasha || isErwin ? '14:00–16:30' : '15:40–16:35',
               titleZh: isSasha
-                ? '🍖【跳運河城留 2.5H！】博多阪急（95 折）＋ Yodobashi 4F Lopia 超市 ＋ 咖啡廳坐等出發！'
-                : '博多車站最後採買（AMU／阪急 95 折）＋ Yodobashi 4F Lopia 超市掃貨',
-              titleEn: 'Hakata AMU / Hankyu (5% OFF) + Yodobashi 4F Lopia Supermarket Finale Haul',
+                ? '🍖【跳運河城留 2.5H！】PRESS BUTTER SAND＋博多阪急（95 折）＋ Lopia 超市 ＋ 咖啡廳放空！'
+                : '博多車站採買：PRESS BUTTER SAND（甘王草莓）＋ AMU／阪急（95 折）＋ Lopia 超市',
+              titleEn: 'PRESS BUTTER SAND (Amaou Strawberry) + Hakata AMU / Hankyu (5% OFF) + Lopia Haul',
               noteZh:
-                '博多阪急領外國人 95 折券＋筑紫口 Yodobashi 4F「Lopia 超市」（⚠️ 僅收日圓現金！買零食草莓超便宜），16:35 領行李從容出發！',
+                '順買福岡限定「PRESS BUTTER SAND 甘王草莓口味」（09:00–21:00）＋ 博多阪急 95 折 ＋ Yodobashi 4F「Lopia 超市」（⚠️ 僅收日圓現金！），16:35 領行李從容出發！',
               noteEn: 'Hakata Hankyu (5% OFF) + Yodobashi 4F Lopia Supermarket (⚠️ CASH ONLY!).',
               badge: '⚠️ Lopia 僅現金',
               badgeTone: 'rose' as const,
@@ -1218,7 +1248,7 @@ function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): s
   const lines: string[] = [
     `《無垢巨人遊福岡之旅》福岡・日田 7 天 6 夜 — ${variant.emoji} ${variant.nameZh}`,
     `📅 2027/1/28（四）– 2/3（三）｜🏨 FFFFFF HOTEL（博多站南 2-13-1，入住 16:00–22:00／退房 10:00）`,
-    `🗺️ Google Maps 101 地標清單（新增福岡亞洲美術館！）：${GROUP_GOOGLE_MAPS_LIST_URL}`,
+    `🗺️ Google Maps 103 地標清單（＋大原八幡宮巨人御守＆芋屋金次郎！）：${GROUP_GOOGLE_MAPS_LIST_URL}`,
     '',
   ];
   for (const d of days) {
@@ -1234,12 +1264,13 @@ function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): s
     }
     lines.push('');
   }
-  lines.push('【超精簡核心備忘（12/29 最新官網核對版）】');
+  lines.push('【超精簡核心備忘（12/30 同步＋JR 單買官網修正版）】');
   lines.push('• 🎨 Day 6（2/2 二）MAPPA 15 週年展：週二開館（週三休）、免指定時段！上 ARTNE（exhibition06.ticket.artne.jp）免註冊買 ¥2,000 預售 QR 票（1/29 前）＋ 🎧 自備耳機聽免費三笠語音導覽！');
   lines.push('• 🚨 重大防雷雙解：武藏黑毛和牛「週二公休」＋博多 椒房庵午間 L.O. 15:30（16:00–17:00 中休）→ 建議對調：Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神！');
   lines.push('• 🥷 Day 4 柳川忍者船夫：為「伯舟観光」獨有（40 分電熱暖桌船），不含在西鐵 ¥3,620 套票內！週日 1/31 本吉屋＆若松屋兩家鰻魚飯全開！');
-  lines.push('• 🚂 搶票：1/1（五）09:00 台灣時間搶 Day 5（2/1）由布院之森 6 號＆特急由布 1 號；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）');
-  lines.push('• 現金店家：想夫戀、唐戶市場、由布釜飯心、元祖本吉屋沖端店、大濠日本庭園(¥250)、屋台、Lopia 超市');
+  lines.push('• 🚂 搶票：1/1（五）09:00 台灣時間用「繁中單買網 jrkyushu.co.jp/chinese/train_reservation/service/」（免註冊、必刷會帶去福岡的本人實體卡，別進 Pass 網！）分工搶回程 17:11 由布院之森 6 號＋去程 07:45 特急由布 1 號；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）');
+  lines.push('• ⛩️ Day 2 大原八幡宮巨人御守（全 5 款 ¥2,000 僅現金）：授与所 16:00 準時關窗（12–13 午休），15:10 想夫戀後步 7 分順去最穩！');
+  lines.push('• 現金店家：想夫戀、大原八幡宮巨人御守(¥2,000)、唐戶市場、由布釜飯心、元祖本吉屋沖端店、大濠日本庭園(¥250)、屋台、Lopia 超市');
   lines.push('• Day 7 行李：07:50 先退房放筑紫口樓梯上 2F 左手邊人工寄放（¥1,000/件至 20:00），再出發吃 08:30 Sabataro！');
   lines.push('• 急難就醫：JNTO 24H 中文熱線 050-3816-2787（帶護照＋現金，留正本收據＆診斷書 6 個月內健保核退）');
   return lines.join('\n');
@@ -1372,11 +1403,11 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
             </button>
             <a
               href={HEALTH_CHECK_XLSX_URL}
-              download="The_Paths_to_Liberty_行程健檢與優化版_1229.xlsx"
+              download="The_Paths_to_Liberty_行程健檢與優化版_1230.xlsx"
               className="inline-flex items-center gap-1 rounded-xl border border-indigo-300 bg-indigo-50 px-3 py-2 text-xs font-extrabold text-indigo-900 hover:bg-indigo-100 transition"
             >
               <Download className="h-3.5 w-3.5" />
-              {t('Download 12/29 .xlsx', '下載 12/29 最新健檢 Excel', lang)}
+              {t('Download 12/30 .xlsx', '下載 12/30 最新健檢 Excel', lang)}
             </a>
             <a
               href={GROUP_GOOGLE_MAPS_LIST_URL}
@@ -1385,7 +1416,7 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
               className="inline-flex items-center gap-1 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-xs font-extrabold text-amber-900 hover:bg-amber-100 transition"
             >
               <MapPin className="h-3.5 w-3.5" />
-              {t('101-Pin Maps', '101 地標地圖', lang)}
+              {t('103-Pin Maps', '103 地標地圖', lang)}
               <ExternalLink className="h-3 w-3" />
             </a>
           </div>
@@ -1426,8 +1457,8 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
           <div className="font-black flex items-center gap-1.5 text-rose-800">
             <AlertCircle className="h-4 w-4 shrink-0" />
             {t(
-              '12/29 Primary-Source Verified Catches (Auto-Fixed in All 3 Pacing Editions!):',
-              '12/29 最新同步＋官網雙重核對關鍵防雷（下方 3 大節奏版皆已自動對調避雷！）：',
+              '12/30 Primary-Source Verified Catches (Auto-Fixed in All 3 Pacing Editions!):',
+              '12/30 最新同步＋官網雙重核對關鍵防雷（含 103 地標＆JR 單買官網修正！）：',
               lang
             )}
           </div>
@@ -1436,7 +1467,9 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
               <strong>🚨 新抓兩大雷（一鍵對調雙解！）：</strong>① <strong>武藏黑毛和牛（天神＆博多店）</strong>官網確認「<strong>每週二公休</strong>」，原表排 Day 6（2/2 二）20:00 會直接撲空！② <strong>博多 椒房庵（AMU 9F）</strong>午餐為 <strong>11:00–16:00（L.O. 15:30）</strong>且 <strong>16:00–17:00 中休</strong>，原表 Day 7 排 15:30 剛好壓線！👉 三優化版已自動改為 <strong>Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神</strong>！
             </li>
             <li>
-              <strong>🎨 Day 6（2/2 二）MAPPA 15 週年展（101 地標新加！）：</strong>排在週二超級神（週三休館→週二 09:30–18:00 開館、<strong>2/1 起免搶日時指定券</strong>）！直接上 <strong>ARTNE</strong>（免註冊・海外刷卡・¥0 手續費）買 ¥2,000 預售 QR 票（1/29 前）＋ <strong>🎧 必帶耳機</strong>聽免費三笠語音導覽！另同日 <strong>&LOCALS</strong> 官網 <strong>09:00 才開</strong>（別 08:00 去），<strong>ShinShin</strong> 16:30 無午休必吃炒飯！
+              <strong>⛩️ Day 2（1/29 五）大原八幡宮巨人御守（103 地標新加！）：</strong>距想夫戀步 7 分超順路，全 5 款各 ¥2,000（<strong>⚠️ 僅收現金</strong>），<strong>🚨 授与所 16:00 準時關窗（12–13 午休）</strong>，排 15:10 最穩！同批新增 Day 6 <strong>芋屋金次郎 天神地下街店（20:00 打烊）</strong>與 Day 7 <strong>PRESS BUTTER SAND（甘王草莓）</strong>！</li>
+            <li>
+              <strong>🎨 Day 6（2/2 二）MAPPA 15 週年展：</strong>排在週二超級神（週三休館→週二 09:30–18:00 開館、<strong>2/1 起免搶日時指定券</strong>）！直接上 <strong>ARTNE</strong>（免註冊・海外刷卡・¥0 手續費）買 ¥2,000 預售 QR 票（1/29 前）＋ <strong>🎧 必帶耳機</strong>聽免費三笠語音導覽！另同日 <strong>&LOCALS</strong> 官網 <strong>09:00 才開</strong>（別 08:00 去），<strong>ShinShin</strong> 16:30 無午休必吃炒飯！
             </li>
             <li>
               <strong>🥷 Day 4（1/31 日）柳川忍者船夫 ＆ 週日全開鰻魚飯：</strong>跳橋忍者船夫為「<strong>伯舟観光</strong>」獨有（40 分電熱暖桌船），<strong>⚠️ 西鐵 ¥3,620 套票不含伯舟</strong>，想看忍者需刷 IC 卡＋另訂伯舟（Klook／KKday／官網）；另調至週日後<strong>元祖本吉屋沖端店＆若松屋兩家全開</strong>！
@@ -1670,13 +1703,13 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
             <div className="font-extrabold text-rose-700">🚂 1/1（五）09:00 搶由布院車票</div>
             <p className="leading-relaxed">
-              2/1（一）由布院之森 6 號＆特急由布 1 號於 1/1 09:00 開搶；Day 2 晚記得帶護照在博多站 JR 西日本售票機領 Day 3 山陽新幹線單程票（¥1,600）。
+              免買 Pass 請用繁中單買網 <strong>jrkyushu.co.jp/chinese/train_reservation/service/</strong>（免註冊、<strong>必刷帶去日本的本人實體卡</strong>，切勿誤進 Pass 網！），兩人分工搶回程由布院之森 6 號＋去程特急由布 1 號；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）。
             </p>
           </div>
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
             <div className="font-extrabold text-amber-800">💴 必備現金店家清單</div>
             <p className="leading-relaxed">
-              想夫戀炒麵、唐戶市場、由布釜飯心、元祖本吉屋沖端店（11:00–15:00）、屋台、<strong>Day 7 Lopia 超市</strong>皆以現金為主（巨人咖啡為完全無現金）。
+              想夫戀炒麵、<strong>大原八幡宮巨人御守(¥2,000・16:00 關)</strong>、唐戶市場、由布釜飯心、元祖本吉屋沖端店、屋台、<strong>Day 7 Lopia 超市</strong>皆以現金為主（巨人咖啡為完全無現金）。
             </p>
           </div>
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">

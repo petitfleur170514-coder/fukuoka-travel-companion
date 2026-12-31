@@ -538,8 +538,8 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
             <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 border border-amber-300/60 px-3 py-0.5 text-[11px] font-black text-amber-200">
               <Sparkles className="h-3.5 w-3.5" />
               {t(
-                'NEW DAY 6 (2/2 TUE) CENTERPIECE · 101-PIN MAP ADDED',
-                '🆕 Day 6（2/2 週二）13:00–16:00 重頭戲・101 地標新加！',
+                'NEW DAY 6 (2/2 TUE) CENTERPIECE · 103-PIN MAP SYNCED',
+                '🆕 Day 6（2/2 週二）13:00–16:00 重頭戲・103 地標同步！',
                 lang
               )}
             </div>
@@ -554,6 +554,13 @@ export const AotPilgrimageHub: React.FC<AotPilgrimageHubProps> = ({
               {t(
                 'Direct from Subway Nakasu-Kawabata Exit 6! Features Attack on Titan "The Rumbling" 3D installation, watercolor background art, visitor postcard & FREE Mikasa (Yui Ishikawa) voice guide (bring earphones!). Closed Wed → OPEN Tue 2/2 (09:30–18:00, last entry 17:30) with Open-Date Period Tickets (no timed slot needed)!',
                 '地鐵中洲川端站 6 號出口直結！展出《進擊的巨人 The Final Season》「地鳴」3D 影像裝置、水彩美術原畫、免費入場特典明信片，以及三笠聲優石川由依「免費語音導覽」（🎧 務必自備耳機！）。❌每週三休館 → Day 6 週二 09:30–18:00 開館（最終 17:30），且 2/1 起免搶日時指定券！',
+                lang
+              )}
+            </p>
+            <p className="text-[11px] sm:text-xs text-amber-200/95 leading-relaxed pt-1 border-t border-white/15">
+              {t(
+                '⛩️ NEW Day 2 (1/29 Fri) Optional Add-on: Ohara Hachimangu Shrine (7m walk from Sofuren!) — 5 AoT collab omamori designs (¥2,000 each, ⚠️ CASH ONLY). 🚨 Amulet office (授与所) closes at 16:00 sharp (12:00–13:00 lunch break)!',
+                '⛩️ 12/30 新增 Day 2（1/29 五）選配：大原八幡宮《進擊的巨人》聯名御守（距想夫戀本店步 7 分超順路！全 5 款各 ¥2,000・⚠️ 僅收現金）。🚨 授与所 16:00 準時關窗（12:00–13:00 午休），15:10 去最穩！',
                 lang
               )}
             </p>

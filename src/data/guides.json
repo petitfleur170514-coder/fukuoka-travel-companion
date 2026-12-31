@@ -585,13 +585,13 @@
         "zh": "✅ Day 5（2/1 週一）由布院一日遊：乘車日前 1 個月＝2027/1/1（五）台灣時間 09:00 準時開搶去程「特急由布 1 號（07:45→10:04）」＆回程「由布院之森 6 號（17:11→19:27）」！"
       },
       "details": {
-        "en": "Log into JR Kyushu Online Booking (kyushurailpass.jrkyushu.co.jp/reserve/ or jrkyushu.co.jp/chinese/) at 08:50 TST on Jan 1! Split duties so one person grabs Yufuin no Mori No. 6 (all reserved seats!) first while another grabs Yufu No. 1. Backup if sold out: Yufuin-go highway bus (¥2,880–¥3,250).",
-        "zh": "建議 2027/1/1 08:50 先登入 JR 九州線上系統（支援繁中官網 jrkyushu.co.jp/chinese/），分工優先搶全車指定席的回程「由布院之森 6 號（17:11→19:27）」（先求 3 人有位，勿執著 1 車 1 排）與去程「特急由布 1 號」。備案：高速巴士ゆふいん号（¥2,880–¥3,250）。"
+        "en": "Book on the single-ticket Traditional Chinese portal JR-KYUSHU Train Reservation (jrkyushu.co.jp/chinese/train_reservation/service/) — NO prior membership needed (email OTP + passport English name + 4-digit PIN + physical credit card you will bring to Hakata JR Kyushu machine; do NOT use the Pass-only portal or virtual cards!). Or register Japanese JR九州Web会員 in advance for ¥5,600 Kyushu Net Kippu + seat map. Split duties at 08:50 TST on Jan 1: Person A grabs Yufuin no Mori No. 6 (all reserved, sells out fastest!) while Person B books Yufu No. 1 (07:45→10:04).",
+        "zh": "⚠️ 免買 Pass 單買車票請進繁中官網「JR-KYUSHU Train Reservation」（jrkyushu.co.jp/chinese/train_reservation/service/），切勿誤進 JR Pass 專屬劃位網！免事先註冊，結帳時收 Email 驗證碼＋設 4 位數認證碼＋必刷「會帶去日本的本人實體信用卡」（禁刷虛擬卡，博多站 JR 九州機台插原卡領票！）。若想省錢買 ¥5,600「九州ネットきっぷ」並挑位，則需先註冊日文版 JR九州Web会員。1/1（五）08:50 分工：A 主攻全車指定席易秒殺的回程「17:11 由布院之森 6 號」、B 同步訂去程「07:45 特急由布 1 號」。備案：高速巴士ゆふいん号。"
       },
-      "linkUrl": "https://kyushurailpass.jrkyushu.co.jp/reserve/",
+      "linkUrl": "https://www.jrkyushu.co.jp/chinese/train_reservation/service/",
       "linkLabel": {
-        "en": "JR Kyushu Rail Pass Online Booking",
-        "zh": "JR 九州周遊券線上訂位（由布院之森）"
+        "en": "JR-KYUSHU Train Reservation (Single Ticket · ZH)",
+        "zh": "JR 九州繁中單買車票官網（免註冊！）"
       }
     }
   ],
@@ -1704,8 +1704,8 @@
       "id": "ptl-gmaps",
       "group": "prep",
       "label": {
-        "en": "Google Maps List (101 Pins · +Fukuoka Asian Art Museum!)",
-        "zh": "共用 Google Maps（101 地標・新增福岡亞洲美術館！）"
+        "en": "Google Maps List (103 Pins · +Ohara Hachimangu & Imoya Kinjiro!)",
+        "zh": "共用 Google Maps（103 地標・新增大原八幡宮巨人御守＆芋屋金次郎！）"
       },
       "url": "https://maps.app.goo.gl/b9SBYFB93HgFEm3U6"
     },
@@ -1722,17 +1722,17 @@
       "id": "ptl-yufuin-pass-book",
       "group": "prep",
       "label": {
-        "en": "Yufuin Train Booking (Feb 1 Ride → Jan 1 09:00 TST!)",
-        "zh": "由布院之森搶票（2/1 乘車 → 1/1 09:00！）"
+        "en": "JR-KYUSHU Train Reservation (Single Ticket · Feb 1 → Jan 1 09:00!)",
+        "zh": "JR 九州繁中單買車票（免註冊・2/1 乘車 → 1/1 09:00！）"
       },
-      "url": "https://kyushurailpass.jrkyushu.co.jp/reserve/"
+      "url": "https://www.jrkyushu.co.jp/chinese/train_reservation/service/"
     },
     {
       "id": "ptl-jr-kyushu-zh",
       "group": "prep",
       "label": {
         "en": "JR Kyushu Official Site (Traditional Chinese)",
-        "zh": "JR 九州官方中文網站（特急由布預約）"
+        "zh": "JR 九州官方中文首頁（特急由布時刻表）"
       },
       "url": "https://www.jrkyushu.co.jp/chinese/"
     },
