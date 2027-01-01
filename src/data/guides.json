@@ -142,16 +142,16 @@
       "id": "arr-1",
       "stepNumber": 1,
       "title": {
-        "en": "Prepare Visit Japan Web QR Before Landing",
-        "zh": "降落前準備好 Visit Japan Web QR Code"
+        "en": "Pre-Trip Must-Packs: Physical Credit Card (Yufuin JR Ticket!) + Visit Japan Web QR",
+        "zh": "出發前必檢查：帶刷由布院車票的「實體信用卡」＋ Visit Japan Web 截圖！"
       },
       "summary": {
-        "en": "Screenshot your Immigration + Customs QR code offline before boarding in Taiwan.",
-        "zh": "在台灣登機前就先填妥 Visit Japan Web，並將入境審查與海關申報 QR Code 截圖存檔。"
+        "en": "🚨 CRITICAL: Pack the EXACT physical credit card used to book Yufuin JR tickets (plus 5-digit Booking No. & 4-digit PIN — NO pickup without the physical card!) + screenshot Visit Japan Web QR & FFFFFF HOTEL door code.",
+        "zh": "🚨 行前最重要必帶：務必帶「線上刷由布院 JR 車票的那張本人實體信用卡」（＋5 位數預訂編號＋4 位數認證碼，沒帶原實體卡完全無法取票！）＋ Visit Japan Web QR ＆ FFFFFF HOTEL 門禁密碼截圖。"
       },
       "details": {
-        "en": "Enter your Fukuoka hotel's Japanese address & phone number in Visit Japan Web. Airport Wi-Fi can be congested when multiple flights land simultaneously.",
-        "zh": "記得填入福岡飯店日文地址與電話；多架航班同時抵達時機場 Wi-Fi 可能較擁擠，離線截圖最安心。"
+        "en": "1) JR Kyushu ticket pickup at Hakata Station (JR Kyushu machine/counter — NOT JR West!) strictly requires inserting the physical credit card used at checkout (virtual cards / Apple Pay rejected). 2) Fill FFFFFF HOTEL Japanese address & phone in Visit Japan Web and screenshot QR offline before boarding.",
+        "zh": "① 博多站「JR 九州」綠色售票機／窗口領由布院實體車票時，強制核對並插入當初結帳的「本人實體信用卡」（不可用 Apple Pay 或卡號截圖，也別插錯 JR 西日本機台！）。② 登機前填妥 Visit Japan Web（含飯店日文地址電話）並將 QR Code 離線截圖。"
       },
       "tip": {
         "en": "iPhone eSIM from Photos: open Camera → tap bottom-left Photo Album → long-press QR Code → tap 'Add eSIM'! Also turn on VoLTE & Wi-Fi Calling BEFORE flying (abroad: Airplane Mode + Wi-Fi for domestic-rate calls/SMS). Activate Japan eSIM right after touchdown.",
@@ -577,21 +577,21 @@
       "icon": "🚂",
       "severity": "critical",
       "title": {
-        "en": "Yufuin Train Ticket Release Alarm: Jan 1 (Fri) 09:00 TST / 10:00 JST!",
-        "zh": "由布院之森搶票鬧鐘：2027/1/1（五）台灣時間 09:00 準時開搶！"
+        "en": "✅ Yufuin Train Tickets BOOKED — 🚨 MUST Bring Physical Credit Card!",
+        "zh": "✅ 由布院車票已訂好！🚨 行前必帶「原刷卡實體信用卡」才能領票！"
       },
       "summary": {
-        "en": "✅ Verified for Day 5 (Feb 1 Mon): Book Ltd Exp Yufu No. 1 (07:45→10:04) & Return Yufuin no Mori No. 6 (17:11→19:27) on Jan 1 at 09:00 Taiwan time via JR Kyushu!",
-        "zh": "✅ Day 5（2/1 週一）由布院一日遊：乘車日前 1 個月＝2027/1/1（五）台灣時間 09:00 準時開搶去程「特急由布 1 號（07:45→10:04）」＆回程「由布院之森 6 號（17:11→19:27）」！"
+        "en": "✅ Day 5 (2/1 Mon) Yufuin train tickets are secured! 🚨 BEFORE DEPARTURE: Pack the EXACT physical credit card used at checkout + 5-digit Booking No. (starts with 6) + 4-digit PIN!",
+        "zh": "✅ Day 5（2/1 週一）由布院車票已訂好！🚨 出發前務必把「結帳當時刷的那張本人實體信用卡」收進錢包，加上 5 位數預訂編號（6 開頭）與 4 位數認證碼！"
       },
       "details": {
-        "en": "Book on the single-ticket Traditional Chinese portal JR-KYUSHU Train Reservation (jrkyushu.co.jp/chinese/train_reservation/service/) — NO prior membership needed (email OTP + passport English name + 4-digit PIN + physical credit card you will bring to Hakata JR Kyushu machine; do NOT use the Pass-only portal or virtual cards!). Or register Japanese JR九州Web会員 in advance for ¥5,600 Kyushu Net Kippu + seat map. Split duties at 08:50 TST on Jan 1: Person A grabs Yufuin no Mori No. 6 (all reserved, sells out fastest!) while Person B books Yufu No. 1 (07:45→10:04).",
-        "zh": "⚠️ 免買 Pass 單買車票請進繁中官網「JR-KYUSHU Train Reservation」（jrkyushu.co.jp/chinese/train_reservation/service/），切勿誤進 JR Pass 專屬劃位網！免事先註冊，結帳時收 Email 驗證碼＋設 4 位數認證碼＋必刷「會帶去日本的本人實體信用卡」（禁刷虛擬卡，博多站 JR 九州機台插原卡領票！）。若想省錢買 ¥5,600「九州ネットきっぷ」並挑位，則需先註冊日文版 JR九州Web会員。1/1（五）08:50 分工：A 主攻全車指定席易秒殺的回程「17:11 由布院之森 6 號」、B 同步訂去程「07:45 特急由布 1 號」。備案：高速巴士ゆふいん号。"
+        "en": "Pick up paper tickets BEFORE boarding (recommended on Day 2–4 evening at Hakata Station!) at a JR KYUSHU Reserved Seat Ticket Machine or Midori-no-Madoguchi (⚠️ NOT JR West machines!). Without the physical credit card used for payment, JR Kyushu strictly refuses ticket issuance and you must repurchase full-price tickets at the station!",
+        "zh": "⚠️ 取票鐵則：抵日後建議趁 Day 2–4 經過博多站時提前到「JR 九州」指定席自動售票機或綠色窗口一次領好實體票（注意博多站同時有 JR 西日本與 JR 九州，由布院車票要找『JR 九州』機台！）。若未帶結帳當時的本人實體信用卡，無論任何理由都無法領票！"
       },
-      "linkUrl": "https://www.jrkyushu.co.jp/chinese/train_reservation/service/",
+      "linkUrl": "https://www.jrkyushu.co.jp/chinese/train_reservation/receive/",
       "linkLabel": {
-        "en": "JR-KYUSHU Train Reservation (Single Ticket · ZH)",
-        "zh": "JR 九州繁中單買車票官網（免註冊！）"
+        "en": "JR Kyushu Ticket Pickup Guide (ZH)",
+        "zh": "JR 九州官方取票方式說明"
       }
     }
   ],
@@ -1722,10 +1722,10 @@
       "id": "ptl-yufuin-pass-book",
       "group": "prep",
       "label": {
-        "en": "JR-KYUSHU Train Reservation (Single Ticket · Feb 1 → Jan 1 09:00!)",
-        "zh": "JR 九州繁中單買車票（免註冊・2/1 乘車 → 1/1 09:00！）"
+        "en": "✅ Yufuin JR Ticket Pickup Guide (🚨 Bring Physical Credit Card!)",
+        "zh": "✅ 由布院車票已訂好！JR 九州取票方式（🚨 必帶原刷卡實體卡！）"
       },
-      "url": "https://www.jrkyushu.co.jp/chinese/train_reservation/service/"
+      "url": "https://www.jrkyushu.co.jp/chinese/train_reservation/receive/"
     },
     {
       "id": "ptl-jr-kyushu-zh",

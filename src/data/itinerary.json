@@ -388,8 +388,8 @@
       "date": "2027-02-01",
       "dayOfWeek": 1,
       "title": {
-        "en": "Yufuin Day Trip (Yufu No.1 07:45 → Yufuin no Mori No.6 17:11) → Maedaya Motsunabe Sohonten",
-        "zh": "由布院一日遊（特急由布 07:45 去／由布院之森 6 號 17:11 回・1/1 09:00 搶票！）→ 晚餐：前田屋牛腸鍋"
+        "en": "Yufuin Day Trip (✅ JR Tickets Booked — 🚨 Bring Physical Credit Card!) → Maedaya Motsunabe",
+        "zh": "由布院一日遊（✅ 車票已訂好・🚨 必帶原刷卡實體信用卡領票！）→ 晚餐：前田屋牛腸鍋"
       },
       "items": [
         {
@@ -401,8 +401,8 @@
           "locked": true,
           "placeId": "place-yufu-mabushi-shin",
           "notes": {
-            "en": "🚂 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (book on single-ticket portal jrkyushu.co.jp/chinese/train_reservation/service/ — no registration, email OTP + physical credit card for Hakata JR Kyushu machine; do NOT use Pass-only portal!). 10:15 snap Mt. Yufu & immediately pull a queue ticket at Yufu Mabushi 'Shin' Ekimae (11:00–12:30 lunch, Bungo beef/eel/chicken pot rice, ⚠️ CASH ONLY; backup: NaGoMi chicken rice, closed Wed → OPEN Mon!).",
-            "zh": "🚂 07:45–10:04 搭「特急由布 1 號」抵由布院（免買 Pass 請用繁中單買網 jrkyushu.co.jp/chinese/train_reservation/service/ — 免註冊、收 Email 驗證碼＋必刷會帶去福岡的本人實體卡，別點錯 JR Pass 網！）！10:15 遠眺由布岳＋立刻衝「由布釜飯 心」抽號碼牌卡第一輪午餐（⚠️ 僅現金；備案：NaGoMi 土雞飯，週三休→週一開）！"
+            "en": "✅ Yufuin JR tickets BOOKED! 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (🚨 MUST bring the EXACT physical credit card used at checkout + 5-digit Booking No. & 4-digit PIN to collect paper tickets at Hakata JR KYUSHU machine/counter BEFORE boarding — recommend collecting a day early!). 10:15 snap Mt. Yufu & immediately pull a queue ticket at Yufu Mabushi 'Shin' Ekimae (11:00–12:30 lunch, ⚠️ CASH ONLY; backup: NaGoMi, OPEN Mon!).",
+            "zh": "✅ 由布院車票已訂好！07:45–10:04 搭「特急由布 1 號」抵由布院（🚨 行前必帶「原刷卡本人實體信用卡」＋ 5 位數預訂編號＋4 位數認證碼，提前在博多站『JR 九州』售票機／窗口領好實體票，別插錯 JR 西日本機台！）。10:15 遠眺由布岳＋立刻衝「由布釜飯 心」抽號碼牌卡第一輪午餐（⚠️ 僅現金；備案：NaGoMi 土雞飯，週一開）！"
           }
         },
         {
@@ -449,8 +449,8 @@
           "durationMin": 60,
           "placeId": "place-yufuin",
           "notes": {
-            "en": "15:50 Lake Kinrin (金鱗湖) & [Optional / 灰底選配] Yufuin Showa-kan Museum → head back to Yufuin Station (~16:50) to board 🚂 17:11–19:27 Yufuin no Mori No. 6 to Hakata (⏰ TICKET DROP: Jan 1, 2027 at 09:00 Taiwan time = 10:00 JST!).",
-            "zh": "15:50 散步「金鱗湖」＆【灰底選配】「湯布院昭和館」，16:50 返車站搭 🚂「由布院之森 6 號」（17:11–19:27 抵博多）！⏰ 記得 1/1（五）台灣時間 09:00 準時搶票！"
+            "en": "15:50 Lake Kinrin (金鱗湖) & [Optional / 灰底選配] Yufuin Showa-kan Museum → head back to Yufuin Station (~16:50) to board 🚂 17:11–19:27 Yufuin no Mori No. 6 to Hakata (✅ BOOKED — collect both outbound & return paper tickets at Hakata JR Kyushu machine using the exact physical credit card!).",
+            "zh": "15:50 散步「金鱗湖」＆【灰底選配】「湯布院昭和館」，16:50 返車站搭 ✅ 已訂好「由布院之森 6 號」（17:11–19:27 抵博多）！記得事前在博多站用原刷卡實體信用卡一併領好來回實體票！"
           }
         },
         {

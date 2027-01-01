@@ -21,7 +21,7 @@ import type { AppDataset, LanguageMode } from '../../types';
 import { t } from '../../logic/i18n';
 import { GROUP_GOOGLE_MAPS_LIST_URL } from '../../logic/maps';
 
-const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.2-ohara-imokin-yufu`;
+const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.3-yufuin-booked`;
 
 type PlanVariantId =
   | 'sasha-meat'
@@ -693,20 +693,20 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       : isErwin
         ? '⚔️ Curated Yufuin: Yufu Mabushi → 5 Yunotsubo Treats & Tea → 15:00 COMICO → Lake Kinrin → Maedaya'
         : '🔥 Full Yufuin: Yufu Mabushi → 10 Yunotsubo Spots → COMICO → Lake Kinrin & Showa-kan → Maedaya',
-    transitPillZh: '去：特急由布 1 號 07:45–10:04｜回：由布院之森 6 號 17:11–19:27（⏰ 1/1 09:00 搶票！）',
-    transitPillEn: 'Out: Yufu No.1 (07:45–10:04) | Back: Yufuin no Mori No.6 (17:11–19:27 · Book Jan 1 09:00 TST!)',
+    transitPillZh: '✅ 車票已訂好！去：特急由布 1 號 07:45–10:04｜回：由布院之森 6 號 17:11–19:27（🚨 必帶原刷卡實體信用卡領票！）',
+    transitPillEn: '✅ Tickets BOOKED! Out: Yufu No.1 (07:45–10:04) | Back: Yufuin no Mori No.6 (17:11–19:27 · 🚨 Bring Physical Credit Card!)',
     stops: [
       {
         time: '07:45–10:04',
         titleZh: '博多 → 由布院（特急由布 1 號，車上看風景補眠 2hr19）',
         titleEn: 'Hakata → Yufuin (Limited Express Yufu No.1)',
         noteZh:
-          '⚠️ 沒買 Pass 請進「繁中單買車票網」（免註冊、收 Email 驗證碼＋必刷會帶去福岡的本人實體卡，切勿誤進 JR Pass 網！）；10:04 抵達避開人潮！（⚠️ 觀光辻馬車 1/1–3/1 冬季運休已移除）',
-        noteEn: 'Arrives 10:04 ahead of crowds. Single-ticket buyers: use JR-KYUSHU Train Reservation (no registration, email OTP + physical credit card for pickup!).',
-        badge: '1/1 09:00 單買搶票',
-        badgeTone: 'rose',
-        bookingUrl: 'https://www.jrkyushu.co.jp/chinese/train_reservation/service/',
-        bookingLabelZh: 'JR 繁中單買官網',
+          '✅ 車票已訂好！🚨 行前必帶「結帳當時刷的那張本人實體信用卡」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，建議提前 1–2 天在博多站「JR 九州」機台／窗口領好來回實體票（勿插錯 JR 西日本機台！未帶原實體卡無法取票）。10:04 抵達避開人潮！',
+        noteEn: '✅ BOOKED! 🚨 MUST bring the exact physical credit card used at checkout + 5-digit Booking No. + 4-digit PIN to collect paper tickets at Hakata JR KYUSHU machine/counter!',
+        badge: '✅ 已訂・必帶實體卡',
+        badgeTone: 'emerald',
+        bookingUrl: 'https://www.jrkyushu.co.jp/chinese/train_reservation/receive/',
+        bookingLabelZh: 'JR 九州取票說明',
       },
       {
         time: '10:15–12:15',
@@ -799,8 +799,8 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
         titleZh: '由布院 → 博多（由布院之森 6 號・車上吃甜點休息！）',
         titleEn: 'Yufuin → Hakata (Yufuin no Mori No.6)',
         noteZh:
-          '搭人氣綠色觀光列車悠閒返博多（可在車上吃 B-speak 生乳捲！）。⏰ 2/1 乘車 → 1/1（五）09:00 台灣時間準時開搶！',
-        noteEn: 'Scenic green resort train back to Hakata! ⏰ Opens Jan 1 (Fri) 09:00 Taiwan time!',
+          '✅ 車票已訂好！搭人氣綠色觀光列車悠閒返博多（可在車上吃 B-speak 生乳捲！）。記得提前在博多站用原刷卡實體信用卡一併領好來回實體票！',
+        noteEn: '✅ BOOKED! Scenic green resort train back to Hakata — collect both tickets together at Hakata JR Kyushu machine with your physical credit card!',
         badge: '全車指定席',
         badgeTone: 'emerald',
       },
@@ -819,10 +819,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       },
     ],
     optionsZh: [
-      '搶票關鍵日提醒：2/1（一）由布院之森 6 號＆特急由布 1 號於 2027/1/1（五）09:00 台灣時間準時開搶！',
+      '✅ 由布院車票已訂好！🚨 行前務必把「線上刷卡的那張本人實體信用卡」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼收好，抵日後提前在博多站「JR 九州」售票機／綠色窗口一次領齊來回實體票！',
     ],
     optionsEn: [
-      'Booking date alert: JR Kyushu tickets for Feb 1 (Mon) open Jan 1 (Fri) at 09:00 Taiwan time!',
+      '✅ Yufuin JR tickets BOOKED! 🚨 Pack the exact physical credit card used at checkout + 5-digit Booking No. & 4-digit PIN for Hakata JR Kyushu ticket pickup!',
     ],
   };
 
@@ -1268,7 +1268,7 @@ function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): s
   lines.push('• 🎨 Day 6（2/2 二）MAPPA 15 週年展：週二開館（週三休）、免指定時段！上 ARTNE（exhibition06.ticket.artne.jp）免註冊買 ¥2,000 預售 QR 票（1/29 前）＋ 🎧 自備耳機聽免費三笠語音導覽！');
   lines.push('• 🚨 重大防雷雙解：武藏黑毛和牛「週二公休」＋博多 椒房庵午間 L.O. 15:30（16:00–17:00 中休）→ 建議對調：Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神！');
   lines.push('• 🥷 Day 4 柳川忍者船夫：為「伯舟観光」獨有（40 分電熱暖桌船），不含在西鐵 ¥3,620 套票內！週日 1/31 本吉屋＆若松屋兩家鰻魚飯全開！');
-  lines.push('• 🚂 搶票：1/1（五）09:00 台灣時間用「繁中單買網 jrkyushu.co.jp/chinese/train_reservation/service/」（免註冊、必刷會帶去福岡的本人實體卡，別進 Pass 網！）分工搶回程 17:11 由布院之森 6 號＋去程 07:45 特急由布 1 號；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）');
+  lines.push('• ✅ 由布院車票已訂好！🚨【行前必帶】務必攜帶「線上刷卡的那張本人實體信用卡」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，提前於博多站「JR 九州」機台／窗口領實體票（未帶原實體卡無法領票！）；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）');
   lines.push('• ⛩️ Day 2 大原八幡宮巨人御守（全 5 款 ¥2,000 僅現金）：授与所 16:00 準時關窗（12–13 午休），15:10 想夫戀後步 7 分順去最穩！');
   lines.push('• 現金店家：想夫戀、大原八幡宮巨人御守(¥2,000)、唐戶市場、由布釜飯心、元祖本吉屋沖端店、大濠日本庭園(¥250)、屋台、Lopia 超市');
   lines.push('• Day 7 行李：07:50 先退房放筑紫口樓梯上 2F 左手邊人工寄放（¥1,000/件至 20:00），再出發吃 08:30 Sabataro！');
@@ -1403,11 +1403,11 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
             </button>
             <a
               href={HEALTH_CHECK_XLSX_URL}
-              download="The_Paths_to_Liberty_行程健檢與優化版_1230.xlsx"
+              download="The_Paths_to_Liberty_行程健檢與優化版_0101.xlsx"
               className="inline-flex items-center gap-1 rounded-xl border border-indigo-300 bg-indigo-50 px-3 py-2 text-xs font-extrabold text-indigo-900 hover:bg-indigo-100 transition"
             >
               <Download className="h-3.5 w-3.5" />
-              {t('Download 12/30 .xlsx', '下載 12/30 最新健檢 Excel', lang)}
+              {t('Download 1/1 .xlsx', '下載 1/1 最新健檢 Excel', lang)}
             </a>
             <a
               href={GROUP_GOOGLE_MAPS_LIST_URL}
@@ -1446,9 +1446,9 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
           </div>
           <div className="rounded-xl bg-white border border-stone-200/80 px-3 py-2.5">
             <div className="text-[10px] font-bold uppercase tracking-wider text-stone-400">
-              {t('Yufuin Ticket Drop', '由布院搶票日', lang)}
+              {t('Yufuin JR Tickets', '由布院車票狀態', lang)}
             </div>
-            <div className="font-extrabold text-rose-700 mt-0.5">1/1（五）09:00 台灣！</div>
+            <div className="font-extrabold text-emerald-700 mt-0.5">✅ 已訂（🚨帶實體卡！）</div>
           </div>
         </div>
 
@@ -1466,6 +1466,8 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
             <li>
               <strong>🚨 新抓兩大雷（一鍵對調雙解！）：</strong>① <strong>武藏黑毛和牛（天神＆博多店）</strong>官網確認「<strong>每週二公休</strong>」，原表排 Day 6（2/2 二）20:00 會直接撲空！② <strong>博多 椒房庵（AMU 9F）</strong>午餐為 <strong>11:00–16:00（L.O. 15:30）</strong>且 <strong>16:00–17:00 中休</strong>，原表 Day 7 排 15:30 剛好壓線！👉 三優化版已自動改為 <strong>Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神</strong>！
             </li>
+            <li>
+              <strong>✅ Day 5（2/1 一）由布院車票已訂好！🚨 行前必帶實體卡：</strong>出發前務必攜帶「<strong>結帳當時刷的那張本人實體信用卡</strong>」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，建議趁 Day 2–4 提前在博多站「<strong>JR 九州</strong>」機台／窗口領好來回實體票（未帶原實體卡無法取票！）。</li>
             <li>
               <strong>⛩️ Day 2（1/29 五）大原八幡宮巨人御守（103 地標新加！）：</strong>距想夫戀步 7 分超順路，全 5 款各 ¥2,000（<strong>⚠️ 僅收現金</strong>），<strong>🚨 授与所 16:00 準時關窗（12–13 午休）</strong>，排 15:10 最穩！同批新增 Day 6 <strong>芋屋金次郎 天神地下街店（20:00 打烊）</strong>與 Day 7 <strong>PRESS BUTTER SAND（甘王草莓）</strong>！</li>
             <li>
@@ -1701,9 +1703,9 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-stone-700">
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
-            <div className="font-extrabold text-rose-700">🚂 1/1（五）09:00 搶由布院車票</div>
+            <div className="font-extrabold text-emerald-800">✅ 由布院車票已訂好｜🚨 行前必帶實體卡！</div>
             <p className="leading-relaxed">
-              免買 Pass 請用繁中單買網 <strong>jrkyushu.co.jp/chinese/train_reservation/service/</strong>（免註冊、<strong>必刷帶去日本的本人實體卡</strong>，切勿誤進 Pass 網！），兩人分工搶回程由布院之森 6 號＋去程特急由布 1 號；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）。
+              <strong>出發前務必帶「線上刷由布院車票的那張本人實體信用卡」</strong>＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，抵日後於博多站「<strong>JR 九州</strong>」機台／窗口取票（沒帶原實體卡領不出票！）；另 Day 2 晚帶護照於「JR 西日本」機台領 Day 3 山陽新幹線票（¥1,600）。
             </p>
           </div>
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
