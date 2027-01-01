@@ -21,7 +21,7 @@ import type { AppDataset, LanguageMode } from '../../types';
 import { t } from '../../logic/i18n';
 import { GROUP_GOOGLE_MAPS_LIST_URL } from '../../logic/maps';
 
-const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.3-yufuin-booked`;
+const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.4-yufuin-68106`;
 
 type PlanVariantId =
   | 'sasha-meat'
@@ -693,20 +693,20 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       : isErwin
         ? '⚔️ Curated Yufuin: Yufu Mabushi → 5 Yunotsubo Treats & Tea → 15:00 COMICO → Lake Kinrin → Maedaya'
         : '🔥 Full Yufuin: Yufu Mabushi → 10 Yunotsubo Spots → COMICO → Lake Kinrin & Showa-kan → Maedaya',
-    transitPillZh: '✅ 車票已訂好！去：特急由布 1 號 07:45–10:04｜回：由布院之森 6 號 17:11–19:27（🚨 必帶原刷卡實體信用卡領票！）',
-    transitPillEn: '✅ Tickets BOOKED! Out: Yufu No.1 (07:45–10:04) | Back: Yufuin no Mori No.6 (17:11–19:27 · 🚨 Bring Physical Credit Card!)',
+    transitPillZh: '✅ 車票已訂！去：特急由布 1 號 07:45–10:04｜回：由布院之森（BOX）6 號 17:17–19:27（編號 68106・3車2番ABC・🚨 帶 Costco 實體卡！）',
+    transitPillEn: '✅ BOOKED! Out: Yufu No.1 (07:45–10:04) | Back: Yufuin no Mori (BOX) No.6 (17:17–19:27 · Ref 68106 · Car 3 Seat 2ABC · 🚨 Costco Physical Card!)',
     stops: [
       {
         time: '07:45–10:04',
         titleZh: '博多 → 由布院（特急由布 1 號，車上看風景補眠 2hr19）',
         titleEn: 'Hakata → Yufuin (Limited Express Yufu No.1)',
         noteZh:
-          '✅ 車票已訂好！🚨 行前必帶「結帳當時刷的那張本人實體信用卡」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，建議提前 1–2 天在博多站「JR 九州」機台／窗口領好來回實體票（勿插錯 JR 西日本機台！未帶原實體卡無法取票）。10:04 抵達避開人潮！',
-        noteEn: '✅ BOOKED! 🚨 MUST bring the exact physical credit card used at checkout + 5-digit Booking No. + 4-digit PIN to collect paper tickets at Hakata JR KYUSHU machine/counter!',
-        badge: '✅ 已訂・必帶實體卡',
+          '✅ 車票已訂！10:04 抵達由布院避開人潮！🚨 領票限會員本人，備妥本人「Costco 實體信用卡」＋預約編號＋註冊電話末 4 碼「6509」（092-753-6509），至博多站認明「JR 九州（紅色標誌・在來線）」指定席售票機（04:30–23:20）或綠色窗口（04:30–23:30）取票！',
+        noteEn: '✅ BOOKED! Arrives 10:04 ahead of crowds! Pick up at Hakata JR KYUSHU (RED logo) machine (04:30–23:20) or counter (04:30–23:30) with member-named physical Costco card + phone last 4: 6509!',
+        badge: '✅ 已訂・帶 Costco 卡',
         badgeTone: 'emerald',
-        bookingUrl: 'https://www.jrkyushu.co.jp/chinese/train_reservation/receive/',
-        bookingLabelZh: 'JR 九州取票說明',
+        bookingUrl: 'https://www.jrkyushu.co.jp/railway/netyoyaku/receive/',
+        bookingLabelZh: 'JR 九州領票說明',
       },
       {
         time: '10:15–12:15',
@@ -795,14 +795,16 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
               },
             ]),
       {
-        time: '17:11–19:27',
-        titleZh: '由布院 → 博多（由布院之森 6 號・車上吃甜點休息！）',
-        titleEn: 'Yufuin → Hakata (Yufuin no Mori No.6)',
+        time: '17:17–19:27',
+        titleZh: '✅ 已訂：由布院 → 博多「特急ゆふいんの森（BOX）6号」3号車 2番ABC！',
+        titleEn: '✅ CONFIRMED: Yufuin → Hakata Yufuin no Mori (BOX) No.6 · Car 3 Seat 2ABC!',
         noteZh:
-          '✅ 車票已訂好！搭人氣綠色觀光列車悠閒返博多（可在車上吃 B-speak 生乳捲！）。記得提前在博多站用原刷卡實體信用卡一併領好來回實體票！',
-        noteEn: '✅ BOOKED! Scenic green resort train back to Hakata — collect both tickets together at Hakata JR Kyushu machine with your physical credit card!',
-        badge: '全車指定席',
+          '✅ 予約番号：68106｜2027/02/01 17:17 発→19:27 着｜禁煙指定席（BOX 包廂座：3号車 2番ABC）｜大人 3 人 ¥16,800（168pt・Costco 實體卡・1/1 10:01 預約）！🚨 取票 3 重點（限會員本人）：① 售票機插本人 Costco 實體卡＋編號 68106＋電話末 4 碼「6509」（092-753-6509）；② 博多站認明「JR 九州（紅色標誌）」售票機（04:30–23:20）／綠窗（04:30–23:30）；③ 領票前可線上無限改，領出後僅能改「同日同區間」1 次，確認 2/1 定案再提早領！',
+        noteEn: '✅ Ref 68106 · 2027/02/01 17:17→19:27 · Non-smoking BOX Car 3 Seat 2ABC · 3 Adults ¥16,800 (168pt, Costco Card)! 🚨 Pickup (member-only): (1) Physical Costco card + Ref 68106 + phone last 4: 6509; (2) Hakata JR KYUSHU RED logo (Machine 04:30–23:20 / Counter 04:30–23:30); (3) Only 1 same-day/same-route edit once printed — print early only after plans are locked!',
+        badge: '✅ 編號 68106・BOX 3車2ABC',
         badgeTone: 'emerald',
+        bookingUrl: 'https://www.jrkyushu.co.jp/railway/netyoyaku/receive/',
+        bookingLabelZh: '領票詳細說明',
       },
       {
         time: '20:00',
@@ -819,10 +821,10 @@ function buildSashaDays(variant: PlanVariantId): SashaDayPlan[] {
       },
     ],
     optionsZh: [
-      '✅ 由布院車票已訂好！🚨 行前務必把「線上刷卡的那張本人實體信用卡」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼收好，抵日後提前在博多站「JR 九州」售票機／綠色窗口一次領齊來回實體票！',
+      '✅ 由布院之森（BOX）6 號（予約番号 68106｜3号車 2番ABC｜17:17→19:27｜¥16,800）取票 3 細節：① 機台插本人名義 Costco 實體卡＋編號 68106＋註冊電話末 4 碼 6509（092-753-6509）；② 博多站認明「JR 九州（紅色標誌・在來線）」售票機（04:30–23:20）／綠窗（04:30–23:30）；③ 領票前可線上無限改，領出後僅能改「同日同區間」1 次，確認 2/1 行程人數定案再提早領！',
     ],
     optionsEn: [
-      '✅ Yufuin JR tickets BOOKED! 🚨 Pack the exact physical credit card used at checkout + 5-digit Booking No. & 4-digit PIN for Hakata JR Kyushu ticket pickup!',
+      '✅ Yufuin no Mori (BOX) 6 (Ref 68106 · Car 3 Seat 2ABC · 17:17→19:27 · ¥16,800): (1) Machine needs member-named physical Costco card + Ref 68106 + phone last 4: 6509; (2) Use Hakata JR KYUSHU RED logo (04:30–23:20 machine / 04:30–23:30 counter); (3) Only 1 same-day/same-route edit once printed — collect early only once plans are finalized!',
     ],
   };
 
@@ -1268,7 +1270,7 @@ function buildPlainTextExport(variant: PlanVariantMeta, days: SashaDayPlan[]): s
   lines.push('• 🎨 Day 6（2/2 二）MAPPA 15 週年展：週二開館（週三休）、免指定時段！上 ARTNE（exhibition06.ticket.artne.jp）免註冊買 ¥2,000 預售 QR 票（1/29 前）＋ 🎧 自備耳機聽免費三笠語音導覽！');
   lines.push('• 🚨 重大防雷雙解：武藏黑毛和牛「週二公休」＋博多 椒房庵午間 L.O. 15:30（16:00–17:00 中休）→ 建議對調：Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神！');
   lines.push('• 🥷 Day 4 柳川忍者船夫：為「伯舟観光」獨有（40 分電熱暖桌船），不含在西鐵 ¥3,620 套票內！週日 1/31 本吉屋＆若松屋兩家鰻魚飯全開！');
-  lines.push('• ✅ 由布院車票已訂好！🚨【行前必帶】務必攜帶「線上刷卡的那張本人實體信用卡」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，提前於博多站「JR 九州」機台／窗口領實體票（未帶原實體卡無法領票！）；Day 2 晚帶護照領 Day 3 山陽新幹線單程票（¥1,600）');
+  lines.push('• ✅ 由布院之森（BOX）6 號已訂：2/1 17:17→19:27｜予約番号 68106｜3号車 2番ABC｜大人 3 人 ¥16,800（168pt・Costco 實體卡）！🚨 取票 3 細節（限會員本人）：① 插本人 Costco 實體卡＋編號 68106＋註冊電話末 4 碼 6509（092-753-6509）；② 博多站認明「JR 九州（紅色標誌）」機台（04:30–23:20）／綠窗（04:30–23:30）；③ 領票前可無限改、領出後限同日同區間改 1 次（確認定案再早領）；另 Day 2 晚帶護照於藍色 JR 西日本機台領 Day 3 山陽新幹線票（¥1,600）');
   lines.push('• ⛩️ Day 2 大原八幡宮巨人御守（全 5 款 ¥2,000 僅現金）：授与所 16:00 準時關窗（12–13 午休），15:10 想夫戀後步 7 分順去最穩！');
   lines.push('• 現金店家：想夫戀、大原八幡宮巨人御守(¥2,000)、唐戶市場、由布釜飯心、元祖本吉屋沖端店、大濠日本庭園(¥250)、屋台、Lopia 超市');
   lines.push('• Day 7 行李：07:50 先退房放筑紫口樓梯上 2F 左手邊人工寄放（¥1,000/件至 20:00），再出發吃 08:30 Sabataro！');
@@ -1448,7 +1450,7 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
             <div className="text-[10px] font-bold uppercase tracking-wider text-stone-400">
               {t('Yufuin JR Tickets', '由布院車票狀態', lang)}
             </div>
-            <div className="font-extrabold text-emerald-700 mt-0.5">✅ 已訂（🚨帶實體卡！）</div>
+            <div className="font-extrabold text-emerald-700 mt-0.5">✅ 編號 68106（BOX 3車2ABC）</div>
           </div>
         </div>
 
@@ -1467,7 +1469,7 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
               <strong>🚨 新抓兩大雷（一鍵對調雙解！）：</strong>① <strong>武藏黑毛和牛（天神＆博多店）</strong>官網確認「<strong>每週二公休</strong>」，原表排 Day 6（2/2 二）20:00 會直接撲空！② <strong>博多 椒房庵（AMU 9F）</strong>午餐為 <strong>11:00–16:00（L.O. 15:30）</strong>且 <strong>16:00–17:00 中休</strong>，原表 Day 7 排 15:30 剛好壓線！👉 三優化版已自動改為 <strong>Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神</strong>！
             </li>
             <li>
-              <strong>✅ Day 5（2/1 一）由布院車票已訂好！🚨 行前必帶實體卡：</strong>出發前務必攜帶「<strong>結帳當時刷的那張本人實體信用卡</strong>」＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，建議趁 Day 2–4 提前在博多站「<strong>JR 九州</strong>」機台／窗口領好來回實體票（未帶原實體卡無法取票！）。</li>
+              <strong>✅ Day 5（2/1 一）由布院之森（BOX）6 號已訂（編號 68106・17:17→19:27・3号車 2番ABC・¥16,800）！</strong>🚨 <strong>取票 3 重點（限會員本人）：</strong>① 機台插本人「<strong>Costco 實體信用卡</strong>」＋編號 <strong>68106</strong> ＋註冊電話末 4 碼 <strong>6509</strong>（092-753-6509）；② 博多站認明「<strong>JR 九州（紅色標誌・在來線）</strong>」售票機（04:30–23:20）／綠窗（04:30–23:30），別去藍色 JR 西日本；③ 領票前可線上無限改，領出後僅能改同日同區間 1 次，確認 2/1 定案再提早領！</li>
             <li>
               <strong>⛩️ Day 2（1/29 五）大原八幡宮巨人御守（103 地標新加！）：</strong>距想夫戀步 7 分超順路，全 5 款各 ¥2,000（<strong>⚠️ 僅收現金</strong>），<strong>🚨 授与所 16:00 準時關窗（12–13 午休）</strong>，排 15:10 最穩！同批新增 Day 6 <strong>芋屋金次郎 天神地下街店（20:00 打烊）</strong>與 Day 7 <strong>PRESS BUTTER SAND（甘王草莓）</strong>！</li>
             <li>
@@ -1703,9 +1705,9 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-stone-700">
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
-            <div className="font-extrabold text-emerald-800">✅ 由布院車票已訂好｜🚨 行前必帶實體卡！</div>
+            <div className="font-extrabold text-emerald-800">✅ 由布院之森（BOX）6 號｜編號 68106・3車2番ABC</div>
             <p className="leading-relaxed">
-              <strong>出發前務必帶「線上刷由布院車票的那張本人實體信用卡」</strong>＋ 5 位數預訂編號（6 開頭）＋ 4 位數認證碼，抵日後於博多站「<strong>JR 九州</strong>」機台／窗口取票（沒帶原實體卡領不出票！）；另 Day 2 晚帶護照於「JR 西日本」機台領 Day 3 山陽新幹線票（¥1,600）。
+              2/1 17:17→19:27（大人 3 人 ¥16,800・168pt）。🚨 <strong>限會員本人領取</strong>：備本人 <strong>Costco 實體卡</strong>＋編號 <strong>68106</strong>＋電話末 4 碼 <strong>6509</strong>，至博多站<strong>「JR 九州（紅色標誌）」</strong>售票機（04:30–23:20）／綠窗（04:30–23:30）；領出後僅能同日同區間改 1 次，定案再早領！（Day 3 山陽新幹線票則去藍色 JR 西日本機台帶護照領）
             </p>
           </div>
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">

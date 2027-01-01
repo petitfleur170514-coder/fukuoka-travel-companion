@@ -388,8 +388,8 @@
       "date": "2027-02-01",
       "dayOfWeek": 1,
       "title": {
-        "en": "Yufuin Day Trip (✅ JR Tickets Booked — 🚨 Bring Physical Credit Card!) → Maedaya Motsunabe",
-        "zh": "由布院一日遊（✅ 車票已訂好・🚨 必帶原刷卡實體信用卡領票！）→ 晚餐：前田屋牛腸鍋"
+        "en": "Yufuin Day Trip (✅ Yufuin no Mori 6 BOX 3-2ABC · Ref 68106 · Costco Card!) → Maedaya Motsunabe",
+        "zh": "由布院一日遊（✅ 由布院之森 BOX 6 號 3車2番ABC・編號 68106・🚨 必帶 Costco 實體卡！）→ 晚餐：前田屋牛腸鍋"
       },
       "items": [
         {
@@ -401,8 +401,8 @@
           "locked": true,
           "placeId": "place-yufu-mabushi-shin",
           "notes": {
-            "en": "✅ Yufuin JR tickets BOOKED! 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (🚨 MUST bring the EXACT physical credit card used at checkout + 5-digit Booking No. & 4-digit PIN to collect paper tickets at Hakata JR KYUSHU machine/counter BEFORE boarding — recommend collecting a day early!). 10:15 snap Mt. Yufu & immediately pull a queue ticket at Yufu Mabushi 'Shin' Ekimae (11:00–12:30 lunch, ⚠️ CASH ONLY; backup: NaGoMi, OPEN Mon!).",
-            "zh": "✅ 由布院車票已訂好！07:45–10:04 搭「特急由布 1 號」抵由布院（🚨 行前必帶「原刷卡本人實體信用卡」＋ 5 位數預訂編號＋4 位數認證碼，提前在博多站『JR 九州』售票機／窗口領好實體票，別插錯 JR 西日本機台！）。10:15 遠眺由布岳＋立刻衝「由布釜飯 心」抽號碼牌卡第一輪午餐（⚠️ 僅現金；備案：NaGoMi 土雞飯，週一開）！"
+            "en": "✅ Yufuin JR tickets BOOKED! 07:45–10:04 Ltd Exp Yufu No. 1 Hakata → Yufuin (🚨 MUST pack physical Costco credit card + Ref 68106 + phone last 4 digits 6509; pick up at Hakata JR KYUSHU RED-logo machine 04:30–23:20 / counter 04:30–23:30 once Feb 1 plans are finalized!). 10:15 snap Mt. Yufu & pull 1st-round ticket at Yufu Mabushi 'Shin' (⚠️ CASH ONLY; backup: NaGoMi, OPEN Mon!).",
+            "zh": "✅ 由布院車票已訂好！07:45–10:04 搭「特急由布 1 號」抵由布院（🚨 行前必帶本人「Costco 實體信用卡」＋ 預約編號 68106 ＋ 電話末 4 碼 6509，於博多站『JR 九州・紅色標誌』指定席售票機 04:30–23:20／綠色窗口 04:30–23:30 領票，確認行程定案再早領！）。10:15 遠眺由布岳＋衝「由布釜飯 心」抽號碼牌（⚠️ 僅現金；備案 NaGoMi 週一開）！"
           }
         },
         {
@@ -449,8 +449,8 @@
           "durationMin": 60,
           "placeId": "place-yufuin",
           "notes": {
-            "en": "15:50 Lake Kinrin (金鱗湖) & [Optional / 灰底選配] Yufuin Showa-kan Museum → head back to Yufuin Station (~16:50) to board 🚂 17:11–19:27 Yufuin no Mori No. 6 to Hakata (✅ BOOKED — collect both outbound & return paper tickets at Hakata JR Kyushu machine using the exact physical credit card!).",
-            "zh": "15:50 散步「金鱗湖」＆【灰底選配】「湯布院昭和館」，16:50 返車站搭 ✅ 已訂好「由布院之森 6 號」（17:11–19:27 抵博多）！記得事前在博多站用原刷卡實體信用卡一併領好來回實體票！"
+            "en": "15:50 Lake Kinrin (金鱗湖) & [Optional / 灰底選配] Yufuin Showa-kan → head back to Yufuin Station (~16:55) to board ✅ CONFIRMED 17:17–19:27 Yufuin no Mori (BOX) No. 6 (Ref: 68106 · Non-smoking Car 3 Seat 2ABC · 3 Adults · ¥16,800 · 168 pt · Costco physical card + phone last 4: 6509 at Hakata RED-logo JR Kyushu machine/counter!).",
+            "zh": "15:50 散步「金鱗湖」＆【灰底選配】「湯布院昭和館」，16:55 返車站搭 ✅ 已訂「特急ゆふいんの森（BOX）6号」（17:17 由布院→19:27 博多｜予約番号 68106｜禁煙 3号車 2番ABC｜大人 3 人 ¥16,800・168 pt｜領票備本人 Costco 實體卡＋電話末 4 碼 6509，認明博多站紅色 JR 九州！）。"
           }
         },
         {
