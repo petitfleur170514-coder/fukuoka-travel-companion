@@ -21,7 +21,7 @@ import type { AppDataset, LanguageMode } from '../../types';
 import { t } from '../../logic/i18n';
 import { GROUP_GOOGLE_MAPS_LIST_URL } from '../../logic/maps';
 
-const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.4-yufuin-68106`;
+const HEALTH_CHECK_XLSX_URL = `${import.meta.env.BASE_URL}downloads/The_Paths_to_Liberty_行程健檢與優化版.xlsx?v=2.9.5-jr-card-rule`;
 
 type PlanVariantId =
   | 'sasha-meat'
@@ -1469,7 +1469,7 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
               <strong>🚨 新抓兩大雷（一鍵對調雙解！）：</strong>① <strong>武藏黑毛和牛（天神＆博多店）</strong>官網確認「<strong>每週二公休</strong>」，原表排 Day 6（2/2 二）20:00 會直接撲空！② <strong>博多 椒房庵（AMU 9F）</strong>午餐為 <strong>11:00–16:00（L.O. 15:30）</strong>且 <strong>16:00–17:00 中休</strong>，原表 Day 7 排 15:30 剛好壓線！👉 三優化版已自動改為 <strong>Day 6 晚吃椒房庵 ↔ Day 7 午吃武藏天神</strong>！
             </li>
             <li>
-              <strong>✅ Day 5（2/1 一）由布院之森（BOX）6 號已訂（編號 68106・17:17→19:27・3号車 2番ABC・¥16,800）！</strong>🚨 <strong>取票 3 重點（限會員本人）：</strong>① 機台插本人「<strong>Costco 實體信用卡</strong>」＋編號 <strong>68106</strong> ＋註冊電話末 4 碼 <strong>6509</strong>（092-753-6509）；② 博多站認明「<strong>JR 九州（紅色標誌・在來線）</strong>」售票機（04:30–23:20）／綠窗（04:30–23:30），別去藍色 JR 西日本；③ 領票前可線上無限改，領出後僅能改同日同區間 1 次，確認 2/1 定案再提早領！</li>
+              <strong>✅ Day 5（2/1 一）由布院之森（BOX）6 號已訂（編號 68106・17:17→19:27・3号車 2番ABC・¥16,800）！</strong>🚨 <strong>取票 3 重點（限會員本人）：</strong>① 機台插本人「<strong>Costco 實體信用卡</strong>」＋編號 <strong>68106</strong> ＋註冊電話末 4 碼 <strong>6509</strong>（092-753-6509）；② 博多站認明「<strong>JR 九州（紅色標誌・在來線）</strong>」售票機（04:30–23:20）／綠窗（04:30–23:30），別去藍色 JR 西日本；③ 領票前可線上無限改，領出後僅能改同日同區間 1 次，確認 2/1 定案再提早領！<span className="inline-block mt-1 rounded bg-amber-200 px-1.5 py-0.5 font-black text-amber-950">⭐ 實體卡官方重點：即使卡片破損、補發停用或過期，只要原結帳實體卡帶在身上且「能辨識確認卡號」即可發券！（換號須帶舊卡；遺失或忘帶無法發券）</span></li>
             <li>
               <strong>⛩️ Day 2（1/29 五）大原八幡宮巨人御守（103 地標新加！）：</strong>距想夫戀步 7 分超順路，全 5 款各 ¥2,000（<strong>⚠️ 僅收現金</strong>），<strong>🚨 授与所 16:00 準時關窗（12–13 午休）</strong>，排 15:10 最穩！同批新增 Day 6 <strong>芋屋金次郎 天神地下街店（20:00 打烊）</strong>與 Day 7 <strong>PRESS BUTTER SAND（甘王草莓）</strong>！</li>
             <li>
@@ -1704,11 +1704,50 @@ export const SashaItineraryView: React.FC<SashaItineraryViewProps> = ({
           {t('Essential Pocket Reminders', '只留最重要的 4 條口袋提醒', lang)}
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-stone-700">
-          <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
-            <div className="font-extrabold text-emerald-800">✅ 由布院之森（BOX）6 號｜編號 68106・3車2番ABC</div>
+          <div className="rounded-xl bg-white border-2 border-emerald-200 p-3 space-y-2 sm:col-span-2">
+            <div className="font-extrabold text-emerald-800">✅ 由布院之森（BOX）6 號｜編號 68106・3車2番ABC（2/1 17:17→19:27・大人 3 人 ¥16,800・168pt）</div>
             <p className="leading-relaxed">
-              2/1 17:17→19:27（大人 3 人 ¥16,800・168pt）。🚨 <strong>限會員本人領取</strong>：備本人 <strong>Costco 實體卡</strong>＋編號 <strong>68106</strong>＋電話末 4 碼 <strong>6509</strong>，至博多站<strong>「JR 九州（紅色標誌）」</strong>售票機（04:30–23:20）／綠窗（04:30–23:30）；領出後僅能同日同區間改 1 次，定案再早領！（Day 3 山陽新幹線票則去藍色 JR 西日本機台帶護照領）
+              🚨 <strong>限會員本人領取</strong>：備本人 <strong>Costco 實體卡</strong>＋編號 <strong>68106</strong>＋註冊電話末 4 碼 <strong>6509</strong>（092-753-6509），至博多站<strong>「JR 九州（紅色標誌・在來線）」</strong>售票機（04:30–23:20）／綠窗（04:30–23:30）；領票前可線上無限改，領出後僅能改「同日同區間」1 次，確認定案再早領！（Day 3 山陽新幹線票則去藍色 JR 西日本機台帶護照領）
             </p>
+            <div className="rounded-lg border-2 border-amber-400 bg-amber-100/90 px-3 py-2 text-amber-950 font-extrabold leading-relaxed">
+              ⭐ 重點標記（JR 九州官方規定）：即使原結帳實體卡已補發停用、過期、解除會員綁定、甚至有破損，
+              <mark className="rounded bg-yellow-300 px-1 py-0.5 font-black text-stone-950">
+                只要攜帶原結帳實體卡且「能辨識確認卡號」即可發券！
+              </mark>
+              （若因補發導致卡號變更，須帶「舊卡」不可用新卡；卡片遺失或忘帶則無法發券；QR チケレス不受卡號變更或遺失影響。）
+            </div>
+            <details className="rounded-lg border border-stone-200 bg-stone-50/90 p-2.5 text-[11px] leading-relaxed text-stone-700">
+              <summary className="cursor-pointer font-extrabold text-stone-900 select-none">
+                📄 點此展開 JR 九州官方「實體卡補發／破損／取票規定」完整中、日全文（可現場出示給站務員）
+              </summary>
+              <div className="mt-2.5 space-y-2.5 border-t border-stone-200 pt-2.5">
+                <div className="space-y-1">
+                  <div className="font-black text-stone-900">【中文完整說明】</div>
+                  <p><strong>Q：若結帳使用的信用卡因補發（換發）而變更卡號，可以使用新卡領取車票嗎？</strong><br />
+                  ・若換發後信用卡卡號<strong>沒有變更</strong>，新舊兩張卡皆可領取車票。<br />
+                  ・若信用卡卡號<strong>已變更</strong>，<strong>僅限使用當初結帳的卡片（舊卡）</strong>領取車票（※即使舊卡目前已處於無法進行新消費〔停用〕的狀態也沒關係；有效期限不影響領取車票；取票時該卡片不需要維持在 JR 九州 Web 會員的整合登錄狀態）。</p>
+                  <p><strong>【售票機】</strong>透過 JR 九州網路列車預約服務以信用卡結帳預約的車票，領取時必須出示「結帳時使用的信用卡」實體卡。<br />
+                  ・※即使卡片正在補發中或已補發完成、導致舊卡目前無法刷卡使用，仍可持舊卡於售票機取票。<br />
+                  ・※若因補發導致卡號變更，則無法使用新卡領取。<br />
+                  ・※由於須出示實體卡，因此無法使用虛擬卡（無實體卡片、專供網路付款用）、預付卡、簽帳金融卡（Debit Card）及 VANDLE CARD（バンドルカード，日本預付卡）。</p>
+                  <p><strong>【綠色窗口】</strong>即使已辦理信用卡補發且舊卡無法刷卡使用，只要攜帶舊卡的實體卡至 JR 九州車站的綠色窗口，仍可領取車票。<br />
+                  ・<mark className="rounded bg-yellow-200 px-1 font-extrabold text-stone-950">※即使卡片有破損，只要能辨識確認卡號即可發券。</mark><br />
+                  ・但若因結帳用信用卡遺失或忘記攜帶而不在手邊，則無法發券。</p>
+                  <p><strong>【使用 QR 無票乘車（QR チケレス）】</strong>在預約結帳後至使用 QR 無票乘車的期間內，即使信用卡號變更或卡片遺失，仍可正常使用該筆預約。</p>
+                </div>
+                <div className="space-y-1 border-t border-stone-200 pt-2 text-stone-600">
+                  <div className="font-black text-stone-800">【日本語原文（JR九州公式）】</div>
+                  <p><strong>【券売機】</strong>JR九州インターネット列車予約サービスにてクレジットカード決済でご予約いただいたきっぷについては、お受取り時に「決済にご利用されたクレジットカード」の実物※が必要です。<br />
+                  ※再発行中・再発行済で現在使用できない場合でも旧カードで券売機で発券可能です。<br />
+                  ※再発行して番号が変わった場合、新カードではお受け取りいただけません。<br />
+                  ※実物が必要であることからバーチャルカード（物理的なカードの無いインターネット決済専用のもの）、プリペイドカード、デビットカード、バンドルカードのご利用いただけません。</p>
+                  <p><strong>【みどりの窓口】</strong>クレジットカードの再発行をされ、旧カードで使用できない場合であってもJR九州の駅のみどりの窓口に旧カードの実物をお持ちいただければ、きっぷのお受取りが可能です。<br />
+                  <mark className="rounded bg-yellow-200 px-1 font-bold text-stone-900">※カードの破損がありました場合でも、カード番号の確認ができれば発券可能です。</mark><br />
+                  なお、決済カードを紛失またはお忘れにより手元に無い場合は発券いただけません。</p>
+                  <p><strong>【QRチケレス利用】</strong>予約決済後からQRチケレス利用までの間にカード番号の変更または紛失があっても予約をご利用可能です。</p>
+                </div>
+              </div>
+            </details>
           </div>
           <div className="rounded-xl bg-white border border-stone-200 p-3 space-y-1">
             <div className="font-extrabold text-amber-800">💴 必備現金店家清單</div>

@@ -151,7 +151,7 @@
       },
       "details": {
         "en": "1) Yufuin no Mori 6 BOX (2027/02/01 17:17→19:27 · 3 Adults ¥16,800 · Ref 68106): Pick up at Hakata Station JR KYUSHU (RED logo, conventional line — NOT blue JR West!) Reserved Seat Machine (04:30–23:20) or Midori-no-Madoguchi (04:30–23:30) with your physical Costco card + Ref 68106 + phone last 4 digits 6509 (092-753-6509). Note: Unlimited online edits before pickup; only 1 same-day/same-route edit after printing! 2) Screenshot Visit Japan Web QR offline before boarding.",
-        "zh": "① 由布院之森（BOX）6 號（2027/02/01 17:17→19:27｜3號車 2番ABC｜大人 3 人 ¥16,800｜預約編號 68106）：限會員本人領取，務必認明博多站「JR 九州（紅色標誌・在來線）」（切勿排到藍色 JR 西日本新幹線！）指定席售票機（04:30–23:20）或綠色窗口（04:30–23:30），備妥「本人名義 Costco 實體信用卡＋預約編號 68106＋註冊電話末 4 碼 6509（092-753-6509）」！⚠️ 領票前可線上無限次更改，一旦領出實體票僅能改「同日同區間」1 次，確認 2/1 行程人數定案後再提早領票！② 登機前先離線截圖 Visit Japan Web QR。"
+        "zh": "① 由布院之森（BOX）6 號（2027/02/01 17:17→19:27｜3號車 2番ABC｜大人 3 人 ¥16,800｜預約編號 68106）：限會員本人領取，務必認明博多站「JR 九州（紅色標誌・在來線）」（切勿排到藍色 JR 西日本新幹線！）指定席售票機（04:30–23:20）或綠色窗口（04:30–23:30），備妥「本人名義 Costco 實體信用卡＋預約編號 68106＋註冊電話末 4 碼 6509（092-753-6509）」！⚠️ 領票前可線上無限次更改，一旦領出實體票僅能改「同日同區間」1 次，確認 2/1 行程人數定案後再提早領票！✨ 重點安心條款：只要攜帶原結帳實體卡且「能辨識確認卡號」即可發券（即使舊卡停用／補發中／過期／破損皆可，但遺失或忘帶無法發券；若補發導致卡號變更則須帶舊卡！）。② 登機前先離線截圖 Visit Japan Web QR。"
       },
       "tip": {
         "en": "iPhone eSIM from Photos: open Camera → tap bottom-left Photo Album → long-press QR Code → tap 'Add eSIM'! Also turn on VoLTE & Wi-Fi Calling BEFORE flying (abroad: Airplane Mode + Wi-Fi for domestic-rate calls/SMS). Activate Japan eSIM right after touchdown.",
@@ -592,6 +592,28 @@
       "linkLabel": {
         "en": "JR Kyushu Net Reservation Pickup Guide",
         "zh": "JR 九州網路預約領票詳細說明"
+      }
+    },
+    {
+      "id": "caution-jrkyushu-card-pickup-faq",
+      "icon": "💳",
+      "severity": "warning",
+      "title": {
+        "en": "⭐ JR Kyushu Official Card Rule: As Long as the Physical Card Number Is Readable, Tickets CAN Be Issued!",
+        "zh": "⭐ JR 九州實體卡取票官方規定：只要實體卡「能辨識確認卡號」即可發券！（中／日全文）"
+      },
+      "summary": {
+        "en": "⭐ HIGHLIGHT: Even if your original card is deactivated, reissued, expired, or damaged, JR Kyushu CAN issue your tickets at Midori-no-Madoguchi (or ticket machine with old card) as long as you bring the physical card and its card number can be verified! (Lost/forgotten card = NOT issuable.)",
+        "zh": "⭐ 核心亮點：即使原結帳實體卡已補發停用、過期、甚至破損，只要實體卡帶在身上且「能辨識確認卡號」即可發券！（若補發換新卡號須帶「舊卡」；卡片遺失或忘帶則無法發券！）"
+      },
+      "details": {
+        "en": "Q: Card reissued with new number? Same number = either old or new card works. New number = ONLY the original (old) physical card works (even if deactivated/expired/removed from JR Kyushu Web profile!).\n• Ticket Machine (券売機): Original physical card required (reissued/deactivated old card still works at machine; new card with changed number does NOT work; virtual/prepaid/debit/Vandle cards not eligible).\n• Green Window (みどりの窓口): Bring old physical card even if deactivated or damaged — ⭐ as long as the card number can be verified, tickets can be issued (※カードの破損がありました場合でも、カード番号の確認ができれば発券可能です). Lost/forgotten card cannot be issued.\n• QR Ticketless (QRチケレス): Still usable even if card number changed or card lost after payment.",
+        "zh": "【Q&A｜信用卡補發／換卡號規定】若換發後卡號沒變，新舊卡皆可領票；若卡號已變更，僅限持當初結帳的「舊卡」實體卡領票（※即使舊卡已停用無法新消費、有效期限已過、或已從 JR 九州 Web 會員解除綁定皆不影響取票！）。\n\n【售票機／券売機】領取時必須出示結帳用實體卡（※即使卡片正在補發中或已補發完成、導致舊卡目前無法刷卡使用，仍可持舊卡於售票機取票；※若因補發導致卡號變更，無法使用新卡領取；※無法使用虛擬卡、預付卡、Debit 簽帳金融卡及 VANDLE CARD）。\n\n【綠色窗口／みどりの窓口】即使已辦理補發且舊卡無法刷卡，只要攜帶舊卡實體卡至 JR 九州綠色窗口仍可領票。⭐ 即使卡片有破損，只要能辨識確認卡號即可發券（※カードの破損がありました場合でも、カード番号の確認ができれば発券可能です）。但若信用卡遺失或忘帶而不在手邊，則無法發券。\n\n【QR 無票乘車／QRチケレス】預約結帳後至使用 QR 無票乘車期間內，即使卡號變更或卡片遺失，仍可正常使用該筆預約。\n\n【日文原文備查（可現場出示站員）】\n・券売機：お受取り時に「決済にご利用されたクレジットカード」の実物が必要です。※再発行中・再発行済で現在使用できない場合でも旧カードで券売機で発券可能です。※再発行して番号が変わった場合、新カードではお受け取りいただけません。※バーチャルカード、プリペイドカード、デビットカード、バンドルカードのご利用いただけません。\n・みどりの窓口：旧カードで使用できない場合であっても旧カードの実物をお持ちいただければお受取りが可能です。※カードの破損がありました場合でも、カード番号の確認ができれば発券可能です。紛失またはお忘れにより手元に無い場合は発券いただけません。\n・QRチケレス利用：カード番号の変更または紛失があっても予約をご利用可能です。"
+      },
+      "linkUrl": "https://www.jrkyushu.co.jp/railway/netyoyaku/receive/",
+      "linkLabel": {
+        "en": "JR Kyushu Official Pickup Rules",
+        "zh": "JR 九州官方領票說明"
       }
     }
   ],
